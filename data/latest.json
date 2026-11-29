@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-11-29-morning",
+  "edition_id": "2026-11-29-midday",
   "date": "2026-11-29",
-  "slot": "morning",
-  "title": "Sunday Morning Edition",
-  "generated_at": "2026-11-29T07:50:00+05:30",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-11-29T13:40:38+05:30",
   "snapshot": [
     {
       "id": "usdinr",
@@ -105,10 +105,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$59,210",
-      "change": "-0.20%",
+      "value": "$59,269",
+      "change": "-0.09%",
       "dir": "down",
-      "as_of": "2026-11-29T02:02:00+00:00",
+      "as_of": "2026-11-29T08:08:00+00:00",
       "source": {
         "name": "Coinbase (Yahoo Finance confirms)",
         "url": "https://www.coinbase.com/price/bitcoin"
@@ -133,53 +133,87 @@
       "title": "India",
       "stories": [
         {
-          "id": "india-denmark-joint-action-plan-2026-11-28",
-          "headline": "India and Denmark adopt a joint action plan for 2026-31",
-          "summary": "External Affairs Minister S. Jaishankar and Danish Foreign Minister Lars Lokke Rasmussen adopted a new five-year plan for their Green Strategic Partnership in New Delhi. They also renewed a skills MoU, signed a pact between IFSCA and Denmark's financial regulator, and agreed to explore defence cooperation.",
-          "why_it_matters": null,
-          "importance": 3,
+          "id": "india-q2-gdp-preview-2026-11-29",
+          "headline": "Q2 GDP data due Monday; forecasts point to growth of about 7% to 7.8%",
+          "summary": "The government releases July-September GDP figures on Monday, November 30. The finance ministry's estimate is about 7.3%, down from 7.8% in April-June, while private forecasts range from around 7% (Brickwork) to 7.8% (SBI). The RBI's forecast is 7.2%.",
+          "why_it_matters": "A number well above or below 7.3% could shift rate-cut hopes and set the tone for Indian stocks and the rupee this week.",
+          "importance": 4,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-11-28T18:18:00+05:30",
+          "verified": true,
+          "note": "Forecasts, not data. Finance ministry figure is 7.3% (All India Radio) or 7.35% (Business Today), depending on rounding.",
+          "published_at": "2026-11-13T12:03:00+05:30",
           "tags": [
-            "Diplomacy",
-            "Denmark",
-            "Green energy"
+            "GDP",
+            "Economy",
+            "Data"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/eam-dr-s-jaishankar-calls-denmark-an-important-partner-in-indias-viksit-bharat-journey-at-5th-india-denmark-joint-commission-meeting/"
+              "url": "https://newsonair.gov.in/indias-economy-likely-to-grow-7-3-in-q2-fy27-finance-ministry/"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/indias-growth-engine-holds-firm-q2-gdp-seen-at-7-5-567277-2026-11-13"
             }
           ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/Denmark.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/eam-dr-s-jaishankar-calls-denmark-an-important-partner-in-indias-viksit-bharat-journey-at-5th-india-denmark-joint-commission-meeting/",
-            "alt": "Indian and Danish officials shake hands after exchanging documents in New Delhi"
-          },
-          "impact": []
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "A surprise either side of about 7.3% could move stocks when markets open after the data."
+            },
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Shows whether growth held up after the 7.8% April-June quarter."
+            }
+          ]
         },
         {
-          "id": "india-sikkim-rail-tunnel-10-2026-11-28",
-          "headline": "Digging done on longest tunnel of Sikkim's first rail line",
-          "summary": "Excavation of the 5.3 km Tunnel 10 on the 45 km Sivok-Rangpo line is complete, Indian Railways says. It is the longest of the project's 14 tunnels and brings Sikkim closer to its first rail link.",
+          "id": "india-jharkhand-road-accident-2026-11-29",
+          "headline": "13 killed in road crash on Ranchi-Patna highway in Jharkhand",
+          "summary": "Thirteen people from Bihar's Nalanda district died when a speeding car hit another vehicle near Painki village in Ramgarh district on Sunday. PM Modi announced Rs 2 lakh for each victim's family and Rs 50,000 for the injured.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-11-28T21:39:00+05:30",
+          "published_at": "2026-11-29T11:39:00+05:30",
           "tags": [
-            "Railways",
-            "Sikkim",
-            "Infrastructure"
+            "Accident",
+            "Jharkhand"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/"
+              "url": "https://newsonair.gov.in/pm-modi-expresses-grief-over-13-deaths-in-jharkhand-road-accident-announces-financial-assistance/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "india-mann-ki-baat-140-2026-11-29",
+          "headline": "Mann Ki Baat: PM Modi hails anti-drug drive and Sanchar Saathi fraud checks",
+          "summary": "In the 140th episode, PM Modi said public involvement in the fight against drug abuse is growing. He said the Sanchar Saathi app and portal have helped prevent losses of over Rs 5,000 crore, and urged people to cut cooking oil use by 10%. No new policy was announced.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-11-29T11:36:00+05:30",
+          "tags": [
+            "Mann Ki Baat",
+            "Modi"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-narendra-modi-to-address-140th-episode-of-mann-ki-baat-at-11-am-today/"
             }
           ],
           "image": null,
@@ -192,113 +226,80 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-iran-navy-tanker-mine-hormuz-2026-11-28",
-          "headline": "Iran's navy says a tanker hit a mine and caught fire east of Hormuz",
-          "summary": "Iran's navy says an oil tanker caught fire late on Saturday after hitting a naval mine east of the Strait of Hormuz. It has not named the ship, its flag or owner. Iran's army also says it shot down a reconnaissance drone over the strait.",
-          "why_it_matters": "Any new strike on Gulf shipping keeps risk premiums in oil high, which hurts India's import bill and the rupee.",
-          "importance": 5,
+          "id": "world-taiwan-local-elections-2026-11-28",
+          "headline": "Taiwan's ruling DPP doubles its local seats; China says vote can't stop 'reunification'",
+          "summary": "President Lai's DPP won 10 of 22 city and county races on Saturday, up from 5 in 2022, and took Taichung from the KMT after eight years. The opposition KMT kept Taipei and won 11 seats. Beijing's Taiwan Affairs Office said on Sunday the result would not change its goal and vowed to keep up pressure on pro-independence forces.",
+          "why_it_matters": "A stronger ruling party and a firm reply from Beijing keep China-Taiwan tension, a risk for chip supply chains, in focus.",
+          "importance": 4,
           "lead": true,
-          "verified": false,
-          "note": "Claim by Iran's navy; not independently confirmed. Single source: Al Jazeera.",
-          "published_at": "2026-11-29T00:00:00+00:00",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-29T04:14:06+00:00",
           "tags": [
-            "Iran war",
-            "Hormuz",
-            "Oil",
-            "Shipping"
+            "Taiwan",
+            "China",
+            "Election"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+              "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+            },
+            {
+              "name": "Focus Taiwan (CNA)",
+              "url": "https://focustaiwan.tw/politics/202611290003"
+            }
+          ],
+          "image": {
+            "url": "https://imgcdn.cna.com.tw/Eng/WebEngPhotos/WebCover/800/2026/20261129/800x600_733958776619.jpg",
+            "credit": "CNA",
+            "source_url": "https://focustaiwan.tw/politics/202611290003",
+            "alt": "Collage of six winning mayoral candidates celebrating with raised arms"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-victoria-election-labor-defeat-2026-11-28",
+          "headline": "Labor loses Victoria state election in a landslide after 12 years",
+          "summary": "The Liberal-National coalition had won at least 49 of 88 seats by early count, ending 12 years of Labor rule in Australia's Victoria state. Liberal leader Jess Wilson, 36, is set to become premier. The loss is a setback for PM Anthony Albanese.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing ABC projections).",
+          "published_at": "2026-11-29T01:53:50+00:00",
+          "tags": [
+            "Australia",
+            "Election"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
             }
           ],
           "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "level": "medium",
-              "dir": "up",
-              "why": "Another tanker hit near Hormuz keeps the supply-risk premium in crude."
-            },
-            {
-              "on": "rupee",
-              "level": "low",
-              "dir": "down",
-              "why": "Higher oil risk raises India's import bill, a drag on the rupee."
-            }
-          ]
+          "impact": []
         },
         {
-          "id": "world-netanyahu-eisenkot-rotation-2026-11-28",
-          "headline": "Netanyahu offers Eisenkot the first turn as Israel's PM in a unity deal",
-          "summary": "Caretaker PM Benjamin Netanyahu has proposed a rotating premiership in which his rival Gadi Eisenkot would serve first. Eisenkot, who is tasked with forming a government by December 6, answered with an offer of immediate talks to test whether Netanyahu is serious. The October 27 vote left no bloc with a majority.",
+          "id": "world-swiss-arms-export-vote-2026-11-29",
+          "headline": "Swiss vote today on easing arms export rules",
+          "summary": "Swiss voters decide on Sunday whether to loosen limits on arms exports, a change backers say helps the defence industry and critics say weakens the country's neutrality.",
           "why_it_matters": null,
-          "importance": 3,
+          "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: Al Jazeera.",
-          "published_at": "2026-11-28T00:00:00+00:00",
+          "published_at": "2026-11-29T05:44:12+00:00",
           "tags": [
-            "Israel",
-            "Coalition"
+            "Switzerland",
+            "Defence",
+            "Referendum"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-russia-ukraine-energy-strikes-2026-11-28",
-          "headline": "Russia and Ukraine trade strikes on energy sites; at least 10 killed in Ukraine",
-          "summary": "Ukrainian officials say Russian drones killed at least 10 civilians, seven of them in an attack in Nizhyn in the Chernihiv region. Ukraine's defence ministry says it hit the Novoshakhtinsk refinery and two oil pumping stations in Russia. Russia says it downed 1,246 Ukrainian drones overnight and hit power sites near Kyiv.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera (with Reuters and AP reporting). Strike claims by each side not independently confirmed.",
-          "published_at": "2026-11-28T00:00:00+00:00",
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "Energy"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-spain-election-vote-2026-11-29",
-          "headline": "Spain votes today in snap election; polls show the right ahead",
-          "summary": "Spaniards elect a new parliament on Sunday after PM Pedro Sanchez called an early vote when Congress rejected his housing decrees. Polls show Alberto Feijoo's People's Party ahead but likely to need the far-right Vox for a majority. Polls close at 8 PM local time.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-11-28T00:00:00+00:00",
-          "tags": [
-            "Spain",
-            "Election",
-            "Europe"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
-            },
-            {
-              "name": "Reuters (via The Star)",
-              "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"
+              "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
             }
           ],
           "image": null,
@@ -329,16 +330,12 @@
       "date": "2026-11-29",
       "events": [
         {
-          "text": "OPEC+ ministers meet on 2027 output framework",
+          "text": "OPEC+ ministers meet on 2027 output (from 4:30 PM IST)",
           "section": "markets"
         },
         {
-          "text": "Spain holds a general election",
+          "text": "Spain general election results",
           "section": "world"
-        },
-        {
-          "text": "PM Modi's Mann Ki Baat radio address",
-          "section": "india"
         }
       ]
     },
