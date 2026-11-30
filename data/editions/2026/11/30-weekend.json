@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30-weekend",
+  "date": "2026-11-30",
+  "slot": "weekend",
+  "title": "Monday Weekend Edition",
+  "generated_at": "2026-11-30T05:49:21+05:30",
+  "snapshot": [
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.99",
+      "change": "+0.60%",
+      "dir": "up",
+      "as_of": "2026-11-27T17:50:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indian-rupee-falls-55-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "101.66",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-11-29T03:30:18+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR=X"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.07",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-11-30T00:04:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.9bn",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-11-20T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (RBI data)",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+      }
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,607.20",
+      "change": "-1.07%",
+      "dir": "down",
+      "as_of": "2026-11-27T18:06:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/sensex-falls-882-points-nifty-sheds-256-points-in-late-trade/"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,339.26",
+      "change": "-1.17%",
+      "dir": "down",
+      "as_of": "2026-11-27T18:06:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/sensex-falls-882-points-nifty-sheds-256-points-in-late-trade/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.49",
+      "change": "+1.60%",
+      "dir": "up",
+      "as_of": "2026-11-27T18:38:39+00:00",
+      "source": {
+        "name": "Yahoo Finance (CNBC confirms)",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq",
+      "value": "24,129.50",
+      "change": "+2.31%",
+      "dir": "up",
+      "as_of": "2026-11-27T19:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance (CNBC confirms)",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,639.6",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (COMEX)",
+        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,198/10g",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$95.44",
+      "change": "-1.17%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00-05:00",
+      "source": {
+        "name": "CNBC (All India Radio confirms)",
+        "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$60,040",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-11-30T00:14:00+00:00",
+      "source": {
+        "name": "Coinbase (CoinGecko confirms)",
+        "url": "https://www.coinbase.com/price/bitcoin"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.94%",
+      "change": "+1.82%",
+      "dir": "up",
+      "as_of": "2026-11-27T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "id": "india-delimitation-bills-lok-sabha-2026-11-29",
+          "headline": "Update: Delimitation and women's quota bills come to Lok Sabha today",
+          "summary": "The government will introduce the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a Union Territories laws bill at the special Lok Sabha sitting starting today. Government sources say it has backing of more than 370 MPs, above the two-thirds needed. The plan raises seats in every state by 50% and gives women 33% of seats from the 2029 election.",
+          "why_it_matters": "It is the biggest change to Parliament's seats in decades; the DMK and some southern states oppose it.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. Support figure is a claim by government sources.",
+          "published_at": "2026-11-29T21:19:00+05:30",
+          "tags": [
+            "Parliament",
+            "Delimitation",
+            "Women's quota"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-to-introduce-constitution-amendment-delimitation-claims-support-of-over-two-thirds-majority-in-parliament/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/08/Parliament-Passes-Bill-to-Readjust-ST-Representation-in-Goa-Assembly-2-4-1-1-2-1-2-1-2.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/govt-to-introduce-constitution-amendment-delimitation-claims-support-of-over-two-thirds-majority-in-parliament/",
+            "alt": "Aerial view of the new Parliament building in New Delhi (file photo)"
+          },
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-spain-right-wins-election-2026-11-29",
+          "headline": "Spain's right wins: PP and Vox take a majority, Sanchez concedes",
+          "summary": "Projections with about 92% counted give the People's Party 134 seats and Vox 53, past the 176-seat majority in the 350-seat parliament. Pedro Sanchez's Socialists got about 115 seats; he called Feijoo to congratulate him. A PP-Vox deal would put the far right in national government for the first time in decades.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Projected seats; final count pending.",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "tags": [
+            "Spain",
+            "Election"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T143253Z_1272635676_RC2OXOA2XSFZ_RTRMADP_3_SPAIN-ELECTION-1795964426.jpg?resize=1920%2C1440",
+            "credit": "Susana Vera/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+            "alt": "Voters queue outside a polling station in Madrid on election day"
+          },
+          "impact": [
+            {
+              "on": "currency",
+              "detail": "Euro",
+              "level": "low",
+              "dir": "mixed",
+              "why": "A clear result, but a right-wing coalition raises policy questions."
+            }
+          ]
+        },
+        {
+          "id": "world-iran-talks-stall-hormuz-mines-2026-11-29",
+          "headline": "Iran says no progress in US talks; its two-day Hormuz plan still on the table",
+          "summary": "Foreign Minister Abbas Araghchi said there is no new development in indirect talks with the US. Under Iran's plan, it would reopen the Strait of Hormuz within 48 hours once the US lifts its naval blockade and sanctions. Iran's Revolutionary Guards say three more tankers hit mines near the strait.",
+          "why_it_matters": "Without a deal, Gulf oil flows stay disrupted and oil prices stay high.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Statements by Iran's foreign minister and IRGC; mine strikes not independently confirmed.",
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "tags": [
+            "Iran",
+            "Hormuz"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/middle-east/iran-s-foreign-minister-says-no-new-developments-in-us-talks-iranian-proposal-still-on-table/4142281"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "high",
+              "dir": "up",
+              "why": "Stalled talks keep Hormuz supply at risk."
+            }
+          ]
+        },
+        {
+          "id": "world-israel-gaza-stabilization-force-2026-11-30",
+          "headline": "Israel approves first pilot entry of foreign stabilisation force into Gaza",
+          "summary": "Israel says it has approved an initial pilot deployment of the International Stabilization Force into Gaza, agreed under last year's US-backed ceasefire deal. Israel describes its role as disarming Hamas.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "Israel",
+            "Gaza"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "title": "Currency Desk",
+      "stories": []
+    },
+    {
+      "id": "markets",
+      "title": "Money & Markets",
+      "stories": [
+        {
+          "id": "markets-asia-opens-higher-futures-2026-11-30",
+          "headline": "Asian stocks open higher, US futures firm after Wall Street's best week since 2022",
+          "summary": "Japan's Nikkei rose about 1% and South Korea's Kospi about 2.4% early Monday, and Australia's ASX 200 about 1%. S&P 500 futures were up about 0.2-0.5% and Nasdaq-100 futures about 0.3-0.7% by 5:45 AM IST. Last week the S&P 500 and Dow gained 5.7% and the Nasdaq 6.7%.",
+          "why_it_matters": "A firm global start supports Indian IT and broader stocks after Friday's 1% fall in the Nifty.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "CNBC reported smaller futures gains on Sunday evening; the higher figures are Yahoo Finance prices at 5:45 AM IST.",
+          "published_at": "2026-11-30T05:45:00+05:30",
+          "tags": [
+            "Asia",
+            "Futures",
+            "Nikkei",
+            "Kospi"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EN225"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "IT",
+              "level": "medium",
+              "dir": "up",
+              "why": "IT tracks the Nasdaq, which is extending its rebound.",
+              "companies": [
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Earns most revenue in the US; tracks US tech mood.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Large North America business, so it follows US tech sentiment.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCLTech",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Led Friday's IT fall; big US client base.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "us_stocks",
+              "level": "low",
+              "dir": "up",
+              "why": "Futures edge higher after a 5.7% weekly gain."
+            }
+          ]
+        },
+        {
+          "id": "markets-opec-defers-2027-quotas-2026-11-29",
+          "headline": "OPEC+ leaves output unchanged and delays 2027 quotas to June",
+          "summary": "OPEC+ kept current targets in place, which delegates say run through March 2027, but did not publish 2027 quotas after Iraq disputed a capacity review. Brent closed Friday at $95.44, up about 3% on the week.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-29T07:01:00-05:00",
+          "tags": [
+            "OPEC+",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+            },
+            {
+              "name": "OPEC",
+              "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/oil-prices-show-mixed-trend-this-week/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "medium",
+              "dir": "up",
+              "why": "No new supply while Gulf flows are disrupted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": {
+    "title": "Weekend: Fri to Sun",
+    "stories": [
+      {
+        "rank": 1,
+        "id": "world-iran-talks-stall-hormuz-mines-2026-11-29",
+        "headline": "Iran says no progress in US talks; IRGC claims three more tankers hit Hormuz mines",
+        "summary": "Iran's Foreign Minister Abbas Araghchi said there was no new development in indirect talks with Washington, but Tehran's two-day plan, under which it would reopen the Strait of Hormuz once the US lifts its naval blockade and sanctions, stays on the table. Qatar and Pakistan are mediating. Iran's Revolutionary Guards say three more 'violating' tankers struck mines near the strait over the weekend.",
+        "why_it_matters": "Hormuz is still not flowing normally, and OPEC+ says about 4 million barrels a day of Gulf oil is missing from the market. Stalled talks and new mine claims keep a war premium in crude, which India imports for most of its needs.",
+        "importance": 5,
+        "lead": false,
+        "verified": false,
+        "note": "Araghchi's remarks reported by Al Jazeera and Anadolu. Mine strikes are a claim by Iran's IRGC; ships not named or independently confirmed.",
+        "published_at": "2026-11-29T00:00:00+00:00",
+        "tags": [
+          "Iran",
+          "Hormuz",
+          "Oil",
+          "US blockade"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/iran-s-foreign-minister-says-no-new-developments-in-us-talks-iranian-proposal-still-on-table/4142281"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "oil",
+            "level": "high",
+            "dir": "up",
+            "why": "No deal in sight and new mine claims keep Gulf supply at risk.",
+            "companies": [
+              {
+                "symbol": "BPCL",
+                "name": "BPCL",
+                "level": "medium",
+                "dir": "down",
+                "why": "Refiner that buys crude, so costlier oil squeezes fuel margins.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "IOC",
+                "name": "Indian Oil",
+                "level": "medium",
+                "dir": "down",
+                "why": "Same: buys crude to refine and sells fuel at regulated prices.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "ONGC",
+                "name": "ONGC",
+                "level": "low",
+                "dir": "up",
+                "why": "Sells the crude it produces, so it earns more per barrel.",
+                "basis": "exposure"
+              }
+            ]
+          },
+          {
+            "on": "rupee",
+            "level": "medium",
+            "dir": "down",
+            "why": "A higher oil import bill weighs on a rupee already near 93 per dollar."
+          },
+          {
+            "on": "indian_stocks",
+            "detail": "Aviation",
+            "level": "low",
+            "dir": "down",
+            "why": "Jet fuel tracks crude, raising airline costs.",
+            "companies": [
+              {
+                "symbol": "INDIGO",
+                "name": "IndiGo",
+                "level": "low",
+                "dir": "down",
+                "why": "Fuel is its biggest cost and it flies to the Gulf.",
+                "basis": "exposure"
+              }
+            ]
+          }
+        ],
+        "monday_effect": "Likely keeps oil-sensitive names such as BPCL, Indian Oil and HPCL, paint makers and IndiGo cautious at the open, and could hold the rupee near its record low around 93. Upstream ONGC may hold up better. Moderate confidence: the Brent futures contract rolls this week, so check its price, not just the headline move.",
+        "watch_next": "Any US reply to Iran's two-day plan via Qatar or Pakistan; confirmed ship damage near Hormuz; Brent back above $100 or below $90."
+      },
+      {
+        "rank": 2,
+        "id": "markets-wall-street-best-week-asia-up-2026-11-27",
+        "headline": "Wall Street's best week since 2022 carries into Asia; Kospi up over 2% Monday",
+        "summary": "In a short post-Thanksgiving session on Friday the S&P 500 rose 1.6% to 7,297.49 and the Nasdaq 2.31% to 24,129.50; the Dow and S&P 500 each gained 5.7% on the week and the Nasdaq 6.7%, led by a 20% jump in Nvidia. US futures edged higher when trading reopened on Sunday evening. On Monday morning Japan's Nikkei was up about 1% and South Korea's Kospi about 2.4%.",
+        "why_it_matters": "The tech rebound eases the AI sell-off that hit Asian markets in November. Indian IT stocks fell hardest on Friday, so a firm Nasdaq gives them room to recover.",
+        "importance": 5,
+        "lead": false,
+        "verified": true,
+        "note": "Friday closes from CNBC and Yahoo Finance. Asia and futures moves from CNBC's live page around 5:30 AM IST, checked against Yahoo Finance.",
+        "published_at": "2026-11-29T19:10:00-05:00",
+        "tags": [
+          "Wall Street",
+          "Nvidia",
+          "Asia",
+          "Futures"
+        ],
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5EGSPC"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "us_stocks",
+            "detail": "Tech",
+            "level": "medium",
+            "dir": "up",
+            "why": "Futures held gains after the best week since 2022."
+          },
+          {
+            "on": "indian_stocks",
+            "detail": "IT",
+            "level": "medium",
+            "dir": "up",
+            "why": "IT stocks led Friday's fall and tend to track the Nasdaq.",
+            "companies": [
+              {
+                "symbol": "INFY",
+                "name": "Infosys",
+                "level": "medium",
+                "dir": "up",
+                "why": "Earns most revenue in the US; tracks US tech mood.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "TCS",
+                "name": "TCS",
+                "level": "medium",
+                "dir": "up",
+                "why": "Large North America business, so it follows US tech sentiment.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "HCLTECH",
+                "name": "HCLTech",
+                "level": "medium",
+                "dir": "up",
+                "why": "Led Friday's IT fall; big US client base.",
+                "basis": "exposure"
+              }
+            ]
+          },
+          {
+            "on": "indian_stocks",
+            "level": "medium",
+            "dir": "up",
+            "why": "Firm Asian markets point to a steadier start after Friday's 1% drop."
+          }
+        ],
+        "monday_effect": "Likely a steady to mildly positive open for Nifty and Sensex after Friday's 1% fall, with IT names such as Infosys, TCS and HCLTech best placed to bounce. Moderate confidence: oil, the rupee and today's GDP data could cap gains.",
+        "watch_next": "Whether Nasdaq futures hold up into the US open; Nvidia CEO Jensen Huang's congressional hearings this week; US jobs data on Friday."
+      },
+      {
+        "rank": 3,
+        "id": "markets-opec-defers-2027-quotas-2026-11-29",
+        "headline": "OPEC+ keeps output targets, puts off 2027 quotas to June after Iraq dispute",
+        "summary": "Seven OPEC+ members met online on Sunday and left current output targets unchanged; delegates said they hold for January-March 2027. The group did not publish 2027 quotas, which it will set in June or earlier, after Iraq disputed a capacity review that put it at 4.9 million barrels a day. OPEC said attacks on energy sites and record shipping and insurance costs are slowing oil flows.",
+        "why_it_matters": "No extra supply is coming soon while Gulf flows are disrupted, so this does little to cool prices. But the split over quotas is a sign of strain inside the group.",
+        "importance": 4,
+        "lead": false,
+        "verified": true,
+        "note": null,
+        "published_at": "2026-11-29T07:01:00-05:00",
+        "tags": [
+          "OPEC+",
+          "Oil",
+          "Iraq"
+        ],
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+          },
+          {
+            "name": "OPEC",
+            "url": "https://www.opec.org/pr-detail/623-29-november-2026.html"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "oil",
+            "level": "medium",
+            "dir": "up",
+            "why": "Targets unchanged and no new barrels while 4m bpd of Gulf supply is still missing."
+          }
+        ],
+        "monday_effect": "Mostly expected, so a small effect on its own. It adds to oil worries rather than easing them, which could keep oil marketing companies and the rupee under mild pressure. Low to moderate confidence.",
+        "watch_next": "Iraq's threat to leave the group; the OPEC+ monitoring committee's next meeting; Brent's move after this week's contract roll."
+      },
+      {
+        "rank": 4,
+        "id": "currency-fed-hike-bets-dollar-rupee-2026-11-27",
+        "headline": "Dollar holds near 104 as markets price a December Fed rate hike; rupee at 92.99",
+        "summary": "Traders priced about a 99% chance of a quarter-point Federal Reserve hike at its December 9 meeting, and about 70 basis points more tightening in 2027. The dollar index ended Friday near 104.0 and was about 104.07 early Monday. The rupee closed Friday 55 paise weaker at 92.99 per dollar. US November jobs data on Friday is the next big test.",
+        "why_it_matters": "Higher US rates pull money out of emerging markets like India and keep pressure on the rupee. A strong jobs report would cement the hike.",
+        "importance": 4,
+        "lead": false,
+        "verified": true,
+        "note": "Rate pricing from investingLive (27 Nov); dollar index from Yahoo Finance; rupee close from All India Radio.",
+        "published_at": "2026-11-27T11:28:00+00:00",
+        "tags": [
+          "Fed",
+          "Dollar",
+          "Rupee"
+        ],
+        "sources": [
+          {
+            "name": "investingLive",
+            "url": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-10/"
+          },
+          {
+            "name": "All India Radio",
+            "url": "https://newsonair.gov.in/indian-rupee-falls-55-paise-against-us-dollar/"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "rupee",
+            "level": "medium",
+            "dir": "down",
+            "why": "A firm dollar and Fed hike bets keep the rupee near record lows."
+          },
+          {
+            "on": "rates",
+            "level": "medium",
+            "dir": "up",
+            "why": "A near-certain Fed hike keeps US yields near 4.9%."
+          },
+          {
+            "on": "currency",
+            "detail": "Dollar",
+            "level": "medium",
+            "dir": "up",
+            "why": "Markets fully expect a December Fed hike."
+          },
+          {
+            "on": "gold",
+            "level": "low",
+            "dir": "down",
+            "why": "Higher rates make non-yielding gold less attractive."
+          }
+        ],
+        "monday_effect": "The rupee is likely to open weak around 93 per dollar; any RBI dollar selling could slow the fall. Rate-sensitive banks and NBFCs may lag. Moderate confidence.",
+        "watch_next": "US jobs report Friday (forecast about 92,000); ISM data Tuesday and Thursday; RBI action near 93."
+      },
+      {
+        "rank": 5,
+        "id": "world-saudi-strikes-ras-isa-houthis-2026-11-29",
+        "headline": "Saudi-led coalition strikes Yemen's Ras Isa fuel port as Houthis threaten Jeddah",
+        "summary": "The Saudi-led coalition told civilians to leave Yemen's Ras Isa fuel port and later released video it says shows strikes there, after shooting down three Houthi missiles aimed at Riyadh and the Eastern Province. The Houthis threatened Saudi Red Sea ports including Jeddah, while the coalition called Aden a 'red line' and urged them to accept the UN roadmap.",
+        "why_it_matters": "Houthi strikes have already hit Saudi oil sites, and Saudi Red Sea ports matter for oil that avoids Hormuz. Wider fighting adds risk to shipping on India's route to Europe.",
+        "importance": 4,
+        "lead": false,
+        "verified": false,
+        "note": "Strike claims come from the coalition; Houthi threat reported via Houthi-affiliated media. Damage not independently confirmed.",
+        "published_at": "2026-11-29T00:00:00+00:00",
+        "tags": [
+          "Yemen",
+          "Saudi Arabia",
+          "Houthis",
+          "Red Sea"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan"
+          },
+          {
+            "name": "All India Radio",
+            "url": "https://newsonair.gov.in/saudi-led-coalition-launches-operations-in-response-to-houthi-attacks/"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "oil",
+            "level": "medium",
+            "dir": "up",
+            "why": "Threats to Saudi Red Sea ports put a key Hormuz bypass at risk."
+          },
+          {
+            "on": "indian_stocks",
+            "detail": "Shipping",
+            "level": "low",
+            "dir": "mixed",
+            "why": "Higher Red Sea risk raises freight costs and insurance."
+          }
+        ],
+        "monday_effect": "Adds to the oil risk premium rather than moving markets alone. Could weigh lightly on refiners and IndiGo, which has cut some Saudi flights. Low confidence unless a Saudi port is actually hit.",
+        "watch_next": "Any Houthi attack on Jeddah or Yanbu; the Houthi answer to the UN roadmap; fighting near Aden."
+      },
+      {
+        "rank": 6,
+        "id": "world-spain-right-wins-election-2026-11-29",
+        "headline": "Spain's Sanchez concedes as PP and Vox win a majority together",
+        "summary": "With about 92% of votes counted, Alberto Nunez Feijoo's People's Party had 134 of 350 seats and the far-right Vox 53, together above the 176 needed for a majority. Pedro Sanchez's Socialists came second with 115 and he conceded. Turnout was 79.1%, and the new parliament meets in December to pick a prime minister.",
+        "why_it_matters": "A clear result in the euro zone's fourth-biggest economy removes some uncertainty, though a PP-Vox government would bring the far right into national power for the first time in decades.",
+        "importance": 3,
+        "lead": false,
+        "verified": true,
+        "note": "Projected seats with about 92% of votes counted; final count pending.",
+        "published_at": "2026-11-29T00:00:00+00:00",
+        "tags": [
+          "Spain",
+          "Election",
+          "Euro"
+        ],
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "currency",
+            "detail": "Euro",
+            "level": "low",
+            "dir": "mixed",
+            "why": "A clear result removes doubt, but a right-wing coalition brings policy questions."
+          }
+        ],
+        "monday_effect": "Little direct effect on Indian stocks. It could move the euro and EUR/INR slightly. Low confidence.",
+        "watch_next": "Coalition talks between PP and Vox; Spanish bond spreads; parliament's vote on a prime minister in December."
+      },
+      {
+        "rank": 7,
+        "id": "markets-bitcoin-weekend-60000-2026-11-30",
+        "headline": "Bitcoin climbs back to about $60,000 after weekend dip near $58,700",
+        "summary": "Bitcoin traded near $60,040 early Monday India time, up about 1.3% over 24 hours, after slipping to around $58,700 on Saturday. Ether was near $1,658. Crypto is still under pressure from expected higher US interest rates.",
+        "why_it_matters": "Crypto held steady over the weekend, in line with the firmer US futures, rather than signalling fresh stress.",
+        "importance": 2,
+        "lead": false,
+        "verified": true,
+        "note": null,
+        "published_at": "2026-11-30T00:14:00+00:00",
+        "tags": [
+          "Bitcoin",
+          "Crypto"
+        ],
+        "sources": [
+          {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          {
+            "name": "CoinGecko",
+            "url": "https://www.coingecko.com/en/coins/bitcoin"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "crypto",
+            "level": "low",
+            "dir": "up",
+            "why": "Bitcoin recovered the $60,000 level with risk appetite."
+          }
+        ],
+        "monday_effect": "No real effect on Nifty or the rupee. A sign that global risk mood is steady going into the week. Low confidence.",
+        "watch_next": "Whether Bitcoin holds $60,000 after US jobs data on Friday."
+      }
+    ]
+  },
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-11-30",
+      "events": [
+        {
+          "text": "India Q2 (July-September) GDP data",
+          "section": "india"
+        },
+        {
+          "text": "Lok Sabha special sitting: Constitution amendment and Delimitation bills",
+          "section": "india"
+        },
+        {
+          "text": "Canada GDP; ECB President Lagarde speaks twice",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "events": [
+        {
+          "text": "RBI's 90% daily CRR floor takes effect",
+          "section": "india"
+        },
+        {
+          "text": "Euro zone flash CPI for November",
+          "section": "currency"
+        },
+        {
+          "text": "US ISM manufacturing PMI and JOLTS job openings",
+          "section": "markets"
+        },
+        {
+          "text": "RBA Governor Bullock speaks",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "text": "Rajya Sabha two-day sitting begins",
+          "section": "india"
+        },
+        {
+          "text": "Australia Q3 GDP (early IST); Swiss CPI",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "text": "Lok Sabha special sitting ends",
+          "section": "india"
+        },
+        {
+          "text": "US ISM services PMI",
+          "section": "markets"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "text": "US November jobs report and unemployment rate",
+          "section": "markets"
+        },
+        {
+          "text": "Canada jobs data; US consumer sentiment",
+          "section": "currency"
+        }
+      ]
+    }
+  ]
+}
