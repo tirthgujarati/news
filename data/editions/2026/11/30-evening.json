@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30-evening",
+  "date": "2026-11-30",
+  "slot": "evening",
+  "title": "Monday Evening Edition",
+  "generated_at": "2026-11-30T20:52:00+05:30",
+  "snapshot": [
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.29",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-11-30T15:12:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR=X"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.49",
+      "change": "-0.84%",
+      "dir": "down",
+      "as_of": "2026-11-30T15:14:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR=X"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.49",
+      "change": "+0.46%",
+      "dir": "up",
+      "as_of": "2026-11-30T15:04:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.9bn",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-11-20T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (RBI data)",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+      }
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "26,150.55",
+      "change": "+2.12%",
+      "dir": "up",
+      "as_of": "2026-11-30T10:01:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "85,021.02",
+      "change": "+2.02%",
+      "dir": "up",
+      "as_of": "2026-11-30T10:02:29+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,319.36",
+      "change": "+0.30%",
+      "dir": "up",
+      "as_of": "2026-11-30T15:14:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq",
+      "value": "24,275.28",
+      "change": "+0.60%",
+      "dir": "up",
+      "as_of": "2026-11-30T15:14:27+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,669.8",
+      "change": "+0.04%",
+      "dir": "up",
+      "as_of": "2026-11-30T15:04:38+00:00",
+      "source": {
+        "name": "Yahoo Finance (COMEX Feb)",
+        "url": "https://finance.yahoo.com/quote/GCG27.CMX"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,198/10g",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.58",
+      "change": "+0.81%",
+      "dir": "up",
+      "as_of": "2026-11-30T15:04:29+00:00",
+      "source": {
+        "name": "Yahoo Finance (ICE Brent Feb)",
+        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$58,939",
+      "change": "-1.58%",
+      "dir": "down",
+      "as_of": "2026-11-30T15:13:29+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.97%",
+      "change": "+0.73%",
+      "dir": "up",
+      "as_of": "2026-11-30T14:59:33+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "id": "india-gdp-q2-7-9-2026-11-30",
+          "headline": "India's economy grows 7.9% in July-September, led by factories and building",
+          "summary": "Official data released after market hours shows real GDP grew 7.9% in the July-September quarter, a little below 8.1% a year earlier and up from 7.8% in April-June. Nominal GDP rose 12.5% and real GVA 7.8%. Growth for April-September was 7.9%, against 7.5% a year ago; the statistics ministry says manufacturing, construction and investment drove it.",
+          "why_it_matters": "Strong growth gives the RBI room to raise rates at its December 4 decision without fearing a slowdown.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T16:00:00+05:30",
+          "tags": [
+            "GDP",
+            "Economy",
+            "MoSPI",
+            "RBI"
+          ],
+          "sources": [
+            {
+              "name": "MoSPI",
+              "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-7-9-gdp-growth-in-q2-fy-2026-27-is-testament-to-its-rising-economic-momentum-ib-minister-ashwini-vaishnaw/"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/economic-growth/indias-gdp-grows-7-9-in-q2-fy27-nominal-gdp-expands-12-5"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "high",
+              "dir": "up",
+              "why": "Growth near 8% shows demand and investment holding up."
+            },
+            {
+              "on": "indian_stocks",
+              "level": "medium",
+              "dir": "up",
+              "why": "Solid earnings backdrop adds to the month-end rally."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strong growth makes an RBI rate hike this week easier to justify."
+            }
+          ]
+        },
+        {
+          "id": "india-iip-october-13-2-2026-11-30",
+          "headline": "Factory output jumps 13.2% in October as all 23 manufacturing groups grow",
+          "summary": "Industrial production rose 13.2% from a year earlier in October, up from a revised 6.3% in September. Manufacturing grew 14.3% and electricity 21%, while mining shrank 0.6%. Capital goods rose 22.5% and consumer durables 21.4%, led by motor vehicles, machinery and electrical equipment.",
+          "why_it_matters": "Part of the jump reflects a weak base: output grew only 0.4% in October 2025 due to festival holidays.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (citing MoSPI data).",
+          "published_at": "2026-11-30T19:23:00+05:30",
+          "tags": [
+            "IIP",
+            "Manufacturing",
+            "Economy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-industrial-sector-registers-growth-from-6-3-to-13-2-in-october-2026/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "up",
+              "why": "Broad factory growth, strongest in capital goods and durables."
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "Capital Goods",
+              "level": "low",
+              "dir": "up",
+              "why": "Capital goods and auto makers drove the gain."
+            }
+          ]
+        },
+        {
+          "id": "india-delimitation-bills-lok-sabha-2026-11-29",
+          "headline": "Update: Lok Sabha debates delimitation bills; vote set for Tuesday evening",
+          "summary": "New since midday: the Lok Sabha began a 14-hour debate on the three bills, with voting due on Tuesday evening. Law Minister Meghwal says the House would grow from up to 550 to 850 seats, each state's share rising 50%, paving the way for 33% seats for women in 2029. Congress's Gaurav Gogoi says the bill uses women's quota as cover for delimitation; TDP and Shiv Sena back it.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-11-30T18:17:00+05:30",
+          "tags": [
+            "Parliament",
+            "Delimitation",
+            "Women quota"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/lok-sabha-takes-up-constitution-amendment-delimitation-uts-laws-bills-2026-for-discussion-voting-scheduled-for-tomorrow/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-houthi-peace-proposal-oman-2026-11-30",
+          "headline": "Houthis say they sent Saudi Arabia a peace offer through Oman",
+          "summary": "Houthi leader Mahdi al-Mashat says the group has passed a plan to Riyadh via Oman: a full ceasefire on land, sea and air, reopened ports and airports, Yemeni oil exports to pay salaries, and a prisoner swap. Saudi Arabia and Oman have not commented. The offer follows a weekend of Houthi strikes on Jeddah and Saudi-led raids on Yemen's Ras Isa port.",
+          "why_it_matters": "A Saudi-Houthi truce would ease the threat to Red Sea shipping and Saudi oil sites.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by the Houthis; Saudi Arabia and Oman have not confirmed receiving it.",
+          "published_at": "2026-11-30T16:23:00+05:30",
+          "tags": [
+            "Yemen",
+            "Saudi Arabia",
+            "Houthis",
+            "Oman"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/yemens-houthi-group-outlines-terms-for-ending-hostilities-with-saudi-arabia/"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0d422076602-1796031008.jpg?resize=1920%2C1440",
+            "credit": "Osamah Abdulrahman/AP Photo",
+            "source_url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+            "alt": "A man inspects his home damaged by air raids in Sanaa, Yemen"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "level": "low",
+              "dir": "down",
+              "why": "A truce would lower the risk to Saudi oil sites and Red Sea routes."
+            }
+          ]
+        },
+        {
+          "id": "world-sarkozy-appeal-upheld-2026-11-30",
+          "headline": "French appeal court upholds Sarkozy's five-year sentence in Libya funding case",
+          "summary": "A Paris appeals court confirmed former president Nicolas Sarkozy's conviction for criminal conspiracy over seeking Libyan money for his 2007 campaign, keeping the five-year prison term. The judge did not send him to prison at once. The court has still to rule on other charges, including corruption. Sarkozy denies wrongdoing.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "France",
+            "Sarkozy",
+            "Courts"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-spain-right-wins-election-2026-11-29",
+          "headline": "Update: Spain's Sanchez quits as Socialist leader after election defeat",
+          "summary": "New since midday: Pedro Sanchez resigned as head of the Socialist party after Sunday's loss to Alberto Nunez Feijoo's People's Party, which is expected to govern with Vox. He stays acting prime minister until a new government forms and will not take up his Senate seat.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with Reuters).",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "Spain",
+            "Election",
+            "Sanchez"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "title": "Currency Desk",
+      "stories": [
+        {
+          "id": "currency-rupee-firms-fii-inflows-2026-11-30",
+          "headline": "Update: Rupee closes 70 paise up at 92.30, best month since 2018",
+          "summary": "New since midday: the rupee ended at 92.30 per dollar, up 70 paise on the day, and gained 2.8% in November, its best month since November 2018. Analysts credit more than $16 billion of foreign buying of Indian shares this month, oil down nearly 20% and the RBI holding back from buying dollars.",
+          "why_it_matters": "A firmer rupee cuts import costs and eases pressure on the RBI ahead of Friday's policy decision.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "PTI gave a provisional close of 92.35; Reuters and IANS reported 92.30.",
+          "published_at": "2026-11-30T00:00:00+05:30",
+          "tags": [
+            "Rupee",
+            "FII",
+            "RBI",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Reuters (via Business Recorder)",
+              "url": "https://www.brecorder.com/news/40451303/indian-rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint"
+            },
+            {
+              "name": "PTI (via Telangana Today)",
+              "url": "https://telanganatoday.com/rupee-rebounds-to-92-35-as-fiis-return-to-indian-equities"
+            },
+            {
+              "name": "IANS (via Punjab Kesari)",
+              "url": "https://english.punjabkesari.com/business/rupee-surges-70-paise-logs-strongest-monthly-gain-in-8-years"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "rupee",
+              "level": "high",
+              "dir": "up",
+              "why": "Heavy foreign inflows and cheaper oil lifted the rupee."
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "IT",
+              "level": "low",
+              "dir": "down",
+              "why": "A stronger rupee trims IT exporters' rupee earnings."
+            }
+          ]
+        },
+        {
+          "id": "currency-euro-lagarde-german-cpi-2026-11-30",
+          "headline": "Euro slips as German inflation cools to 2.6% and Lagarde keeps a steady line",
+          "summary": "German consumer prices rose 2.6% from a year earlier in November, below the 2.7% expected, and fell 0.5% on the month. ECB chief Lagarde told EU lawmakers a measured approach is still right, while warning of upside inflation risks. The euro eased and the dollar index rose about 0.5% to 104.5; the euro fell below ₹100.5.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T00:00:00+01:00",
+          "tags": [
+            "Euro",
+            "ECB",
+            "Germany",
+            "Dollar"
+          ],
+          "sources": [
+            {
+              "name": "Destatis",
+              "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+            },
+            {
+              "name": "ECB",
+              "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/EURINR=X"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "currency",
+              "detail": "Euro",
+              "level": "medium",
+              "dir": "down",
+              "why": "Softer German inflation trims the case for more ECB hikes."
+            },
+            {
+              "on": "currency",
+              "detail": "Dollar",
+              "level": "low",
+              "dir": "up",
+              "why": "A weaker euro lifts the dollar index."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Money & Markets",
+      "stories": [
+        {
+          "id": "markets-sensex-nifty-midday-rally-2026-11-30",
+          "headline": "Update: Sensex closes up 1,682 at 85,021; Nifty ends November up about 12%",
+          "summary": "New since midday: the Sensex closed 2.02% higher at 85,021.02 and the Nifty 50 rose 2.12% to 26,150.55, its first close above 26,000 since January 7. Banks led, with Nifty Bank up 2.77% and ICICI Bank up 5.8%. MSCI index rebalancing, record foreign inflows, a firmer rupee and cheaper oil helped; both indices had their best November on record.",
+          "why_it_matters": "The GDP beat after the close and Tuesday's derivatives expiry set up a volatile start to December.",
+          "importance": 5,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T16:03:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Banks",
+            "FII",
+            "MSCI"
+          ],
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-soar-2-log-best-november-ever-as-bulls-take-charge-heres-why-570303-2026-11-30"
+            },
+            {
+              "name": "Zee Business",
+              "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-1682-points-nifty-closes-above-26000-for-first-time-since-january-7-banks-lead-rally-406182"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "level": "high",
+              "dir": "up",
+              "why": "Record foreign buying and MSCI flows drove a 2% jump."
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "Banks",
+              "level": "medium",
+              "dir": "up",
+              "why": "Banks led the rally; Nifty Bank rose 2.77%."
+            },
+            {
+              "on": "company",
+              "detail": "ICICI Bank",
+              "symbol": "ICICIBANK",
+              "level": "medium",
+              "dir": "up",
+              "why": "Top Nifty gainer, up 5.8%."
+            }
+          ]
+        },
+        {
+          "id": "markets-wall-street-opens-higher-2026-11-30",
+          "headline": "Wall Street opens higher as tech gains extend; bitcoin heads for worst month since 2022",
+          "summary": "US stocks rose at Monday's open: the Nasdaq gained 0.7%, the S&P 500 0.5% and the Dow 237 points. Anthropic shares jumped 7% and Micron 6%, while Nvidia slipped 1% before CEO Jensen Huang's hearings in Congress this week. Bitcoin hovered just under $60,000, set for a 23% fall in November.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T10:11:00-05:00",
+          "tags": [
+            "Wall Street",
+            "Nasdaq",
+            "Bitcoin",
+            "AI"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Tech",
+              "level": "medium",
+              "dir": "up",
+              "why": "Tech and AI names extend last week's rebound."
+            },
+            {
+              "on": "crypto",
+              "level": "medium",
+              "dir": "down",
+              "why": "Bitcoin ETFs saw a fifth straight week of outflows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "JPY",
+      "title": "BOJ Gov Ueda Speaks",
+      "date": "2026-11-29T20:05:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Ueda said the BOJ will keep raising rates and decide at each meeting, including December, which supports the yen.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "German Prelim CPI m/m",
+      "date": "2026-11-30T02:29:00-05:00",
+      "impact": "Medium",
+      "actual": "-0.5%",
+      "vs_forecast": "worse",
+      "why": "German prices fell more than expected, easing pressure for further ECB hikes and weighing on the euro.",
+      "source": {
+        "name": "Destatis",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "GDP m/m",
+      "date": "2026-11-30T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-0.3%",
+      "vs_forecast": "worse",
+      "why": "September shrank 0.3%, though Q3 grew 2.2% annualised, beating forecasts; mixed for the loonie.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "ECB President Lagarde Speaks",
+      "date": "2026-11-30T09:30:00-05:00",
+      "impact": "Medium",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Lagarde said a measured approach remains right and flagged upside inflation risks; no new signal for the euro.",
+      "source": {
+        "name": "ECB",
+        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-01",
+      "events": [
+        {
+          "text": "RBI's 90% daily CRR floor takes effect",
+          "section": "india"
+        },
+        {
+          "text": "Lok Sabha votes on delimitation and women's quota bills (evening)",
+          "section": "india"
+        },
+        {
+          "text": "Euro zone flash CPI for November",
+          "section": "currency"
+        },
+        {
+          "text": "US ISM manufacturing PMI and JOLTS job openings",
+          "section": "markets"
+        },
+        {
+          "text": "RBA Governor Bullock speaks",
+          "section": "currency"
+        },
+        {
+          "text": "AWS re:Invent CEO keynote in Las Vegas",
+          "section": "built"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "text": "RBI Monetary Policy Committee meeting begins (to Dec 4)",
+          "section": "india"
+        },
+        {
+          "text": "Rajya Sabha two-day sitting begins",
+          "section": "india"
+        },
+        {
+          "text": "Australia Q3 GDP (early IST); Swiss CPI",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "text": "Lok Sabha special sitting ends",
+          "section": "india"
+        },
+        {
+          "text": "US ISM services PMI",
+          "section": "markets"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "text": "RBI policy decision; most economists expect a rate hike",
+          "section": "currency"
+        },
+        {
+          "text": "US November jobs report and unemployment rate",
+          "section": "markets"
+        },
+        {
+          "text": "Canada jobs data; US consumer sentiment",
+          "section": "currency"
+        },
+        {
+          "text": "Ladakh LAHDC elections",
+          "section": "india"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
