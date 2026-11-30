@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-11-30-morning",
+  "date": "2026-11-30",
+  "slot": "morning",
+  "title": "Monday Morning Edition",
+  "generated_at": "2026-11-30T07:36:25+05:30",
+  "snapshot": [
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.99",
+      "change": "+0.60%",
+      "dir": "up",
+      "as_of": "2026-11-27T17:50:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indian-rupee-falls-55-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "101.66",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-11-29T03:30:18+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR=X"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.24",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-11-30T01:54:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.9bn",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-11-20T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (RBI data)",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+      }
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,607.20",
+      "change": "-1.07%",
+      "dir": "down",
+      "as_of": "2026-11-27T18:06:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/sensex-falls-882-points-nifty-sheds-256-points-in-late-trade/"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,339.26",
+      "change": "-1.17%",
+      "dir": "down",
+      "as_of": "2026-11-27T18:06:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/sensex-falls-882-points-nifty-sheds-256-points-in-late-trade/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.49",
+      "change": "+1.60%",
+      "dir": "up",
+      "as_of": "2026-11-27T18:38:39+00:00",
+      "source": {
+        "name": "Yahoo Finance (CNBC confirms)",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq",
+      "value": "24,129.50",
+      "change": "+2.31%",
+      "dir": "up",
+      "as_of": "2026-11-27T19:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance (CNBC confirms)",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,673.7",
+      "change": "+0.94%",
+      "dir": "up",
+      "as_of": "2026-11-30T01:44:25+00:00",
+      "source": {
+        "name": "Yahoo Finance (COMEX Dec)",
+        "url": "https://finance.yahoo.com/quote/GCZ26.CMX"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,198/10g",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$95.63",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-11-30T01:52:01+00:00",
+      "source": {
+        "name": "Yahoo Finance (ICE Brent Jan)",
+        "url": "https://finance.yahoo.com/quote/BZF27.NYM"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$59,863",
+      "change": "+1.05%",
+      "dir": "up",
+      "as_of": "2026-11-30T02:04:05+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.94%",
+      "change": "+1.82%",
+      "dir": "up",
+      "as_of": "2026-11-27T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "why_it_matters": "The bills would raise every state's Lok Sabha seats by 50% and reserve a third of them for women from 2029.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. New since last edition: PM Modi's message on Monday morning.",
+          "tags": [
+            "Parliament",
+            "Delimitation",
+            "Women's quota"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "india-delimitation-bills-lok-sabha-2026-11-29",
+          "headline": "Update: Modi backs women's quota bill as Lok Sabha special sitting opens today",
+          "summary": "New this morning: PM Narendra Modi said in a video message that the women's reservation amendment is needed now and that the NDA stays committed to empowering women. The government will introduce the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a Union Territories laws bill in the special sitting, and says it has the two-thirds support needed.",
+          "importance": 4,
+          "published_at": "2026-11-30T06:33:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-reaffirms-nda-governments-commitment-to-womens-empowerment-across-country/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-to-introduce-constitution-amendment-delimitation-claims-support-of-over-two-thirds-majority-in-parliament/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "A government without Netanyahu would be Israel's biggest political shift in years, in the middle of the Iran war.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "tags": [
+            "Israel",
+            "Coalition"
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+            "alt": "Side-by-side photos of Gadi Eisenkot and Benjamin Netanyahu"
+          },
+          "impact": [],
+          "id": "world-eisenkot-netanyahu-unity-2026-11-29",
+          "headline": "Israel's Eisenkot rebuffs Netanyahu, may try for a minority government",
+          "summary": "Gadi Eisenkot, who is trying to form Israel's next government, met caretaker PM Benjamin Netanyahu for two hours in Tel Aviv but stuck with his own bloc, telling Likud it could join only after a government is formed. Netanyahu had offered to take second turn in a rotation deal. Eisenkot has until December 6 to secure a majority in the 120-seat Knesset.",
+          "importance": 3,
+          "published_at": "2026-11-29T20:59:00+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/government-formation-in-israel-uncertain-as-coalition-talks-collapse/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Unrest in Bangladesh matters for India's border, trade and ties with Dhaka; Hasina has lived in exile in India.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "tags": [
+            "Bangladesh",
+            "Hasina"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-bangladesh-clashes-hasina-return-2026-11-29",
+          "headline": "Two killed in Bangladesh clashes as Hasina's supporters protest before her planned return",
+          "summary": "Home Minister Salahuddin Ahmed says two people died as supporters of exiled ex-PM Sheikh Hasina's banned Awami League clashed with the ruling BNP during a two-day lockdown. Hasina, sentenced to death in absentia, says she will return on December 16 to fight her case.",
+          "importance": 3,
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing Pakistan's military.",
+          "tags": [
+            "Pakistan",
+            "Saudi Arabia",
+            "Houthis"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-pakistan-troops-saudi-2026-11-29",
+          "headline": "Pakistan sends about 100 troops to Saudi Arabia as Houthi threat grows",
+          "summary": "Pakistan's military says the soldiers will work inside Saudi territory under existing defence ties to strengthen the kingdom's defences. Pakistan and Turkey say their help is for defending Saudi Arabia, not attacking the Houthis in Yemen.",
+          "importance": 2,
+          "published_at": "2026-11-29T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "title": "Currency Desk",
+      "stories": [
+        {
+          "why_it_matters": "A BOJ hike next month would support the yen just as the Fed is expected to raise rates on December 9.",
+          "lead": false,
+          "verified": true,
+          "note": "Yen and dollar index levels from Yahoo Finance.",
+          "tags": [
+            "BOJ",
+            "Yen",
+            "Rates"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "currency",
+              "detail": "Yen",
+              "level": "medium",
+              "dir": "up",
+              "why": "Ueda's signal of more rate rises makes a December hike more likely, which supports the yen."
+            },
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "up",
+              "why": "Another major central bank leaning toward hikes keeps global bond yields firm."
+            }
+          ],
+          "id": "currency-ueda-boj-more-hikes-2026-11-30",
+          "headline": "BOJ's Ueda says rate rises will continue, keeps December hike in play",
+          "summary": "In a speech in Nagoya, Bank of Japan Governor Kazuo Ueda said the bank will keep raising its policy rate, now about 1.25%, and will decide at each meeting, including the next one. He said monthly core inflation could top 3% toward March 2027 and that the yen has weakened as the Fed turned hawkish. The yen was near 159.4 per dollar and the dollar index about 104.24 early Monday.",
+          "importance": 4,
+          "published_at": "2026-11-29T20:37:00-05:00",
+          "sources": [
+            {
+              "name": "Bank of Japan",
+              "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/JPY=X"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Money & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Strong Asian and US cues point to a firmer start for Indian stocks after Friday's 1% fall in the Nifty.",
+          "lead": true,
+          "verified": true,
+          "note": "Latest levels from Yahoo Finance at 7:24 AM IST; CNBC confirms the earlier gains. New since 5:30 AM: larger gains across Asia and US futures.",
+          "tags": [
+            "Asia",
+            "US futures",
+            "Kospi"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "level": "medium",
+              "dir": "up",
+              "why": "Firm Asian markets and US futures point to a positive open for Nifty and Sensex."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Tech",
+              "level": "medium",
+              "dir": "up",
+              "why": "Nasdaq futures lead gains as tech extends last week's rebound."
+            },
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Gold futures are up about 0.9% early Monday."
+            }
+          ],
+          "id": "markets-asia-opens-higher-futures-2026-11-30",
+          "headline": "Update: Asian rally builds; Kospi up 3%, Nasdaq futures near +1%",
+          "summary": "Gains grew after the open: by about 7:25 AM IST South Korea's Kospi was up 3.2% and Japan's Nikkei 1.5%, while S&P 500 futures rose 0.65% and Nasdaq-100 futures about 1%. Front-month Brent was steady near $95.6 and COMEX gold up about 0.9% at $3,674. Even after last week's rally, the Nasdaq is still down about 5% for November.",
+          "importance": 4,
+          "published_at": "2026-11-30T07:24:00+05:30",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EKS11"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/NQ%3DF"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: CNBC.",
+          "tags": [
+            "China",
+            "PMI"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Metals",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Weak but slightly better Chinese factory demand gives metals little direction."
+            }
+          ],
+          "id": "markets-china-pmi-november-2026-11-30",
+          "headline": "China's factory PMI edges up to 49.4 in November, still shrinking",
+          "summary": "China's official manufacturing purchasing managers' index rose to 49.4 in November from 49.3 in October. A reading below 50 means factory activity is still contracting.",
+          "importance": 2,
+          "published_at": "2026-11-30T00:00:00+08:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "JPY",
+      "title": "BOJ Gov Ueda Speaks",
+      "date": "2026-11-29T20:05:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Ueda said the BOJ will keep raising rates and decide at each meeting, including December, which supports the yen.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-11-30",
+      "events": [
+        {
+          "text": "India Q2 (July-September) GDP data",
+          "section": "india"
+        },
+        {
+          "text": "Lok Sabha special sitting: Constitution amendment and Delimitation bills",
+          "section": "india"
+        },
+        {
+          "text": "Canada GDP; ECB President Lagarde speaks twice",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "events": [
+        {
+          "text": "RBI's 90% daily CRR floor takes effect",
+          "section": "india"
+        },
+        {
+          "text": "Euro zone flash CPI for November",
+          "section": "currency"
+        },
+        {
+          "text": "US ISM manufacturing PMI and JOLTS job openings",
+          "section": "markets"
+        },
+        {
+          "text": "RBA Governor Bullock speaks",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "text": "Rajya Sabha two-day sitting begins",
+          "section": "india"
+        },
+        {
+          "text": "Australia Q3 GDP (early IST); Swiss CPI",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "text": "Lok Sabha special sitting ends",
+          "section": "india"
+        },
+        {
+          "text": "US ISM services PMI",
+          "section": "markets"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "text": "US November jobs report and unemployment rate",
+          "section": "markets"
+        },
+        {
+          "text": "Canada jobs data; US consumer sentiment",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
