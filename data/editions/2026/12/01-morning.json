@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-01-morning",
+  "date": "2026-12-01",
+  "slot": "morning",
+  "title": "Tuesday Morning Edition",
+  "generated_at": "2026-12-01T07:37:00+05:30",
+  "snapshot": [
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.29",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-01T00:59:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR=X"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.50",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-01T01:29:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR=X"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.37",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-01T01:51:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.9bn",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-11-20T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (RBI data)",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+      }
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "26,150.55",
+      "change": "+2.12%",
+      "dir": "up",
+      "as_of": "2026-11-30T10:01:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "85,021.02",
+      "change": "+2.02%",
+      "dir": "up",
+      "as_of": "2026-11-30T10:02:29+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,344.73",
+      "change": "+0.65%",
+      "dir": "up",
+      "as_of": "2026-11-30T21:41:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq",
+      "value": "24,479.21",
+      "change": "+1.45%",
+      "dir": "up",
+      "as_of": "2026-11-30T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,623.4",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-01T01:51:44+00:00",
+      "source": {
+        "name": "Yahoo Finance (COMEX Feb)",
+        "url": "https://finance.yahoo.com/quote/GCG27.CMX"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,198/10g",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$90.53",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-01T01:51:42+00:00",
+      "source": {
+        "name": "Yahoo Finance (ICE Brent Feb)",
+        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$59,328",
+      "change": "-0.92%",
+      "dir": "down",
+      "as_of": "2026-12-01T02:04:24+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.92%",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-11-30T19:59:53+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "id": "india-delimitation-bills-lok-sabha-2026-11-29",
+          "headline": "Update: Lok Sabha votes today on delimitation and women's quota bills after 13-hour debate",
+          "summary": "New since last night: MPs debated the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and a Union Territories laws bill until 1 AM, and voting is set for this evening. Congress says delimitation is being pushed under cover of women's reservation; the BJP urged all parties to pass the bills unanimously.",
+          "why_it_matters": "A constitutional amendment needs a special majority, so the vote tests the government's numbers.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-01T06:58:00+05:30",
+          "tags": [
+            "Parliament",
+            "Delimitation",
+            "Women's quota"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/lok-sabha-to-resume-discussion-on-three-key-bills-today-voting-this-evening/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "india-trump-praises-modi-trade-2026-11-30",
+          "headline": "Trump calls himself a 'big Modi fan' as India-US trade deal stays stuck",
+          "summary": "Trump praised Modi and India's economy to reporters on Sunday, a turn from his 2025 attacks. CNBC reports the trade talks have stalled; the US last week offered a 17% tariff on Indian goods if a deal is signed, against 25% if not, and some experts expect a signing at the G20 next month.",
+          "why_it_matters": "A signed deal would cut US tariffs on Indian exports such as textiles and engineering goods.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: CNBC.",
+          "published_at": "2026-11-29T23:57:00-05:00",
+          "tags": [
+            "US",
+            "Trade",
+            "Tariffs"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Tariff level on Indian exports to the US still depends on the stalled deal."
+            }
+          ]
+        },
+        {
+          "id": "india-satna-bus-accident-2026-11-30",
+          "headline": "26 killed in Madhya Pradesh's Satna as gravel truck overturns on bus",
+          "summary": "A dumper truck loaded with gravel hit a bus and toppled onto it in Satna district on Monday, killing 26 people and injuring 12. The PM announced ₹2 lakh for each victim's family, and Chief Minister Mohan Yadav announced ₹4 lakh.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-11-30T21:19:00+05:30",
+          "tags": [
+            "Madhya Pradesh",
+            "Accident"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/twenty-six-people-killed-in-road-accident-in-satna-district-of-madhya-pradesh/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-us-warns-china-investment-climate-2026-11-30",
+          "headline": "US warns companies of 'significant deterioration' in China's business climate",
+          "summary": "The Trump administration told US firms on Monday to check their exposure to six Chinese decrees issued since April. Washington says the rules could block firms from moving supply chains out of China, allow seizure of foreign assets and bring exit bans for executives. The warning comes two weeks before Trump hosts Xi Jinping in Miami.",
+          "why_it_matters": "It raises the risk for firms shifting supply chains from China, a trend India hopes to win from.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T19:49:00-05:00",
+          "tags": [
+            "US",
+            "China",
+            "Investment",
+            "Trade"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b095ec3-1795776195.jpg?resize=1920%2C1440",
+            "credit": "Carlos Barria/Reuters",
+            "source_url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate",
+            "alt": "Chinese President Xi Jinping greets US President Donald Trump at Shenzhen airport"
+          },
+          "impact": [
+            {
+              "on": "us_stocks",
+              "level": "medium",
+              "dir": "down",
+              "why": "US firms with large China operations face higher legal and asset risks."
+            },
+            {
+              "on": "currency",
+              "detail": "Yuan",
+              "level": "low",
+              "dir": "down",
+              "why": "Tougher investment climate could deter foreign capital into China."
+            }
+          ]
+        },
+        {
+          "id": "world-nvidia-export-controls-huang-hearings-2026-11-30",
+          "headline": "Nvidia adds chip export checks a day before Huang faces Congress",
+          "summary": "Nvidia said cloud resellers must verify who and where users of its top chips are, and it will apply US licensing rules to data centres serving China. CEO Jensen Huang, reinstated after resigning over an affair with a woman suspected of spying for China, starts closed-door hearings this week and a public Senate hearing on Thursday. China denies the spying claims.",
+          "why_it_matters": "Stricter chip curbs could hit Nvidia's sales and shape US tech stocks, which fell in November.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "Nvidia",
+            "Chips",
+            "China",
+            "Congress"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Tighter checks may cut China-linked sales but could ease pressure in Congress."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Tech",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Nvidia is the largest US chip stock; hearings may move the sector."
+            }
+          ]
+        },
+        {
+          "id": "world-iran-navy-blockade-saudi-gas-2026-12-01",
+          "headline": "Iran's navy says it will act 'soon' against US blockade; Houthis claim Saudi gas plant hit",
+          "summary": "Iran's navy commander Shahram Irani says Tehran will take new steps at sea soon to counter the US naval blockade. Separately, a drone hit a private gas facility in Khamis Mushait, Saudi Arabia; the Saudi-led coalition says it caused a small fire and no injuries, and Yemen's Houthis claim the attack.",
+          "why_it_matters": "Any new Iranian move at sea would threaten Gulf shipping and lift oil prices, which India imports.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Claims by Iran's navy and the Houthis; not independently confirmed. Single source: Al Jazeera.",
+          "published_at": "2026-12-01T00:00:00+00:00",
+          "tags": [
+            "Iran",
+            "Houthis",
+            "Saudi Arabia",
+            "Hormuz"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "medium",
+              "dir": "up",
+              "why": "Threats to Gulf shipping and Saudi energy sites add supply risk."
+            }
+          ]
+        },
+        {
+          "id": "world-estonia-closes-russia-border-2026-11-30",
+          "headline": "Estonia shuts road crossings to Russia for at least six months",
+          "summary": "Estonia closed its road and foot crossings with Russia, including Narva, from Monday evening, blaming Moscow for a foiled arson attempt on a drone factory. Russia denies it and called the move a new Iron Curtain. Estonia's prime minister said rail traffic could be stopped too.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP and Reuters).",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "Estonia",
+            "Russia",
+            "Europe"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-global-defence-bank-charter-2026-11-30",
+          "headline": "Nine countries sign charter for a global defence bank based in Canada",
+          "summary": "Canada, Ukraine, Turkiye and six European countries signed the founding charter of the Defence, Security and Resilience Bank in Luxembourg. It aims to raise about €100 billion to lend cheaply for weapons and supply chains. The UK has stayed out, and none of Europe's five biggest economies has joined so far.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with Reuters).",
+          "published_at": "2026-11-30T00:00:00+00:00",
+          "tags": [
+            "Defence",
+            "Europe",
+            "Canada"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "title": "Currency Desk",
+      "stories": [
+        {
+          "id": "currency-dollar-fed-hike-rbi-week-2026-12-01",
+          "headline": "Dollar steady near 104.4 as markets bet on a Fed hike; rupee holds near 92.3",
+          "summary": "The dollar index was little changed at about 104.37 in early Asian trade, with markets expecting a quarter-point US rate rise on December 9. The rupee stayed near 92.29 per dollar after its best month since 2018. US factory data comes tonight, Friday brings both the RBI decision and US jobs data.",
+          "why_it_matters": "With a Fed hike priced in, the RBI's call on Friday is the next big driver for the rupee.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T20:19:00-05:00",
+          "tags": [
+            "Dollar",
+            "Rupee",
+            "Fed",
+            "RBI"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "rupee",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Dollar is flat; rupee awaits Friday's RBI decision and US jobs data."
+            },
+            {
+              "on": "currency",
+              "detail": "Dollar",
+              "level": "low",
+              "dir": "up",
+              "why": "Expected Fed hike keeps the dollar supported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Money & Markets",
+      "stories": [
+        {
+          "id": "markets-wall-street-closes-higher-november-2026-11-30",
+          "headline": "Nasdaq jumps 1.5% on last day of November, but S&P 500 logs third monthly loss",
+          "summary": "The S&P 500 rose 0.65% to 7,344.73 and the Nasdaq gained about 1.5% to 24,479.21 on Monday, led by cybersecurity and memory stocks. For November the S&P 500 fell 3.1% and the Nasdaq 3.8%, as Nvidia lost a quarter of its value. US futures were up about 0.3% in the evening.",
+          "why_it_matters": "Firm US tech overnight gives a steady global cue for Indian IT stocks on Tuesday.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T20:19:00-05:00",
+          "tags": [
+            "Wall Street",
+            "Nasdaq",
+            "S&P 500"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Tech",
+              "level": "medium",
+              "dir": "up",
+              "why": "Cybersecurity and memory chip makers led Monday's gains."
+            }
+          ]
+        },
+        {
+          "id": "markets-opec-defers-2027-quotas-2026-11-29",
+          "headline": "Update: Saudi energy minister says OPEC is not breaking up amid Iraq dispute",
+          "summary": "New since the weekend: Saudi Arabia's Prince Abdulaziz bin Salman told CNBC the group is not near a split, after reports that Iraq may quit over a review of members' capacity. Iraq's oil ministry denied it would leave. OPEC+ has kept output steady and pushed 2027 targets to June.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T11:50:00-05:00",
+          "tags": [
+            "OPEC",
+            "Oil",
+            "Saudi Arabia",
+            "Iraq"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/opec-keeps-oil-production-policy-unchanged-defers-decision-on-2027-targets-to-june/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Unity talk calms fears of a price war, but output policy is on hold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-summit-ivonescimab-lung-cancer-2026-11-30",
+          "headline": "Summit's ivonescimab beats Keytruda combo in global lung cancer trial",
+          "summary": "Summit Therapeutics said its drug ivonescimab plus chemotherapy cut the risk of disease worsening or death by about 30% versus Merck's pembrolizumab plus chemotherapy in squamous lung cancer. Patients went about four months longer without progression. Survival data are not yet mature; Summit shares nearly doubled on Monday.",
+          "why_it_matters": "It is the first global trial to beat today's standard immunotherapy in this common lung cancer.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-11-30T00:00:00-05:00",
+          "tags": [
+            "Pharma",
+            "Cancer",
+            "Biotech"
+          ],
+          "sources": [
+            {
+              "name": "Summit Therapeutics (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001599298/000159929826000097/smmt-20261130.htm"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/healthcare/articles/summit-therapeutics-shares-surge-80-134546012.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Summit Therapeutics",
+              "level": "high",
+              "dir": "up",
+              "why": "Positive Phase 3 result; shares nearly doubled."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "EUR",
+      "title": "German Prelim CPI m/m",
+      "date": "2026-11-30T02:29:00-05:00",
+      "impact": "Medium",
+      "actual": "-0.5%",
+      "vs_forecast": "worse",
+      "why": "German prices fell more than expected, easing pressure for further ECB hikes and weighing on the euro.",
+      "source": {
+        "name": "Destatis",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "GDP m/m",
+      "date": "2026-11-30T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-0.3%",
+      "vs_forecast": "worse",
+      "why": "September shrank 0.3%, though Q3 grew 2.2% annualised, beating forecasts; mixed for the loonie.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "ECB President Lagarde Speaks",
+      "date": "2026-11-30T09:30:00-05:00",
+      "impact": "Medium",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Lagarde said a measured approach remains right and flagged upside inflation risks; no new signal for the euro.",
+      "source": {
+        "name": "ECB",
+        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-01",
+      "events": [
+        {
+          "text": "RBI's 90% daily CRR floor takes effect",
+          "section": "india"
+        },
+        {
+          "text": "Lok Sabha votes on delimitation and women's quota bills (evening)",
+          "section": "india"
+        },
+        {
+          "text": "Euro zone flash CPI for November",
+          "section": "currency"
+        },
+        {
+          "text": "US ISM manufacturing PMI and JOLTS job openings",
+          "section": "markets"
+        },
+        {
+          "text": "RBA Governor Bullock speaks",
+          "section": "currency"
+        },
+        {
+          "text": "AWS re:Invent CEO keynote in Las Vegas",
+          "section": "built"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "text": "RBI Monetary Policy Committee meeting begins (to Dec 4)",
+          "section": "india"
+        },
+        {
+          "text": "Rajya Sabha two-day sitting begins",
+          "section": "india"
+        },
+        {
+          "text": "Australia Q3 GDP (early IST); Swiss CPI",
+          "section": "currency"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "text": "Lok Sabha special sitting ends",
+          "section": "india"
+        },
+        {
+          "text": "US ISM services PMI",
+          "section": "markets"
+        },
+        {
+          "text": "Nvidia CEO Huang's public Senate Banking hearing",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "text": "RBI policy decision; most economists expect a rate hike",
+          "section": "currency"
+        },
+        {
+          "text": "US November jobs report and unemployment rate",
+          "section": "markets"
+        },
+        {
+          "text": "Canada jobs data; US consumer sentiment",
+          "section": "currency"
+        },
+        {
+          "text": "Ladakh LAHDC elections",
+          "section": "india"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
