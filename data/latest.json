@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-01-midday",
+  "edition_id": "2026-12-01-evening",
   "date": "2026-12-01",
-  "slot": "midday",
-  "title": "Tuesday Midday Edition",
-  "generated_at": "2026-12-01T13:42:54+05:30",
+  "slot": "evening",
+  "title": "Tuesday Evening Edition",
+  "generated_at": "2026-12-01T20:48:54+05:30",
   "snapshot": [
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.21",
-      "change": "-0.09%",
-      "dir": "down",
-      "as_of": "2026-12-01T08:07:26+00:00",
+      "value": "92.40",
+      "change": "0.00%",
+      "dir": "flat",
+      "as_of": "2026-12-01T00:00:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/INR=X"
+        "name": "PTI via Metro Vaartha",
+        "url": "https://english.metrovaartha.com/economy/market/rupee-settles-unchanged-at-9240-against-us-dollar"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.61",
+      "value": "100.59",
       "change": null,
       "dir": "flat",
-      "as_of": "2026-12-01T08:07:28+00:00",
+      "as_of": "2026-12-01T15:04:00+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR=X"
@@ -33,10 +33,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "104.24",
-      "change": "-0.15%",
-      "dir": "down",
-      "as_of": "2026-12-01T07:57:26+00:00",
+      "value": "104.52",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-01T15:03:15+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -57,34 +57,34 @@
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,909.80",
-      "change": "-0.92%",
+      "value": "25,893.25",
+      "change": "-0.98%",
       "dir": "down",
-      "as_of": "2026-12-01T08:07:27+00:00",
+      "as_of": "2026-12-01T10:01:15+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,389.64",
-      "change": "-0.74%",
+      "value": "84,483.08",
+      "change": "-0.63%",
       "dir": "down",
-      "as_of": "2026-12-01T07:52:28+00:00",
+      "as_of": "2026-12-01T10:02:25+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
       }
     },
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,344.73",
-      "change": "+0.65%",
+      "value": "7,375.30",
+      "change": "+0.42%",
       "dir": "up",
-      "as_of": "2026-11-30T21:41:30+00:00",
+      "as_of": "2026-12-01T15:13:18+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -93,10 +93,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq",
-      "value": "24,479.21",
-      "change": "+1.45%",
+      "value": "24,620.68",
+      "change": "+0.58%",
       "dir": "up",
-      "as_of": "2026-11-30T22:15:59+00:00",
+      "as_of": "2026-12-01T15:13:17+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EIXIC"
@@ -105,10 +105,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,675.7",
-      "change": "+0.27%",
-      "dir": "up",
-      "as_of": "2026-12-01T07:57:39+00:00",
+      "value": "$3,661.3",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2026-12-01T15:03:26+00:00",
       "source": {
         "name": "Yahoo Finance (COMEX Feb)",
         "url": "https://finance.yahoo.com/quote/GCG27.CMX"
@@ -116,23 +116,23 @@
     },
     {
       "id": "gold_mcx",
-      "label": "Gold MCX",
-      "value": "₹1,25,198/10g",
+      "label": "Gold India (IBJA)",
+      "value": "₹1,25,271/10g",
       "change": null,
       "dir": "flat",
-      "as_of": "2026-11-27T00:00:00+05:30",
+      "as_of": "2026-12-01T00:00:00+05:30",
       "source": {
         "name": "All India Radio",
-        "url": "https://newsonair.gov.in/gold-and-silver-prices-register-weekly-gains-as-us-treasury-yields-fall/"
+        "url": "https://newsonair.gov.in/gold-trades-at-%e2%82%b9125271-silver-rises-to-%e2%82%b9153350-per-kg/"
       }
     },
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$91.66",
-      "change": "+1.35%",
+      "value": "$94.73",
+      "change": "+4.74%",
       "dir": "up",
-      "as_of": "2026-12-01T07:57:37+00:00",
+      "as_of": "2026-12-01T15:06:46+00:00",
       "source": {
         "name": "Yahoo Finance (ICE Brent Feb)",
         "url": "https://finance.yahoo.com/quote/BZG27.NYM"
@@ -141,10 +141,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$60,584",
-      "change": "+1.43%",
+      "value": "$60,680",
+      "change": "+2.98%",
       "dir": "up",
-      "as_of": "2026-12-01T08:10:22+00:00",
+      "as_of": "2026-12-01T15:12:18+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -153,10 +153,10 @@
     {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "4.92%",
-      "change": "-0.26%",
-      "dir": "down",
-      "as_of": "2026-11-30T19:59:53+00:00",
+      "value": "5.00%",
+      "change": "+1.67%",
+      "dir": "up",
+      "as_of": "2026-12-01T14:58:15+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -169,28 +169,62 @@
       "title": "India",
       "stories": [
         {
-          "id": "india-gst-november-collections-2026-12-01",
-          "headline": "GST collections jump 27% to ₹2.16 lakh crore in November",
-          "summary": "Gross GST collections for November rose more than 27% from a year earlier to about ₹2.16 lakh crore, up from ₹1.70 lakh crore. Tax on imports grew faster than tax on domestic sales. After refunds, net collections rose about 16.8% to roughly ₹1.78 lakh crore.",
-          "why_it_matters": "Strong tax receipts give the government more room on spending and borrowing ahead of the RBI decision on Friday.",
-          "importance": 4,
-          "lead": false,
+          "id": "india-delimitation-bills-lok-sabha-2026-11-29",
+          "headline": "Lok Sabha passes bill to grow to 850 seats and reserve a third for women",
+          "summary": "Update: the Lok Sabha passed the Constitution (132nd Amendment) Bill on Tuesday evening by 363 votes to 166, with one abstention, clearing the two-thirds bar a similar bill missed in April. Along with the Delimitation (Second) Bill and a Union Territories bill, it raises the House's maximum size from 550 to 850 and state assembly caps from 500 to 650, and reserves one-third of seats for women after a fresh delimitation. The bills now go to the Rajya Sabha, and at least half the state legislatures must ratify the amendment.",
+          "why_it_matters": "It is the biggest change to India's Parliament in decades and sets up women's quota and new seats for the 2029 election.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-01T12:44:00+05:30",
+          "published_at": "2026-12-01T19:05:14+05:30",
           "tags": [
-            "GST",
-            "Tax",
+            "Parliament",
+            "Delimitation",
+            "Women's quota",
+            "Lok Sabha"
+          ],
+          "sources": [
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/bharat/big-victory-for-nda-as-lok-sabha-clears-revised-delimitation-legislation-after-april-defeat-enn26120104690"
+            },
+            {
+              "name": "Bar and Bench",
+              "url": "https://www.barandbench.com/news/delimitation-lok-sabha-passes-constitutional-amendment-to-raise-its-strength-to-850"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/voting-on-constitution-132nd-amendment-bill-underway-in-lok-sabha/"
+            }
+          ],
+          "image": {
+            "url": "https://imgs.etvbharat.com/etvbharat/prod-images/01-12-2026/1200-675-28239528-1039-28239528-1796121279482.jpg",
+            "credit": "Sansad TV/ANI video grab",
+            "source_url": "https://www.etvbharat.com/en/bharat/big-victory-for-nda-as-lok-sabha-clears-revised-delimitation-legislation-after-april-defeat-enn26120104690",
+            "alt": "Home Minister Amit Shah speaks in a full Lok Sabha during the special sitting"
+          },
+          "impact": []
+        },
+        {
+          "id": "india-manufacturing-pmi-nine-month-high-2026-12-01",
+          "headline": "Factory activity hits nine-month high as manufacturing PMI rises to 55.7",
+          "summary": "The HSBC India Manufacturing PMI, compiled by S&P Global, rose to 55.7 in November from 54.7 in October. New orders grew at the fastest pace since February and hiring was the strongest since April. Input cost inflation fell to an 11-month low and factory selling-price inflation was the weakest in over six years.",
+          "why_it_matters": "Faster growth with cooling price pressure adds to the 7.9% GDP print days before the RBI's rate decision.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (S&P Global data).",
+          "published_at": "2026-12-01T16:11:00+05:30",
+          "tags": [
+            "PMI",
+            "Manufacturing",
             "Economy"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/gross-gst-collections-rise-over-27-to-%e2%82%b92-16-lakh-crore-in-november/"
-            },
-            {
-              "name": "Upstox News",
-              "url": "https://upstox.com/news/business-news/latest-updates/gst-collections-surge-27-to-2-16-lakh-crore-in-november/article-204235/"
+              "url": "https://newsonair.gov.in/indias-manufacturing-activity-reaches-nine-month-high-in-november/"
             }
           ],
           "image": null,
@@ -199,7 +233,7 @@
               "on": "india_economy",
               "level": "medium",
               "dir": "up",
-              "why": "Tax receipts well above last year point to strong spending and imports."
+              "why": "Strong orders and hiring point to solid factory growth in the third quarter."
             }
           ]
         }
@@ -210,48 +244,11 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-kim-china-state-visit-2026-12-01",
-          "headline": "North Korea's Kim Jong Un reaches Beijing for first state visit to China",
-          "summary": "Kim Jong Un arrived in Beijing on Tuesday afternoon after an overnight train ride, Chinese state media said. It is the first state visit to China by a North Korean leader since 1982, and Kim is due to hold talks with Xi Jinping. China accounts for almost all of North Korea's recorded trade.",
-          "why_it_matters": "Closer China-North Korea ties could shape any future Trump-Kim talks and the balance with Russia.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-01T00:00:00+03:00",
-          "tags": [
-            "North Korea",
-            "China",
-            "Diplomacy"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
-            },
-            {
-              "name": "The Korea Times",
-              "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440",
-            "credit": "KCNA via Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-            "alt": "Kim Jong Un with his wife and officials beside his train in Pyongyang before leaving for China"
-          },
-          "impact": []
-        },
-        {
           "id": "world-irgc-tankers-mines-oman-2026-12-01",
-          "headline": "Iran's IRGC says two tankers hit naval mines off Oman",
-          "summary": "Iran's Revolutionary Guards navy says two tankers struck naval mines off Oman's Musandam coast early on Tuesday after using a route Iran had not approved, and accuses the US of escorting them. The ships were not named, and there was no confirmation from Oman, ship owners or the UK's maritime agency at the time of writing.",
-          "why_it_matters": "Any confirmed damage to tankers near Hormuz would add a risk premium to oil, which India imports heavily.",
-          "importance": 3,
+          "headline": "Iran's IRGC says a third tanker hit a mine; Qatar tries to revive US-Iran talks",
+          "summary": "Update: after reporting two ships hit mines off Oman earlier on Tuesday, Iran's Revolutionary Guards navy says a third tanker exploded after striking a mine north of Musandam. Qatar says it is working to restart US-Iran negotiations, and Pakistan urged both sides to stick to April's memorandum of understanding. Oil prices rose sharply on the reports.",
+          "why_it_matters": "More mine strikes in the Strait of Hormuz raise the risk premium on oil, which India imports heavily.",
+          "importance": 4,
           "lead": false,
           "verified": false,
           "note": "Claim by Iran's IRGC; not independently confirmed.",
@@ -259,33 +256,53 @@
           "tags": [
             "Iran",
             "Hormuz",
-            "Shipping",
+            "Tankers",
             "Oil"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
             }
           ],
           "image": null,
           "impact": [
             {
               "on": "oil",
-              "level": "low",
+              "level": "high",
               "dir": "up",
-              "why": "Fresh threat to Hormuz shipping can lift crude, though the claim is unconfirmed."
+              "why": "Reported mine strikes near Hormuz threaten Gulf tanker traffic."
             }
           ]
         },
         {
-          "id": "world-canada-ai-cyberattacks-2026-12-01",
-          "headline": "Canada says some government websites may go offline after 'AI-enabled' cyberattacks",
-          "summary": "Canada's government says it found unauthorised activity in its networks over several weeks and may pause some public services as a precaution. An export-controls portal was briefly taken offline after a breach. UK Prime Minister Andy Burnham said a cyberattack on a UK benefits department last week also likely used AI tools.",
+          "id": "world-eisenkot-coalition-deal-2026-12-01",
+          "headline": "Israel's Eisenkot strikes coalition deal with Bennett and Lapid",
+          "summary": "Former army chief Gadi Eisenkot's Yashar party says it has agreed coalition terms with Naftali Bennett and Yair Lapid, and Bennett's party confirmed it. His bloc won 48 of the Knesset's 120 seats on October 27 and is still short of the 61 needed. He faces a December 6 deadline, extendable by two weeks, and has suspended talks with Netanyahu, whose bloc won 53 seats.",
+          "why_it_matters": "It brings Israel closer to its first government without Netanyahu in years, which could shift its policy on Gaza and Iran.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-01T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Coalition",
+            "Eisenkot"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-kyiv-daytime-strikes-2026-12-01",
+          "headline": "Russian daytime missile strikes kill four in Kyiv",
+          "summary": "Russian daytime attacks on Kyiv killed four people and wounded at least 20, Mayor Vitali Klitschko said, after Ukraine's air force reported cruise missiles launched from Tu-160 bombers. Strikes also hit Zaporizhzhia and Izyum. The attacks came a day after President Zelenskyy discussed security guarantees with NATO's top commander in Kyiv.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
@@ -293,14 +310,14 @@
           "note": "Single source: Al Jazeera.",
           "published_at": "2026-12-01T00:00:00+03:00",
           "tags": [
-            "Canada",
-            "Cybersecurity",
-            "AI"
+            "Ukraine",
+            "Russia",
+            "Kyiv"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+              "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv"
             }
           ],
           "image": null,
@@ -314,28 +331,27 @@
       "stories": [
         {
           "id": "currency-rupee-below-92-eight-month-high-2026-12-01",
-          "headline": "Rupee breaks below 92 per dollar for first time since March, at an 8-month high",
-          "summary": "The rupee opened at 92.04 per dollar on Tuesday, up 26 paise from Monday's close of 92.30, and touched 91.97 in early trade. It traded near 92.21 by 1:30 PM. Record foreign buying of Indian shares in November, dollar sales by companies, lower crude and bets on a bigger RBI rate hike on Friday are supporting it. The dollar index slipped about 0.1% to 104.24.",
-          "why_it_matters": "A firmer rupee cuts the cost of imported oil and goods, but trims rupee earnings of IT and pharma exporters.",
+          "headline": "Rupee gives up early gains to settle flat near 92.40 per dollar",
+          "summary": "Update: after strengthening past 92 in morning trade, the rupee settled unchanged at 92.40 per dollar on a provisional basis, PTI reported. Dealers said higher crude prices offset strong GDP data and foreign inflows. The dollar index was up about 0.1% at 104.52 in the evening.",
+          "why_it_matters": "Rising oil can quickly erase the rupee's gains, and Friday's RBI decision is the next big test.",
           "importance": 4,
-          "lead": true,
-          "verified": true,
-          "note": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: PTI (provisional close). Intraday highs differ between reports.",
           "published_at": "2026-12-01T00:00:00+05:30",
           "tags": [
             "Rupee",
             "Dollar",
-            "RBI",
-            "FPI"
+            "Crude"
           ],
           "sources": [
             {
-              "name": "CNBC-TV18",
-              "url": "https://www.tradingview.com/news/cnbctv:eb53e4367094b:0/"
+              "name": "PTI via Metro Vaartha",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-settles-unchanged-at-9240-against-us-dollar"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/INR=X"
+              "name": "India TV News",
+              "url": "https://www.indiatvnews.com/business/markets/sensex-falls-537-points-nifty-ends-below-25-900-as-auto-realty-and-banks-drag-2026-12-01-1060835"
             }
           ],
           "image": null,
@@ -343,15 +359,44 @@
             {
               "on": "rupee",
               "level": "medium",
-              "dir": "up",
-              "why": "Foreign inflows and RBI rate-hike bets push the rupee to an 8-month high."
+              "dir": "down",
+              "why": "Higher crude raises India's import bill and dollar demand."
+            }
+          ]
+        },
+        {
+          "id": "currency-euro-inflation-3-7-2026-12-01",
+          "headline": "Euro zone inflation eases to 3.7%, below forecasts",
+          "summary": "Euro area inflation slowed to 3.7% in November from 4.0% in October, Eurostat's flash estimate showed, against forecasts of 3.8%. Core inflation was 2.4% and energy inflation fell to 18.1% from 21.0%. Markets still expect the ECB to raise rates next week.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-01T00:00:00+01:00",
+          "tags": [
+            "Euro",
+            "Inflation",
+            "ECB"
+          ],
+          "sources": [
+            {
+              "name": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
             },
             {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
               "on": "currency",
-              "detail": "Dollar",
+              "detail": "Euro",
               "level": "low",
               "dir": "down",
-              "why": "Dollar index eased slightly in Asian trade."
+              "why": "Softer inflation slightly eases pressure on the ECB to keep hiking."
             }
           ]
         }
@@ -363,44 +408,177 @@
       "stories": [
         {
           "id": "markets-sensex-nifty-profit-taking-2026-12-01",
-          "headline": "Sensex, Nifty slip about 0.8% at midday as investors book November profits",
-          "summary": "At about 1:30 PM the Nifty 50 was near 25,910, down 0.9%, and the Sensex near 84,390, down 0.7%, after Monday's jump to 11-month highs. Infosys, Tech Mahindra and SBI were among the biggest early drags and most sectors fell, while Tata group shares gained. Strong 7.9% GDP growth limited the selling, with traders also cautious before Friday's RBI decision.",
-          "why_it_matters": "Markets are pausing after their best month in years, with an expected RBI rate hike the next big test.",
+          "headline": "Sensex falls 538 points, Nifty ends below 25,900 on profit-taking",
+          "summary": "Update: the Sensex closed down 537.94 points (0.63%) at 84,483.08 and the Nifty 50 fell 257.30 points (0.98%) to 25,893.25, giving back part of Monday's 2% jump. Autos, realty and banks led the fall, while the Nifty Smallcap 100 rose 0.79%. Traders are cautious before Friday's RBI decision, where some expect a 25 basis point hike.",
+          "why_it_matters": "A hawkish RBI on Friday could hit rate-sensitive stocks even as growth data stays strong.",
           "importance": 4,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-01T09:53:00+05:30",
+          "published_at": "2026-12-01T16:39:17+05:30",
           "tags": [
             "Sensex",
             "Nifty",
-            "Profit booking",
             "RBI"
           ],
           "sources": [
             {
-              "name": "The Week",
-              "url": "https://www.theweek.in/news/biz-tech/2026/12/01/dec-indian-shares-open-lower-on-profit-taking.html"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+            },
+            {
+              "name": "India TV News",
+              "url": "https://www.indiatvnews.com/business/markets/sensex-falls-537-points-nifty-ends-below-25-900-as-auto-realty-and-banks-drag-2026-12-01-1060835"
             },
             {
               "name": "Yahoo Finance",
               "url": "https://finance.yahoo.com/quote/%5ENSEI"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0eaaa059c2e-the-broader-indices-ended-on-a-mixed-note-010814990-16x9.jpg",
+            "credit": "Business Today",
+            "source_url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01",
+            "alt": "A trader watches share prices on screens at a brokerage desk"
+          },
           "impact": [
             {
               "on": "indian_stocks",
               "level": "medium",
               "dir": "down",
-              "why": "Profit taking after a 14% monthly rally and caution before the RBI decision."
+              "why": "Profit-taking after a strong rally and caution before a possible RBI hike."
             },
             {
               "on": "indian_stocks",
-              "detail": "IT",
-              "level": "low",
+              "detail": "Banks",
+              "level": "medium",
               "dir": "down",
-              "why": "Infosys and Tech Mahindra were among the biggest early losers."
+              "why": "Banks were among the main drags as traders priced in a possible rate hike."
+            }
+          ]
+        },
+        {
+          "id": "markets-wall-street-opens-higher-ism-2026-12-01",
+          "headline": "Wall Street opens higher as US factory and jobs data beat forecasts",
+          "summary": "US stocks rose in early trade, with the S&P 500 up about 0.4% and the Nasdaq about 0.6% by 10:15 AM New York time, led by chipmakers. The ISM manufacturing index came in at 55.4, above the 55.0 forecast, and job openings rose to 7.74 million. The 10-year Treasury yield touched 5.00%, with the Fed widely expected to raise rates next week.",
+          "why_it_matters": "A 5% US yield and expected Fed hike keep pressure on foreign flows to emerging markets like India.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-01T10:15:00-05:00",
+          "tags": [
+            "Wall Street",
+            "ISM",
+            "JOLTS",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Tech",
+              "level": "medium",
+              "dir": "up",
+              "why": "Chip stocks led a rebound after a weak November."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strong data pushed the US 10-year yield to 5%."
+            },
+            {
+              "on": "currency",
+              "detail": "Dollar",
+              "level": "low",
+              "dir": "up",
+              "why": "Better-than-expected US data supports Fed hike bets."
+            }
+          ]
+        },
+        {
+          "id": "markets-brent-jumps-hormuz-2026-12-01",
+          "headline": "Brent jumps about 4% toward $95 on Hormuz mine reports",
+          "summary": "The February Brent contract traded near $94.7 a barrel in the evening, up about 4.7% from Monday's settlement, after reports of more tankers hitting mines near the Strait of Hormuz. The rise reverses part of November's sharp fall in oil. Higher crude also kept the rupee from holding its morning gains.",
+          "why_it_matters": "Every sustained rise in crude widens India's import bill and can push up fuel inflation.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-01T15:06:00+00:00",
+          "tags": [
+            "Oil",
+            "Brent",
+            "Hormuz"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+            },
+            {
+              "name": "Yahoo Finance (Reuters report)",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "high",
+              "dir": "up",
+              "why": "Mine strikes near Hormuz add a supply-risk premium."
+            },
+            {
+              "on": "rupee",
+              "level": "medium",
+              "dir": "down",
+              "why": "Costlier crude raises India's dollar demand."
+            }
+          ]
+        },
+        {
+          "id": "markets-bitcoin-rebounds-60k-2026-12-01",
+          "headline": "Bitcoin rebounds 3% above $60,000 after its worst month since 2022",
+          "summary": "Bitcoin rose about 3% in 24 hours to near $60,700, after falling nearly 25% in November, its worst month since June 2022. Crypto-linked shares such as Coinbase and Strategy jumped before the US open, though Bitcoin ETFs saw a ninth straight day of outflows.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-01T07:51:00-05:00",
+          "tags": [
+            "Bitcoin",
+            "Crypto"
+          ],
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+            },
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "level": "medium",
+              "dir": "up",
+              "why": "Bargain buying after a 25% monthly fall."
             }
           ]
         }
@@ -411,53 +589,24 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-rapp8-first-criticality-2026-11-30",
-          "headline": "India's fourth home-built 700 MW nuclear reactor, RAPP-8, goes critical",
-          "summary": "Unit 8 of the Rajasthan Atomic Power Project at Rawatbhata, a 700 MW pressurised heavy water reactor built by NPCIL, reached first criticality, starting a controlled chain reaction. It is the fourth of 16 planned indigenous 700 MW reactors; fuel loading began in September. More tests and clearances are needed before it supplies power commercially.",
-          "why_it_matters": "It adds to India's push toward 100 GW of nuclear power by 2047.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-01T08:06:00+05:30",
-          "tags": [
-            "Nuclear",
-            "NPCIL",
-            "Energy",
-            "Rajasthan"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rapp-8-achieves-first-criticality-at-rawatbhata-rajasthan-pm-modi-congratulates-scientists-and-engineers/"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/national/general-news/indicates-india8217s-scientific-technological-prowess-pm-modi-hails-first-criticality-of-rajasthan-atomic-power-project-unit-8-in-rawatbhata20261201030603/"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "built-anthropic-post-quantum-lattice-attack-2026-11-30",
-          "headline": "Anthropic says AI found a theoretical attack on two post-quantum encryption standards",
-          "summary": "Anthropic says research done with its unreleased AI models found an algorithm that could in theory break ML-KEM and ML-DSA, two post-quantum standards finalised by the US NIST in 2024. The company says it poses no practical threat to encrypted data. Outside cryptographers said it would need an impossibly large computer, and one criticised how the news was handled.",
+          "id": "built-aws-project-c2-bug-finder-2026-11-30",
+          "headline": "AWS unveils Project C2, which pairs AI with math proofs to find rare bugs",
+          "summary": "Amazon Web Services says Project C2 combines large language models with automated reasoning to find hard-to-catch bugs such as race conditions, then writes tests and proven fixes. AWS says it has found over 800 bugs in 22 popular open-source projects and used it on Aurora, DynamoDB and EBS. Access is limited to select customers for now.",
           "why_it_matters": null,
-          "importance": 3,
+          "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera. Claim by Anthropic; the result is theoretical.",
-          "published_at": "2026-12-01T00:00:00+03:00",
+          "note": "Single source: Amazon (company announcement).",
+          "published_at": "2026-11-30T00:00:00-08:00",
           "tags": [
+            "AWS",
             "AI",
-            "Cryptography",
-            "Anthropic"
+            "Software"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+              "name": "Amazon",
+              "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
             }
           ],
           "image": null,
@@ -469,58 +618,59 @@
   "weekend_special": null,
   "forex_results": [
     {
-      "country": "CAD",
-      "title": "GDP m/m",
-      "date": "2026-11-30T08:30:00-05:00",
-      "impact": "High",
-      "actual": "-0.3%",
+      "country": "EUR",
+      "title": "Core CPI Flash Estimate y/y",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "actual": "2.4%",
       "vs_forecast": "worse",
-      "why": "September shrank 0.3%, though Q3 grew 2.2% annualised, beating forecasts; mixed for the loonie.",
+      "why": "Core inflation came in below the 2.6% forecast, slightly easing the case for more ECB hikes; mildly negative for the euro.",
       "source": {
-        "name": "Statistics Canada",
-        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm"
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
       }
     },
     {
       "country": "EUR",
-      "title": "ECB President Lagarde Speaks",
-      "date": "2026-11-30T09:30:00-05:00",
+      "title": "CPI Flash Estimate y/y",
+      "date": "2026-12-01T05:00:00-05:00",
       "impact": "Medium",
-      "actual": "Neutral",
-      "vs_forecast": "in_line",
-      "why": "Lagarde said a measured approach remains right and flagged upside inflation risks; no new signal for the euro.",
+      "actual": "3.7%",
+      "vs_forecast": "worse",
+      "why": "Headline inflation eased to 3.7%, below the 3.8% forecast, as energy prices cooled; mildly negative for the euro.",
       "source": {
-        "name": "ECB",
-        "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "ISM Manufacturing PMI",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "55.4",
+      "vs_forecast": "better",
+      "why": "Factories grew faster than the 55.0 forecast with strong new orders, supporting the dollar and Fed hike bets.",
+      "source": {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "JOLTS Job Openings",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "7.74M",
+      "vs_forecast": "better",
+      "why": "Job openings beat forecasts, showing a firm labour market that supports the dollar.",
+      "source": {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
       }
     }
   ],
   "week_ahead": [
-    {
-      "date": "2026-12-01",
-      "events": [
-        {
-          "text": "Lok Sabha votes on delimitation and women's quota bills (evening)",
-          "section": "india"
-        },
-        {
-          "text": "Euro zone flash CPI for November",
-          "section": "currency"
-        },
-        {
-          "text": "US ISM manufacturing PMI and JOLTS job openings",
-          "section": "markets"
-        },
-        {
-          "text": "RBA Governor Bullock speaks",
-          "section": "currency"
-        },
-        {
-          "text": "AWS re:Invent CEO keynote in Las Vegas",
-          "section": "built"
-        }
-      ]
-    },
     {
       "date": "2026-12-02",
       "events": [
@@ -529,12 +679,12 @@
           "section": "india"
         },
         {
-          "text": "Rajya Sabha two-day sitting begins",
-          "section": "india"
+          "text": "Australia Q3 GDP (6:00 AM IST); Swiss CPI",
+          "section": "currency"
         },
         {
-          "text": "Australia Q3 GDP (early IST); Swiss CPI",
-          "section": "currency"
+          "text": "Rajya Sabha special sitting begins; delimitation bills due",
+          "section": "india"
         }
       ]
     },
@@ -542,16 +692,16 @@
       "date": "2026-12-03",
       "events": [
         {
-          "text": "Lok Sabha special sitting ends",
-          "section": "india"
-        },
-        {
           "text": "US ISM services PMI",
           "section": "markets"
         },
         {
-          "text": "Nvidia CEO Huang's public Senate Banking hearing",
+          "text": "Jensen Huang's public congressional hearing",
           "section": "world"
+        },
+        {
+          "text": "AWS re:Invent infrastructure keynote (Trainium, Graviton)",
+          "section": "built"
         }
       ]
     },
@@ -559,7 +709,7 @@
       "date": "2026-12-04",
       "events": [
         {
-          "text": "RBI policy decision; most economists expect a rate hike",
+          "text": "RBI policy decision; a rate hike is widely expected",
           "section": "currency"
         },
         {
@@ -567,7 +717,7 @@
           "section": "markets"
         },
         {
-          "text": "Canada jobs data; US consumer sentiment",
+          "text": "Canada jobs data",
           "section": "currency"
         },
         {
