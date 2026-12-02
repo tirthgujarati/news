@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-02-midday",
+  "date": "2026-12-02",
+  "slot": "midday",
+  "title": "Wednesday Midday Edition",
+  "generated_at": "2026-12-02T13:41:33+05:30",
+  "snapshot": [
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.14",
+      "change": "+0.94%",
+      "dir": "up",
+      "as_of": "2026-12-02T08:07:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR=X"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "101.16",
+      "change": "+0.77%",
+      "dir": "up",
+      "as_of": "2026-12-02T08:07:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR=X"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.70",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-02T07:57:46+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.9bn",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-11-20T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio (RBI data)",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+      }
+    },
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,615.85",
+      "change": "-1.07%",
+      "dir": "down",
+      "as_of": "2026-12-02T08:07:46+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,539.82",
+      "change": "-1.12%",
+      "dir": "down",
+      "as_of": "2026-12-02T07:52:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,404.20",
+      "change": "+0.81%",
+      "dir": "up",
+      "as_of": "2026-12-01T16:00:00-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq",
+      "value": "24,800.05",
+      "change": "+1.31%",
+      "dir": "up",
+      "as_of": "2026-12-01T16:00:00-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,634.9",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-02T07:57:28+00:00",
+      "source": {
+        "name": "Yahoo Finance (COMEX Feb)",
+        "url": "https://finance.yahoo.com/quote/GC=F"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold India (IBJA)",
+      "value": "₹1,25,271/10g",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-01T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/gold-trades-at-%e2%82%b9125271-silver-rises-to-%e2%82%b9153350-per-kg/"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$93.00",
+      "change": "-1.89%",
+      "dir": "down",
+      "as_of": "2026-12-02T07:56:38+00:00",
+      "source": {
+        "name": "Yahoo Finance (ICE Brent Feb)",
+        "url": "https://finance.yahoo.com/quote/BZ=F"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$60,331",
+      "change": "+1.19%",
+      "dir": "up",
+      "as_of": "2026-12-02T08:07:44+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.05%",
+      "change": "+2.66%",
+      "dir": "up",
+      "as_of": "2026-12-01T19:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "stories": [
+        {
+          "id": "india-lok-sabha-womens-quota-bill-2026-12-02",
+          "headline": "Lok Sabha passes women's quota and 850-seat expansion bill, 363 to 166",
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, which gives women 33% of seats in Parliament and state assemblies and lifts the Lok Sabha's maximum size to 850. Two linked bills on delimitation and Union Territories passed by voice vote. The Rajya Sabha began a 16-hour debate today, with a vote likely on Thursday; at least half the state legislatures must then ratify it.",
+          "why_it_matters": "It would be the biggest change to India's Parliament in decades, with the women's quota aimed at the 2029 general election.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-02T08:15:00+05:30",
+          "tags": [
+            "Parliament",
+            "Women's quota",
+            "Delimitation"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/lok-sabha-passes-constitution-132nd-amendment-bill-providing-33-reservation-for-women-also-passes-uts-laws-amendment-2nd-bill-delimitation-2nd-bill-2026-by-voice-vote/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/india-news/final-lap-for-delimitation-bill-today-rajya-sabha-to-hold-16-hour-debate-126120200128_1.html"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/rajya-sabha-showdown-will-delimitation-womens-quota-bills-pass-what-the-numbers-say-570623-2026-12-02"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-iran-threatens-gulf-oil-exports-2026-12-02",
+          "headline": "Iran's speaker says Tehran could halt Gulf oil exports if US blockade goes on",
+          "summary": "Iran's parliament speaker and chief negotiator Mohammad Bagher Ghalibaf says Iran could stop oil leaving the Gulf, including by hitting ships, docks or pipelines, if the US naval blockade continues. This follows Trump's remark that the US is not looking for a deal. Qatar says it is still talking to both sides; US Senate Democrats are drafting a move to block war funding without Congress's approval.",
+          "why_it_matters": "Any attack on Gulf export routes would hit India's crude supply and push oil and the rupee the wrong way.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Threat by Iran's parliament speaker, reported by Al Jazeera; not independently confirmed.",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "tags": [
+            "Iran",
+            "Oil",
+            "Hormuz"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
+            "credit": "Razieh Poudat/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+            "alt": "A tanker in the Strait of Hormuz seen from the beach at Bandar Abbas, Iran"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "level": "medium",
+              "dir": "up",
+              "why": "A threat to Gulf export routes adds risk to crude supply."
+            }
+          ]
+        },
+        {
+          "id": "world-saudi-qatar-defence-pact-2026-12-02",
+          "headline": "Saudi Arabia and Qatar sign a defence cooperation pact",
+          "summary": "The defence ministers of Saudi Arabia and Qatar signed a defence cooperation agreement in Riyadh on Tuesday. It comes as Iran-backed Houthi forces step up attacks on Saudi energy sites.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "tags": [
+            "Gulf",
+            "Defence"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "title": "Currency Desk",
+      "stories": [
+        {
+          "id": "currency-rupee-falls-93-refiner-demand-2026-12-02",
+          "headline": "Rupee slides about 0.9% to near 93 per dollar as refiners buy dollars",
+          "summary": "The rupee weakened past 93 per dollar by early afternoon, giving up the gains that took it to an eight-month high on Tuesday. Traders cited dollar buying by state-run oil refiners, which the RBI has asked to source about half their dollar needs from the market, plus foreign outflows. India's 10-year bond yield rose to about 7.32% ahead of Friday's RBI decision.",
+          "why_it_matters": "A weaker rupee raises import costs and adds to the case for another RBI rate hike on Friday.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Yahoo Finance showed 93.14 at 1:37 PM IST; Reuters-based reports put it at 93.02 earlier.",
+          "published_at": "2026-12-02T11:54:00+05:30",
+          "tags": [
+            "Rupee",
+            "RBI",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Reuters (via Finimize)",
+              "url": "https://finimize.com/content/indias-rupee-slipped-back-after-hitting-an-8-month-high"
+            },
+            {
+              "name": "IUX24",
+              "url": "https://www.iux24.com/news/indian-rupee-falls-toward-93-per-dollar-amid-outflows-and-oil-demand-20261202/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR=X"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.iux24.com/news/public/images/2026/12/02/origin-15aadbfc0dae95b1fada8f9656a79824-1796196422850.jpg",
+            "credit": "IUX24",
+            "source_url": "https://www.iux24.com/news/indian-rupee-falls-toward-93-per-dollar-amid-outflows-and-oil-demand-20261202/",
+            "alt": "A man counts Indian 500-rupee notes"
+          },
+          "impact": [
+            {
+              "on": "rupee",
+              "level": "high",
+              "dir": "down",
+              "why": "Refiner dollar demand and outflows pushed the rupee back past 93."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Rupee weakness strengthens the case for an RBI hike on Friday."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Money & Markets",
+      "stories": [
+        {
+          "id": "markets-sensex-falls-1000-rbi-hike-fears-2026-12-02",
+          "headline": "Sensex sinks over 1,000 points as RBI hike fears and IT selling bite",
+          "summary": "Sensex fell as much as 1,237 points to 83,246 and the Nifty to 25,547 before midday, a second day of losses after November's rally. IT led the fall, with TCS down nearly 4% and Infosys and HCL Tech near 3%; IndiGo and Titan also slid. At 1:37 PM the Sensex was at 83,540 (-1.1%) and the Nifty at 25,616 (-1.1%). Traders expect the RBI to raise rates again on Friday after October's CPI hit 6.09%.",
+          "why_it_matters": "Indian stocks are now pricing in a second RBI rate hike, which would raise borrowing costs across the economy.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-02T12:30:49+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "RBI",
+            "IT"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html"
+            },
+            {
+              "name": "Goodreturns",
+              "url": "https://www.goodreturns.in/news/rs-4-26-lakh-crore-wiped-from-stock-market-5-reasons-why-sensex-crashes-1237-pts-nifty-falls-346-pts-1550923.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "IT",
+              "level": "high",
+              "dir": "down",
+              "why": "IT heavyweights led the day's losses.",
+              "companies": [
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Top Sensex loser, down nearly 4%.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2.8% in the IT sell-off.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2.7% in the IT sell-off.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "Banks",
+              "level": "medium",
+              "dir": "down",
+              "why": "Bank Nifty fell about 880 points on rate-hike fears."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Markets expect the RBI to hike again on December 4."
+            }
+          ]
+        },
+        {
+          "id": "markets-brent-eases-93-2026-12-02",
+          "headline": "Brent crude eases to about $93 despite fresh Iran threats",
+          "summary": "Brent futures fell about 1.9% to $93.00 a barrel by 1:30 PM IST, after a swing of nearly $5 on Tuesday. Iranian cargoes are still slipping past the US blockade, according to Kpler data cited by CNBC, which eases some supply fears.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the cargo data: CNBC. Price from Yahoo Finance.",
+          "published_at": "2026-12-02T07:56:38+00:00",
+          "tags": [
+            "Oil",
+            "Brent",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ=F"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "level": "medium",
+              "dir": "down",
+              "why": "Brent fell about 1.9% in Asian trade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-nvidia-nemotron-4-2026-12-01",
+          "headline": "Nvidia unveils Nemotron 4, its next family of open AI models",
+          "summary": "Nvidia announced Nemotron 4, open-weight AI models for coding and agents in three sizes: Ultra, Super and Lightning. Super comes first, in early 2027. It also unveiled Nemotron Decision, a model that sends each task to the best-suited model.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: CNBC.",
+          "published_at": "2026-12-01T05:00:00-05:00",
+          "tags": [
+            "Nvidia",
+            "AI",
+            "Open models"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "built-aws-vera-rubin-ec2-2026-12-01",
+          "headline": "Nvidia's Vera Rubin chips go live on Amazon's cloud",
+          "summary": "Nvidia says AWS has made its new P7 servers with Nvidia Vera Rubin chips generally available. Nvidia claims the top P7 UltraServers give 2.3 times the GPU compute of the previous GB300 generation.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Nvidia blog (company claim).",
+          "published_at": "2026-12-01T00:00:00-08:00",
+          "tags": [
+            "Nvidia",
+            "AWS",
+            "Chips"
+          ],
+          "sources": [
+            {
+              "name": "Nvidia",
+              "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "EUR",
+      "title": "Core CPI Flash Estimate y/y",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "actual": "2.4%",
+      "vs_forecast": "worse",
+      "why": "Core inflation came in below the 2.6% forecast, slightly easing the case for more ECB hikes; mildly negative for the euro.",
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "CPI Flash Estimate y/y",
+      "date": "2026-12-01T05:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.7%",
+      "vs_forecast": "worse",
+      "why": "Headline inflation eased to 3.7%, below the 3.8% forecast, as energy prices cooled; mildly negative for the euro.",
+      "source": {
+        "name": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "ISM Manufacturing PMI",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "55.4",
+      "vs_forecast": "better",
+      "why": "Factories grew faster than the 55.0 forecast with strong new orders, supporting the dollar and Fed hike bets.",
+      "source": {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "JOLTS Job Openings",
+      "date": "2026-12-01T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "7.74M",
+      "vs_forecast": "better",
+      "why": "Job openings beat forecasts, showing a firm labour market that supports the dollar.",
+      "source": {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+      }
+    },
+    {
+      "country": "AUD",
+      "title": "GDP q/q",
+      "date": "2026-12-01T19:30:00-05:00",
+      "impact": "High",
+      "actual": "0.3%",
+      "vs_forecast": "worse",
+      "why": "Growth missed the 0.5% forecast, easing pressure for more RBA hikes; negative for the Australian dollar.",
+      "source": {
+        "name": "Australian Bureau of Statistics",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "text": "RBI Monetary Policy Committee meeting begins (to Dec 4)",
+          "section": "india"
+        },
+        {
+          "text": "Rajya Sabha debates women's quota and delimitation bills",
+          "section": "india"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "text": "Rajya Sabha vote on women's quota bills likely",
+          "section": "india"
+        },
+        {
+          "text": "US ISM services PMI",
+          "section": "markets"
+        },
+        {
+          "text": "AWS re:Invent infrastructure keynote",
+          "section": "built"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "text": "RBI policy decision; traders price a 25 to 50 bp hike",
+          "section": "currency"
+        },
+        {
+          "text": "US November jobs report and unemployment rate",
+          "section": "markets"
+        },
+        {
+          "text": "Canada jobs data",
+          "section": "currency"
+        },
+        {
+          "text": "Ladakh LAHDC elections",
+          "section": "india"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}

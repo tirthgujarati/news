@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-02-morning",
+  "edition_id": "2026-12-02-midday",
   "date": "2026-12-02",
-  "slot": "morning",
-  "title": "Wednesday Morning Edition",
-  "generated_at": "2026-12-02T07:37:08+05:30",
+  "slot": "midday",
+  "title": "Wednesday Midday Edition",
+  "generated_at": "2026-12-02T13:41:33+05:30",
   "snapshot": [
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.49",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-02T01:58:55+00:00",
+      "value": "93.14",
+      "change": "+0.94%",
+      "dir": "up",
+      "as_of": "2026-12-02T08:07:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/INR=X"
@@ -21,10 +21,10 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.40",
-      "change": "-0.05%",
-      "dir": "down",
-      "as_of": "2026-12-02T02:01:30+00:00",
+      "value": "101.16",
+      "change": "+0.77%",
+      "dir": "up",
+      "as_of": "2026-12-02T08:07:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR=X"
@@ -33,10 +33,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "104.78",
-      "change": "+0.05%",
-      "dir": "up",
-      "as_of": "2026-12-02T01:54:04+00:00",
+      "value": "104.70",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-02T07:57:46+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -57,25 +57,25 @@
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,893.25",
-      "change": "-0.98%",
+      "value": "25,615.85",
+      "change": "-1.07%",
       "dir": "down",
-      "as_of": "2026-12-01T10:01:15+00:00",
+      "as_of": "2026-12-02T08:07:46+00:00",
       "source": {
-        "name": "Business Today",
-        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,483.08",
-      "change": "-0.63%",
+      "value": "83,539.82",
+      "change": "-1.12%",
       "dir": "down",
-      "as_of": "2026-12-01T10:02:25+00:00",
+      "as_of": "2026-12-02T07:52:45+00:00",
       "source": {
-        "name": "Business Today",
-        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
@@ -105,13 +105,13 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,603.6",
-      "change": "-0.66%",
-      "dir": "down",
-      "as_of": "2026-12-02T01:54:03+00:00",
+      "value": "$3,634.9",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-02T07:57:28+00:00",
       "source": {
         "name": "Yahoo Finance (COMEX Feb)",
-        "url": "https://finance.yahoo.com/quote/GC%3DF"
+        "url": "https://finance.yahoo.com/quote/GC=F"
       }
     },
     {
@@ -129,22 +129,22 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$94.88",
-      "change": "+0.09%",
-      "dir": "up",
-      "as_of": "2026-12-02T01:51:53+00:00",
+      "value": "$93.00",
+      "change": "-1.89%",
+      "dir": "down",
+      "as_of": "2026-12-02T07:56:38+00:00",
       "source": {
         "name": "Yahoo Finance (ICE Brent Feb)",
-        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+        "url": "https://finance.yahoo.com/quote/BZ=F"
       }
     },
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$59,698",
-      "change": "+0.11%",
+      "value": "$60,331",
+      "change": "+1.19%",
       "dir": "up",
-      "as_of": "2026-12-02T02:03:57+00:00",
+      "as_of": "2026-12-02T08:07:44+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -169,112 +169,32 @@
       "title": "India",
       "stories": [
         {
-          "id": "india-gst-november-27pc-2026-12-01",
-          "headline": "GST collections jump 27% to ₹2.16 lakh crore in November",
-          "summary": "Gross GST collections rose more than 27% from a year earlier to over ₹2.16 lakh crore in November, against about ₹1.70 lakh crore in November 2025. Both domestic and import revenue grew, with imports rising faster. Integrated GST brought in over ₹1.25 lakh crore.",
-          "why_it_matters": "Strong tax receipts add to signs of fast growth just before Friday's RBI rate decision.",
+          "id": "india-lok-sabha-womens-quota-bill-2026-12-02",
+          "headline": "Lok Sabha passes women's quota and 850-seat expansion bill, 363 to 166",
+          "summary": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, which gives women 33% of seats in Parliament and state assemblies and lifts the Lok Sabha's maximum size to 850. Two linked bills on delimitation and Union Territories passed by voice vote. The Rajya Sabha began a 16-hour debate today, with a vote likely on Thursday; at least half the state legislatures must then ratify it.",
+          "why_it_matters": "It would be the biggest change to India's Parliament in decades, with the women's quota aimed at the 2029 general election.",
           "importance": 4,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-01T13:53:00+05:30",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-02T08:15:00+05:30",
           "tags": [
-            "GST",
-            "Tax",
-            "Economy"
+            "Parliament",
+            "Women's quota",
+            "Delimitation"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indias-gross-gst-collections-rise-over-27-to-%e2%82%b92-16-lakh-crore-in-november/"
-            }
-          ],
-          "image": null,
-          "impact": [
+              "url": "https://newsonair.gov.in/lok-sabha-passes-constitution-132nd-amendment-bill-providing-33-reservation-for-women-also-passes-uts-laws-amendment-2nd-bill-delimitation-2nd-bill-2026-by-voice-vote/"
+            },
             {
-              "on": "india_economy",
-              "level": "medium",
-              "dir": "up",
-              "why": "Strong tax receipts point to firm demand and give the government more room to spend."
-            }
-          ]
-        },
-        {
-          "id": "india-us-trade-deal-advanced-stage-2026-12-01",
-          "headline": "India says trade deal with the US is at an advanced stage",
-          "summary": "External Affairs Ministry spokesperson Randhir Jaiswal said the India-US Bilateral Trade Agreement is at an advanced stage and an Assistant US Trade Representative is in New Delhi for talks. Currency dealers told Business Today that hopes of a deal by December 15 helped the rupee this week.",
-          "why_it_matters": "A deal would cut tariff uncertainty for Indian exporters and support foreign inflows.",
-          "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Statement by India's External Affairs Ministry; the US side has not commented in the sources checked.",
-          "published_at": "2026-12-01T21:24:00+05:30",
-          "tags": [
-            "Trade",
-            "US",
-            "MEA"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-is-at-advanced-stage/"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/india-news/final-lap-for-delimitation-bill-today-rajya-sabha-to-hold-16-hour-debate-126120200128_1.html"
             },
             {
               "name": "Business Today",
-              "url": "https://www.businesstoday.in/markets/story/rupee-reverses-sharply-after-breaking-below-92-heres-what-weighed-on-the-currency-570562-2026-12-01"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "rupee",
-              "level": "low",
-              "dir": "up",
-              "why": "Hopes of a trade deal by mid-December have supported foreign inflows into India."
-            }
-          ]
-        },
-        {
-          "id": "india-hdi-high-category-2026-12-01",
-          "headline": "India enters UN's 'high human development' group for the first time",
-          "summary": "India's Human Development Index reached 0.700 in 2025, up about 11% from 0.632 in 2015, moving it into the high category, according to the UNDP's Human Development Report 2026. Life expectancy rose to 72.5 years and income per person to $10,332 (PPP).",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio, citing the UNDP report.",
-          "published_at": "2026-12-01T21:25:00+05:30",
-          "tags": [
-            "UNDP",
-            "Development"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-enters-high-human-development-category-for-first-time-with-its-human-development-index-rising-11-to-0-700/"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "india-drdo-chairman-nayak-2026-12-02",
-          "headline": "Missile scientist Jagannath Nayak named DRDO chairman",
-          "summary": "Jagannath Nayak, Director General of Missiles and Strategic Systems in Hyderabad, has been appointed chairman of the Defence Research and Development Organisation. The post had been vacant since Samir V Kamat's extended term ended in May.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-02T07:11:00+05:30",
-          "tags": [
-            "Defence",
-            "DRDO"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/scientist-jagannath-nayak-appointed-as-drdo-chairman/"
+              "url": "https://www.businesstoday.in/india/story/rajya-sabha-showdown-will-delimitation-womens-quota-bills-pass-what-the-numbers-say-570623-2026-12-02"
             }
           ],
           "image": null,
@@ -287,145 +207,67 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-warren-buffett-dies-2026-12-01",
-          "headline": "Warren Buffett, the 'Oracle of Omaha', dies at 96",
-          "summary": "Berkshire Hathaway said Warren Buffett, its chairman emeritus, died peacefully on Tuesday at 96. Over six decades he turned Berkshire into a giant through patient, long-term investing and was worth more than $150bn. His successor Greg Abel called him \"the greatest investor of all time\".",
-          "why_it_matters": "Buffett shaped how millions invest; his long-planned succession means Berkshire's leadership is already in place.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-01T23:17:07+00:00",
-          "tags": [
-            "Buffett",
-            "Berkshire",
-            "Investing"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/AP25179737754453-1767247985_8b4a02-1767668259.jpg?resize=1200%2C630&quality=80",
-            "credit": "Nati Harnik/AP Photo",
-            "source_url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
-            "alt": "Warren Buffett smiling at a Berkshire Hathaway shareholders meeting in Omaha"
-          },
-          "impact": []
-        },
-        {
-          "id": "world-trump-not-seeking-iran-deal-2026-12-01",
-          "headline": "Trump says US is 'not looking' for an agreement with Iran",
-          "summary": "Speaking alongside Azerbaijan's President Ilham Aliyev, Trump said Washington no longer needs a deal with Tehran and it would be \"fine\" if Iran's leadership changed. This came as Qatar tried to restart US-Iran talks after Iran's IRGC said three tankers hit mines near Hormuz; Brent settled 4.8% higher at $94.79. Saudi Arabia and Qatar also signed a defence pact, Qatar's defence minister said.",
-          "why_it_matters": "Fading hopes of talks keep a supply-risk premium in oil, which weighs on India's import bill and the rupee.",
+          "id": "world-iran-threatens-gulf-oil-exports-2026-12-02",
+          "headline": "Iran's speaker says Tehran could halt Gulf oil exports if US blockade goes on",
+          "summary": "Iran's parliament speaker and chief negotiator Mohammad Bagher Ghalibaf says Iran could stop oil leaving the Gulf, including by hitting ships, docks or pipelines, if the US naval blockade continues. This follows Trump's remark that the US is not looking for a deal. Qatar says it is still talking to both sides; US Senate Democrats are drafting a move to block war funding without Congress's approval.",
+          "why_it_matters": "Any attack on Gulf export routes would hit India's crude supply and push oil and the rupee the wrong way.",
           "importance": 4,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-01T15:00:45+00:00",
+          "verified": false,
+          "note": "Threat by Iran's parliament speaker, reported by Al Jazeera; not independently confirmed.",
+          "published_at": "2026-12-02T00:00:00+00:00",
           "tags": [
             "Iran",
-            "US",
             "Oil",
             "Hormuz"
           ],
           "sources": [
             {
-              "name": "Arab News (Reuters)",
-              "url": "https://www.arabnews.pk/world/trump-says-us-is-not-looking-for-an-agreement-with-iran-3008651"
-            },
-            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+              "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
             },
             {
-              "name": "US News America (Bloomberg)",
-              "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
+            "credit": "Razieh Poudat/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+            "alt": "A tanker in the Strait of Hormuz seen from the beach at Bandar Abbas, Iran"
+          },
           "impact": [
             {
               "on": "oil",
               "level": "medium",
               "dir": "up",
-              "why": "No US-Iran talks in sight keeps Hormuz supply risk priced into crude.",
-              "companies": [
-                {
-                  "symbol": "BPCL",
-                  "name": "BPCL",
-                  "level": "low",
-                  "dir": "down",
-                  "why": "State refiner that imports crude, so costlier oil squeezes margins.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "IOC",
-                  "name": "Indian Oil",
-                  "level": "low",
-                  "dir": "down",
-                  "why": "Same: state refiner and fuel retailer buying imported crude.",
-                  "basis": "exposure"
-                }
-              ]
-            },
-            {
-              "on": "rupee",
-              "level": "low",
-              "dir": "down",
-              "why": "Higher crude raises India's dollar demand for oil imports."
+              "why": "A threat to Gulf export routes adds risk to crude supply."
             }
           ]
         },
         {
-          "id": "world-trump-turkiye-f35-s400-2026-12-01",
-          "headline": "Trump says Türkiye will give up Russian S-400s and get F-35 jets",
-          "summary": "Trump said Türkiye has agreed to \"get rid\" of its Russian-made S-400 air defence system and will be allowed to buy US F-35 fighters. The US removed Ankara from the F-35 programme in 2019 over the S-400 purchase and later imposed sanctions.",
+          "id": "world-saudi-qatar-defence-pact-2026-12-02",
+          "headline": "Saudi Arabia and Qatar sign a defence cooperation pact",
+          "summary": "The defence ministers of Saudi Arabia and Qatar signed a defence cooperation agreement in Riyadh on Tuesday. It comes as Iran-backed Houthi forces step up attacks on Saudi energy sites.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Claim by Trump; Türkiye's confirmation not found. Single source: Al Jazeera.",
-          "published_at": "2026-12-01T19:56:33+00:00",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-02T00:00:00+00:00",
           "tags": [
-            "Turkiye",
-            "US",
+            "Gulf",
             "Defence"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-unga-israel-presence-vote-2026-12-02",
-          "headline": "UN General Assembly votes 151-8 to end Israel's 'unlawful' presence",
-          "summary": "The UN General Assembly backed a resolution calling on Israel to end its unlawful presence in Palestinian territory and reaffirming support for a two-state solution. It passed with 151 votes in favour, eight against and 17 abstentions.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-02T00:18:17+00:00",
-          "tags": [
-            "UN",
-            "Israel",
-            "Palestine"
-          ],
-          "sources": [
+              "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"
+            },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
             }
           ],
           "image": null,
@@ -438,75 +280,52 @@
       "title": "Currency Desk",
       "stories": [
         {
-          "id": "currency-rupee-below-92-eight-month-high-2026-12-01",
-          "headline": "Rupee's 100-paise swing ends flat; traders now bet on a bigger RBI hike",
-          "summary": "Update: the rupee touched 91.55 per dollar on Tuesday before slipping back to about 92.50, ending nearly unchanged. HDFC Securities' Dilip Parmar said traders have begun pricing a 50-basis-point RBI hike on Friday after strong growth data, and sees resistance at 93. The rupee was quoted at 92.49 early Wednesday.",
-          "why_it_matters": "A bigger-than-expected hike would raise borrowing costs but could support the rupee.",
+          "id": "currency-rupee-falls-93-refiner-demand-2026-12-02",
+          "headline": "Rupee slides about 0.9% to near 93 per dollar as refiners buy dollars",
+          "summary": "The rupee weakened past 93 per dollar by early afternoon, giving up the gains that took it to an eight-month high on Tuesday. Traders cited dollar buying by state-run oil refiners, which the RBI has asked to source about half their dollar needs from the market, plus foreign outflows. India's 10-year bond yield rose to about 7.32% ahead of Friday's RBI decision.",
+          "why_it_matters": "A weaker rupee raises import costs and adds to the case for another RBI rate hike on Friday.",
           "importance": 4,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Business Today; Wednesday quote from Yahoo Finance.",
-          "published_at": "2026-12-01T17:16:03+05:30",
+          "verified": true,
+          "note": "Yahoo Finance showed 93.14 at 1:37 PM IST; Reuters-based reports put it at 93.02 earlier.",
+          "published_at": "2026-12-02T11:54:00+05:30",
           "tags": [
             "Rupee",
             "RBI",
-            "Forex"
+            "Oil"
           ],
           "sources": [
             {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/markets/story/rupee-reverses-sharply-after-breaking-below-92-heres-what-weighed-on-the-currency-570562-2026-12-01"
+              "name": "Reuters (via Finimize)",
+              "url": "https://finimize.com/content/indias-rupee-slipped-back-after-hitting-an-8-month-high"
+            },
+            {
+              "name": "IUX24",
+              "url": "https://www.iux24.com/news/indian-rupee-falls-toward-93-per-dollar-amid-outflows-and-oil-demand-20261202/"
             },
             {
               "name": "Yahoo Finance",
               "url": "https://finance.yahoo.com/quote/INR=X"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://cdn.iux24.com/news/public/images/2026/12/02/origin-15aadbfc0dae95b1fada8f9656a79824-1796196422850.jpg",
+            "credit": "IUX24",
+            "source_url": "https://www.iux24.com/news/indian-rupee-falls-toward-93-per-dollar-amid-outflows-and-oil-demand-20261202/",
+            "alt": "A man counts Indian 500-rupee notes"
+          },
           "impact": [
-            {
-              "on": "rates",
-              "level": "high",
-              "dir": "up",
-              "why": "Traders now price a 50 bp RBI rate hike at Friday's decision."
-            },
             {
               "on": "rupee",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "Foreign inflows and hike bets support it; importer dollar buying and oil weigh."
-            }
-          ]
-        },
-        {
-          "id": "currency-australia-gdp-0-3-2026-12-02",
-          "headline": "Australia's economy grows 0.3% last quarter, below forecasts",
-          "summary": "Australia's GDP rose 0.3% in the September quarter and 1.9% from a year earlier, the Australian Bureau of Statistics said, below the 0.5% quarterly growth forecast. Housing, state infrastructure and data-centre investment grew strongly, while household spending stayed weak.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Australian Bureau of Statistics (official data).",
-          "published_at": "2026-12-02T11:30:00+11:00",
-          "tags": [
-            "Australia",
-            "GDP",
-            "AUD"
-          ],
-          "sources": [
-            {
-              "name": "Australian Bureau of Statistics",
-              "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "currency",
-              "detail": "Australian dollar",
-              "level": "low",
+              "level": "high",
               "dir": "down",
-              "why": "Growth missed forecasts, easing pressure for more RBA rate rises."
+              "why": "Refiner dollar demand and outflows pushed the rupee back past 93."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Rupee weakness strengthens the case for an RBI hike on Friday."
             }
           ]
         }
@@ -517,78 +336,117 @@
       "title": "Money & Markets",
       "stories": [
         {
-          "id": "markets-wall-street-opens-higher-ism-2026-12-01",
-          "headline": "Wall Street rises for a third day as chip stocks surge",
-          "summary": "Update: at the close, the S&P 500 rose 0.81% to 7,404.20, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33. The Philadelphia chip index jumped 4.7%, with AMD up 8.4% and Nvidia 2.8%. Gains held even as the 10-year Treasury yield rose 13 basis points to above 5%.",
-          "why_it_matters": "A steadier AI trade after November's tech sell-off could lift Asian and Indian tech sentiment.",
-          "importance": 4,
-          "lead": false,
+          "id": "markets-sensex-falls-1000-rbi-hike-fears-2026-12-02",
+          "headline": "Sensex sinks over 1,000 points as RBI hike fears and IT selling bite",
+          "summary": "Sensex fell as much as 1,237 points to 83,246 and the Nifty to 25,547 before midday, a second day of losses after November's rally. IT led the fall, with TCS down nearly 4% and Infosys and HCL Tech near 3%; IndiGo and Titan also slid. At 1:37 PM the Sensex was at 83,540 (-1.1%) and the Nifty at 25,616 (-1.1%). Traders expect the RBI to raise rates again on Friday after October's CPI hit 6.09%.",
+          "why_it_matters": "Indian stocks are now pricing in a second RBI rate hike, which would raise borrowing costs across the economy.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-01T16:00:00-05:00",
+          "published_at": "2026-12-02T12:30:49+05:30",
           "tags": [
-            "Wall Street",
-            "Chips",
-            "AI"
+            "Sensex",
+            "Nifty",
+            "RBI",
+            "IT"
           ],
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/sensex-plunges-1-000-points-intraday-nifty-below-25-650-5-reasons-126120200221_1.html"
             },
             {
-              "name": "The Standard (Reuters)",
-              "url": "https://www.thestandard.com.hk/finance/article/350185/Nasdaq-and-SP-500-notch-gains-as-bruised-AI-trade-steadies"
+              "name": "Goodreturns",
+              "url": "https://www.goodreturns.in/news/rs-4-26-lakh-crore-wiped-from-stock-market-5-reasons-why-sensex-crashes-1237-pts-nifty-falls-346-pts-1550923.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "us_stocks",
-              "detail": "Tech",
+              "on": "indian_stocks",
+              "detail": "IT",
+              "level": "high",
+              "dir": "down",
+              "why": "IT heavyweights led the day's losses.",
+              "companies": [
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Top Sensex loser, down nearly 4%.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2.8% in the IT sell-off.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2.7% in the IT sell-off.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "Banks",
               "level": "medium",
-              "dir": "up",
-              "why": "Chipmakers led a third straight gain for the S&P 500 and Nasdaq."
+              "dir": "down",
+              "why": "Bank Nifty fell about 880 points on rate-hike fears."
             },
             {
               "on": "rates",
               "level": "medium",
               "dir": "up",
-              "why": "The US 10-year yield climbed back above 5% after strong data."
+              "why": "Markets expect the RBI to hike again on December 4."
             }
           ]
         },
         {
-          "id": "markets-gold-slips-yields-5pc-2026-12-01",
-          "headline": "Gold slips to about $3,605 as US 10-year yield tops 5%",
-          "summary": "Gold fell about 0.6% to near $3,605 an ounce as the US 10-year Treasury yield rose back above 5% after strong factory and jobs data. Comex February gold was quoted at $3,603.80 early Wednesday, down 0.66%.",
+          "id": "markets-brent-eases-93-2026-12-02",
+          "headline": "Brent crude eases to about $93 despite fresh Iran threats",
+          "summary": "Brent futures fell about 1.9% to $93.00 a barrel by 1:30 PM IST, after a swing of nearly $5 on Tuesday. Iranian cargoes are still slipping past the US blockade, according to Kpler data cited by CNBC, which eases some supply fears.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": "Spot price from Guardian Gold via search results; futures from Yahoo Finance.",
-          "published_at": "2026-12-01T17:39:00-08:00",
+          "verified": false,
+          "note": "Single source for the cargo data: CNBC. Price from Yahoo Finance.",
+          "published_at": "2026-12-02T07:56:38+00:00",
           "tags": [
-            "Gold",
-            "Yields"
+            "Oil",
+            "Brent",
+            "Iran"
           ],
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
             },
             {
-              "name": "Guardian Gold",
-              "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-02-12-2026/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ=F"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "gold",
+              "on": "oil",
               "level": "medium",
               "dir": "down",
-              "why": "Higher US yields make non-yielding gold less attractive."
+              "why": "Brent fell about 1.9% in Asian trade."
             }
           ]
         }
@@ -599,60 +457,48 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-amazon-ergo-open-model-2026-12-01",
-          "headline": "Amazon releases Ergo, its first open-weight AI model, with a faster chip system",
-          "summary": "At re:Invent, AWS launched Ergo, an open-weight model for coding and AI agents that anyone can download, modify and use commercially. AWS says it runs at over 400 tokens a second on Bedrock at $1 per million input tokens. Amazon also unveiled Trainium3SR, which it says runs Ergo about five times faster than Trainium3.",
-          "why_it_matters": "A cheap, fast US open-weight model challenges Chinese rivals and lowers the cost of AI agents.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Speed and benchmark figures are Amazon's own.",
-          "published_at": "2026-12-01T09:45:00-08:00",
-          "tags": [
-            "AWS",
-            "AI",
-            "Chips"
-          ],
-          "sources": [
-            {
-              "name": "AWS News Blog",
-              "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-            },
-            {
-              "name": "GeekWire",
-              "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
-            }
-          ],
-          "image": {
-            "url": "https://cdn.geekwire.com/wp-content/uploads/2026/12/desantis-ergo-keynote-wide.jpg",
-            "credit": "GeekWire / Todd Bishop",
-            "source_url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
-            "alt": "Audience at AWS re:Invent watching the Amazon Ergo announcement on a big screen"
-          },
-          "impact": []
-        },
-        {
-          "id": "built-anthropic-lattice-attack-2026-11-30",
-          "headline": "Anthropic says AI found a theoretical attack on post-quantum encryption",
-          "summary": "Anthropic says unreleased AI models found an algorithm that could in theory break the ML-KEM and ML-DSA post-quantum standards, but poses no practical threat. Cryptographer Chris Peikert told Al Jazeera it would need a galaxy-sized computer. Anthropic says it shared the results with experts and the US government first.",
+          "id": "built-nvidia-nemotron-4-2026-12-01",
+          "headline": "Nvidia unveils Nemotron 4, its next family of open AI models",
+          "summary": "Nvidia announced Nemotron 4, open-weight AI models for coding and agents in three sizes: Ultra, Super and Lightning. Super comes first, in early 2027. It also unveiled Nemotron Decision, a model that sends each task to the best-suited model.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-11-30T00:00:00-08:00",
+          "note": "Single source: CNBC.",
+          "published_at": "2026-12-01T05:00:00-05:00",
           "tags": [
+            "Nvidia",
             "AI",
-            "Cryptography"
+            "Open models"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "built-aws-vera-rubin-ec2-2026-12-01",
+          "headline": "Nvidia's Vera Rubin chips go live on Amazon's cloud",
+          "summary": "Nvidia says AWS has made its new P7 servers with Nvidia Vera Rubin chips generally available. Nvidia claims the top P7 UltraServers give 2.3 times the GPU compute of the previous GB300 generation.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Nvidia blog (company claim).",
+          "published_at": "2026-12-01T00:00:00-08:00",
+          "tags": [
+            "Nvidia",
+            "AWS",
+            "Chips"
+          ],
+          "sources": [
+            {
+              "name": "Nvidia",
+              "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
             }
           ],
           "image": null,
@@ -738,18 +584,18 @@
           "section": "india"
         },
         {
-          "text": "Rajya Sabha special sitting; delimitation and women's reservation bills due",
+          "text": "Rajya Sabha debates women's quota and delimitation bills",
           "section": "india"
-        },
-        {
-          "text": "Swiss CPI (1:00 PM IST); ECB's Lagarde speaks",
-          "section": "currency"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "events": [
+        {
+          "text": "Rajya Sabha vote on women's quota bills likely",
+          "section": "india"
+        },
         {
           "text": "US ISM services PMI",
           "section": "markets"
