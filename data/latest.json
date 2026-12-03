@@ -1,18 +1,138 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-03-morning",
+  "edition_id": "2026-12-03-midday",
   "date": "2026-12-03",
-  "slot": "morning",
-  "title": "Thursday Morning Edition",
-  "generated_at": "2026-12-03T07:40:25+05:30",
+  "slot": "midday",
+  "title": "Thursday Midday Edition",
+  "generated_at": "2026-12-03T13:43:43+05:30",
   "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,607.25",
+      "change": "-0.24%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,190.66",
+      "change": "-0.53%",
+      "dir": "down",
+      "as_of": "2026-12-03T07:53:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,292.70",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,584.50",
+      "change": "-0.18%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,911.65",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,401.26",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-02T21:29:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,367.56",
+      "change": "-0.57%",
+      "dir": "down",
+      "as_of": "2026-12-02T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "51,257.32",
+      "change": "+0.63%",
+      "dir": "up",
+      "as_of": "2026-12-02T21:30:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,781.24",
+      "change": "+0.55%",
+      "dir": "up",
+      "as_of": "2026-12-02T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.08%",
+      "change": "+0.44%",
+      "dir": "up",
+      "as_of": "2026-12-02T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.97",
-      "change": "0.00%",
-      "dir": "flat",
-      "as_of": "2026-12-03T01:43:29+00:00",
+      "value": "93.12",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-03T08:08:55+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/INR=X"
@@ -21,22 +141,58 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.73",
-      "change": "-0.05%",
+      "value": "100.70",
+      "change": "-0.08%",
       "dir": "down",
-      "as_of": "2026-12-03T02:01:34+00:00",
+      "as_of": "2026-12-03T08:08:40+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR=X"
       }
     },
     {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0818",
+      "change": "-0.24%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD=X"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2971",
+      "change": "-0.34%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD=X"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.90",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-03T08:08:56+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY=X"
+      }
+    },
+    {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "104.91",
-      "change": "+0.07%",
+      "value": "105.03",
+      "change": "+0.18%",
       "dir": "up",
-      "as_of": "2026-12-03T01:55:32+00:00",
+      "as_of": "2026-12-03T07:58:54+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -55,111 +211,63 @@
       }
     },
     {
-      "id": "nifty",
-      "label": "Nifty 50",
-      "value": "25,670.00",
-      "change": "-0.86%",
-      "dir": "down",
-      "as_of": "2026-12-02T10:01:12+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEI"
-      }
-    },
-    {
-      "id": "sensex",
-      "label": "Sensex",
-      "value": "83,630.69",
-      "change": "-1.01%",
-      "dir": "down",
-      "as_of": "2026-12-02T10:02:27+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
-      }
-    },
-    {
-      "id": "spx",
-      "label": "S&P 500",
-      "value": "7,401.26",
-      "change": "-0.04%",
-      "dir": "down",
-      "as_of": "2026-12-02T21:29:45+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EGSPC"
-      }
-    },
-    {
-      "id": "nasdaq",
-      "label": "Nasdaq",
-      "value": "24,689.01",
-      "change": "-0.45%",
-      "dir": "down",
-      "as_of": "2026-12-02T22:15:59+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EIXIC"
-      }
-    },
-    {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,685.7",
+      "value": "$3,685.6",
       "change": "+0.17%",
       "dir": "up",
-      "as_of": "2026-12-03T01:55:31+00:00",
+      "as_of": "2026-12-03T07:58:56+00:00",
       "source": {
         "name": "Yahoo Finance (COMEX Feb)",
         "url": "https://finance.yahoo.com/quote/GC=F"
       }
     },
     {
-      "id": "gold_mcx",
-      "label": "Gold MCX",
-      "value": "₹1,23,925/10g",
-      "change": "+0.91%",
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$45.76",
+      "change": "+2.31%",
       "dir": "up",
-      "as_of": "2026-12-02T15:38:00+05:30",
+      "as_of": "2026-12-03T07:58:54+00:00",
       "source": {
-        "name": "Kotak Neo (MCX Dec futures)",
-        "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+        "name": "Yahoo Finance (COMEX)",
+        "url": "https://finance.yahoo.com/quote/SI=F"
       }
     },
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$95.51",
-      "change": "+0.19%",
-      "dir": "up",
-      "as_of": "2026-12-03T01:55:32+00:00",
+      "value": "$94.84",
+      "change": "-0.51%",
+      "dir": "down",
+      "as_of": "2026-12-03T07:58:53+00:00",
       "source": {
         "name": "Yahoo Finance (ICE Brent Feb)",
         "url": "https://finance.yahoo.com/quote/BZG27.NYM"
       }
     },
     {
-      "id": "btc",
-      "label": "Bitcoin",
-      "value": "$59,479",
-      "change": "+1.04%",
-      "dir": "up",
-      "as_of": "2026-12-03T02:05:22+00:00",
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$86.80",
+      "change": "-0.22%",
+      "dir": "down",
+      "as_of": "2026-12-03T07:58:57+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BTC-USD"
+        "name": "Yahoo Finance (NYMEX)",
+        "url": "https://finance.yahoo.com/quote/CL=F"
       }
     },
     {
-      "id": "us10y",
-      "label": "US 10Y yield",
-      "value": "5.08%",
-      "change": "+0.51%",
-      "dir": "up",
-      "as_of": "2026-12-02T19:59:54+00:00",
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$56,090",
+      "change": "-4.72%",
+      "dir": "down",
+      "as_of": "2026-12-03T08:08:46+00:00",
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ETNX"
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
       }
     }
   ],
@@ -169,79 +277,78 @@
       "title": "India",
       "stories": [
         {
-          "id": "india-tripura-bjp-civic-sweep-2026-12-02",
-          "headline": "BJP sweeps all 21 civic bodies in Tripura, including Agartala",
-          "summary": "The BJP won every one of Tripura's 21 urban local bodies, including the Agartala Municipal Corporation. State Election Commission figures cited by All India Radio give the party 335 of 345 seats (77 of them uncontested), with the CPI(M) and independents on three each, TIPRA Motha two and Congress one. One ward's result was held back after an EVM fault.",
-          "why_it_matters": null,
+          "id": "india-rajya-sabha-womens-quota-debate-2026-12-02",
+          "headline": "BJD backs women's quota bills as Rajya Sabha heads to a vote; SC won't stop 7 MPs",
+          "summary": "New since the morning: Naveen Patnaik's BJD says it will support the 132nd Amendment and delimitation bills after the Centre agreed to its demand for 32 Lok Sabha seats for Odisha. The Supreme Court refused to stop seven former AAP MPs, now with the BJP, from voting. The NDA has 152 of 244 sitting members; a constitutional amendment needs two-thirds of those present and voting.",
+          "why_it_matters": "If the bills pass, the 33% women's quota and a 50% larger Lok Sabha move to state ratification.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Result of the vote was not known at 1:30 PM. Odisha seat figure is the BJD's account.",
+          "published_at": "2026-12-03T12:58:00+05:30",
+          "tags": [
+            "Parliament",
+            "Women's quota",
+            "Delimitation",
+            "BJD"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/biju-janata-dal-announces-its-support-for-constitution-132nd-amendment-bill-and-the-delimitation-bill/"
+            },
+            {
+              "name": "ThePrint (PTI)",
+              "url": "https://theprint.in/india/sc-refuses-to-restrain-seven-rajya-sabha-mps-from-voting-on-delimitation-bills/3116322/"
+            },
+            {
+              "name": "DD News",
+              "url": "https://ddnews.gov.in/en/rajya-sabha-to-resume-debate-on-delimitation-bills-voting-scheduled-today/"
+            }
+          ],
+          "image": {
+            "url": "https://imgs.etvbharat.com/etvbharat/prod-images/03-12-2026/1200-675-28252983-912-28252983-1796263962272.jpg",
+            "credit": "ETV Bharat",
+            "source_url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-live-updates-december-3-rajya-sabha-vote-delimitation-bills-women-reservation-nda-eyes-two-third-majority-congress-opposition-discussion-enn26120300603",
+            "alt": "Members seated in the Rajya Sabha chamber during the debate"
+          },
+          "impact": []
+        },
+        {
+          "id": "india-us-trade-talks-lynch-delhi-2026-12-03",
+          "headline": "India and US end Delhi trade round; Commerce Ministry calls talks positive",
+          "summary": "A US team led by chief negotiator Brendan Lynch held three days of talks in New Delhi from November 30 on the India-US trade agreement. The Commerce Ministry says the talks were positive and forward-looking and built on the February 7 framework for an interim deal. No date for a deal was given.",
+          "why_it_matters": "A deal could cut US tariffs on Indian exports; there is still no timeline.",
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Seat counts differ: an earlier IANS report gave the BJP 326 seats; the State Election Commission figure via All India Radio is used.",
-          "published_at": "2026-12-02T19:29:54+05:30",
+          "note": "Tone of the talks is the Commerce Ministry's description.",
+          "published_at": "2026-12-03T12:40:05+05:30",
           "tags": [
-            "Tripura",
-            "Local elections",
-            "BJP"
+            "Trade",
+            "US",
+            "Tariffs"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/bjp-sweeps-all-21-urban-local-bodies-in-tripura/"
+              "url": "https://newsonair.gov.in/india-and-us-hold-talks-to-advance-bilateral-trade-agreement-negotiations/"
             },
             {
-              "name": "The Hans India (IANS)",
-              "url": "https://www.thehansindia.com/news/national/tripura-urban-local-body-polls-bjp-wins-326-of-345-seats-retains-control-of-all-civic-bodies-1147785"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/india-us-hold-positive-forward-looking-discussions-on-trade-pact-126120300369_1.html"
             }
           ],
           "image": null,
-          "impact": []
-        },
-        {
-          "id": "india-urban-challenge-fund-6100cr-2026-12-02",
-          "headline": "Centre clears over ₹6,100 crore of city projects under Urban Challenge Fund",
-          "summary": "A national committee under the Urban Challenge Fund approved city projects estimated at over ₹6,100 crore, the Housing and Urban Affairs Ministry said. They include slum redevelopment, stormwater drains and 'sponge city' works, new townships, traffic decongestion and core-city renewal. The meeting also reviewed progress on projects cleared at its five earlier meetings.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-02T19:58:43+05:30",
-          "tags": [
-            "Urban",
-            "Infrastructure"
-          ],
-          "sources": [
+          "impact": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/nac-approves-ucf-project-proposals-worth-over-%e2%82%b96100-crore/"
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Progress on a trade deal would ease tariff worries for exporters."
             }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "india-bangladesh-boundary-conference-2026-12-02",
-          "headline": "India and Bangladesh open three-day border talks in New Delhi",
-          "summary": "The sixth India-Bangladesh Joint Boundary Conference began in New Delhi on Wednesday and runs to Friday. A 15-member Bangladeshi team led by land-survey chief A R M Khalequzzaman is discussing issues along the roughly 4,096 km shared border.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-03T06:46:35+05:30",
-          "tags": [
-            "Bangladesh",
-            "Border",
-            "Diplomacy"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-and-bangladesh-discuss-border-related-issues-and-bilateral-cooperation-at-sixth-joint-boundary-conference-in-new-delhi/"
-            }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
@@ -250,135 +357,101 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-iran-energy-threat-riyadh-debris-2026-12-02",
-          "headline": "Iran threatens Gulf energy sites; Houthi missile debris hurts four in Riyadh",
-          "summary": "Iran's armed forces chief Ali Abdollahi said on state TV that if Iran's energy facilities are attacked, Iran will hit oil terminals and energy sites across the region. Hours later, Saudi Arabia says it shot down a Houthi cruise missile aimed at Riyadh; Saudi Civil Defense said falling debris hit an office tower in the Olaya district and injured four people.",
-          "why_it_matters": "A direct threat to Gulf oil terminals adds to supply fears that keep Brent near $95 and pressure India's import bill.",
-          "importance": 5,
-          "lead": true,
+          "id": "world-nsa-post-quantum-encryption-2026-12-03",
+          "headline": "US NSA urges an urgent move to quantum-proof encryption; 8 tech giants back it",
+          "summary": "The US National Security Agency told operators of government networks to speed up the switch to post-quantum encryption, citing AI-era threats to older codes. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a rare joint statement backing it. A separate statement by the NSA, CISA and the cyber director's office said they see no immediate, widespread threat to encryption.",
+          "why_it_matters": "Banks, telecoms and IT firms worldwide, including in India, may need costly security upgrades sooner.",
+          "importance": 4,
+          "lead": false,
           "verified": true,
-          "note": "Iran's threat is its own statement. Injury count is from Saudi Civil Defense; one Arab News version reported no casualties.",
-          "published_at": "2026-12-03T01:59:00+03:00",
+          "note": null,
+          "published_at": "2026-12-03T07:04:45+00:00",
           "tags": [
-            "Iran",
-            "Saudi Arabia",
-            "Houthis",
-            "Oil"
+            "Cybersecurity",
+            "NSA",
+            "Encryption",
+            "Tech"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+              "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
             },
             {
-              "name": "Arab News",
-              "url": "https://www.arabnews.com/saudi-arabia/four-injured-as-debris-from-intercepted-houthi-missile-falls-on-riyadh-tower-3015004"
-            },
-            {
-              "name": "Deccan Herald (AP)",
-              "url": "https://www.deccanherald.com/west-asia/iran-threatens-to-destroy-regional-energy-infrastructure-if-its-own-facilities-are-attacked-4239935"
+              "name": "Fone Arena",
+              "url": "https://www.fonearena.com/blog/497942/nsa-post-quantum-cryptography-transition.html"
             }
           ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230416__33DB3QE__v5__HighRes__SaudiAramcoEnergy-1796260712.jpg",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
-            "alt": "Towers of Riyadh's King Abdullah Financial District, including Aramco's (file photo)"
-          },
+          "image": null,
           "impact": [
             {
-              "on": "oil",
-              "level": "medium",
-              "dir": "up",
-              "why": "Iran openly threatens Gulf oil terminals, raising the risk premium on crude."
-            },
-            {
-              "on": "rupee",
+              "on": "crypto",
+              "detail": "Bitcoin",
               "level": "low",
               "dir": "down",
-              "why": "Higher oil risk raises India's dollar demand for imports."
-            },
-            {
-              "on": "gold",
-              "level": "low",
-              "dir": "up",
-              "why": "Escalation in the Gulf adds to safe-haven demand."
+              "why": "Traders cited the quantum warning among reasons for Bitcoin's fall."
             }
           ]
         },
         {
-          "id": "world-russia-strikes-kyiv-german-embassy-2026-12-02",
-          "headline": "Russian drone strikes kill at least 25 in Ukraine, damage German embassy in Kyiv",
-          "summary": "Russian drone and missile attacks across Ukraine killed at least 25 people, Ukrainian officials say, including at least 10 in Kyiv where the National Opera House and the facade of the German embassy opposite were damaged. Germany said no embassy staff were hurt. Deaths were also reported in Kharkiv, Zaporizhzhia, Odesa, Poltava and Sloviansk; Zelensky called it deliberate terror.",
-          "why_it_matters": "Hits near a NATO member's embassy come as Rubio warns the war could spread.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Death tolls differ by source and were still rising; Zelensky put the Kyiv-area toll at eight.",
-          "published_at": "2026-12-03T07:21:06+05:30",
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "Germany"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/hi/russian-drone-strikes-in-ukraine-kill-at-least-25-damage-german-embassy-in-kyiv/"
-            },
-            {
-              "name": "Yahoo News (AFP)",
-              "url": "https://au.news.yahoo.com/german-embassy-kyiv-damaged-eight-163144285.html"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-bennett-rejects-arab-backed-eisenkot-2026-12-02",
-          "headline": "Israel's Bennett rules out an Eisenkot government that leans on Arab-led party",
-          "summary": "Naftali Bennett, whose seven seats are key, said he will not back a minority government that depends on the Arab-led Joint List, closing one route for Gadi Eisenkot. Eisenkot's bloc holds 48 of 120 Knesset seats and still needs deals with the ultra-Orthodox UTJ and Ra'am before Sunday's deadline.",
+          "id": "world-uae-quits-sudan-quad-2026-12-03",
+          "headline": "UAE quits the four-nation Quad group on Sudan's war",
+          "summary": "The UAE says it is leaving, with immediate effect, the Quad that also includes the US, Saudi Arabia and Egypt, citing differences over how to end Sudan's war. It says it still backs an unconditional ceasefire and civilian rule and will keep its role in Sudan humanitarian. Sudan's government has long accused the UAE of backing the RSF, which the UAE denies.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-03T01:30:20+00:00",
+          "verified": true,
+          "note": "Reasons are the UAE's own statement.",
+          "published_at": "2026-12-03T07:11:32+00:00",
           "tags": [
-            "Israel",
-            "Coalition"
+            "Sudan",
+            "UAE",
+            "Diplomacy"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+              "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/uae-withdraws-from-quad-on-sudan-cites-differences-over-approach-to-resolving-conflict/"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-trump-syria-military-aid-2026-12-02",
-          "headline": "Trump declares Syria eligible for US military aid",
-          "summary": "A presidential determination published on Wednesday makes Syria eligible for US defence equipment and services. It names no specific aid, and Congress must still approve any funding or sales; Syria's foreign ministry welcomed the step.",
+          "id": "world-nvidia-lawyer-contradicted-huang-2026-12-03",
+          "headline": "US lawmakers say Nvidia's top lawyer contradicted CEO Huang on China chips",
+          "summary": "After a nine-hour closed-door interview with Nvidia general counsel Tim Teter, House Foreign Affairs chair Brian Mast said his answers contradicted Jensen Huang's testimony in several places. China committee chair John Moolenaar agreed and criticised Teter's answers on export compliance.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-02T20:22:40+00:00",
+          "note": "Claim by US lawmakers; Nvidia's reply not reported. Single source: Al Jazeera (Reuters/AP).",
+          "published_at": "2026-12-03T04:54:52+00:00",
           "tags": [
-            "Syria",
-            "US"
+            "Nvidia",
+            "China",
+            "Export controls"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance"
+              "name": "Al Jazeera (Reuters, AP)",
+              "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say"
             }
           ],
           "image": null,
-          "impact": []
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "low",
+              "dir": "down",
+              "why": "More scrutiny of China chip sales adds risk for Nvidia."
+            }
+          ]
         }
       ]
     },
@@ -387,64 +460,55 @@
       "title": "Currency Desk",
       "stories": [
         {
-          "id": "currency-dollar-21-month-high-fed-hike-2026-12-03",
-          "headline": "Dollar index near 105, its highest since March 2025, as a Fed hike looks certain",
-          "summary": "The dollar index stood near 104.9 in Asian trade on Thursday as markets treat a quarter-point Fed hike on December 9 as all but certain, with about an 11% chance of a half-point move. The euro is near a 20-month low around $1.083 and the yen near 160.8 per dollar; Japan's finance minister says Tokyo is ready for 'decisive action'.",
-          "why_it_matters": "A stronger dollar adds pressure on the rupee a day before the RBI's policy decision.",
+          "id": "currency-rupee-93-oil-firms-2026-12-03",
+          "headline": "Rupee slips past 93 per dollar as oil firms buy dollars before RBI decision",
+          "summary": "The rupee opened at 92.97 and fell to 93.09 in early trade, and was near 93.12 at 1:30 PM. Traders say state oil companies are back in the spot market for half their daily dollar needs after an RBI change, while the dollar index rose above 105. Kotak NEO's Anindya Banerjee sees resistance at 93.20-93.50.",
+          "why_it_matters": "A weaker rupee raises India's import bill a day before the RBI's rate decision.",
           "importance": 4,
           "lead": false,
           "verified": true,
-          "note": null,
-          "published_at": "2026-12-03T01:55:32+00:00",
+          "note": "Wednesday's close is given as 92.95 by PTI and 92.97 in our last edition.",
+          "published_at": "2026-12-03T10:07:25+05:30",
           "tags": [
-            "Dollar",
-            "Fed",
-            "Yen",
-            "Euro"
+            "Rupee",
+            "RBI",
+            "Oil",
+            "Dollar"
           ],
           "sources": [
             {
-              "name": "Business Recorder (Reuters)",
-              "url": "https://brecorder.com/news/40451700/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk"
+              "name": "The Asian Age (PTI)",
+              "url": "https://www.asianage.com/business/economics/rupee-falls-14-paise-to-9309-against-us-dollar-in-early-trade-2010309"
             },
             {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/euro-hovers-near-20-month-low-amid-fed-rate-hike-bets-202612021527"
+              "name": "The Pioneer (PTI)",
+              "url": "https://dailypioneer.com/business/rupee-falls-dollar-oil-firms-forex-purchases"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR=X"
             }
           ],
           "image": {
-            "url": "https://i.brecorder.com/large/2026/12/020743429edcfe5.webp",
-            "credit": "Reuters",
-            "source_url": "https://brecorder.com/news/40451700/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk",
-            "alt": "Close-up of US dollar banknotes"
+            "url": "https://www.deccanchronicle.com/h-upload/2026/07/15/2064034-rupee.jpg",
+            "credit": "The Asian Age",
+            "source_url": "https://www.asianage.com/business/economics/rupee-falls-14-paise-to-9309-against-us-dollar-in-early-trade-2010309",
+            "alt": "A one-rupee coin standing on a US one-dollar note"
           },
           "impact": [
             {
-              "on": "currency",
-              "detail": "Dollar",
+              "on": "index",
+              "detail": "USD/INR",
               "level": "medium",
               "dir": "up",
-              "why": "Traders price a near-certain Fed rate hike next week."
+              "why": "State refiners' dollar buying and a firm dollar push USD/INR up."
             },
             {
-              "on": "rupee",
-              "level": "medium",
-              "dir": "down",
-              "why": "A firmer dollar weighs on the rupee near 93."
-            },
-            {
-              "on": "currency",
-              "detail": "Yen",
-              "level": "medium",
-              "dir": "down",
-              "why": "Wide US-Japan rate gap keeps the yen near 161, though intervention is a risk."
-            },
-            {
-              "on": "currency",
-              "detail": "Euro",
+              "on": "index",
+              "detail": "DXY",
               "level": "low",
-              "dir": "down",
-              "why": "The euro sits near a 20-month low on Fed hike bets."
+              "dir": "up",
+              "why": "The dollar index rose above 105 on Fed hike bets."
             }
           ]
         }
@@ -455,93 +519,98 @@
       "title": "Money & Markets",
       "stories": [
         {
-          "id": "markets-wall-street-mixed-nvidia-china-2026-12-02",
-          "headline": "Dow ends higher for a 7th day; Nasdaq slips as Nvidia falls 3%",
-          "summary": "At Wednesday's close the Dow rose 0.63% to 51,257.32, the S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq fell 0.45% to 24,689.01. Investors moved from tech into healthcare and other defensive stocks; Nvidia fell about 3% amid congressional scrutiny of its chips reaching China. ADP said private employers added only 76,000 jobs in November, and the 10-year yield held near 5.08%.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
+          "id": "markets-sensex-nifty-midday-rbi-2026-12-03",
+          "headline": "Sensex, Nifty give up early gains for a third day of losses before RBI decision",
+          "summary": "After rising over 500 points at the open, the Sensex turned lower and was about 0.5% down near 83,190 by 1:30 PM; the Nifty was near 25,607. PSU banks, FMCG and auto stocks fell, with Trent, Hindustan Unilever, UltraTech and Bharti Airtel among laggards, while Power Grid, Sun Pharma and NTPC gained. Analysts see a hike on Friday as likely; the question is 25 or 50 basis points.",
+          "why_it_matters": "A bigger-than-expected RBI hike would hit banks, autos and property stocks.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
-          "note": "Updates last evening's mid-session report with closing levels.",
-          "published_at": "2026-12-02T16:00:00-05:00",
+          "note": "Levels at 1:30 PM are from Yahoo Finance; intraday reports differ by time.",
+          "published_at": "2026-12-03T12:50:16+05:30",
           "tags": [
-            "Wall Street",
-            "Nvidia",
-            "ADP"
+            "Sensex",
+            "Nifty",
+            "RBI",
+            "Banks"
           ],
           "sources": [
             {
-              "name": "TradingKey",
-              "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262332070-dow-rises-nasdaq-slips-as-nvidia-falls-after-huang-testimony-tradingkey"
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-fall-amid-rbi-rate-hike-concerns-and-profit-booking/"
             },
             {
-              "name": "The Motley Fool",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-give-up-early-gains-whats-weighing-on-d-street-570908-2026-12-03"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0fc4783f5b-1796195448.jpg",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned",
-            "alt": "Nvidia CEO Jensen Huang walking on Capitol Hill"
+            "url": "https://imgs.etvbharat.com/etvbharat/prod-images/03-12-2026/1200-675-28253449-thumbnail-16x9-stockmarkettodayupdates-aspera.jpg",
+            "credit": "ETV Bharat",
+            "source_url": "https://www.etvbharat.com/en/business/stock-market-on-december-3-bse-sensex-nifty-rbi-mpc-fii-buying-crude-oil-prices-enn26120301069",
+            "alt": "The bronze bull statue at the Bombay Stock Exchange in Mumbai"
           },
           "impact": [
             {
-              "on": "us_stocks",
-              "detail": "Tech",
+              "on": "index",
+              "detail": "BANK NIFTY",
               "level": "medium",
               "dir": "down",
-              "why": "Money rotated out of tech; Nvidia fell on China chip scrutiny."
+              "why": "Rate-hike worries ahead of Friday's RBI decision weigh on banks."
             },
             {
-              "on": "rates",
+              "on": "index",
+              "detail": "SENSEX",
+              "level": "medium",
+              "dir": "down",
+              "why": "Profit-taking after November's rally drags the benchmark."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
               "level": "low",
-              "dir": "up",
-              "why": "The US 10-year yield stays above 5% before a likely Fed hike."
+              "dir": "down",
+              "why": "PSU bank shares were among the day's biggest decliners."
             }
           ]
         },
         {
-          "id": "markets-salesforce-weak-guidance-2026-12-02",
-          "headline": "Salesforce sinks about 10% after hours on a weak quarterly forecast",
-          "summary": "Salesforce beat third-quarter forecasts, with revenue of about $11.6 billion, but guided fourth-quarter revenue to $12.14-12.29 billion, below the roughly $12.34 billion analysts expected. Its profit forecast and contracted-revenue growth also fell short, and the shares dropped about 10% in extended trade.",
+          "id": "markets-bitcoin-falls-56000-2026-12-03",
+          "headline": "Bitcoin drops about 5% to near $56,000 as Fed hike bets build",
+          "summary": "Bitcoin fell below $57,000 in Asian trade and was near $56,090 at 1:30 PM IST, down about 4.7% in a day. TokenPost links the fall to bets on a bigger Fed hike, US 10-year yields above 5%, a stronger dollar and Trump Media pledging Bitcoin as loan collateral.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": null,
-          "published_at": "2026-12-02T16:30:00-05:00",
+          "note": "Price confirmed by both; reasons are TokenPost's.",
+          "published_at": "2026-12-03T06:24:13+00:00",
           "tags": [
-            "Salesforce",
-            "Earnings",
-            "Software"
+            "Bitcoin",
+            "Crypto",
+            "Fed"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
             },
             {
-              "name": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/company-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5062908"
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/67561"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "company",
-              "detail": "Salesforce",
-              "level": "high",
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "medium",
               "dir": "down",
-              "why": "Its revenue and profit outlook missed Wall Street estimates."
+              "why": "Higher yields and a firm dollar hit risky assets."
             }
           ]
         }
@@ -552,37 +621,64 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-nvidia-kyber-galaxy-orbit-2026-12-01",
-          "headline": "Nvidia and SpaceX design Kyber Galaxy, an AI supercomputer for orbit",
-          "summary": "At GTC Washington, Nvidia unveiled Kyber Galaxy, a version of its Vera Rubin NVL72 rack redesigned with SpaceX to run in space. It swaps heavy cabling for a single circuit board and uses radiation-tolerant parts; solar panels power it and radiators shed heat. Nvidia plans the first launch in 2027, first for processing satellite data such as wildfire detection.",
+          "id": "built-eternal-ether-ai-platform-2026-12-03",
+          "headline": "Zomato parent Eternal opens its in-house AI app builder Ether to other firms",
+          "summary": "Eternal says staff built more than 5,000 apps, workflows and AI agents on Ether, which lets employees create software in plain language without engineers. Founder Deepinder Goyal says it is now open to companies with over 1,000 staff, with cloud, private-cloud or on-premise options. Pricing was not given.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Reported specs (CPU count, weight) vary between outlets and are left out.",
-          "published_at": "2026-12-01T22:12:59+00:00",
+          "note": "Usage figures are Eternal's own.",
+          "published_at": "2026-12-03T11:57:20+05:30",
           "tags": [
-            "Nvidia",
-            "SpaceX",
             "AI",
-            "Space"
+            "Eternal",
+            "Software"
           ],
           "sources": [
             {
-              "name": "NVIDIA",
-              "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/stocks/eternal-launches-ether-enterprise-ai-platform-for-external-businesses/"
             },
             {
-              "name": "Seoul Economic Daily",
-              "url": "https://en.sedaily.com/world/2026/12/02/nvidia-teams-with-spacex-to-put-data-centers-in-orbit"
+              "name": "Storyboard18",
+              "url": "https://www.storyboard18.com/digital/zomato-parent-eternal-launches-ether-ai-platform-for-enterprises-ws-l-115971.htm"
             }
           ],
           "image": {
-            "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-1280x720.jpg",
-            "credit": "NVIDIA",
-            "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-            "alt": "Nvidia's Ian Buck on stage at GTC Washington in front of an image of Earth and a satellite"
+            "url": "https://images.storyboard18.com/storyboard18/2026/12/Untitled-Design-2026-12-03T093025.200-2026-12-87bd8e82bb1d3f92a654393be66987f1-1019x573.jpg",
+            "credit": "Storyboard18",
+            "source_url": "https://www.storyboard18.com/digital/zomato-parent-eternal-launches-ether-ai-platform-for-enterprises-ws-l-115971.htm",
+            "alt": "Eternal founder Deepinder Goyal smiling in an office"
           },
+          "impact": []
+        },
+        {
+          "id": "built-aws-trainium3sr-2026-12-01",
+          "headline": "Amazon pairs Trainium3 with a new SRAM chip for much faster AI answers",
+          "summary": "AWS unveiled Trainium3SR, which splits AI inference: Trainium3 reads the prompt and a new SRAM-based chip writes the reply. Amazon says its Ergo coding model hit up to 2,200 output tokens a second, versus 400 on Trainium3 alone. It is in limited preview.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Speed figures are Amazon's own tests.",
+          "published_at": "2026-12-01T17:45:47+00:00",
+          "tags": [
+            "Chips",
+            "AWS",
+            "AI"
+          ],
+          "sources": [
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/"
+            },
+            {
+              "name": "Datacenter News",
+              "url": "https://datacenter.news/story/amazon-unveils-trainium3sr-for-faster-ai-inference"
+            }
+          ],
+          "image": null,
           "impact": []
         }
       ]
