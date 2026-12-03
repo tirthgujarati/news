@@ -25,8 +25,9 @@ EDITION_SCHEMA = ROOT / "schema" / "edition.schema.json"
 def validator() -> Draft202012Validator:
     flash = json.loads(SCHEMA.read_text(encoding="utf-8"))
     edition = json.loads(EDITION_SCHEMA.read_text(encoding="utf-8"))
-    # Pull the shared impact tag definition in, so no remote lookup is needed.
-    flash["$defs"] = {"impact": edition["$defs"]["impact"]}
+    # Pull the shared definitions in (impact tags and what they refer to:
+    # index names, company hits), so no remote lookup is needed.
+    flash["$defs"] = edition["$defs"]
     flash["properties"]["impact"]["items"] = {"$ref": "#/$defs/impact"}
     return Draft202012Validator(flash, format_checker=FormatChecker())
 

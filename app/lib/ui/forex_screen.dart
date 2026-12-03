@@ -6,8 +6,11 @@ import '../models/combined.dart';
 import '../models/edition.dart' show ImpactTag, Source;
 import '../models/forex.dart';
 import '../models/live.dart' as rules;
+import '../models/markets.dart' show Market;
 import '../theme/look.dart';
+import 'flash_route.dart';
 import 'format.dart';
+import 'market_screen.dart';
 import 'widgets.dart';
 
 /// What we know about one event right now: the actual (live first, then the
@@ -61,10 +64,13 @@ class Readout {
 
 /// Forex Factory's red (High) and orange (Medium) events, in IST.
 class ForexScreen extends StatelessWidget {
-  const ForexScreen({super.key, this.now});
+  const ForexScreen({super.key, this.now, this.showNews = true});
 
   /// Fixed "now" for tests; the real time otherwise.
   final DateTime? now;
+
+  /// The Forex news block above the calendar (off in calendar-only tests).
+  final bool showNews;
 
   @override
   Widget build(BuildContext context) {
@@ -131,12 +137,21 @@ class ForexScreen extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Forex calendar')),
+      appBar: AppBar(
+        title: const Text('Forex'),
+        actions: const [FlashButton(), SearchButton()],
+      ),
       body: RefreshIndicator(
         onRefresh: app.refresh,
         child: ListView(
           padding: const EdgeInsets.only(bottom: 24),
           children: [
+            if (showNews) const MarketNews(market: Market.forex),
+            if (showNews)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(18, 22, 18, 4),
+                child: Text('CALENDAR', style: look.label(10.5, color: look.section('forex'))),
+              ),
             Padding(
               padding: const EdgeInsets.fromLTRB(18, 0, 18, 4),
               child: Text(

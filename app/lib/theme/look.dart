@@ -133,6 +133,10 @@ const _sectionsNight = {
   'currency': Color(0xFF3EE0C4),
   'markets': Color(0xFFB794FF),
   'built': Color(0xFFFF7AA2),
+  'indian': Color(0xFF6FD58B),
+  'us': Color(0xFFB794FF),
+  'forex': Color(0xFF3EE0C4),
+  'commodities': Color(0xFFE8B85A),
 };
 
 const _sectionsPaper = {
@@ -141,6 +145,10 @@ const _sectionsPaper = {
   'currency': Color(0xFF0E9F8E),
   'markets': Color(0xFF7A4DD8),
   'built': Color(0xFFC9184A),
+  'indian': Color(0xFF23914A),
+  'us': Color(0xFF7A4DD8),
+  'forex': Color(0xFF0E9F8E),
+  'commodities': Color(0xFFB0751A),
 };
 
 const _sectionsBold = {
@@ -149,6 +157,10 @@ const _sectionsBold = {
   'currency': Color(0xFF0D9488),
   'markets': Color(0xFF6D28D9),
   'built': Color(0xFFE11D48),
+  'indian': Color(0xFF15803D),
+  'us': Color(0xFF6D28D9),
+  'forex': Color(0xFF0D9488),
+  'commodities': Color(0xFFB45309),
 };
 
 Look lookFor(AppStyle style, Brightness brightness) {

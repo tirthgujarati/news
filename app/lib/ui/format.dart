@@ -60,5 +60,9 @@ String sectionTitle(String id) => switch (id) {
       'currency' => 'Currency Desk',
       'markets' => 'Money & Markets',
       'built' => 'Built This Week',
+      'indian' => 'Indian Market',
+      'us' => 'US Market',
+      'forex' => 'Forex',
+      'commodities' => 'Commodities & Crypto',
       _ => id,
     };

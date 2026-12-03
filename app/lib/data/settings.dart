@@ -51,6 +51,7 @@ class Settings extends ChangeNotifier {
   static const _kWifiOnly = 'photos_wifi_only';
   static const _kForex = 'forex_currencies';
   static const _kWatchlist = 'watchlist';
+  static const _kTab = 'last_tab';
 
   AppStyle get style =>
       AppStyle.values.asNameMap()[_prefs.getString(_kStyle)] ?? AppStyle.night;
@@ -86,6 +87,12 @@ class Settings extends ChangeNotifier {
   /// the phone.
   Set<String> get watchlist => (_prefs.getStringList(_kWatchlist) ?? const []).toSet();
   set watchlist(Set<String> v) => _set(() => _prefs.setStringList(_kWatchlist, v.toList()..sort()));
+
+  /// The bottom tab open when the app was last used (0 = News).
+  int get lastTab => _prefs.getInt(_kTab) ?? 0;
+
+  /// Saved without notifying listeners: nothing else depends on it.
+  set lastTab(int v) => _prefs.setInt(_kTab, v);
 
   // -1 is stored for "forever" so it differs from "never set".
   int? _readDays(String key, int? fallback) {

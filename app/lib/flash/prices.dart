@@ -8,6 +8,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 import '../models/edition.dart' show ImpactTag;
+import '../models/markets.dart' show flashView;
 import 'flash.dart' show Move;
 
 class Market {
@@ -115,7 +116,9 @@ class Prices {
 /// The market that shows a chip's move, and +1 when the chip's "up" means
 /// that price goes up (-1 when it goes down: a stronger rupee is a lower
 /// USD/INR). Null when no live price shows it.
-(String, int)? marketFor(ImpactTag t) => switch (t.on) {
+(String, int)? marketFor(ImpactTag chip) => _marketFor(flashView(chip));
+
+(String, int)? _marketFor(ImpactTag t) => switch (t.on) {
       'indian_stocks' when t.detail == null => ('Nifty', 1),
       'rupee' => ('USD/INR', -1),
       'gold' => ('Gold', 1),

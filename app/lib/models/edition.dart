@@ -5,7 +5,9 @@ import 'forex.dart';
 
 const supportedSchemaVersion = 1;
 
-const sectionOrder = ['india', 'world', 'currency', 'markets', 'built'];
+/// Sections from 2026-12-04; editions before that had 'currency' and
+/// 'markets' in place of the four markets.
+const sectionOrder = ['india', 'world', 'indian', 'us', 'forex', 'commodities', 'built'];
 
 class Source {
   final String name;
@@ -85,7 +87,8 @@ class ImpactTag {
   /// india_economy, company, currency.
   final String on;
 
-  /// Narrower target named in the news: a sector ("Defence"), a company
+  /// For on=index the index or pair ("BANK NIFTY", "USD/INR"); else a
+  /// narrower target named in the news: a sector ("Defence"), a company
   /// ("Reliance") or a currency ("Dollar").
   final String? detail;
 
@@ -146,7 +149,7 @@ class ImpactTag {
     final d = detail;
     if (d != null) {
       switch (on) {
-        case 'company' || 'currency':
+        case 'index' || 'company' || 'currency':
           return d;
         case 'indian_stocks':
           return '$d stocks';

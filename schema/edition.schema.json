@@ -24,9 +24,10 @@
       "items": { "$ref": "#/$defs/snapshot_item" }
     },
     "sections": {
+      "description": "The 5 old sections until 2026-12-03; from 2026-12-04 the 7 market sections (order checked in tools/validate.py)",
       "type": "array",
       "minItems": 5,
-      "maxItems": 5,
+      "maxItems": 7,
       "items": { "$ref": "#/$defs/section" }
     },
     "weekend_special": {
@@ -97,7 +98,19 @@
       "type": "string",
       "pattern": "^https://[^\\s]+$"
     },
-    "section_id": { "enum": ["india", "world", "currency", "markets", "built"] },
+    "section_id": {
+      "enum": ["india", "world", "indian", "us", "forex", "commodities", "built", "currency", "markets"]
+    },
+    "index_name": {
+      "description": "Fixed names for on=index: Indian indices, US indices, Forex pairs. app/lib/models/markets.dart has the same list.",
+      "enum": [
+        "NIFTY 50", "SENSEX", "BANK NIFTY", "FIN NIFTY", "NIFTY MIDCAP", "NIFTY IT", "NIFTY PHARMA",
+        "NIFTY AUTO", "NIFTY FMCG", "NIFTY METAL", "NIFTY ENERGY", "NIFTY REALTY", "PSU BANK",
+        "S&P 500", "NASDAQ 100", "DOW JONES", "RUSSELL 2000", "US FUTURES",
+        "USD/INR", "EUR/USD", "GBP/USD", "USD/JPY", "DXY", "AUD/USD", "USD/CAD", "USD/CHF",
+        "NZD/USD", "USD/CNY"
+      ]
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,
@@ -157,9 +170,9 @@
       ],
       "properties": {
         "id": {
-          "description": "section + short slug + date, e.g. currency-rupee-oil-2026-11-02",
+          "description": "section + short slug + date, e.g. forex-rupee-oil-2026-12-04",
           "type": "string",
-          "pattern": "^(india|world|currency|markets|built)-[a-z0-9-]+-\\d{4}-\\d{2}-\\d{2}$"
+          "pattern": "^(india|world|indian|us|forex|commodities|built|currency|markets)-[a-z0-9-]+-\\d{4}-\\d{2}-\\d{2}$"
         },
         "headline": { "type": "string", "minLength": 1, "maxLength": 90 },
         "summary": { "type": "string", "minLength": 1, "maxLength": 600 },
@@ -218,17 +231,26 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["on", "level", "dir", "why"],
-      "if": { "properties": { "on": { "enum": ["company", "currency"] } } },
-      "then": { "required": ["detail"] },
+      "allOf": [
+        {
+          "if": { "properties": { "on": { "enum": ["company", "currency"] } } },
+          "then": { "required": ["detail"] }
+        },
+        {
+          "if": { "properties": { "on": { "const": "index" } }, "required": ["on"] },
+          "then": { "required": ["detail"], "properties": { "detail": { "$ref": "#/$defs/index_name" } } }
+        }
+      ],
       "properties": {
         "on": {
+          "description": "From 2026-12-04 editions don't use indian_stocks/us_stocks without a detail, rupee or currency: they name the index or pair (tools/validate.py)",
           "enum": [
-            "indian_stocks", "gold", "silver", "oil", "rupee", "crypto",
+            "index", "indian_stocks", "gold", "silver", "oil", "rupee", "crypto",
             "rates", "us_stocks", "india_economy", "company", "currency"
           ]
         },
         "detail": {
-          "description": "Narrower target named directly in the news: a sector (\"IT\", \"Defence\"), a company (\"Reliance\") for on=company, or a currency (\"Dollar\") for on=currency",
+          "description": "For on=index: the exact name from index_name (\"BANK NIFTY\", \"USD/INR\"). Otherwise a narrower target named directly in the news: a sector with no index on the list (\"Defence\"), a company (\"Reliance\") for on=company, a grade (\"Brent\") for a commodity",
           "type": "string",
           "minLength": 1,
           "maxLength": 30
@@ -301,7 +323,12 @@
       "required": ["id", "title", "stories"],
       "properties": {
         "id": { "$ref": "#/$defs/section_id" },
-        "title": { "enum": ["India", "World", "Currency Desk", "Money & Markets", "Built This Week"] },
+        "title": {
+          "enum": [
+            "India", "World", "Indian Market", "US Market", "Forex", "Commodities & Crypto",
+            "Built This Week", "Currency Desk", "Money & Markets"
+          ]
+        },
         "stories": {
           "type": "array",
           "maxItems": 5,

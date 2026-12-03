@@ -54,16 +54,24 @@ void main() {
 
   testWidgets('every bottom tab opens without errors', (tester) async {
     await pumpApp(tester, AppStyle.night, ThemeMode.dark);
-    for (final tab in ['Flash', 'Forex', 'Week', 'Saved', 'Settings', 'Home']) {
+    for (final tab in ['Indian', 'US', 'Forex', 'Commod.', 'More', 'News']) {
       await tester.tap(find.text(tab).last);
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull, reason: tab);
     }
-    await tester.tap(find.text('Week').last);
-    await tester.pumpAndSettle();
-    expect(find.text('US midterm elections'), findsOneWidget);
+    // More: Flash, Week Ahead, Saved, Watchlist, Settings.
+    for (final item in ['Flash', 'Week Ahead', 'Saved', 'Watchlist', 'Settings']) {
+      await tester.tap(find.text('More').last);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(item).last);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull, reason: item);
+      if (item == 'Week Ahead') expect(find.text('US midterm elections'), findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+    }
 
-    // Archive now opens from Saved.
+    // Archive opens from Saved; opening an edition goes back to News.
     await tester.tap(find.text('Saved').last);
     await tester.pumpAndSettle();
     await tester.tap(find.text('Archive'));
@@ -72,9 +80,21 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('the ⚡ button opens Flash from a market tab', (tester) async {
+    await pumpApp(tester, AppStyle.paper, ThemeMode.light);
+    await tester.tap(find.text('US').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Flash'));
+    await tester.pumpAndSettle();
+    expect(find.text("TODAY'S PUSH"), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('US Market'), findsOneWidget);
+  });
+
   testWidgets('Flash tab: verdicts, chips, Opus calls, market check', (tester) async {
     await pumpApp(tester, AppStyle.night, ThemeMode.dark);
-    await tester.tap(find.text('Flash').last);
+    await tester.tap(find.byTooltip('Flash'));
     await tester.pumpAndSettle();
     expect(find.text('Fed cuts 50 bp in surprise move; Powell says decision was unanimous'), findsOneWidget);
     expect(find.widgetWithText(VerdictBadge, 'HOT'), findsOneWidget);
@@ -118,18 +138,25 @@ void main() {
     expect(find.text('Saved'), findsWidgets);
     await tester.tapAt(const Offset(200, 40)); // close the sheet
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Saved').last);
+    await tester.tap(find.text('More').last);
+    await tester.pumpAndSettle();
+    expect(find.text('1 saved · archive'), findsOneWidget);
+    await tester.tap(find.widgetWithText(ListTile, 'Saved'));
     await tester.pumpAndSettle();
     expect(find.textContaining('Iran cuts its Hormuz'), findsOneWidget);
   });
 
   testWidgets('changing style in Settings restyles the app', (tester) async {
     await pumpApp(tester, AppStyle.night, ThemeMode.dark);
+    await tester.tap(find.text('More').last);
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Settings').last);
     await tester.pumpAndSettle();
     await tester.tap(find.text('Bold'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Home').last);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('News').last);
     await tester.pumpAndSettle();
     expect(find.textContaining('MONEY & MARKETS'), findsOneWidget);
     expect(tester.takeException(), isNull);
@@ -155,7 +182,7 @@ void main() {
       app: app,
       child: MaterialApp(
         theme: themeFor(AppStyle.night, Brightness.dark),
-        home: ForexScreen(now: now),
+        home: ForexScreen(now: now, showNews: false),
       ),
     ));
     await tester.pumpAndSettle();
@@ -190,7 +217,7 @@ void main() {
       app: app,
       child: MaterialApp(
         theme: themeFor(AppStyle.paper, Brightness.light),
-        home: ForexScreen(now: now),
+        home: ForexScreen(now: now, showNews: false),
       ),
     ));
     await tester.pumpAndSettle();

@@ -26,15 +26,45 @@ SCHEMA_PATH = ROOT / "schema" / "edition.schema.json"
 NIFTY100_PATH = DATA / "nifty100.json"
 LEVEL_RANK = {"high": 0, "medium": 1, "low": 2}
 
-SECTION_ORDER = ["india", "world", "currency", "markets", "built"]
+# From this date editions split the markets into Indian Market, US Market,
+# Forex and Commodities & Crypto, and chips name the index or pair.
+MARKETS_FROM = dt.date(2026, 12, 4)
+SECTION_ORDER = ["india", "world", "indian", "us", "forex", "commodities", "built"]
+OLD_SECTION_ORDER = ["india", "world", "currency", "markets", "built"]
 SECTION_TITLES = {
     "india": "India",
     "world": "World",
+    "indian": "Indian Market",
+    "us": "US Market",
+    "forex": "Forex",
+    "commodities": "Commodities & Crypto",
+    "built": "Built This Week",
     "currency": "Currency Desk",
     "markets": "Money & Markets",
-    "built": "Built This Week",
 }
-MAX_STORIES = {"india": 5, "world": 5, "currency": 4, "markets": 5, "built": 5}
+MAX_STORIES = {
+    "india": 5, "world": 5, "indian": 5, "us": 4, "forex": 4, "commodities": 4,
+    "built": 5, "currency": 4, "markets": 5,
+}
+# Broad chips that must name the index or pair instead (from MARKETS_FROM).
+RETIRED_CHIPS = {
+    "rupee": "use the index chip 'USD/INR' (up = dollar up, rupee weaker)",
+    "currency": "use the pair, e.g. 'EUR/USD', 'USD/JPY' or 'DXY'",
+}
+# Sector details that have their own index chip.
+SECTOR_INDEX = {
+    "indian_stocks": {
+        "IT": "NIFTY IT", "PHARMA": "NIFTY PHARMA", "AUTO": "NIFTY AUTO",
+        "FMCG": "NIFTY FMCG", "METAL": "NIFTY METAL", "METALS": "NIFTY METAL",
+        "ENERGY": "NIFTY ENERGY", "REALTY": "NIFTY REALTY", "REAL ESTATE": "NIFTY REALTY",
+        "BANK": "BANK NIFTY", "BANKS": "BANK NIFTY", "BANKING": "BANK NIFTY",
+        "PSU BANK": "PSU BANK", "PSU BANKS": "PSU BANK", "FINANCIALS": "FIN NIFTY",
+        "MIDCAP": "NIFTY MIDCAP", "MIDCAPS": "NIFTY MIDCAP",
+    },
+    "us_stocks": {
+        "TECH": "NASDAQ 100", "SMALL CAPS": "RUSSELL 2000", "SMALLCAPS": "RUSSELL 2000",
+    },
+}
 # From this date the Weekend Special comes early Monday (Fri midday to Sun
 # night), with a Monday effect and what to watch on every story.
 MONDAY_SPECIAL_FROM = dt.date(2026, 11, 9)
@@ -85,6 +115,21 @@ def check_companies(st: dict, bad) -> None:
             bad(f"{where}: most affected companies must be listed strongest first")
 
 
+def check_market_chips(st: dict, bad) -> None:
+    """From MARKETS_FROM: chips name the index or pair, not the broad market."""
+    for chip in st.get("impact", []):
+        on, detail = chip.get("on"), chip.get("detail")
+        where = f"story '{st.get('id')}' chip '{on}'"
+        if on in RETIRED_CHIPS:
+            bad(f"{where}: {RETIRED_CHIPS[on]}")
+        elif on in SECTOR_INDEX:
+            if detail is None:
+                name = "NIFTY 50' or 'SENSEX" if on == "indian_stocks" else "S&P 500"
+                bad(f"{where}: name the index instead ('{name}')")
+            elif (idx := SECTOR_INDEX[on].get(detail.strip().upper())) is not None:
+                bad(f"{where}: '{detail}' has its own index chip, use '{idx}'")
+
+
 def schema_errors(validator: Draft202012Validator, doc, label: str) -> list[str]:
     out = []
     for err in sorted(validator.iter_errors(doc), key=lambda e: list(e.absolute_path)):
@@ -123,10 +168,12 @@ def rule_errors(ed: dict, label: str) -> list[str]:
     elif ed.get("weekend_special") is not None:
         bad("weekend_special must be null except in the weekend slot")
 
+    markets = bool(day and day >= MARKETS_FROM)
+    order = SECTION_ORDER if markets else OLD_SECTION_ORDER
     sections = ed.get("sections", [])
     ids = [s.get("id") for s in sections]
-    if ids != SECTION_ORDER:
-        bad(f"sections must be {SECTION_ORDER} in that order, got {ids}")
+    if ids != order:
+        bad(f"sections must be {order} in that order, got {ids}")
 
     seen_story_ids = set()
     leads = []
@@ -155,6 +202,8 @@ def rule_errors(ed: dict, label: str) -> list[str]:
             if len(targets) != len(set(targets)):
                 bad(f"story '{stid}' lists the same impact target twice")
             check_companies(st, bad)
+            if markets:
+                check_market_chips(st, bad)
             source_names = {s.get("name") for s in st.get("sources", [])}
             if st.get("verified") is True and len(source_names) < 2:
                 bad(f"story '{stid}' is verified, so it needs at least 2 different sources")
@@ -182,6 +231,8 @@ def rule_errors(ed: dict, label: str) -> list[str]:
             if st.get("image") is not None:
                 bad("weekend_special stories carry no photo")
             check_companies(st, bad)
+            if markets:
+                check_market_chips(st, bad)
             if monday_special:
                 for field in ("monday_effect", "watch_next"):
                     if not st.get(field):
@@ -190,6 +241,12 @@ def rule_errors(ed: dict, label: str) -> list[str]:
     snap_ids = [s.get("id") for s in ed.get("snapshot", [])]
     if len(snap_ids) != len(set(snap_ids)):
         bad("snapshot ids must be unique")
+
+    if markets:
+        for d in ed.get("week_ahead", []):
+            for ev in d.get("events", []):
+                if ev.get("section") not in SECTION_ORDER:
+                    bad(f"week_ahead event '{ev.get('text')}': section must be one of {SECTION_ORDER}")
 
     days = [d.get("date") for d in ed.get("week_ahead", [])]
     if days != sorted(days):

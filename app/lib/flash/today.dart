@@ -3,6 +3,7 @@
 library;
 
 import '../models/edition.dart' show ImpactTag;
+import '../models/markets.dart' show flashView;
 import 'flash.dart';
 import 'rules.dart';
 
@@ -212,12 +213,13 @@ List<Heat> heatMap(List<HeatItem> items, HeatSource source) {
     if (source == HeatSource.all && id != null && !counted.add(id)) continue;
     for (final cell in cells) {
       var w = 0;
-      for (final c in item.chips.where(cell.asset.matches)) {
+      final chips = item.chips.map(flashView);
+      for (final c in chips.where(cell.asset.matches)) {
         final lw = _levelWeight[c.level] ?? 1;
         cell.total += lw;
         w += switch (c.dir) { 'up' => lw, 'down' => -lw, _ => 0 };
       }
-      if (w == 0 && !item.chips.any(cell.asset.matches)) continue;
+      if (w == 0 && !chips.any(cell.asset.matches)) continue;
       cell.net += w;
       cell.reasons.add((item, w));
     }

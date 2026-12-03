@@ -11,13 +11,13 @@ import 'data/remote.dart';
 import 'data/settings.dart';
 import 'flash/background.dart';
 import 'theme/look.dart';
-import 'ui/flash_screen.dart';
+import 'models/markets.dart';
+import 'ui/flash_route.dart';
 import 'ui/forex_screen.dart';
 import 'ui/home_screen.dart';
-import 'ui/saved_screen.dart';
+import 'ui/market_screen.dart';
+import 'ui/more_screen.dart';
 import 'ui/scope.dart';
-import 'ui/settings_screen.dart';
-import 'ui/week_ahead_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -72,7 +72,10 @@ class ApexApp extends StatelessWidget {
   }
 }
 
-/// Bottom navigation between the main screens.
+/// Bottom tabs: News, the four markets, and More (Flash, Week Ahead,
+/// Saved, Watchlist, Settings).
+const newsTab = 0, forexTab = 3, moreTab = 5;
+
 class Shell extends StatefulWidget {
   const Shell({super.key});
 
@@ -81,7 +84,7 @@ class Shell extends StatefulWidget {
 }
 
 class _ShellState extends State<Shell> {
-  int _tab = 0;
+  int? _tab;
   AppController? _app;
 
   @override
@@ -96,7 +99,13 @@ class _ShellState extends State<Shell> {
         ..newEditionSignal.addListener(_onNewEdition)
         ..tabRequest.addListener(_onTabRequest)
         ..flash.openRequest.addListener(_onFlashOpen);
+      _tab ??= app.settings.lastTab.clamp(0, moreTab);
     }
+  }
+
+  void _select(int i) {
+    _app?.settings.lastTab = i;
+    setState(() => _tab = i);
   }
 
   @override
@@ -111,12 +120,14 @@ class _ShellState extends State<Shell> {
     final t = _app?.tabRequest.value;
     if (t == null) return;
     _app!.tabRequest.value = null;
-    setState(() => _tab = t);
+    // Close Saved / Archive and the like, then show the tab.
+    Navigator.of(context).popUntil((r) => r.isFirst);
+    _select(t);
   }
 
-  // A Flash notification was tapped: show the Flash tab (it opens the event).
+  // A Flash notification was tapped: open Flash (it then opens the event).
   void _onFlashOpen() {
-    if (_app?.flash.openRequest.value != null && _tab != 1) setState(() => _tab = 1);
+    if (_app?.flash.openRequest.value != null) openFlash(context);
   }
 
   void _onNewEdition() {
@@ -130,30 +141,39 @@ class _ShellState extends State<Shell> {
   @override
   Widget build(BuildContext context) {
     final look = Look.of(context);
-    final screens = [
-      const HomeScreen(),
-      FlashScreen(flash: _app!.flash, visible: _tab == 1),
-      const ForexScreen(),
-      const WeekAheadScreen(),
-      const SavedScreen(),
-      const SettingsScreen(),
+    final tab = _tab ?? newsTab;
+    const screens = [
+      HomeScreen(),
+      MarketScreen(market: Market.indian),
+      MarketScreen(market: Market.us),
+      ForexScreen(),
+      MarketScreen(market: Market.commodities),
+      MoreScreen(),
     ];
+    // Each tab's colour: its market's, else the app's accent.
+    final accent = switch (tab) {
+      1 => look.section('indian'),
+      2 => look.section('us'),
+      3 => look.section('forex'),
+      4 => look.section('commodities'),
+      _ => look.section('markets'),
+    };
     return Scaffold(
-      body: IndexedStack(index: _tab, children: screens),
+      body: IndexedStack(index: tab, children: screens),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: _tab,
-        onDestinationSelected: (i) => setState(() => _tab = i),
+        selectedIndex: tab,
+        onDestinationSelected: _select,
         backgroundColor: look.bg,
-        indicatorColor: look.section('markets').withValues(alpha: 0.22),
+        indicatorColor: accent.withValues(alpha: 0.22),
         height: 64,
         labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.newspaper_outlined), selectedIcon: Icon(Icons.newspaper), label: 'Home'),
-          NavigationDestination(icon: Icon(Icons.bolt_outlined), selectedIcon: Icon(Icons.bolt), label: 'Flash'),
+          NavigationDestination(icon: Icon(Icons.newspaper_outlined), selectedIcon: Icon(Icons.newspaper), label: 'News'),
+          NavigationDestination(icon: Icon(Icons.currency_rupee), label: 'Indian'),
+          NavigationDestination(icon: Icon(Icons.attach_money), label: 'US'),
           NavigationDestination(icon: Icon(Icons.currency_exchange), label: 'Forex'),
-          NavigationDestination(icon: Icon(Icons.event_outlined), selectedIcon: Icon(Icons.event), label: 'Week'),
-          NavigationDestination(icon: Icon(Icons.bookmark_border), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
-          NavigationDestination(icon: Icon(Icons.tune), label: 'Settings'),
+          NavigationDestination(icon: Icon(Icons.diamond_outlined), selectedIcon: Icon(Icons.diamond), label: 'Commod.'),
+          NavigationDestination(icon: Icon(Icons.menu), label: 'More'),
         ],
       ),
     );

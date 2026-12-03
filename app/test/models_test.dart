@@ -12,7 +12,7 @@ void main() {
     final e = parseEdition(fixture());
     expect(e.editionId, '2026-11-02-morning');
     expect(e.slot, 'morning');
-    expect(e.sections.map((s) => s.id), sectionOrder);
+    expect(e.sections.map((s) => s.id), ['india', 'world', 'currency', 'markets', 'built']);
     expect(e.storyCount, 12);
     expect(e.snapshot, isNotEmpty);
     expect(e.weekendSpecial, isNull);
@@ -63,6 +63,7 @@ void main() {
     expect(tag('us_stocks', 'Tech').label, 'US Tech stocks');
     expect(tag('company', 'Reliance').label, 'Reliance');
     expect(tag('currency', 'Dollar').label, 'Dollar');
+    expect(tag('index', 'BANK NIFTY').label, 'BANK NIFTY');
     expect(tag('india_economy').label, 'Economy');
     expect(tag('gold').label, 'Gold');
   });

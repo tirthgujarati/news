@@ -52,33 +52,41 @@ follow them exactly.
 
 ## Sections and trusted sources
 
-Every edition has these 5 sections, in this order, with these titles.
+Every edition has these 7 sections, in this order, with these titles. The
+app has a bottom tab for each market (Indian, US, Forex, Commodities), so
+put every market story in the market it moves most.
 
 | id | Title | What goes in | Trusted sources | Stories |
 | --- | --- | --- | --- | --- |
 | `india` | India | Economy, RBI, government policy, big domestic news | PIB (pib.gov.in), RBI (rbi.org.in), Mint (livemint.com), Business Standard, The Hindu, Indian Express | 3 to 5 |
 | `world` | World | Wars, elections, diplomacy, sanctions, trade deals | Reuters, AP (apnews.com), BBC, Al Jazeera (for the Middle East) | 3 to 5 |
-| `currency` | Currency Desk | Rupee vs dollar and euro, dollar index, India forex reserves, what moved them | RBI, Reuters, Moneycontrol, Business Standard | 2 to 4 |
-| `markets` | Money & Markets | Nifty, Sensex, US indices, gold, oil, crypto, central bank decisions | Reuters, Moneycontrol, Mint, CNBC | 3 to 5 |
+| `indian` | Indian Market | Nifty, Sensex, Bank Nifty and the sector indices, FPI flows, big Indian company results and deals | NSE/BSE, Moneycontrol, Mint, Business Standard, Economic Times, Reuters | 3 to 5 |
+| `us` | US Market | S&P 500, Nasdaq, Dow, Russell, US futures, the Fed, big US company news | Reuters, CNBC, AP, the Fed, company newsrooms | 2 to 4 |
+| `forex` | Forex | Rupee vs dollar, the dollar index, euro, pound, yen and the other Forex-tab currencies, India forex reserves, central bank rate decisions | RBI, Fed/ECB/BoE/BoJ, Reuters, Moneycontrol, Business Standard | 2 to 4 |
+| `commodities` | Commodities & Crypto | Gold, silver, crude oil, other commodities that move India, Bitcoin and crypto | Reuters, MCX, OPEC/EIA, CNBC, CoinDesk | 2 to 4 |
 | `built` | Built This Week | Any company, any sector, that made or launched something remarkable: chips, drugs, rockets, EVs, AI, energy, materials | Company press releases and official blogs, confirmed by a major outlet above | 2 to 5 |
 
 Stories counts are maximums to aim for, not quotas. **Never pad.**
+
+Editions dated up to 2026-12-03 used 5 sections (`india`, `world`,
+`currency` "Currency Desk", `markets` "Money & Markets", `built`); the
+validator still accepts them for those dates. From 2026-12-04 use the 7 above.
 
 **Weekend Special** (Monday 5:30 AM only, slot `weekend`): Tirth reads it
 before Indian markets open, to prepare for Monday. It covers **Friday 1:30 PM
 IST to now** (Friday after midday, all of Saturday and Sunday, and Monday's
 early hours): the 5 to 7 biggest market-moving stories of that window across
 all sections, ranked (`rank` 1 = biggest). Rank by how much each is likely to
-move Indian stocks, the rupee, gold, silver, oil, the Forex currencies,
-crypto or US stocks on Monday. Research this window in depth: what exactly
+move Indian indices, the rupee, gold, silver, oil, the Forex pairs, crypto
+or US indices on Monday. Research this window in depth: what exactly
 happened, the numbers, who said what, and how markets reacted (Friday's US
 close, crypto over the weekend, any Monday-morning Asia or US futures moves
 you can source). Each story has:
 - `why_it_matters`: 2 to 3 sentences.
 - `impact`: chips, same rules as Impact tags below (up to 4, highest first).
 - `monday_effect` (≤360 characters): how it is likely to play out when Indian
-  markets open on Monday: Nifty/Sensex direction, the sectors and named
-  companies most affected, the rupee. Say how sure you are ("likely",
+  markets open on Monday: name the indices (NIFTY 50, BANK NIFTY, NIFTY IT
+  ...), the named companies most affected, and USD/INR. Say how sure you are ("likely",
   "could"); never invent a number or a price target.
 - `watch_next` (≤200 characters): the next event or level that would confirm
   or undo it (e.g. "Iran's reply to the Qatari draft; Brent back above $100").
@@ -170,40 +178,56 @@ and which way. The app shows each as a coloured chip, e.g. "● GOLD ▼" in red
 
 ```json
 "impact": [
-  {"on": "gold", "level": "high", "dir": "down",
-   "why": "Higher oil keeps rates high, which weighs on gold."},
-  {"on": "indian_stocks", "detail": "IT", "level": "medium", "dir": "up",
-   "why": "A weaker rupee lifts IT exporters' earnings."}
+  {"on": "index", "detail": "BANK NIFTY", "level": "high", "dir": "down",
+   "why": "A repo rate hike raises banks' funding costs."},
+  {"on": "index", "detail": "USD/INR", "level": "medium", "dir": "down",
+   "why": "Higher rates draw dollars in, so the rupee firms."},
+  {"on": "gold", "level": "low", "dir": "down",
+   "why": "Higher rates make gold less attractive."}
 ]
 ```
 
-- `on` is one of: `indian_stocks`, `gold`, `silver`, `oil`, `rupee`, `crypto`,
-  `rates` (interest rates and bonds), `us_stocks`, `india_economy` (inflation,
-  growth, jobs), `company`, `currency`.
-- **Be specific when the news is.** Use `detail` whenever the story itself
-  directly names the thing moved:
-  - a sector, with `indian_stocks` (or `us_stocks`): `"IT"`, `"Banks"`,
-    `"Defence"`, `"Auto"`, `"Pharma"`, `"Metals"`, `"Tech"` ...
-  - a company, with `on: "company"` and `detail` = its short common name:
-    `"Reliance"`, `"HAL"`, `"Infosys"`, `"Apple"`. Only when the story is about
-    that company (its results, deal, launch, order, penalty), never a guess at
-    who might benefit.
-  - a currency other than the rupee, with `on: "currency"` and `detail`:
-    `"Dollar"`, `"Euro"`, `"Yen"`, `"Yuan"`, `"Pound"`. `dir` is that currency's
-    likely move.
-  For a company chip, add `"symbol"` (its NSE symbol from
-  `data/nifty100.json`, e.g. `"HAL"`) when it is in the Nifty 100; leave it
-  out otherwise (e.g. Apple).
-  `company` and `currency` always need `detail`. If the link is indirect or a
-  guess, use the broader target (e.g. `indian_stocks`) or leave it out.
+**Name the index or pair.** Tirth wants "BANK NIFTY ▼", not "Indian stocks ▼".
+Use `"on": "index"` with `detail` set to exactly one of these names (the
+validator rejects any other spelling):
+
+| Market | Names |
+| --- | --- |
+| Indian | `NIFTY 50`, `SENSEX`, `BANK NIFTY`, `FIN NIFTY`, `NIFTY MIDCAP`, `NIFTY IT`, `NIFTY PHARMA`, `NIFTY AUTO`, `NIFTY FMCG`, `NIFTY METAL`, `NIFTY ENERGY`, `NIFTY REALTY`, `PSU BANK` |
+| US | `S&P 500`, `NASDAQ 100`, `DOW JONES`, `RUSSELL 2000`, `US FUTURES` (only for moves before the US open) |
+| Forex | `USD/INR`, `EUR/USD`, `GBP/USD`, `USD/JPY`, `DXY`, `AUD/USD`, `USD/CAD`, `USD/CHF`, `NZD/USD`, `USD/CNY` |
+
+- For a pair, `dir` is the pair's move: `up` = the first currency
+  strengthens. **USD/INR `up` = dollar up, rupee weaker.** `DXY` `up` = the
+  dollar stronger.
+- Pick the most specific index the news moves: an RBI hike is `BANK NIFTY`
+  (and maybe `NIFTY REALTY`), not `NIFTY 50`; a broad sell-off is `NIFTY 50`
+  or `SENSEX` (use one of the two, not both, unless they differ).
+- Other values of `on`: `gold`, `silver`, `oil`, `crypto` (Commodities &
+  Crypto tab; `detail` may name the grade or coin: `"Brent"`, `"WTI"`,
+  `"Bitcoin"`), `rates` (interest rates and bonds), `india_economy`
+  (inflation, growth, jobs), `company`, and `indian_stocks` / `us_stocks`
+  **only with a sector that has no index above** (`"Defence"`, `"Cement"`,
+  `"Telecom"`, `"Capital goods"`, `"Chips"` ...).
+- **Not used from 2026-12-04** (the validator rejects them): `rupee` (use
+  `USD/INR`), `currency` (use the pair), `indian_stocks` / `us_stocks`
+  without a `detail` (use the index), or with a sector that has an index
+  (`"IT"` → `NIFTY IT`, `"Banks"` → `BANK NIFTY`, `"Tech"` → `NASDAQ 100` ...).
+- A company, with `on: "company"` and `detail` = its short common name:
+  `"Reliance"`, `"HAL"`, `"Infosys"`, `"Apple"`. Only when the story is about
+  that company (its results, deal, launch, order, penalty), never a guess at
+  who might benefit. Add `"symbol"` (its NSE symbol from `data/nifty100.json`,
+  e.g. `"HAL"`) when it is in the Nifty 100; leave it out otherwise (e.g.
+  Apple). `company` always needs `detail`. If the link is indirect or a guess,
+  use the index or leave it out.
 - Example for a story on HAL winning a defence order:
   `{"on": "company", "detail": "HAL", "symbol": "HAL", "level": "high", "dir": "up", ...}` and
   `{"on": "indian_stocks", "detail": "Defence", "level": "medium", "dir": "up", ...}`.
 - `level`: `high` (red) = likely to move it noticeably today or this week, or a
   big policy shift; `medium` (orange) = a real but smaller push; `low` (yellow)
   = minor or indirect.
-- `dir`: `up` or `down` for the likely push on the price or level (for
-  `rupee`, `up` = rupee strengthens); `mixed` when it could go either way.
+- `dir`: `up` or `down` for the likely push on the price or level (for a
+  pair, the pair's own move, see above); `mixed` when it could go either way.
 - `why`: one plain sentence, under 120 characters, giving the reason.
 - At most 4 per story, highest level first. Only tag what the story genuinely
   moves; many stories (e.g. most World and Built stories) have `[]`. Never
@@ -212,10 +236,10 @@ and which way. The app shows each as a coloured chip, e.g. "● GOLD ▼" in red
 
 ### Most affected companies
 
-A chip on a sector, commodity, currency, rates or the economy (any `on`
+A chip on an index, sector, commodity, pair, rates or the economy (any `on`
 except `company`) may carry `companies`: the **up to 3 Indian companies most
 strongly pushed** by this news, so Tirth knows exactly which bank, refiner or
-IT firm feels it most, not only "Banks ▲".
+IT firm feels it most, not only "BANK NIFTY ▲".
 
 ```json
 {"on": "oil", "level": "high", "dir": "down",
@@ -301,10 +325,19 @@ adds them:
 Cover, each with `value`, `change` (percent as a string, or `null` if unknown),
 `dir` (`up` / `down` / `flat`), `as_of` and `source`:
 
-`usdinr` USD/INR · `eurinr` EUR/INR · `dxy` Dollar index · `fx_reserves` India
-forex reserves · `nifty` Nifty 50 · `sensex` Sensex · `spx` S&P 500 · `nasdaq`
-Nasdaq · `gold_usd` Gold (USD/oz) · `gold_mcx` Gold MCX · `brent` Brent crude ·
-`btc` Bitcoin · `us10y` US 10Y yield.
+- Indian: `nifty` Nifty 50 · `sensex` Sensex · `banknifty` Bank Nifty ·
+  `finnifty` Fin Nifty · `midcap` Nifty Midcap 100
+- US: `spx` S&P 500 · `nasdaq` Nasdaq 100 · `dow` Dow Jones · `russell`
+  Russell 2000 · `us_fut` S&P 500 futures (morning and weekend editions, before
+  the US open) · `us10y` US 10Y yield
+- Forex: `usdinr` USD/INR · `eurinr` EUR/INR · `eurusd` EUR/USD · `gbpusd`
+  GBP/USD · `usdjpy` USD/JPY · `dxy` Dollar index · `fx_reserves` India forex
+  reserves
+- Commodities & Crypto: `gold_usd` Gold (USD/oz) · `gold_mcx` Gold MCX ·
+  `silver` Silver (USD/oz) · `brent` Brent crude · `wti` WTI crude · `btc`
+  Bitcoin
+
+Use these ids exactly: the app shows each item on its market's tab.
 
 Prefer numbers confirmed by two sources; one official or trusted source is
 acceptable. If sources disagree and none is official, leave that item out. If
@@ -314,14 +347,15 @@ app then shows no arrow).
 ## Week ahead
 
 The next 7 days, one entry per day that has events, in date order. Each event:
-short `text` and the `section` it belongs to. Only scheduled, confirmed events
+short `text` and the `section` it belongs to (one of the 7 section ids, e.g.
+`us` for US data, `forex` for a central bank decision). Only scheduled, confirmed events
 (policy meetings, data releases, elections, earnings, launches).
 
 ## Field rules
 
 - `slot` is one of `morning`, `midday`, `evening`, `weekend`.
 - `edition_id` is `<date>-<slot>`; the file is `data/editions/YYYY/MM/DD-<slot>.json`.
-- `sections` always lists all 5 sections in order; an empty section has `"stories": []`.
+- `sections` always lists all 7 sections in order; an empty section has `"stories": []`.
 - `weekend_special` is `null` except in the `weekend` slot.
 - `title` like `Monday Morning Edition`, `Monday Midday Edition`,
   `Monday Evening Edition`, `Monday Weekend Edition`.

@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../models/edition.dart';
 import '../theme/look.dart';
+import 'flash_route.dart';
 import 'format.dart';
-import 'search_screen.dart';
+import 'market_screen.dart';
 import 'story_sheet.dart';
 import 'weekend_screen.dart';
 import 'widgets.dart';
@@ -50,10 +51,11 @@ class _HomeScreenState extends State<HomeScreen> {
       );
     }
 
-    // With a watchlist, a last tab gathers the stories that name its companies.
+    // Markets have their own bottom tabs. With a watchlist, a last tab
+    // gathers the stories that name its companies.
     final watch = app.watchlist;
     final tabs = [
-      ...edition.sections,
+      ...newsSections(edition),
       if (watch.isNotEmpty)
         Section(
           id: watchlistTab,
@@ -169,13 +171,8 @@ class _Header extends StatelessWidget {
               ),
             ]),
           ),
-          IconButton(
-            tooltip: 'Search',
-            icon: const Icon(Icons.search),
-            onPressed: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(builder: (_) => const SearchScreen()),
-            ),
-          ),
+          const FlashButton(),
+          const SearchButton(),
         ]),
       ),
     );

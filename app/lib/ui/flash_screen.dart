@@ -50,6 +50,12 @@ class _FlashScreenState extends State<FlashScreen> {
     super.initState();
     widget.flash.meter(widget.visible);
     widget.flash.openRequest.addListener(_openRequested);
+    if (widget.visible) {
+      widget.flash.refreshStatus();
+      widget.flash.markSeen(widget.flash.events.take(20));
+      // Opened by a notification tap: show its event once the screen is up.
+      WidgetsBinding.instance.addPostFrameCallback((_) => _openRequested());
+    }
   }
 
   @override
