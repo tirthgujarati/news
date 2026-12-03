@@ -93,11 +93,15 @@ class StoryPhoto extends StatelessWidget {
     this.height,
     this.radius = 0,
     this.expand = false,
+    this.cacheWidth = 1080,
   });
 
   final StoryImage image;
   final double? height;
   final double radius;
+
+  /// Decoded width in pixels (small for thumbnails, to save memory).
+  final int cacheWidth;
 
   /// Fill the parent instead of using [height].
   final bool expand;
@@ -133,7 +137,7 @@ class StoryPhoto extends StatelessWidget {
         fit: BoxFit.cover,
         semanticLabel: image.alt,
         gaplessPlayback: true,
-        cacheWidth: 1080,
+        cacheWidth: cacheWidth,
         errorBuilder: (_, _, _) => const SizedBox.shrink(),
       );
 }
@@ -283,11 +287,16 @@ class SectionTabs extends StatelessWidget {
     required this.sections,
     required this.selected,
     required this.onSelect,
+    this.dimEmpty = true,
   });
 
   final List<Section> sections;
   final String selected;
   final ValueChanged<String> onSelect;
+
+  /// Draw a tab with no stories faded (off for tabs that aren't news, like
+  /// the Forex calendar).
+  final bool dimEmpty;
 
   @override
   Widget build(BuildContext context) {
@@ -317,7 +326,7 @@ class SectionTabs extends StatelessWidget {
         onTap: () => onSelect(s.id),
         child: Opacity(
         // An empty section stays tappable but reads as quiet.
-        opacity: s.stories.isEmpty && !on ? 0.45 : 1,
+        opacity: dimEmpty && s.stories.isEmpty && !on ? 0.45 : 1,
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 180),
           margin: look.tabShape == TabShape.pill
@@ -520,6 +529,7 @@ class StoryTile extends StatelessWidget {
     required this.onTap,
     this.showPhoto = false,
     this.rank,
+    this.thumbnail = false,
   });
 
   final Story story;
@@ -528,9 +538,14 @@ class StoryTile extends StatelessWidget {
   final bool showPhoto;
   final int? rank;
 
+  /// The market tabs' compact row: headline and chips, with the story's
+  /// photo as a small square on the right ([showPhoto] is ignored).
+  final bool thumbnail;
+
   @override
   Widget build(BuildContext context) {
     final look = Look.of(context);
+    if (thumbnail) return _row(context, look);
     final img = showPhoto ? story.image : null;
     final fullWidth = look.style == AppStyle.bold;
     return InkWell(
@@ -566,6 +581,48 @@ class StoryTile extends StatelessWidget {
               ),
             ]),
           ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _row(BuildContext context, Look look) {
+    final img = story.image;
+    final size = 76 * MediaQuery.textScalerOf(context).scale(10) / 10;
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        decoration: BoxDecoration(border: Border(bottom: BorderSide(color: look.line))),
+        padding: const EdgeInsets.fromLTRB(18, 12, 14, 12),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          if (rank != null)
+            SizedBox(
+              width: 30,
+              child: Text('$rank',
+                  style: look.headline(22, color: look.section(story.sectionId), height: 1)),
+            ),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              SourceLabel(story: story, editionDate: editionDate, dot: true),
+              const SizedBox(height: 4),
+              Text(story.headline, style: look.headline(15.5, height: 1.25)),
+              if (story.impact.isNotEmpty) ...[const SizedBox(height: 8), ImpactChips(impact: story.impact)],
+            ]),
+          ),
+          if (img != null) ...[
+            const SizedBox(width: 12),
+            SizedBox(
+              width: size,
+              height: size,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: ColoredBox(
+                  color: look.line,
+                  child: StoryPhoto(image: img, expand: true, cacheWidth: 300),
+                ),
+              ),
+            ),
+          ],
         ]),
       ),
     );

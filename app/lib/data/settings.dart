@@ -51,7 +51,7 @@ class Settings extends ChangeNotifier {
   static const _kWifiOnly = 'photos_wifi_only';
   static const _kForex = 'forex_currencies';
   static const _kWatchlist = 'watchlist';
-  static const _kTab = 'last_tab';
+  static const _kTab = 'last_tab_v21';
 
   AppStyle get style =>
       AppStyle.values.asNameMap()[_prefs.getString(_kStyle)] ?? AppStyle.night;

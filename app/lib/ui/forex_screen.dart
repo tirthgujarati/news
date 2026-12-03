@@ -3,7 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../app_controller.dart';
 import '../models/combined.dart';
-import '../models/edition.dart' show ImpactTag, Source;
+import '../models/edition.dart' show ImpactTag, Section, Source;
 import '../models/forex.dart';
 import '../models/live.dart' as rules;
 import '../models/markets.dart' show Market;
@@ -62,15 +62,26 @@ class Readout {
   }
 }
 
-/// Forex Factory's red (High) and orange (Medium) events, in IST.
-class ForexScreen extends StatelessWidget {
+/// The Forex tab: Forex news, Commodities & Crypto news, and Forex Factory's
+/// red (High) and orange (Medium) events in IST, as three section tabs.
+class ForexScreen extends StatefulWidget {
   const ForexScreen({super.key, this.now, this.showNews = true});
 
   /// Fixed "now" for tests; the real time otherwise.
   final DateTime? now;
 
-  /// The Forex news block above the calendar (off in calendar-only tests).
+  /// The Forex / Commodities section tabs (off in calendar-only tests,
+  /// which then show the calendar alone).
   final bool showNews;
+
+  @override
+  State<ForexScreen> createState() => _ForexScreenState();
+}
+
+const _calendar = 'calendar';
+
+class _ForexScreenState extends State<ForexScreen> {
+  String _part = Market.forex.sectionId;
 
   @override
   Widget build(BuildContext context) {
@@ -85,7 +96,18 @@ class ForexScreen extends StatelessWidget {
     final look = Look.of(context);
     final app = context.app;
     final events = app.forexShown;
-    final t = now ?? app.live.now;
+    final t = widget.now ?? app.live.now;
+    final edition = app.edition;
+    final part = widget.showNews ? _part : _calendar;
+    final parts = [
+      for (final m in [Market.forex, Market.commodities])
+        Section(
+          id: m.sectionId,
+          title: m.title,
+          stories: edition == null ? const [] : m.stories(edition),
+        ),
+      const Section(id: _calendar, title: 'Calendar', stories: []),
+    ];
     final next = events.where((e) => e.date.isAfter(t)).firstOrNull;
 
     // Events at the same moment, for the combined-effect panel.
@@ -146,12 +168,22 @@ class ForexScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.only(bottom: 24),
           children: [
-            if (showNews) const MarketNews(market: Market.forex),
-            if (showNews)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(18, 22, 18, 4),
-                child: Text('CALENDAR', style: look.label(10.5, color: look.section('forex'))),
+            if (widget.showNews) ...[
+              const EditionLine(),
+              SectionTabs(
+                sections: parts,
+                selected: part,
+                dimEmpty: false,
+                onSelect: (id) => setState(() => _part = id),
               ),
+              const SizedBox(height: 8),
+            ],
+            if (part != _calendar)
+              MarketNews(
+                key: ValueKey(part),
+                market: part == Market.commodities.sectionId ? Market.commodities : Market.forex,
+              )
+            else ...[
             Padding(
               padding: const EdgeInsets.fromLTRB(18, 0, 18, 4),
               child: Text(
@@ -181,6 +213,7 @@ class ForexScreen extends StatelessWidget {
                 ),
               ),
             ...rows,
+            ],
           ],
         ),
       ),

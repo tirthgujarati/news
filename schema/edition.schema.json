@@ -24,10 +24,10 @@
       "items": { "$ref": "#/$defs/snapshot_item" }
     },
     "sections": {
-      "description": "The 5 old sections until 2026-12-03; from 2026-12-04 the 7 market sections (order checked in tools/validate.py)",
+      "description": "The 5 old sections until 2026-12-03; from 2026-12-04 the 6 sections indian, us, forex, commodities, world, built (order checked in tools/validate.py)",
       "type": "array",
       "minItems": 5,
-      "maxItems": 7,
+      "maxItems": 6,
       "items": { "$ref": "#/$defs/section" }
     },
     "weekend_special": {
@@ -99,7 +99,7 @@
       "pattern": "^https://[^\\s]+$"
     },
     "section_id": {
-      "enum": ["india", "world", "indian", "us", "forex", "commodities", "built", "currency", "markets"]
+      "enum": ["indian", "us", "forex", "commodities", "world", "built", "india", "currency", "markets"]
     },
     "index_name": {
       "description": "Fixed names for on=index: Indian indices, US indices, Forex pairs. app/lib/models/markets.dart has the same list.",
@@ -121,7 +121,7 @@
       }
     },
     "image": {
-      "description": "A real photograph from a source article. Only on the lead story and the first story of each section.",
+      "description": "A real photograph from a source article. From 2026-12-04 on any section story that has one (before: only the lead and the first story of each section).",
       "type": "object",
       "additionalProperties": false,
       "required": ["url", "credit", "source_url", "alt"],
@@ -325,8 +325,8 @@
         "id": { "$ref": "#/$defs/section_id" },
         "title": {
           "enum": [
-            "India", "World", "Indian Market", "US Market", "Forex", "Commodities & Crypto",
-            "Built This Week", "Currency Desk", "Money & Markets"
+            "India & Markets", "US Market", "Forex", "Commodities & Crypto", "World",
+            "Built This Week", "India", "Currency Desk", "Money & Markets"
           ]
         },
         "stories": {

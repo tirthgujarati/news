@@ -52,25 +52,27 @@ follow them exactly.
 
 ## Sections and trusted sources
 
-Every edition has these 7 sections, in this order, with these titles. The
-app has a bottom tab for each market (Indian, US, Forex, Commodities), so
-put every market story in the market it moves most.
+Every edition has these 6 sections, in this order, with these titles. The
+app's bottom tabs are Indian (`indian`), US (`us`), Forex (`forex` and
+`commodities`) and World (`world` and `built`), so put every story where it
+matters most to Tirth: anything about India (policy, economy, RBI, Indian
+stocks and companies) goes in `indian`; rupee and other currency news goes
+in `forex`.
 
 | id | Title | What goes in | Trusted sources | Stories |
 | --- | --- | --- | --- | --- |
-| `india` | India | Economy, RBI, government policy, big domestic news | PIB (pib.gov.in), RBI (rbi.org.in), Mint (livemint.com), Business Standard, The Hindu, Indian Express | 3 to 5 |
-| `world` | World | Wars, elections, diplomacy, sanctions, trade deals | Reuters, AP (apnews.com), BBC, Al Jazeera (for the Middle East) | 3 to 5 |
-| `indian` | Indian Market | Nifty, Sensex, Bank Nifty and the sector indices, FPI flows, big Indian company results and deals | NSE/BSE, Moneycontrol, Mint, Business Standard, Economic Times, Reuters | 3 to 5 |
-| `us` | US Market | S&P 500, Nasdaq, Dow, Russell, US futures, the Fed, big US company news | Reuters, CNBC, AP, the Fed, company newsrooms | 2 to 4 |
+| `indian` | India & Markets | Big Indian news (economy, RBI, government policy, budget, big domestic events) and the Indian market: Nifty, Sensex, Bank Nifty and the sector indices, FPI flows, big Indian company results and deals | PIB (pib.gov.in), RBI (rbi.org.in), NSE/BSE, Mint (livemint.com), Business Standard, Moneycontrol, Economic Times, The Hindu, Indian Express, Reuters | 4 to 8 |
+| `us` | US Market | S&P 500, Nasdaq, Dow, Russell, US futures, the Fed, US data, big US company news | Reuters, CNBC, AP, the Fed, company newsrooms | 2 to 4 |
 | `forex` | Forex | Rupee vs dollar, the dollar index, euro, pound, yen and the other Forex-tab currencies, India forex reserves, central bank rate decisions | RBI, Fed/ECB/BoE/BoJ, Reuters, Moneycontrol, Business Standard | 2 to 4 |
 | `commodities` | Commodities & Crypto | Gold, silver, crude oil, other commodities that move India, Bitcoin and crypto | Reuters, MCX, OPEC/EIA, CNBC, CoinDesk | 2 to 4 |
+| `world` | World | Wars, elections, diplomacy, sanctions, trade deals | Reuters, AP (apnews.com), BBC, Al Jazeera (for the Middle East) | 3 to 5 |
 | `built` | Built This Week | Any company, any sector, that made or launched something remarkable: chips, drugs, rockets, EVs, AI, energy, materials | Company press releases and official blogs, confirmed by a major outlet above | 2 to 5 |
 
 Stories counts are maximums to aim for, not quotas. **Never pad.**
 
-Editions dated up to 2026-12-03 used 5 sections (`india`, `world`,
+Editions dated up to 2026-12-03 used 5 sections (`india` "India", `world`,
 `currency` "Currency Desk", `markets` "Money & Markets", `built`); the
-validator still accepts them for those dates. From 2026-12-04 use the 7 above.
+validator still accepts them for those dates. From 2026-12-04 use the 6 above.
 
 **Weekend Special** (Monday 5:30 AM only, slot `weekend`): Tirth reads it
 before Indian markets open, to prepare for Monday. It covers **Friday 1:30 PM
@@ -152,8 +154,10 @@ So:
 
 ## Photos
 
-Photos go on **the lead story and the first story of each section only**
-(about 6 per edition). Every other story has `"image": null`.
+**Every story gets a photo when a real one exists** (from 2026-12-04; the app
+shows a small square photo beside each headline). Weekend Special stories
+have none (`"image": null`). A story with no good real photo has
+`"image": null`: never fill the gap with an unrelated or generic picture.
 
 - Use the main photo of a trusted source article you opened for that story
   (usually the page's `og:image`). Prefer the page cited in `sources`.
@@ -347,7 +351,7 @@ app then shows no arrow).
 ## Week ahead
 
 The next 7 days, one entry per day that has events, in date order. Each event:
-short `text` and the `section` it belongs to (one of the 7 section ids, e.g.
+short `text` and the `section` it belongs to (one of the 6 section ids, e.g.
 `us` for US data, `forex` for a central bank decision). Only scheduled, confirmed events
 (policy meetings, data releases, elections, earnings, launches).
 
@@ -355,7 +359,7 @@ short `text` and the `section` it belongs to (one of the 7 section ids, e.g.
 
 - `slot` is one of `morning`, `midday`, `evening`, `weekend`.
 - `edition_id` is `<date>-<slot>`; the file is `data/editions/YYYY/MM/DD-<slot>.json`.
-- `sections` always lists all 7 sections in order; an empty section has `"stories": []`.
+- `sections` always lists all 6 sections in order; an empty section has `"stories": []`.
 - `weekend_special` is `null` except in the `weekend` slot.
 - `title` like `Monday Morning Edition`, `Monday Midday Edition`,
   `Monday Evening Edition`, `Monday Weekend Edition`.

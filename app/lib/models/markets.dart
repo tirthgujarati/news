@@ -1,5 +1,6 @@
-/// The four markets that have a tab of their own, and which impact chips and
-/// snapshot numbers belong to each. Index names match schema/edition.schema.json
+/// The four markets, and which impact chips and snapshot numbers belong to
+/// each. Indian and US have a bottom tab each; Forex and Commodities & Crypto
+/// share the Forex tab. Index names match schema/edition.schema.json
 /// ($defs/index_name); a test checks the two lists agree.
 library;
 
@@ -19,10 +20,11 @@ const allIndexNames = [...indianIndices, ...usIndices, ...forexPairs];
 
 enum Market {
   indian(
-    title: 'Indian Market',
+    title: 'India & Markets',
     tab: 'Indian',
     indices: indianIndices,
     snapshot: ['nifty', 'sensex', 'banknifty', 'finnifty', 'midcap'],
+    oldSections: ['india'],
   ),
   us(
     title: 'US Market',
@@ -35,11 +37,11 @@ enum Market {
     tab: 'Forex',
     indices: forexPairs,
     snapshot: ['usdinr', 'eurinr', 'eurusd', 'gbpusd', 'usdjpy', 'dxy', 'fx_reserves'],
-    oldSection: 'currency',
+    oldSections: ['currency'],
   ),
   commodities(
     title: 'Commodities & Crypto',
-    tab: 'Commod.',
+    tab: 'Commodities',
     indices: [],
     snapshot: ['gold_usd', 'gold_mcx', 'silver', 'brent', 'wti', 'btc', 'eth'],
   );
@@ -49,13 +51,13 @@ enum Market {
     required this.tab,
     required this.indices,
     required this.snapshot,
-    this.oldSection,
+    this.oldSections = const [],
   });
 
-  /// Section title in the edition, e.g. "Indian Market".
+  /// Section title in the edition, e.g. "India & Markets".
   final String title;
 
-  /// Bottom-bar label.
+  /// Short label ("Indian", "Commodities").
   final String tab;
 
   /// Index or pair names an `index` chip of this market may use.
@@ -64,17 +66,17 @@ enum Market {
   /// Snapshot ids shown on this market's tab, in this order.
   final List<String> snapshot;
 
-  /// The section that held this market's news before 2026-12-04, if any.
-  final String? oldSection;
+  /// Sections that held this market's news before 2026-12-04.
+  final List<String> oldSections;
 
   /// The edition section id ("indian", "us", "forex", "commodities").
   String get sectionId => name;
 
-  /// The market a section belongs to; null for India, World, Built and the
-  /// old mixed Money & Markets.
+  /// The market a section belongs to; null for World, Built and the old
+  /// mixed Money & Markets (they show on the World tab).
   static Market? ofSection(String id) {
     for (final m in values) {
-      if (m.sectionId == id || m.oldSection == id) return m;
+      if (m.sectionId == id || m.oldSections.contains(id)) return m;
     }
     return null;
   }
@@ -98,7 +100,7 @@ enum Market {
   List<Story> stories(Edition edition) {
     final own = [
       for (final s in edition.sections)
-        if (s.id == sectionId || s.id == oldSection) ...s.stories
+        if (s.id == sectionId || oldSections.contains(s.id)) ...s.stories
     ];
     final ids = {for (final s in own) s.id};
     final others = [
@@ -115,8 +117,6 @@ enum Market {
   }
 }
 
-/// Section ids that live on a market tab instead of News.
-final marketSectionIds = {for (final m in Market.values) m.sectionId};
 
 /// One index (or pair, or commodity) and how today's stories push it.
 class IndexMove {

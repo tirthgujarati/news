@@ -8,7 +8,6 @@ import 'package:newsapp/data/settings.dart';
 import 'package:newsapp/data/sync.dart';
 import 'package:newsapp/main.dart';
 import 'package:newsapp/ui/watchlist_screen.dart';
-import 'package:newsapp/ui/widgets.dart';
 
 import 'ui_helpers.dart';
 
@@ -55,7 +54,7 @@ void main() {
     expect(app.map((c) => c.symbol), containsAll(['BPCL', 'IOC', 'ONGC', 'HDFCBANK', 'INFY']));
   });
 
-  testWidgets('story sheet lists the most affected; starring adds a Watchlist tab', (tester) async {
+  testWidgets('story sheet lists the most affected; starring adds a Watchlist filter', (tester) async {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2.625;
     addTearDown(tester.view.reset);
@@ -63,8 +62,8 @@ void main() {
         () => makeTestApp(dir, style: AppStyle.night, extraEditions: [withCompanies()])))!;
     await tester.pumpWidget(ApexApp(app: app));
     await tester.pumpAndSettle();
-    final watchTab = find.byWidgetPredicate((w) => w is Text && (w.data?.toLowerCase().startsWith('watchlist') ?? false));
-    expect(watchTab, findsNothing);
+    final watchChip = find.text('WATCHLIST');
+    expect(watchChip, findsNothing);
 
     await tester.tap(find.textContaining('Hormuz reopening').first);
     await tester.pumpAndSettle();
@@ -80,11 +79,13 @@ void main() {
     app.setWatched('ONGC', true);
     await tester.pumpAndSettle();
     expect(app.watchlist, {'ONGC'});
-    await tester.scrollUntilVisible(watchTab, 150,
-        scrollable: find.descendant(of: find.byType(SectionTabs), matching: find.byType(Scrollable)));
+    // The Indian tab's moves row starts with ⭐ WATCHLIST: only stories
+    // naming a starred company.
+    expect(find.textContaining('Wall Street ends October'), findsOneWidget);
+    await tester.scrollUntilVisible(watchChip, 200, scrollable: find.byType(Scrollable).first);
+    await tester.tap(watchChip);
     await tester.pumpAndSettle();
-    await tester.tap(watchTab);
-    await tester.pumpAndSettle();
+    expect(find.text('WATCHLIST · 1 STORY'), findsOneWidget);
     expect(find.textContaining('Hormuz reopening'), findsWidgets);
     expect(find.textContaining('Wall Street ends October'), findsNothing);
   });

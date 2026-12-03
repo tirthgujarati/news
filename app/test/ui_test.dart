@@ -38,7 +38,9 @@ void main() {
         expect(find.textContaining('Offline, showing'), findsOneWidget);
         expect(find.text('SINGLE SOURCE'), findsWidgets);
 
-        // Switch to Money & Markets and open the first story.
+        // An archived-style edition: Money & Markets sits on the World tab.
+        await tester.tap(find.text('World').last);
+        await tester.pumpAndSettle();
         await tester.tap(find.textContaining(style == AppStyle.bold ? 'MONEY & MARKETS' : 'Money & Markets'));
         await tester.pumpAndSettle();
         await tester.tap(find.textContaining('Wall Street ends October'));
@@ -54,7 +56,7 @@ void main() {
 
   testWidgets('every bottom tab opens without errors', (tester) async {
     await pumpApp(tester, AppStyle.night, ThemeMode.dark);
-    for (final tab in ['Indian', 'US', 'Forex', 'Commod.', 'More', 'News']) {
+    for (final tab in ['US', 'Forex', 'World', 'More', 'Indian']) {
       await tester.tap(find.text(tab).last);
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull, reason: tab);
@@ -156,7 +158,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.pageBack();
     await tester.pumpAndSettle();
-    await tester.tap(find.text('News').last);
+    await tester.tap(find.text('World').last);
     await tester.pumpAndSettle();
     expect(find.textContaining('MONEY & MARKETS'), findsOneWidget);
     expect(tester.takeException(), isNull);

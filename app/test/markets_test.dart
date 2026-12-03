@@ -39,7 +39,9 @@ void main() {
     // Older editions.
     expect(Market.ofChip(chip('rupee', null)), Market.forex);
     expect(Market.ofSection('currency'), Market.forex);
+    expect(Market.ofSection('india'), Market.indian);
     expect(Market.ofSection('markets'), isNull);
+    expect(Market.ofSection('world'), isNull);
     expect(chip('index', 'NIFTY IT', dir: 'down').label, 'NIFTY IT');
   });
 
@@ -60,7 +62,7 @@ void main() {
   });
 
   test('a market tab: its section first, then stories whose chips move it', () {
-    expect(heads(Market.indian.stories(e)), ['Sensex ends 85', 'Foreign invest']);
+    expect(heads(Market.indian.stories(e)), ['Modi urges Raj', 'Sensex ends 85', 'Foreign invest', 'Navy chief say']);
     expect(heads(Market.us.stories(e)), ['Dow rises but ']);
     expect(heads(Market.forex.stories(e)),
         ['Rupee ends 55 ', 'RBI rate panel', 'LNG tanker hit', 'Brent rises ab', 'Foreign invest']);
@@ -86,7 +88,7 @@ void main() {
     setUp(() async => dir = await Directory.systemTemp.createTemp('markets_test'));
     tearDown(() => dir.delete(recursive: true));
 
-    testWidgets('News keeps India, World, Built; markets get their tabs', (tester) async {
+    testWidgets('Indian, US, Forex (3 parts) and World tabs', (tester) async {
       tester.view.physicalSize = const Size(1080, 2400);
       tester.view.devicePixelRatio = 2.625;
       addTearDown(tester.view.reset);
@@ -95,17 +97,14 @@ void main() {
       await tester.pumpWidget(ApexApp(app: app));
       await tester.pumpAndSettle();
       expect(app.edition!.editionId, '2026-12-04-evening');
-      expect(find.textContaining('Built This Week'), findsOneWidget);
-      expect(find.textContaining('Indian Market'), findsNothing);
-      expect(find.textContaining('Commodities'), findsNothing);
 
-      await tester.tap(find.text('Indian').last);
-      await tester.pumpAndSettle();
-      expect(find.text('Indian Market'), findsOneWidget);
+      // Indian (opens first): the lead, then India & Markets as compact rows.
+      expect(find.textContaining('LNG tanker hit'), findsOneWidget);
       expect(find.text("TODAY'S MOVES"), findsOneWidget);
       expect(find.textContaining(RegExp('bank nifty', caseSensitive: false)), findsOneWidget); // snapshot
+      expect(find.textContaining('Modi urges Rajya Sabha'), findsOneWidget);
       expect(find.textContaining('Sensex ends 852'), findsOneWidget);
-      expect(find.textContaining('Foreign investors'), findsOneWidget);
+      expect(find.textContaining('Built This Week'), findsNothing);
 
       // Tap a move: only its stories; tap "Show all" to go back.
       await tester.tap(find.text('NIFTY IT ▼').first);
@@ -116,24 +115,36 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.textContaining('Foreign investors'), findsOneWidget);
 
+      await tester.tap(find.text('US').last);
+      await tester.pumpAndSettle();
+      expect(find.text('US Market'), findsOneWidget);
+      expect(find.text('NASDAQ 100 ▼'), findsWidgets);
+
+      // Forex: Forex | Commodities & Crypto | Calendar.
       await tester.tap(find.text('Forex').last);
       await tester.pumpAndSettle();
       expect(find.text('USD/INR ±'), findsOneWidget);
       expect(find.textContaining('Rupee ends 55 paise'), findsOneWidget);
-
-      await tester.tap(find.text('Commod.').last);
+      await tester.tap(find.textContaining('Commodities & Crypto').first);
       await tester.pumpAndSettle();
-      expect(find.text('Commodities & Crypto'), findsOneWidget);
       expect(find.text('OIL ▲'), findsWidgets);
       expect(find.textContaining('Gold climbs'), findsOneWidget);
-
-      await tester.tap(find.text('US').last);
+      expect(find.textContaining('Rupee ends 55 paise'), findsNothing);
+      await tester.tap(find.text('Calendar'));
       await tester.pumpAndSettle();
-      expect(find.text('NASDAQ 100 ▼'), findsWidgets);
+      expect(find.textContaining('Times in IST'), findsOneWidget);
+
+      // World: World | Built This Week.
+      await tester.tap(find.text('World').last);
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Guterres'), findsOneWidget);
+      await tester.tap(find.textContaining('Built This Week'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('AWS launches Greenlight'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
       // The app reopens on the last tab used.
-      expect(app.settings.lastTab, 2);
+      expect(app.settings.lastTab, 3);
     });
   });
 }

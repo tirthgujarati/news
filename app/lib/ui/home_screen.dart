@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../models/edition.dart';
+import '../models/markets.dart';
 import '../theme/look.dart';
 import 'flash_route.dart';
 import 'format.dart';
@@ -9,18 +10,11 @@ import 'story_sheet.dart';
 import 'weekend_screen.dart';
 import 'widgets.dart';
 
-/// Id of Home's Watchlist tab (not a real section).
-const watchlistTab = 'watchlist';
-
-class HomeScreen extends StatefulWidget {
+/// The Indian tab, where the app opens: the edition header, the lead story,
+/// the Weekend Special on Mondays, then India & Markets with today's index
+/// moves (and the ⭐ Watchlist filter).
+class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
-
-  @override
-  State<HomeScreen> createState() => _HomeScreenState();
-}
-
-class _HomeScreenState extends State<HomeScreen> {
-  String _section = sectionOrder.first;
 
   @override
   Widget build(BuildContext context) {
@@ -51,84 +45,28 @@ class _HomeScreenState extends State<HomeScreen> {
       );
     }
 
-    // Markets have their own bottom tabs. With a watchlist, a last tab
-    // gathers the stories that name its companies.
-    final watch = app.watchlist;
-    final tabs = [
-      ...newsSections(edition),
-      if (watch.isNotEmpty)
-        Section(
-          id: watchlistTab,
-          title: 'Watchlist',
-          stories: [
-            for (final s in [...edition.allStories, ...?edition.weekendSpecial?.stories])
-              if (s.symbols.any(watch.contains)) s
-          ],
-        ),
-    ];
-    final section = tabs.firstWhere((s) => s.id == _section, orElse: () => tabs.first);
     final lead = edition.leadStory;
-
     return RefreshIndicator(
       onRefresh: app.refresh,
-      child: CustomScrollView(
-        slivers: [
-          SliverToBoxAdapter(child: _Header(edition: edition)),
-          SliverToBoxAdapter(child: Ticker(items: edition.snapshot, editionDate: edition.date)),
-          if (app.viewingArchive)
-            SliverToBoxAdapter(child: _ArchiveBanner(edition: edition)),
+      child: ListView(
+        padding: const EdgeInsets.only(bottom: 24),
+        children: [
+          _Header(edition: edition),
+          if (app.viewingArchive) _ArchiveBanner(edition: edition),
           if (app.offline && !app.viewingArchive)
-            SliverToBoxAdapter(
-              child: _Notice(
-                icon: Icons.cloud_off,
-                text: 'Offline, showing ${editionStamp(edition)}',
-              ),
-            ),
-          if (app.weekend?.weekendSpecial != null)
-            SliverToBoxAdapter(child: _WeekendBanner(edition: app.weekend!)),
+            _Notice(icon: Icons.cloud_off, text: 'Offline, showing ${editionStamp(edition)}'),
+          if (app.weekend?.weekendSpecial != null) _WeekendBanner(edition: app.weekend!),
           if (lead != null)
-            SliverToBoxAdapter(
+            Padding(
+              padding: const EdgeInsets.only(top: 10),
               child: LeadStory(
                 story: lead,
                 edition: edition,
                 onTap: () => showStory(context, lead, edition),
               ),
             ),
-          SliverPersistentHeader(
-            pinned: true,
-            delegate: _TabsHeader(
-              look: look,
-              child: SectionTabs(
-                sections: tabs,
-                selected: section.id,
-                onSelect: (id) => setState(() => _section = id),
-              ),
-            ),
-          ),
-          if (section.stories.isEmpty)
-            SliverToBoxAdapter(
-                child: EmptySection(
-                    text: section.id == watchlistTab
-                        ? 'No news names your watchlist companies in this edition.'
-                        : null))
-          else
-            SliverList.builder(
-              itemCount: section.stories.length,
-              itemBuilder: (context, i) {
-                final st = section.stories[i];
-                return AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 180),
-                  child: StoryTile(
-                    key: ValueKey('${edition.editionId}/${st.id}'),
-                    story: st,
-                    editionDate: edition.date,
-                    showPhoto: i == 0 && !st.lead,
-                    onTap: () => showStory(context, st, edition),
-                  ),
-                );
-              },
-            ),
-          const SliverToBoxAdapter(child: SizedBox(height: 24)),
+          const SizedBox(height: 8),
+          MarketNews(market: Market.indian, skip: lead?.id, watchlist: true),
         ],
       ),
     );
@@ -272,30 +210,4 @@ class _WeekendBanner extends StatelessWidget {
       ),
     );
   }
-}
-
-class _TabsHeader extends SliverPersistentHeaderDelegate {
-  _TabsHeader({required this.look, required this.child});
-  final Look look;
-  final Widget child;
-
-  double get _h => look.tabShape == TabShape.pill ? 52 : 46;
-
-  @override
-  double get minExtent => _h + 1;
-  @override
-  double get maxExtent => _h + 1;
-
-  @override
-  Widget build(BuildContext context, double shrinkOffset, bool overlapsContent) =>
-      Container(
-        decoration: BoxDecoration(
-          color: look.bg,
-          border: Border(bottom: BorderSide(color: look.line)),
-        ),
-        child: child,
-      );
-
-  @override
-  bool shouldRebuild(covariant _TabsHeader old) => true;
 }

@@ -72,9 +72,10 @@ class ApexApp extends StatelessWidget {
   }
 }
 
-/// Bottom tabs: News, the four markets, and More (Flash, Week Ahead,
-/// Saved, Watchlist, Settings).
-const newsTab = 0, forexTab = 3, moreTab = 5;
+/// Bottom tabs: Indian (where the app opens), US, Forex (with Commodities
+/// & Crypto and the calendar), World (with Built This Week) and More
+/// (Flash, Week Ahead, Saved, Watchlist, Settings).
+const indianTab = 0, moreTab = 4;
 
 class Shell extends StatefulWidget {
   const Shell({super.key});
@@ -141,21 +142,20 @@ class _ShellState extends State<Shell> {
   @override
   Widget build(BuildContext context) {
     final look = Look.of(context);
-    final tab = _tab ?? newsTab;
+    final tab = _tab ?? indianTab;
     const screens = [
       HomeScreen(),
-      MarketScreen(market: Market.indian),
       MarketScreen(market: Market.us),
       ForexScreen(),
-      MarketScreen(market: Market.commodities),
+      WorldScreen(),
       MoreScreen(),
     ];
     // Each tab's colour: its market's, else the app's accent.
     final accent = switch (tab) {
-      1 => look.section('indian'),
-      2 => look.section('us'),
-      3 => look.section('forex'),
-      4 => look.section('commodities'),
+      0 => look.section('indian'),
+      1 => look.section('us'),
+      2 => look.section('forex'),
+      3 => look.section('world'),
       _ => look.section('markets'),
     };
     return Scaffold(
@@ -168,11 +168,10 @@ class _ShellState extends State<Shell> {
         height: 64,
         labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.newspaper_outlined), selectedIcon: Icon(Icons.newspaper), label: 'News'),
           NavigationDestination(icon: Icon(Icons.currency_rupee), label: 'Indian'),
           NavigationDestination(icon: Icon(Icons.attach_money), label: 'US'),
           NavigationDestination(icon: Icon(Icons.currency_exchange), label: 'Forex'),
-          NavigationDestination(icon: Icon(Icons.diamond_outlined), selectedIcon: Icon(Icons.diamond), label: 'Commod.'),
+          NavigationDestination(icon: Icon(Icons.public), label: 'World'),
           NavigationDestination(icon: Icon(Icons.menu), label: 'More'),
         ],
       ),

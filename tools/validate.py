@@ -26,25 +26,26 @@ SCHEMA_PATH = ROOT / "schema" / "edition.schema.json"
 NIFTY100_PATH = DATA / "nifty100.json"
 LEVEL_RANK = {"high": 0, "medium": 1, "low": 2}
 
-# From this date editions split the markets into Indian Market, US Market,
-# Forex and Commodities & Crypto, and chips name the index or pair.
+# From this date editions have the market sections (India & Markets, US,
+# Forex, Commodities & Crypto, World, Built), chips name the index or pair,
+# and any section story may carry a photo.
 MARKETS_FROM = dt.date(2026, 12, 4)
-SECTION_ORDER = ["india", "world", "indian", "us", "forex", "commodities", "built"]
+SECTION_ORDER = ["indian", "us", "forex", "commodities", "world", "built"]
 OLD_SECTION_ORDER = ["india", "world", "currency", "markets", "built"]
 SECTION_TITLES = {
-    "india": "India",
-    "world": "World",
-    "indian": "Indian Market",
+    "indian": "India & Markets",
     "us": "US Market",
     "forex": "Forex",
     "commodities": "Commodities & Crypto",
+    "world": "World",
     "built": "Built This Week",
+    "india": "India",
     "currency": "Currency Desk",
     "markets": "Money & Markets",
 }
 MAX_STORIES = {
-    "india": 5, "world": 5, "indian": 5, "us": 4, "forex": 4, "commodities": 4,
-    "built": 5, "currency": 4, "markets": 5,
+    "indian": 8, "us": 4, "forex": 4, "commodities": 4, "world": 5, "built": 5,
+    "india": 5, "currency": 4, "markets": 5,
 }
 # Broad chips that must name the index or pair instead (from MARKETS_FROM).
 RETIRED_CHIPS = {
@@ -209,7 +210,7 @@ def rule_errors(ed: dict, label: str) -> list[str]:
                 bad(f"story '{stid}' is verified, so it needs at least 2 different sources")
             img = st.get("image")
             if img is not None:
-                if i != 0 and not st.get("lead"):
+                if i != 0 and not st.get("lead") and not markets:
                     bad(f"story '{stid}': photos are only allowed on the lead and the first story of a section")
                 path = img.get("url", "").split("?")[0].lower()
                 if path.endswith(".gif"):

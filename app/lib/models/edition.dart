@@ -5,9 +5,9 @@ import 'forex.dart';
 
 const supportedSchemaVersion = 1;
 
-/// Sections from 2026-12-04; editions before that had 'currency' and
-/// 'markets' in place of the four markets.
-const sectionOrder = ['india', 'world', 'indian', 'us', 'forex', 'commodities', 'built'];
+/// Sections from 2026-12-04; editions before that had india, world,
+/// currency, markets, built.
+const sectionOrder = ['indian', 'us', 'forex', 'commodities', 'world', 'built'];
 
 class Source {
   final String name;
