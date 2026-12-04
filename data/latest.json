@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-04-midday",
+  "edition_id": "2026-12-04-evening",
   "date": "2026-12-04",
-  "slot": "midday",
-  "title": "Friday Midday Edition",
-  "generated_at": "2026-12-04T13:43:15+05:30",
+  "slot": "evening",
+  "title": "Friday Evening Edition",
+  "generated_at": "2026-12-04T20:48:13+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,741.95",
-      "change": "+0.36%",
+      "value": "25,698.90",
+      "change": "+0.20%",
       "dir": "up",
-      "as_of": "2026-12-04T08:12:16+00:00",
+      "as_of": "2026-12-04T10:01:15+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,10 +21,10 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "83,874.81",
-      "change": "+0.61%",
+      "value": "83,796.94",
+      "change": "+0.52%",
       "dir": "up",
-      "as_of": "2026-12-04T07:57:15+00:00",
+      "as_of": "2026-12-04T10:02:26+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EBSESN"
@@ -33,10 +33,10 @@
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,161.40",
-      "change": "+1.40%",
+      "value": "64,118.75",
+      "change": "+1.33%",
       "dir": "up",
-      "as_of": "2026-12-04T08:12:16+00:00",
+      "as_of": "2026-12-04T10:01:16+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,824.85",
-      "change": "+0.74%",
+      "value": "28,733.40",
+      "change": "+0.42%",
       "dir": "up",
-      "as_of": "2026-12-04T08:12:16+00:00",
+      "as_of": "2026-12-04T10:01:16+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "61,901.05",
-      "change": "-0.24%",
+      "value": "62,037.35",
+      "change": "-0.02%",
       "dir": "down",
-      "as_of": "2026-12-04T08:12:17+00:00",
+      "as_of": "2026-12-04T10:01:16+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -69,10 +69,10 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,405.98",
-      "change": "+0.06%",
-      "dir": "up",
-      "as_of": "2026-12-03T21:39:21+00:00",
+      "value": "7,328.27",
+      "change": "-1.05%",
+      "dir": "down",
+      "as_of": "2026-12-04T15:18:13+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "27,610.99",
-      "change": "+0.89%",
-      "dir": "up",
-      "as_of": "2026-12-03T22:15:59+00:00",
+      "value": "26,976.64",
+      "change": "-2.30%",
+      "dir": "down",
+      "as_of": "2026-12-04T15:18:11+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "51,156.87",
-      "change": "-0.19%",
-      "dir": "down",
-      "as_of": "2026-12-03T21:39:20+00:00",
+      "value": "51,210.27",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-04T15:18:13+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,10 +105,10 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,778.70",
-      "change": "-0.09%",
-      "dir": "down",
-      "as_of": "2026-12-03T21:30:12+00:00",
+      "value": "2,784.63",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-04T15:03:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -117,10 +117,10 @@
     {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "5.08%",
-      "change": "0.00%",
-      "dir": "flat",
-      "as_of": "2026-12-03T19:59:55+00:00",
+      "value": "5.01%",
+      "change": "-1.30%",
+      "dir": "down",
+      "as_of": "2026-12-04T15:03:04+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -129,22 +129,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.97",
-      "change": "-0.02%",
-      "dir": "down",
-      "as_of": "2026-12-04T08:12:08+00:00",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/INR%3DX"
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.46",
-      "change": "-0.21%",
-      "dir": "down",
-      "as_of": "2026-12-04T08:12:16+00:00",
+      "value": "100.69",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T15:16:33+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -153,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0808",
-      "change": "-0.33%",
+      "value": "1.0834",
+      "change": "-0.09%",
       "dir": "down",
-      "as_of": "2026-12-04T08:11:31+00:00",
+      "as_of": "2026-12-04T15:17:33+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2938",
-      "change": "-0.61%",
+      "value": "1.2996",
+      "change": "-0.16%",
       "dir": "down",
-      "as_of": "2026-12-04T08:11:31+00:00",
+      "as_of": "2026-12-04T15:17:33+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "160.97",
-      "change": "+0.25%",
-      "dir": "up",
-      "as_of": "2026-12-04T08:12:17+00:00",
+      "value": "160.56",
+      "change": "-0.01%",
+      "dir": "down",
+      "as_of": "2026-12-04T15:18:14+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.19",
-      "change": "+0.14%",
-      "dir": "up",
-      "as_of": "2026-12-04T08:02:15+00:00",
+      "value": "104.89",
+      "change": "-0.14%",
+      "dir": "down",
+      "as_of": "2026-12-04T15:08:13+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +213,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,656.4",
-      "change": "-3.04%",
+      "value": "$3,747.0",
+      "change": "-0.63%",
       "dir": "down",
-      "as_of": "2026-12-04T08:02:16+00:00",
+      "as_of": "2026-12-04T15:08:13+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -225,10 +225,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.29",
-      "change": "-5.74%",
+      "value": "$45.38",
+      "change": "-1.18%",
       "dir": "down",
-      "as_of": "2026-12-04T08:02:16+00:00",
+      "as_of": "2026-12-04T15:08:04+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -237,22 +237,22 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$92.02",
-      "change": "-0.99%",
+      "value": "$88.01",
+      "change": "-5.30%",
       "dir": "down",
-      "as_of": "2026-12-04T08:01:56+00:00",
+      "as_of": "2026-12-04T15:08:13+00:00",
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$83.60",
-      "change": "-0.90%",
+      "value": "$82.30",
+      "change": "-2.44%",
       "dir": "down",
-      "as_of": "2026-12-04T08:02:17+00:00",
+      "as_of": "2026-12-04T15:08:15+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$50,525",
-      "change": "-4.24%",
+      "value": "$51,272",
+      "change": "-2.82%",
       "dir": "down",
-      "as_of": "2026-12-04T08:12:16+00:00",
+      "as_of": "2026-12-04T15:18:14+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,85 +277,161 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-rbi-decision-day-2026-12-04",
-          "headline": "RBI raises repo rate by 50 bp to 6%, twice the hike most economists expected",
-          "summary": "Update: the RBI's rate panel voted 5-1 to lift the repo rate from 5.50% to 6.00%, its second hike in a row; Nagesh Kumar wanted 25 bp. The 'calibrated tightening' stance stays, and the RBI now sees inflation at 6.3% this quarter and 5.3% for 2026-27, with growth raised to 7.5%. Governor Malhotra says how long and how far rates rise is unknown and will depend on data.",
-          "why_it_matters": "Home, car and business loans get dearer, and a bigger-than-expected move signals the RBI will keep fighting inflation above 6%.",
-          "importance": 5,
-          "lead": true,
+          "id": "indian-sensex-banks-it-midday-2026-12-04",
+          "headline": "Sensex ends 430 points higher as banks and IT shrug off RBI's big hike",
+          "summary": "Update: the Sensex closed up 429.57 points (0.52%) at 83,796.94 and the Nifty 50 up 50.40 (0.20%) at 25,698.90, ending a three-day losing run. Nifty PSU Bank (+1.95%), IT (+1.94%) and Bank (+1.33%) led, with HCL Tech up 4.4% and Axis Bank and Kotak Bank up about 2.5%; Bajaj Finance fell 2.8%. The Midcap 100 was flat.",
+          "why_it_matters": "Banks rose on the view that a higher repo rate lifts their loan yields, while IT gained from a weak rupee.",
+          "importance": 4,
+          "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-04T10:00:00+05:30",
+          "published_at": "2026-12-04T20:08:00+05:30",
           "tags": [
-            "RBI",
-            "repo rate",
-            "inflation"
+            "Sensex",
+            "Nifty",
+            "banks",
+            "IT"
           ],
           "sources": [
             {
-              "name": "RBI (MPC resolution)",
-              "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/domestic-markets-end-in-green-snapping-three-day-losing-streak/"
             },
             {
-              "name": "RBI (Governor's statement)",
-              "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"
             },
+            {
+              "name": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/business/stock-market-on-december-4-2026-bse-sensex-nifty-rbi-repo-rate-fii-buying-enn26120401032"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2025/04/BSE-sensex-1-4.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/domestic-markets-end-in-green-snapping-three-day-losing-streak/",
+            "alt": "The BSE tower on Dalal Street in Mumbai"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "medium",
+              "dir": "up",
+              "why": "Banks led the close, up 1.33%, after the RBI decision.",
+              "companies": [
+                {
+                  "symbol": "AXISBANK",
+                  "name": "Axis Bank",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Rose 2.5%, among the top Nifty gainers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "KOTAKBANK",
+                  "name": "Kotak Bank",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Rose 2.4%.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "ICICIBANK",
+                  "name": "ICICI Bank",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Rose 1.2%, the biggest point gainer for the Nifty.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "up",
+              "why": "IT rose 1.9% as the rupee stayed weak near 93.",
+              "companies": [
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "high",
+                  "dir": "up",
+                  "why": "Top Nifty gainer, up 4.4%.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Rose 1.8%.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "company",
+              "detail": "Bajaj Finance",
+              "symbol": "BAJFINANCE",
+              "level": "medium",
+              "dir": "down",
+              "why": "Fell 2.8%, the top Nifty loser."
+            }
+          ]
+        },
+        {
+          "id": "indian-oecd-growth-7-5-2026-12-04",
+          "headline": "OECD raises India's growth forecast for this year to 7.5% from 7.1%",
+          "summary": "The OECD now expects India's economy to grow 7.5% this financial year, up from 7.1%, and calls it the fastest-growing major economy. It sees growth slowing to 6.9% next year on higher energy and food costs, tighter money and less fiscal support. It also lifted its 2026 world growth forecast to 3.2%.",
+          "why_it_matters": "It matches the RBI's own upgrade to 7.5% today, backing the view that growth can take higher rates.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-04T20:18:00+05:30",
+          "tags": [
+            "OECD",
+            "GDP",
+            "economy"
+          ],
+          "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-to-announce-its-bi-monthly-monetary-policy-this-morning/"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+              "url": "https://newsonair.gov.in/oecd-raises-indias-economic-growth-to-7-5-from-7-1-for-current-fy/"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "rates",
-              "level": "high",
-              "dir": "up",
-              "why": "A 50 bp repo hike lifts lending and bond rates across the economy."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY REALTY",
-              "level": "medium",
-              "dir": "down",
-              "why": "Costlier home loans weigh on housing demand; the index was down at midday."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
+              "on": "india_economy",
+              "detail": "GDP growth",
               "level": "low",
-              "dir": "down",
-              "why": "Higher Indian rates can draw some foreign money, a small support for the rupee."
+              "dir": "up",
+              "why": "A higher outside forecast supports confidence in India's growth."
             }
           ]
         },
         {
-          "id": "indian-sensex-banks-it-midday-2026-12-04",
-          "headline": "Sensex up 0.6% at midday as banks and IT gain after the RBI decision",
-          "summary": "By about 1:40 PM the Nifty 50 was up 0.4% at 25,741.95 and the Sensex up about 0.6% at 83,874.81, after a flat start while traders waited for the RBI. Bank Nifty gained 1.4% to 64,161.40 and Nifty IT about 1.4%, while Nifty Realty slipped 0.5% and the Midcap 100 eased 0.2%.",
-          "why_it_matters": null,
-          "importance": 4,
+          "id": "indian-bank-credit-19-pct-2026-12-04",
+          "headline": "Bank credit grows 19.3% a year to mid-November, faster than deposits",
+          "summary": "RBI data show bank loans at ₹231.12 lakh crore on November 15, up 19.3% from a year earlier, while deposits grew 16.4% to ₹280.47 lakh crore. Both dipped in the latest fortnight. Money supply (M3) grew 16.2%, up from 9.8% a year ago.",
+          "why_it_matters": "Loans growing faster than deposits keeps banks competing for funds, which can push deposit rates up after the RBI hike.",
+          "importance": 2,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-04T13:42:00+05:30",
+          "verified": false,
+          "note": "Single source: All India Radio, citing the RBI's weekly statistical supplement.",
+          "published_at": "2026-12-04T20:31:00+05:30",
           "tags": [
-            "Sensex",
-            "Nifty",
-            "Bank Nifty"
+            "RBI",
+            "banks",
+            "credit"
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-4-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-rbi-mpc-meet-repo-rate-hike-126120400060_1.html"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/"
             }
           ],
           "image": null,
@@ -363,61 +439,9 @@
             {
               "on": "index",
               "detail": "BANK NIFTY",
-              "level": "medium",
-              "dir": "up",
-              "why": "Banks led the gains after the policy, up about 1.4% by midday."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "medium",
-              "dir": "up",
-              "why": "IT stocks rose about 1.4%, adding to the index gains."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY MIDCAP",
               "level": "low",
-              "dir": "down",
-              "why": "Midcaps lagged, slipping about 0.2%."
-            }
-          ]
-        },
-        {
-          "id": "indian-rbi-fpi-debt-single-route-2026-12-04",
-          "headline": "RBI removes limits on foreign investment in Indian corporate bonds",
-          "summary": "A new Single Access Route will replace the General and Voluntary Retention routes for fresh FPI buying of corporate bonds, with no investment ceilings, issue-wise limits or minimum maturity. NRIs, OCIs and individual non-residents can also buy FPI-eligible bonds without limits, and banks will be allowed to issue general-purpose bonds; draft rules will follow.",
-          "why_it_matters": "Easier foreign access to Indian bonds can bring in dollars and help the rupee and corporate borrowing costs.",
-          "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: RBI.",
-          "published_at": "2026-12-04T10:00:00+05:30",
-          "tags": [
-            "RBI",
-            "FPI",
-            "bonds"
-          ],
-          "sources": [
-            {
-              "name": "RBI",
-              "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "More foreign money into Indian bonds would support the rupee over time."
-            },
-            {
-              "on": "rates",
-              "level": "low",
-              "dir": "down",
-              "why": "Wider foreign demand for corporate bonds can trim company borrowing costs."
+              "dir": "mixed",
+              "why": "Strong loan demand helps income, but slower deposits raise funding costs."
             }
           ]
         }
@@ -428,45 +452,111 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-futures-slide-ai-selloff-2026-12-04",
-          "headline": "US futures fall, Nasdaq leads, as an AI sell-off hits Asian tech before jobs data",
-          "summary": "Nasdaq-100 futures were down about 2.5% and S&P 500 futures about 1.2% early on Friday in New York, CNBC said, as an AI-led sell-off hit Asia: SoftBank fell over 7%, Samsung Electronics and SK Hynix over 6%. At 1:30 PM IST S&P 500 futures were near 7,329, about 1.2% lower. November payrolls are due at 7 PM IST; a Dow Jones poll expects 86,000 jobs and 4.1% unemployment.",
-          "why_it_matters": "A weak US open and a strong jobs number could firm the case for a Fed hike on December 9 and hurt global risk appetite.",
-          "importance": 4,
-          "lead": false,
+          "id": "us-jobs-report-november-2026-12-04",
+          "headline": "US payrolls fall by 6,000 in November against forecasts of a gain",
+          "summary": "The US lost 6,000 jobs in November, against a forecast gain of about 86,000, and September and October were revised lower. Unemployment dipped to 4.0% as the labour force shrank, and hourly pay rose 0.2%, below the 0.3% forecast. Treasury yields fell after the release.",
+          "why_it_matters": "A cooling job market makes a big Fed hike next week less likely, which can ease pressure on the rupee and on foreign flows into India.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-04T02:49:00-05:00",
+          "published_at": "2026-12-04T08:30:00-05:00",
           "tags": [
-            "futures",
-            "Nasdaq",
-            "jobs report"
+            "US",
+            "jobs",
+            "Fed"
           ],
           "sources": [
             {
               "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+            }
+          ],
+          "image": {
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/home-construction-workers-building.jpg?ve=1&tl=1",
+            "credit": "Zak Bennett/Bloomberg via Getty Images",
+            "source_url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+            "alt": "Construction workers on scaffolding at a new home being built in Florida"
+          },
+          "impact": [
+            {
+              "on": "rates",
+              "detail": "US Treasuries",
+              "level": "high",
+              "dir": "down",
+              "why": "Weak hiring cut bets on a half-point Fed hike, pulling yields lower."
+            },
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "medium",
+              "dir": "down",
+              "why": "Lower yields make the dollar less attractive."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "A softer dollar can give the rupee some relief next week."
+            }
+          ]
+        },
+        {
+          "id": "us-nasdaq-ai-chip-selloff-2026-12-04",
+          "headline": "Nasdaq 100 drops over 2% as Nvidia, AMD and Arm lead an AI stock sell-off",
+          "summary": "By about 8:45 PM IST the Nasdaq 100 was down about 2.3% at 26,976.64 and the S&P 500 down about 1%, while the Dow was flat. CNBC said Nvidia fell more than 6%, Arm almost 9%, AMD 5% and CoreWeave nearly 8%, after a Wall Street Journal report on OpenAI's sales, and Semafor reported a delay in Nvidia's quarterly filing.",
+          "why_it_matters": "A sharp tech sell-off on Wall Street often spills into Indian IT and Asian chip stocks the next session.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Index levels from Yahoo Finance; stock moves from CNBC's pre-open movers list.",
+          "published_at": "2026-12-04T09:36:00-05:00",
+          "tags": [
+            "US stocks",
+            "AI",
+            "Nvidia"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/ES%3DF"
+              "url": "https://finance.yahoo.com/quote/%5ENDX"
             }
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "US FUTURES",
-              "level": "high",
-              "dir": "down",
-              "why": "S&P 500 futures were down about 1.2% before the US open."
-            },
-            {
-              "on": "index",
               "detail": "NASDAQ 100",
               "level": "high",
               "dir": "down",
-              "why": "Tech led the drop, with Nasdaq-100 futures down about 2.5%."
+              "why": "Big AI chip makers fell 5% to 9%."
+            },
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "high",
+              "dir": "down",
+              "why": "Shares fell more than 6% on the OpenAI report and filing-delay news."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "high",
+              "dir": "down",
+              "why": "Arm, AMD and Nvidia led the losses."
             }
           ]
         }
@@ -478,27 +568,23 @@
       "stories": [
         {
           "id": "forex-rupee-steady-rbi-hike-2026-12-04",
-          "headline": "Rupee steady near 93 per dollar after RBI hike; reserves at $699.4 billion",
-          "summary": "The rupee opened at 92.95, firmed to 92.84 before the policy, and was near 92.97 per dollar at 1:40 PM, little changed from Thursday. The RBI says it will keep rupee moves orderly and curb excess volatility, and puts forex reserves at $699.4 billion on November 27, about 10 months of imports. The current account deficit widened to 2.0% of GDP in July-September from 0.7% in April-June.",
-          "why_it_matters": "The 50 bp hike did not lift the rupee much, as a strong dollar and a wider current account gap keep it under pressure.",
+          "headline": "Rupee ends nearly flat at 92.98 per dollar after the RBI hike",
+          "summary": "Update: the rupee closed at 92.98 per dollar, marginally weaker than Thursday's 92.97, All India Radio said, after a 50 bp RBI hike failed to lift it. The dollar index was near 105.17 during Indian hours but slipped to about 104.9 after the weak US jobs report.",
+          "why_it_matters": "A softer dollar into next week's Fed meeting could help the rupee hold below 93.",
           "importance": 4,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-04T13:40:00+05:30",
+          "published_at": "2026-12-04T17:52:00+05:30",
           "tags": [
             "rupee",
             "RBI",
-            "forex reserves"
+            "dollar"
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/amp/finance/news/rupee-climbs-13-paise-to-92-84-against-us-dollar-ahead-of-rbi-policy-126120400164_1.html"
-            },
-            {
-              "name": "RBI (Governor's statement)",
-              "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
             },
             {
               "name": "Yahoo Finance",
@@ -510,16 +596,45 @@
             {
               "on": "index",
               "detail": "USD/INR",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "The rate hike supports the rupee, but a strong dollar and wider deficit pull the other way."
+              "level": "low",
+              "dir": "up",
+              "why": "The rupee slipped 1 paisa despite the bigger rate hike."
+            }
+          ]
+        },
+        {
+          "id": "forex-dollar-slips-jobs-2026-12-04",
+          "headline": "Dollar index slips below 105 as US yields fall on weak jobs data",
+          "summary": "The dollar index was near 104.89 at about 8:40 PM IST, down from 105.04 on Thursday, as the 10-year Treasury yield fell to about 5.01%. Traders cut bets on a half-point Fed hike next Wednesday; CME FedWatch showed about an 87.5% chance of a quarter-point move.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Levels from Yahoo Finance; Fed odds from CNBC.",
+          "published_at": "2026-12-04T09:30:00-05:00",
+          "tags": [
+            "dollar",
+            "Fed",
+            "yields"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
             },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+            }
+          ],
+          "image": null,
+          "impact": [
             {
               "on": "index",
               "detail": "DXY",
-              "level": "low",
-              "dir": "up",
-              "why": "The dollar index was up about 0.1% ahead of US jobs data."
+              "level": "medium",
+              "dir": "down",
+              "why": "Lower US yields reduce the dollar's appeal."
             }
           ]
         }
@@ -530,28 +645,75 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-gold-silver-slide-2026-12-04",
-          "headline": "Gold falls about 3% and silver nearly 6%, giving back Thursday's jump",
-          "summary": "US gold futures were near $3,656 an ounce and silver near $43.29 at about 1:30 PM IST, down about 3% and 5.7% from Thursday's close. MCX gold was 1.5% lower at ₹1,27,910 per 10 grams by 9:30 AM, Business Today said. Outlets point to profit-taking after a strong run and caution before US jobs data.",
-          "why_it_matters": null,
+          "id": "commodities-brent-falls-88-2026-12-04",
+          "headline": "Brent drops about 5% to near $88 as weak US jobs data adds to supply worries",
+          "summary": "Brent crude was near $88.01 a barrel at about 8:40 PM IST, about 5% below Thursday's $92.94 settle; it was already down 2.6% near $90.5 before the US jobs report and fell further after it. WTI was near $82.30. The National points to rising US crude stocks outweighing tanker attacks around Hormuz.",
+          "why_it_matters": "Cheaper crude lowers India's import bill and helps the rupee and inflation.",
           "importance": 4,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-04T13:32:00+05:30",
+          "published_at": "2026-12-04T17:53:00+05:30",
           "tags": [
-            "gold",
-            "silver",
-            "MCX"
+            "oil",
+            "Brent",
+            "Hormuz"
           ],
           "sources": [
             {
-              "name": "Business Today",
-              "url": "https://businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/oil-prices-decline-4/"
             },
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/amp/markets/commodities/gold-silver-prices-retreat-from-higher-levels-amid-profit-booking-126120400258_1.html"
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
+            }
+          ],
+          "image": {
+            "url": "https://www.thenationalnews.com/resizer/v2/XLOMV4W4LK2IEGQOYD5FACH54Q.jpg?auth=30a27a52913f963dca6f737dc7620203b9819240d0ec47fec15d97e905286507&smart=true&width=1200&height=630",
+            "credit": "Reuters",
+            "source_url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+            "alt": "Smoke rises from a tanker in the Strait of Hormuz as dhows sail nearby"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "down",
+              "why": "Brent fell about 5% in a day."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "A smaller oil bill eases dollar demand from Indian refiners."
+            }
+          ]
+        },
+        {
+          "id": "commodities-gold-silver-slide-2026-12-04",
+          "headline": "Gold trims its losses after US jobs data; Indian rates close 1.5% lower",
+          "summary": "Update: US gold futures were near $3,747.0 an ounce at about 8:40 PM IST, down 0.63% on the day after being 3% lower at midday; silver was near $45.38. In India, IBJA closing rates fell about 1.5% to ₹1,25,747 per 10 grams for 24-carat gold and 5.2% to ₹1,51,276 a kg for silver.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-04T18:20:00+05:30",
+          "tags": [
+            "gold",
+            "silver"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/gold-prices-down-by-1-5-silver-down-by-5-2/"
             },
             {
               "name": "Yahoo Finance",
@@ -562,55 +724,15 @@
           "impact": [
             {
               "on": "gold",
-              "level": "high",
+              "level": "medium",
               "dir": "down",
-              "why": "Gold fell about 3% as traders booked profits before US jobs data."
+              "why": "Prices fell on the day, though losses narrowed after weak US jobs data."
             },
             {
               "on": "silver",
-              "level": "high",
+              "level": "medium",
               "dir": "down",
-              "why": "Silver dropped nearly 6%, reversing Thursday's 5% jump."
-            }
-          ]
-        },
-        {
-          "id": "commodities-bitcoin-near-50000-2026-12-04",
-          "headline": "Bitcoin slips toward $50,000, extending its encryption-fear sell-off",
-          "summary": "Bitcoin was near $50,525 at about 1:40 PM IST, down about 4% from Thursday and from $59,543 on Wednesday. Thursday's drop of about 14%, to a two-year low, followed the NSA's call for quantum-proof encryption, backed by eight big tech firms. Binance's Yi He says recent advances pose no immediate threat to major networks.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-04T13:42:00+05:30",
-          "tags": [
-            "Bitcoin",
-            "crypto",
-            "quantum"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "crypto",
-              "detail": "Bitcoin",
-              "level": "high",
-              "dir": "down",
-              "why": "Selling continued after Thursday's two-year low, with $50,000 as the next test."
+              "why": "Indian silver rates fell 5.2%."
             }
           ]
         }
@@ -621,48 +743,51 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-kyiv-shopping-centre-strike-2026-12-03",
-          "headline": "Russian strike on a Kyiv shopping centre kills at least four",
-          "summary": "A Russian missile hit the roof of a shopping centre in Kyiv's Obolon district on Thursday, killing at least four people and sending 20 to hospital, Kyiv officials said. One more civilian was killed elsewhere in the city. US-led peace efforts remain stuck.",
+          "id": "world-papua-unrest-62-dead-2026-12-04",
+          "headline": "Indonesian police say at least 62 killed in days of unrest in Papua",
+          "summary": "Indonesia's national police say at least 62 people, including 54 civilians, have died in riots in Papua since Tuesday, with 69 hurt and more than 11,000 evacuated. Protests turned violent after a deadly arson attack on a Papuan student dormitory on Sulawesi. About 1,900 extra security personnel have been sent in.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera (with AFP and Reuters), citing Kyiv officials.",
-          "published_at": "2026-12-03T00:00:00+03:00",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-04T00:00:00+03:00",
           "tags": [
-            "Ukraine",
-            "Russia",
-            "Kyiv"
+            "Indonesia",
+            "Papua"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
+              "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/death-toll-during-unrest-in-indonesias-papua-region-rises-to-62/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26337383357528-1796295972.jpg",
-            "credit": "Efrem Lukatsky/AP Photo",
-            "source_url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre",
-            "alt": "Smoke rising from a damaged store building in Kyiv after a Russian strike"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+            "alt": "Indonesian riot police and an armoured vehicle in Timika, Central Papua"
           },
           "impact": []
         },
         {
-          "id": "world-houthi-missile-riyadh-2026-12-04",
-          "headline": "Saudi-led coalition says it intercepted a Houthi missile over Riyadh again",
-          "summary": "The Saudi-led coalition says it shot down a cruise missile aimed at Riyadh, a day after debris from another intercepted missile injured four people in the city. It is the second day in a row of such attacks.",
-          "why_it_matters": null,
+          "id": "world-irgc-tanker-sea-mine-2026-12-03",
+          "headline": "Iran's Guards say three tankers have now hit mines in the Strait of Hormuz",
+          "summary": "Update: Iran's IRGC navy says three tankers were damaged by mine blasts and fires since Thursday night, up from one it reported on Thursday, and two others in the convoy turned back. At a summit in Tehran, President Pezeshkian said Iran wants a peaceful end to the war but keeps its right to self-defence.",
+          "why_it_matters": "More mine strikes raise shipping risk for the Gulf oil India depends on.",
           "importance": 3,
           "lead": false,
           "verified": false,
-          "note": "Claim by the Saudi-led coalition; single source: Al Jazeera.",
+          "note": "Claim by Iran's IRGC; not independently confirmed.",
           "published_at": "2026-12-04T00:00:00+03:00",
           "tags": [
-            "Saudi Arabia",
-            "Houthis",
-            "Gulf"
+            "Iran",
+            "Hormuz",
+            "shipping"
           ],
           "sources": [
             {
@@ -677,77 +802,138 @@
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "Attacks on Saudi Arabia keep a risk premium on Gulf crude."
+              "why": "Mine strikes add a risk premium, though prices fell today."
             }
           ]
+        },
+        {
+          "id": "world-sarov-nuclear-centre-fire-2026-12-04",
+          "headline": "Fire at Russian nuclear weapons research centre in Sarov kills five",
+          "summary": "Five staff died in a fire at the VNIIEF research centre in Sarov, which the centre says hit a non-nuclear production site and was caused by propellant that ignited. Russian officials say radiation levels are normal and no fissile material was affected. Germany called for full transparency.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera; safety details come from Russian officials.",
+          "published_at": "2026-12-04T00:00:00+03:00",
+          "tags": [
+            "Russia",
+            "nuclear"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-yoon-sentence-cut-2026-12-04",
+          "headline": "South Korean appeals court cuts ex-President Yoon's sentence to 23 years",
+          "summary": "The Seoul High Court reduced former President Yoon Suk Yeol's prison term from 30 to 23 years over ordering drone flights into North Korea, on charges of abuse of power and aiding the enemy. His former defence minister's sentence was also cut by seven years.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-04T00:00:00+03:00",
+          "tags": [
+            "South Korea",
+            "Yoon"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2025/07/afp_686eae26e128-1752084006.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions",
+            "alt": "Former South Korean President Yoon Suk Yeol arriving at court (file photo)"
+          },
+          "impact": []
         }
       ]
     },
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "id": "built-isro-nvs03-operational-2026-12-04",
-          "headline": "ISRO's NVS-03 passes in-orbit tests, bringing NavIC back to four satellites",
-          "summary": "ISRO has completed all in-orbit tests of the NVS-03 navigation satellite, launched on a GSLV on October 30, and it is now in service. Science Minister Jitendra Singh says this restores NavIC's position, navigation and timing services with four working satellites.",
-          "why_it_matters": "Four working satellites let India's own NavIC system give standalone positioning again, cutting reliance on GPS.",
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-04T10:26:00+05:30",
-          "tags": [
-            "ISRO",
-            "NavIC",
-            "space"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/science-minister-dr-jitendra-singh-congratulates-isro-team-on-successful-in-orbit-tests-of-nvs-03-satellite/"
-            }
-          ],
-          "image": null,
-          "impact": []
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
   "forex_results": [
     {
       "country": "USD",
-      "title": "ISM Services PMI",
-      "date": "2026-12-03T10:00:00-05:00",
-      "impact": "Medium",
-      "actual": "55.8",
-      "vs_forecast": "better",
-      "why": "US services grew faster than the 54.6 forecast, backing a Fed hike and supporting the dollar; mildly negative for the rupee.",
+      "title": "Non-Farm Employment Change",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-6K",
+      "vs_forecast": "worse",
+      "why": "Jobs fell instead of rising, cutting bets on a big Fed hike and weighing on the dollar.",
       "source": {
-        "name": "ISM (PR Newswire)",
-        "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Unemployment Rate",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "4.0%",
+      "vs_forecast": "better",
+      "why": "The jobless rate dipped, but mainly because fewer people were looking for work.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Average Hourly Earnings m/m",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "worse",
+      "why": "Slower pay growth eases inflation worries and is mildly negative for the dollar.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Employment Change",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "24.0K",
+      "vs_forecast": "better",
+      "why": "Canada added more jobs than expected, which supports the Canadian dollar.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Unemployment Rate",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "6.4%",
+      "vs_forecast": "better",
+      "why": "Joblessness fell to 6.4% from 6.7%, though partly as fewer people searched for work.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
       }
     }
   ],
   "week_ahead": [
-    {
-      "date": "2026-12-04",
-      "events": [
-        {
-          "text": "US November jobs report and unemployment rate (7 PM IST)",
-          "section": "us"
-        },
-        {
-          "text": "US Michigan consumer sentiment and inflation expectations (prelim)",
-          "section": "us"
-        },
-        {
-          "text": "Canada November jobs data",
-          "section": "forex"
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "events": [
