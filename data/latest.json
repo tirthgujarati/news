@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-03-evening",
-  "date": "2026-12-03",
-  "slot": "evening",
-  "title": "Thursday Evening Edition",
-  "generated_at": "2026-12-03T20:48:06+05:30",
+  "edition_id": "2026-12-04-morning",
+  "date": "2026-12-04",
+  "slot": "morning",
+  "title": "Friday Morning Edition",
+  "generated_at": "2026-12-04T07:38:04+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -69,10 +69,10 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,367.05",
-      "change": "-0.46%",
-      "dir": "down",
-      "as_of": "2026-12-03T15:16:59+00:00",
+      "value": "7,405.98",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-03T21:39:21+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "27,436.10",
-      "change": "+0.25%",
+      "value": "27,610.99",
+      "change": "+0.89%",
       "dir": "up",
-      "as_of": "2026-12-03T15:16:58+00:00",
+      "as_of": "2026-12-03T22:15:59+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "50,914.71",
-      "change": "-0.67%",
+      "value": "51,156.87",
+      "change": "-0.19%",
       "dir": "down",
-      "as_of": "2026-12-03T15:17:01+00:00",
+      "as_of": "2026-12-03T21:39:20+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,22 +105,34 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,759.95",
-      "change": "-0.77%",
+      "value": "2,778.70",
+      "change": "-0.09%",
       "dir": "down",
-      "as_of": "2026-12-03T15:02:00+00:00",
+      "as_of": "2026-12-03T21:30:12+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
       }
     },
     {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,413.25",
+      "change": "-0.03%",
+      "dir": "down",
+      "as_of": "2026-12-04T01:56:24+00:00",
+      "source": {
+        "name": "Yahoo Finance (CME E-mini)",
+        "url": "https://finance.yahoo.com/quote/ES=F"
+      }
+    },
+    {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "5.06%",
-      "change": "-0.35%",
-      "dir": "down",
-      "as_of": "2026-12-03T15:01:55+00:00",
+      "value": "5.08%",
+      "change": "0.00%",
+      "dir": "flat",
+      "as_of": "2026-12-03T19:59:55+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -141,10 +153,10 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.43",
-      "change": "+0.06%",
-      "dir": "up",
-      "as_of": "2026-12-03T15:16:31+00:00",
+      "value": "100.49",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-03T21:56:29+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR=X"
@@ -153,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0813",
-      "change": "-0.42%",
+      "value": "1.0814",
+      "change": "-0.06%",
       "dir": "down",
-      "as_of": "2026-12-03T15:16:31+00:00",
+      "as_of": "2026-12-04T02:05:34+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD=X"
@@ -165,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2974",
-      "change": "-0.32%",
+      "value": "1.2964",
+      "change": "-0.07%",
       "dir": "down",
-      "as_of": "2026-12-03T15:16:31+00:00",
+      "as_of": "2026-12-04T02:05:34+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD=X"
@@ -177,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "160.69",
-      "change": "-0.01%",
-      "dir": "down",
-      "as_of": "2026-12-03T15:17:03+00:00",
+      "value": "161.07",
+      "change": "+0.15%",
+      "dir": "up",
+      "as_of": "2026-12-04T02:06:28+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY=X"
@@ -189,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.01",
-      "change": "+0.16%",
+      "value": "105.13",
+      "change": "+0.08%",
       "dir": "up",
-      "as_of": "2026-12-03T15:07:02+00:00",
+      "as_of": "2026-12-04T01:56:27+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,789.7",
-      "change": "+2.99%",
-      "dir": "up",
-      "as_of": "2026-12-03T15:07:02+00:00",
+      "value": "$3,755.4",
+      "change": "-0.41%",
+      "dir": "down",
+      "as_of": "2026-12-04T01:56:12+00:00",
       "source": {
         "name": "Yahoo Finance (COMEX Feb)",
         "url": "https://finance.yahoo.com/quote/GC=F"
@@ -225,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$46.47",
-      "change": "+5.05%",
-      "dir": "up",
-      "as_of": "2026-12-03T15:07:03+00:00",
+      "value": "$45.81",
+      "change": "-1.24%",
+      "dir": "down",
+      "as_of": "2026-12-04T01:56:14+00:00",
       "source": {
         "name": "Yahoo Finance (COMEX)",
         "url": "https://finance.yahoo.com/quote/SI=F"
@@ -237,10 +249,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$93.04",
-      "change": "-2.40%",
-      "dir": "down",
-      "as_of": "2026-12-03T15:06:36+00:00",
+      "value": "$92.96",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-04T01:55:16+00:00",
       "source": {
         "name": "Yahoo Finance (ICE Brent Feb)",
         "url": "https://finance.yahoo.com/quote/BZG27.NYM"
@@ -249,10 +261,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$84.74",
-      "change": "-2.59%",
+      "value": "$84.34",
+      "change": "-0.02%",
       "dir": "down",
-      "as_of": "2026-12-03T15:07:04+00:00",
+      "as_of": "2026-12-04T01:56:18+00:00",
       "source": {
         "name": "Yahoo Finance (NYMEX)",
         "url": "https://finance.yahoo.com/quote/CL=F"
@@ -261,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$53,010",
-      "change": "-9.95%",
+      "value": "$52,341",
+      "change": "-0.80%",
       "dir": "down",
-      "as_of": "2026-12-03T15:17:01+00:00",
+      "as_of": "2026-12-04T02:06:25+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -273,76 +285,376 @@
   ],
   "sections": [
     {
-      "id": "india",
-      "title": "India",
+      "id": "indian",
+      "title": "India & Markets",
       "stories": [
         {
-          "id": "india-rajya-sabha-womens-quota-debate-2026-12-02",
-          "headline": "Parliament passes women's quota and seat-expansion bills; Rajya Sabha votes 177-65",
-          "summary": "New since midday: the Rajya Sabha passed the Constitution (132nd Amendment) Bill by 177 votes to 65, above the two-thirds needed, and also cleared the Delimitation and Union Territories Laws bills. They raise Lok Sabha and assembly seats by 50%, with a Lok Sabha cap of 850, and reserve a third of seats for women. Parliament was then adjourned sine die.",
-          "why_it_matters": "The amendment now needs ratification by at least half the state legislatures before Presidential assent, setting up a women's quota for the 2029 Lok Sabha polls.",
-          "importance": 5,
+          "why_it_matters": "A 25 bp hike is mostly priced in; a 50 bp move or a hawkish tone would hit banks and rate-sensitive stocks but support the rupee.",
           "lead": true,
+          "note": "Decision not yet announced at the time of writing. FPI figure is provisional.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "high",
+              "dir": "mixed",
+              "why": "The size of the hike sets banks' funding costs; 25 bp is priced in, 50 bp is not."
+            },
+            {
+              "on": "rates",
+              "level": "high",
+              "dir": "up",
+              "why": "The repo rate is expected to rise to 5.75%, lifting loan and bond rates."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "down",
+              "why": "A hike keeps India's rates attractive, which supports the rupee."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY REALTY",
+              "level": "medium",
+              "dir": "down",
+              "why": "Higher home-loan rates can cool property demand."
+            }
+          ],
+          "id": "indian-rbi-decision-day-2026-12-04",
+          "headline": "RBI decides on rates today; most economists expect a hike to 5.75%",
+          "summary": "The RBI's rate panel ends its three-day meeting today. In a Reuters poll, 56 of 61 economists expected a 25 bp rise in the repo rate from 5.50% to 5.75%, after October retail inflation of 6.1% broke the 6% ceiling; some traders are betting on 50 bp. Foreign investors sold a net ₹1,096 crore of Indian shares on Thursday, provisional NSE data show.",
+          "importance": 5,
           "verified": true,
-          "note": "Lok Sabha passed the amendment on December 1. Exact time of the vote not given.",
-          "published_at": "2026-12-03T20:18:00+05:30",
+          "published_at": "2026-12-04T00:00:00+00:00",
           "tags": [
-            "Parliament",
-            "Women's quota",
-            "Delimitation",
-            "Constitution"
+            "RBI",
+            "Repo rate",
+            "Inflation",
+            "FPI"
           ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rajya-sabha-takes-up-three-key-bills-for-consideration-and-passing-pm-modi-urges-mps-to-rise-above-politics-and-unanimously-pass-bills/"
+              "name": "Reuters (via Investment Guru India)",
+              "url": "https://investmentguruindia.com/newsdetail/india-s-rbi-expected-to-raise-rates-in-december-deliver-final-hike-in-february879410"
             },
             {
-              "name": "ThePrint",
-              "url": "https://theprint.in/politics/delimitation-bill-clears-rajya-sabha-test-with-177-votes-in-favour-65-against/3116509/"
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/rbi-set-to-raise-interest-rates-in-december-with-hike-size-in-focus-202612040030"
             },
             {
-              "name": "The Statesman",
-              "url": "https://www.thestatesman.com/india/rajya-sabha-passes-constitution-amendment-bill-on-delimitation-and-womens-reservation-1503670160.html"
+              "name": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/business/markets-bet-on-reserve-bank-of-india-rate-hike-as-inflation-pressure-builds"
+            },
+            {
+              "name": "Kotak Neo (NSE provisional data)",
+              "url": "https://www.kotakneo.com/news/market-news/fiis-sell-rs-1096-crore-indian-equities-3-december/"
             }
-          ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/y.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/rajya-sabha-takes-up-three-key-bills-for-consideration-and-passing-pm-modi-urges-mps-to-rise-above-politics-and-unanimously-pass-bills/",
-            "alt": "Home Minister Amit Shah speaking in the Rajya Sabha during the debate"
-          },
-          "impact": []
+          ]
         },
         {
-          "id": "india-beml-mine-buriers-contract-2026-12-03",
-          "headline": "Defence Ministry signs about ₹767 crore deal with BEML for Army mine buriers",
-          "summary": "The Defence Ministry signed a contract worth about ₹767 crore with BEML for self-propelled mine burying vehicles for the Army, bought under the Buy (Indian-IDDM) category for home-designed equipment. The number of vehicles and delivery dates were not given.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
-          "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-03T20:29:00+05:30",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/QUAD.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/all-quad-members-condemn-terrorism-in-all-its-forms/",
+            "alt": "Delegates from the four Quad countries pose for a group photo in Canberra"
+          },
+          "impact": [],
+          "id": "indian-quad-counter-terrorism-2026-12-04",
+          "headline": "Quad partners condemn cross-border terrorism at Canberra meeting",
+          "summary": "At the 4th Quad Counter-Terrorism Working Group meeting in Canberra, India, Australia, Japan and the US condemned terrorism in all its forms, including cross-border terrorism. India's team was led by Suhel Ajaz Khan, Additional Secretary for counter-terrorism.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-04T06:35:27+05:30",
           "tags": [
-            "Defence",
-            "BEML",
-            "Make in India"
+            "Quad",
+            "Terrorism",
+            "Diplomacy"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/mod-inks-contract-with-beml-to-procure-indigenously-built-mine-buriers-for-army/"
+              "url": "https://newsonair.gov.in/all-quad-members-condemn-terrorism-in-all-its-forms/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio. Goyal has stated the same target before; the new remarks were made on December 3.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Commerce-Minister-Piyush-Goyal.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/india-targets-one-trillion-dollars-in-exports-in-current-financial-year-says-commerce-minister-piyush-goyal/",
+            "alt": "Portrait of Commerce Minister Piyush Goyal"
+          },
+          "impact": [],
+          "id": "indian-goyal-trillion-exports-2026-12-04",
+          "headline": "Goyal says India aims for $1 trillion in exports this financial year",
+          "summary": "Commerce Minister Piyush Goyal says India is targeting $1 trillion in exports this year, about 16% growth on last year's record $863 billion, against roughly 3% growth in world trade. Speaking at the Global Technology Summit in Delhi, he said nine trade pacts covering 38 countries will open more markets by March.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-04T07:28:45+05:30",
+          "tags": [
+            "Exports",
+            "Trade",
+            "Piyush Goyal"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-targets-one-trillion-dollars-in-exports-in-current-financial-year-says-commerce-minister-piyush-goyal/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "US stocks steadied before Friday's November jobs report and next week's expected Fed hike.",
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Cybersecurity",
+              "level": "medium",
+              "dir": "up",
+              "why": "Encryption fears sent buyers to security software makers."
+            },
+            {
+              "on": "index",
+              "detail": "DOW JONES",
+              "level": "low",
+              "dir": "down",
+              "why": "Salesforce's drop weighed on the blue-chip index."
             }
           ],
+          "id": "us-dow-snaps-streak-cyber-rally-2026-12-03",
+          "headline": "Dow ends 7-day winning run; Nasdaq rises as cybersecurity stocks jump",
+          "summary": "The Dow fell 0.2% to 51,156.87, ending a seven-day winning streak, as Salesforce slid about 4.9% after its forecast. The S&P 500 edged up 0.06% to 7,405.98 and the Nasdaq 100 rose 0.9%, helped by Palo Alto Networks and Zscaler, which each jumped about 14% on worries that AI could weaken today's encryption. Nvidia slipped under 1% to $150.57 after its CEO's Senate hearing.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-03T21:09:52+00:00",
+          "tags": [
+            "Wall Street",
+            "Dow",
+            "Cybersecurity",
+            "Nvidia"
+          ],
+          "sources": [
+            {
+              "name": "Kiplinger",
+              "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: CNBC (citing Nasdaq). Full reshuffle results are due after the close on December 11.",
           "image": null,
           "impact": [
             {
               "on": "company",
-              "detail": "BEML",
+              "detail": "Anthropic",
+              "level": "medium",
+              "dir": "up",
+              "why": "Index funds will have to buy the shares when it joins."
+            }
+          ],
+          "id": "us-anthropic-nasdaq-100-2026-12-03",
+          "headline": "Anthropic to join the Nasdaq-100 on December 21 under fast-entry rules",
+          "summary": "Nasdaq said Anthropic will enter the Nasdaq-100 before the open on December 21, under rules that let big new listings join after as few as 15 trading days. The shares rose 8% to $121.04 on Thursday, above their $111.50 debut price on November 19. Funds tracking the index hold more than $800 billion.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-03T20:18:00-05:00",
+          "tags": [
+            "Anthropic",
+            "Nasdaq-100",
+            "Index funds"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Claim by Trump; not confirmed by Warsh or the Fed. Single source: CNBC.",
+          "image": null,
+          "impact": [
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Pressure on the Fed adds doubt about its independence before a likely hike."
+            }
+          ],
+          "id": "us-trump-warsh-call-2026-12-03",
+          "headline": "Trump says Fed chair Warsh called him days before next week's meeting",
+          "summary": "President Trump says Fed Chair Kevin Warsh phoned him and praised the economy, and that he expects Warsh to say rates must rise while Trump wants them lower. Warsh has declined to discuss his talks with Trump, and the Fed did not comment. The Fed is widely expected to raise rates by a quarter point next Wednesday.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-03T16:08:00-05:00",
+          "tags": [
+            "Fed",
+            "Warsh",
+            "Trump",
+            "Interest rates"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: CNBC.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Tesla",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "A possible SpaceX tie-up is a big swing factor for Tesla's value."
+            }
+          ],
+          "id": "us-tesla-spacex-no-deal-yet-2026-12-03",
+          "headline": "Tesla chair says no merger deal with SpaceX has been reached yet",
+          "summary": "At Tesla's annual meeting, chair Robyn Denholm said the company has not reached a merger agreement with SpaceX; she leads the board committee handling the talks. Shareholders re-elected Elon Musk and Denholm as directors and backed Musk's 2025 pay package in a non-binding vote.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-03T16:36:00-05:00",
+          "tags": [
+            "Tesla",
+            "SpaceX",
+            "Elon Musk"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "Talk of joint intervention makes a sharp yen rebound possible, which could move the dollar index and Asian currencies.",
+          "lead": false,
+          "note": "Katayama's statement is Japan's own account; the 161.5 level is from Reuters and Nikkei reports.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/JPY",
+              "level": "high",
+              "dir": "down",
+              "why": "Intervention warnings cap the dollar against the yen and raise the risk of a sharp drop."
+            },
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "down",
+              "why": "The yen is a large part of the dollar index."
+            }
+          ],
+          "id": "forex-yen-161-japan-us-vigilance-2026-12-03",
+          "headline": "Japan's Katayama says Tokyo and Washington will stay vigilant as yen nears 161",
+          "summary": "Japan's Finance Minister Satsuki Katayama held online talks with US Treasury Secretary Scott Bessent as the yen slid to about 161.5 per dollar, a four-month low. She says both sides agreed to watch the yen closely and that Japan stands ready for 'decisive action'. Japan and the US last bought yen together at the end of July near 164.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-03T00:00:00+09:00",
+          "tags": [
+            "Yen",
+            "Japan",
+            "Intervention",
+            "Bessent"
+          ],
+          "sources": [
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens"
+            },
+            {
+              "name": "Reuters (via Investing.com)",
+              "url": "https://www.investing.com/news/economy-news/japans-katayama-to-hold-online-talks-with-us-treasurys-bessent-tv-asahi-says-5062035"
+            },
+            {
+              "name": "Nippon.com (Jiji)",
+              "url": "https://www.nippon.com/en/articles/-/58326"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": "A thinner US buffer leaves less room to calm prices if Gulf supply is hit again, which matters for India's oil import bill.",
+          "lead": false,
+          "note": "Single source: Al Jazeera, citing US Energy Department and EIA data.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2020-04-28T033558Z_34288360_RC2FDG9IFH9V_RTRMADP_3_GLOBAL-OIL-USA-STORAGE-1796307847.jpg",
+            "credit": "Adrees Latif/Reuters",
+            "source_url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
+            "alt": "Aerial view of oil storage tanks at the Bryan Mound reserve site in Freeport, Texas (file photo, 2020)"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "A ₹767 crore Army order adds to BEML's defence order book."
+              "why": "Smaller US emergency stocks leave less cushion against supply shocks."
+            }
+          ],
+          "id": "commodities-us-spr-four-decade-low-2026-12-03",
+          "headline": "US emergency oil reserve falls to 270.5 million barrels, lowest in over 40 years",
+          "summary": "The US Strategic Petroleum Reserve dropped to 270.5 million barrels, its lowest in more than four decades, as the Energy Department releases 172 million barrels under a plan set out in March. Refilling is not expected to finish until late 2028, while US crude output hit a record for a sixth week.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-03T15:10:21+00:00",
+          "tags": [
+            "Oil",
+            "SPR",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades"
             }
           ]
         }
@@ -353,349 +665,61 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-irgc-tanker-sea-mine-2026-12-03",
-          "headline": "Iran's Guards say a tanker hit a sea mine and caught fire leaving Hormuz",
-          "summary": "Iran's Revolutionary Guards say an oil tanker exploded and caught fire after hitting a naval mine while using the southern lane of the Strait of Hormuz, which Iran calls a 'fake' route. The ship was not named, and maritime agencies had not confirmed the incident. Iran's army also says it shot down a reconnaissance drone west of the strait.",
-          "why_it_matters": "More attacks in Hormuz keep a risk premium in oil prices that India, a big crude importer, has to pay.",
-          "importance": 4,
+          "why_it_matters": "The split could let Eisenkot win a confidence vote and end Netanyahu's time in office.",
           "lead": false,
-          "verified": false,
-          "note": "Claim by Iran's IRGC; not independently confirmed.",
-          "published_at": "2026-12-03T04:08:00-05:00",
-          "tags": [
-            "Iran",
-            "Strait of Hormuz",
-            "Oil",
-            "Shipping"
-          ],
-          "sources": [
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-            },
-            {
-              "name": "Reuters (via Yahoo News)",
-              "url": "https://www.yahoo.com/news/world/articles/irans-revolutionary-guards-tanker-hit-105648452.html"
-            }
-          ],
+          "note": "Single source: Al Jazeera.",
           "image": {
-            "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/fbdb28be-6fbf-4eb1-b04a-4c6368bc181b/thumbnail/1200x630/2f393a6c4017e818ac9641c1da29ec99/gettyimages-2306503388.jpg",
-            "credit": "Shadati/Xinhua via Getty Images",
-            "source_url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-            "alt": "Merchant ships in the Strait of Hormuz seen from Bandar Abbas, Iran (file photo, Nov 24)"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2022/06/2022-06-21T120108Z_1801490264_RC2UVU99QOKO_RTRMADP_3_ISRAEL-POLITICS.jpg",
+            "credit": "Ronen Zvulun/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
+            "alt": "Naftali Bennett speaking in front of an Israeli flag (file photo, 2022)"
           },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "New attack claims keep a supply-risk premium in crude."
-            }
-          ]
-        },
-        {
-          "id": "world-huang-senate-megaspeed-2026-12-03",
-          "headline": "Nvidia's Huang tells senators he did not believe Megaspeed was diverting chips to China",
-          "summary": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on US chip export controls. In his written statement he says Nvidia never sold restricted chips to a customer it believed was diverting them to China, and that it will keep investigating Singapore-based Megaspeed. Lawmakers say he admitted in a closed-door session that some chips were rerouted.",
-          "why_it_matters": null,
+          "impact": [],
+          "id": "world-bennett-mps-defect-eisenkot-2026-12-03",
+          "headline": "Six of Bennett's MPs break away to keep talks with Eisenkot going",
+          "summary": "Six lawmakers from Naftali Bennett's party say they will negotiate with Gadi Eisenkot on their own, after Bennett refused to back a government relying on the Arab-led Joint List. Eisenkot's bloc has 48 of 120 seats against 46 for Netanyahu and partners, and his deadline to form a government is December 6.",
           "importance": 3,
-          "lead": false,
           "verified": false,
-          "note": "Claims by Huang and by lawmakers; neither independently confirmed. Answers given at the live hearing were not yet reported.",
-          "published_at": "2026-12-03T10:00:00-05:00",
+          "published_at": "2026-12-03T08:23:55+00:00",
           "tags": [
-            "Nvidia",
-            "China",
-            "Export controls",
-            "US Senate"
+            "Israel",
+            "Eisenkot",
+            "Bennett",
+            "Netanyahu"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Nvidia",
-              "level": "medium",
-              "dir": "down",
-              "why": "The hearing may lead to tighter oversight of Nvidia's chip sales."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "currency",
-      "title": "Currency Desk",
-      "stories": [
-        {
-          "id": "currency-rupee-93-oil-firms-2026-12-03",
-          "headline": "Rupee ends 2 paise weaker at 92.97 per dollar ahead of RBI decision",
-          "summary": "Update: after slipping past 93 in the day, the rupee closed at 92.97 (provisional) against the dollar, down from 92.95. Dealers say state oil firms buying dollars in the spot market and a firm dollar index near 105 kept pressure on it, while lower crude helped limit the fall.",
-          "why_it_matters": "The RBI's policy decision on Friday, where a hike is expected, is the next big test for the rupee.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Close is provisional.",
-          "published_at": "2026-12-03T00:00:00+05:30",
-          "tags": [
-            "Rupee",
-            "RBI",
-            "Oil companies"
-          ],
-          "sources": [
-            {
-              "name": "PTI via DT Next",
-              "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar"
-            },
-            {
-              "name": "Deccan Herald",
-              "url": "https://www.deccanherald.com/business/markets/rupee-slips-2-paise-to-close-at-9297-against-us-dollar-amid-oil-demand-4240546"
-            },
-            {
-              "name": "The Shillong Times",
-              "url": "https://theshillongtimes.com/2026/12/03/rupee-drops-53-paise-to-settle-at-92-95-vs-usd/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "Oil firms' dollar buying keeps the rupee slightly weaker."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "markets",
-      "title": "Money & Markets",
-      "stories": [
-        {
-          "id": "markets-bitcoin-falls-56000-2026-12-03",
-          "headline": "Bitcoin plunges about 11% to below $53,000 on quantum-security fears",
-          "summary": "Update: the fall deepened after the NSA warning on AI-found weaknesses in today's encryption. Bitcoin dropped as far as about $52,000, its lowest since August 2024, and over $1.4 billion of leveraged bets were wiped out. Ether fell about 6% and Strategy (MSTR) shares about 15%, while cybersecurity stocks rose.",
-          "why_it_matters": "Doubts over whether Bitcoin's cryptography is safe hit the core case for holding it.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "US officials say the findings pose no immediate, widespread threat.",
-          "published_at": "2026-12-03T10:09:00-05:00",
-          "tags": [
-            "Bitcoin",
-            "Crypto",
-            "Quantum",
-            "NSA"
-          ],
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "crypto",
-              "detail": "Bitcoin",
-              "level": "high",
-              "dir": "down",
-              "why": "Fears over encryption and forced selling of leveraged bets."
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
             }
           ]
         },
         {
-          "id": "markets-sensex-nifty-midday-rbi-2026-12-03",
-          "headline": "Sensex ends 263 points lower, Nifty at 25,648 as PSU banks drag before RBI",
-          "summary": "Update: the Sensex closed down 263 points (0.31%) at 83,367.37 and the Nifty fell 21.5 points to 25,648.50, a third day of losses. The Nifty PSU Bank index fell 1.76% and IT 0.77%, while pharma gained 0.94%. Foreign investors bought ₹1,288 crore of shares on Wednesday.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-03T00:00:00+05:30",
+          "note": "Single source: Al Jazeera (with Reuters).",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b119166-1796313446.jpg",
+            "credit": "Murad Sezer/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+            "alt": "Ethiopian Prime Minister Abiy Ahmed speaking at a podium at COP31 in Antalya"
+          },
+          "impact": [],
+          "id": "world-ethiopia-abiy-president-2026-12-03",
+          "headline": "Ethiopia switches to a presidential system; Abiy to become president in 2027",
+          "summary": "Ethiopia's lawmakers approved constitutional changes that replace the parliamentary system with a presidential one. Prime Minister Abiy Ahmed is set to be sworn in as president on April 9, 2027, for a six-year term with one possible re-election. The changes also partly free up land ownership.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-03T19:04:01+00:00",
           "tags": [
-            "Sensex",
-            "Nifty",
-            "PSU banks",
-            "RBI"
+            "Ethiopia",
+            "Abiy Ahmed",
+            "Constitution"
           ],
           "sources": [
             {
-              "name": "PTI via DT Next",
-              "url": "https://www.dtnext.in/news/business/rupee-falls-2-paise-to-close-at-9297-against-us-dollar"
-            },
-            {
-              "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5ENSEI"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "PSU BANK",
-              "level": "medium",
-              "dir": "down",
-              "why": "State banks led the fall before Friday's RBI rate decision."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY 50",
-              "level": "low",
-              "dir": "down",
-              "why": "Third straight day of cautious selling."
-            }
-          ]
-        },
-        {
-          "id": "markets-gold-silver-surge-2026-12-03",
-          "headline": "Gold jumps about 3% to near $3,790 and silver 5% as crypto sells off",
-          "summary": "Gold rose about 3% to near $3,790 an ounce and silver about 5% to near $46.5 as investors moved to safer assets during the crypto slide. In India, IBJA closing rates put 24-carat gold up 2.2% at ₹1,27,695 per 10 grams and silver up 4.9% at ₹1,59,509 a kg.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-03T18:20:00+05:30",
-          "tags": [
-            "Gold",
-            "Silver",
-            "Safe haven"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/gold-trades-at-%e2%82%b9125271-silver-rises-to-%e2%82%b9153350-per-kg/"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/GC=F"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "gold",
-              "level": "high",
-              "dir": "up",
-              "why": "Safe-haven buying as crypto tumbled."
-            },
-            {
-              "on": "silver",
-              "level": "high",
-              "dir": "up",
-              "why": "Silver followed gold higher, up about 5%."
-            }
-          ]
-        },
-        {
-          "id": "markets-wall-street-opens-lower-ism-2026-12-03",
-          "headline": "Wall Street opens lower; US services index beats forecasts at 55.8",
-          "summary": "The Dow was down about 0.7% and the S&P 500 about 0.5% early on Thursday, with Salesforce down about 10% on a weak forecast and Nvidia lower as Huang testified. The ISM services index rose to 55.8 in November from 54.5, with new orders at 61.9, but its jobs gauge fell to 48.9. ADP said private firms added 76,000 jobs.",
-          "why_it_matters": "Strong services demand adds to the case for a Fed hike on December 9.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-03T10:00:00-05:00",
-          "tags": [
-            "Wall Street",
-            "ISM",
-            "Salesforce",
-            "Fed"
-          ],
-          "sources": [
-            {
-              "name": "ISM (PR Newswire)",
-              "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "DOW JONES",
-              "level": "medium",
-              "dir": "down",
-              "why": "Stocks slipped at the open amid crypto and encryption worries."
-            },
-            {
-              "on": "rates",
-              "level": "medium",
-              "dir": "up",
-              "why": "Strong services demand backs a Fed hike."
-            },
-            {
-              "on": "company",
-              "detail": "Salesforce",
-              "level": "high",
-              "dir": "down",
-              "why": "Its fourth-quarter forecast missed estimates."
-            }
-          ]
-        },
-        {
-          "id": "markets-oil-falls-us-stocks-2026-12-03",
-          "headline": "Brent falls over 2% to near $93 as US crude stocks rise",
-          "summary": "Brent fell about 2.4% to near $93 a barrel and WTI to about $85 after the US EIA said commercial crude stocks rose 3.3 million barrels to a near two-month high. The drop came despite new Iranian claims of tanker attacks in Hormuz.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-03T19:20:00+05:30",
-          "tags": [
-            "Oil",
-            "Brent",
-            "EIA"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/oil-prices-decline-4/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZG27.NYM"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "down",
-              "why": "A bigger US crude stockpile eased supply worries."
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
             }
           ]
         }
@@ -704,7 +728,41 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: CNBC.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Amazon",
+              "level": "low",
+              "dir": "mixed",
+              "why": "A large, long-term spending commitment for its satellite internet business."
+            }
+          ],
+          "id": "built-amazon-blue-origin-120-launches-2026-12-03",
+          "headline": "Amazon books 120 more New Glenn launches from Blue Origin for its Leo satellites",
+          "summary": "Amazon ordered 120 more launches from Blue Origin, 50 on the New Glenn 7x2 and 70 on the larger 9x4, starting in 2029, to carry at least 5,000 next-generation Leo internet satellites. Amazon has put more than 400 satellites in orbit so far; Blue Origin aims to return New Glenn to flight in January 2027.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-03T12:46:00-05:00",
+          "tags": [
+            "Amazon",
+            "Blue Origin",
+            "Satellites",
+            "Space"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -728,24 +786,20 @@
       "date": "2026-12-04",
       "events": [
         {
-          "text": "RBI policy decision; markets expect a 25 bp hike",
-          "section": "currency"
+          "text": "RBI policy decision; most economists expect a 25 bp hike to 5.75%",
+          "section": "indian"
         },
         {
           "text": "US November jobs report and unemployment rate",
-          "section": "markets"
+          "section": "us"
         },
         {
-          "text": "Canada jobs data",
-          "section": "currency"
+          "text": "US Michigan consumer sentiment and inflation expectations (prelim)",
+          "section": "us"
         },
         {
-          "text": "Navy Day",
-          "section": "india"
-        },
-        {
-          "text": "Ladakh LAHDC elections",
-          "section": "india"
+          "text": "Canada November jobs data",
+          "section": "forex"
         }
       ]
     },
@@ -763,7 +817,7 @@
       "events": [
         {
           "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
-          "section": "markets"
+          "section": "indian"
         }
       ]
     },
@@ -772,7 +826,7 @@
       "events": [
         {
           "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
-          "section": "markets"
+          "section": "us"
         }
       ]
     }
