@@ -1,0 +1,694 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-05-midday",
+  "date": "2026-12-05",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-05T13:40:28+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,796.94",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:02:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,733.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,037.35",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:45:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,895.39",
+      "change": "-2.59%",
+      "dir": "down",
+      "as_of": "2026-12-04T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:48:34+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,772.90",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,300.25",
+      "change": "-1.55%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-04T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.68",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:51:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0830",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2988",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.71",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.94",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "RBI",
+        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,820.1",
+      "change": "+1.30%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.50",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.44",
+      "change": "-1.61%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$44,636",
+      "change": "-1.59%",
+      "dir": "down",
+      "as_of": "2026-12-05T08:08:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Welspun",
+            "textiles",
+            "Gujarat",
+            "exports"
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/26.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/",
+            "alt": "PM Narendra Modi speaking by video in front of Indian flags"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Welspun Living",
+              "level": "low",
+              "dir": "up",
+              "why": "A large new plant adds home textile capacity for export."
+            }
+          ],
+          "id": "indian-welspun-kutch-unit-2026-12-05",
+          "headline": "Modi opens Welspun's new home textile unit in Kutch, set to employ over 5,000",
+          "summary": "PM Narendra Modi opened Welspun's new home textile unit in Kutch, Gujarat, by video. He said the plant would make Welspun the world's largest home textile company and create direct jobs for more than 5,000 people. He urged the industry to use India's new free trade deals to export more garments, home furnishings and carpets.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T13:12:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Parliament",
+            "Winter Session"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "indian-winter-session-dates-2026-12-05",
+          "headline": "Parliament's Winter Session will run from December 21 to 30",
+          "summary": "Parliamentary Affairs Minister Kiren Rijiju said President Droupadi Murmu has approved calling both Houses for a Winter Session from December 21 to 30. He said the Christmas holiday will be kept in mind when sittings are planned.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T10:30:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/parliaments-winter-session-scheduled-from-december-21-to-30/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "New governance trouble at the market's biggest chip stock, a day after it fell 7.8%, could weigh on the Nasdaq when trading resumes on Monday.",
+          "lead": true,
+          "note": "Single source for the SEC filing details: Al Jazeera. CFO Dive earlier reported the 10-Q was held back over the Huang inquiry.",
+          "tags": [
+            "Nvidia",
+            "Jensen Huang",
+            "SEC",
+            "Congress"
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13733b52d5-1796436795.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+            "alt": "Jensen Huang raises his hand to be sworn in at a US Senate hearing"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "high",
+              "dir": "down",
+              "why": "A control weakness and a late filing add to the CEO scandal."
+            },
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "down",
+              "why": "Nvidia is the index's largest weight after Friday's chip sell-off."
+            }
+          ],
+          "id": "us-nvidia-controls-huang-transcript-2026-12-05",
+          "headline": "Nvidia reports 'material weaknesses' in controls as Huang transcript is released",
+          "summary": "Nvidia told the SEC its internal controls have material weaknesses: senior managers did not report personal relationships as company rules require. It will file its quarterly report late, within a five-day extension. Separately, two House committee chairs released a summary of Jensen Huang's closed-door testimony from December 2. They say he answered \"I don't know\" 122 times and showed \"wilful blindness\" on national security.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
+            },
+            {
+              "name": "CFO Dive",
+              "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": "Margin calls on Bitcoin-backed loans could trigger more forced selling if the price breaks $40,000.",
+          "lead": false,
+          "note": null,
+          "tags": [
+            "Bitcoin",
+            "crypto",
+            "liquidations"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "high",
+              "dir": "down",
+              "why": "Leveraged positions are still being closed out near three-year lows."
+            }
+          ],
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin hits about $41,700 in a fast drop, then steadies near $44,600",
+          "summary": "Update: late Friday Bitcoin fell from near $47,500 to about $41,700 in roughly half an hour, then recovered to about $44,600 by Saturday midday in India. CoinDesk says forced selling of borrowed-money futures drove the slide, about $8.3 billion net since Thursday, much more than spot selling. Traders are watching $40,000.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-04T21:11:00-05:00",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera (with Reuters photo).",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Kyiv"
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T214950Z_632975939_RC281PA6TV5R_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1796442387.jpg?resize=1920%2C1440",
+            "credit": "Valentyn Ogirenko/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+            "alt": "A man stands among the wreckage of a building hit by a missile in Kyiv at night"
+          },
+          "impact": [],
+          "id": "world-kyiv-missile-strike-2026-12-04",
+          "headline": "Russian missile strike on Kyiv kills two and wounds at least 11",
+          "summary": "Russian ballistic missiles hit Kyiv on Friday evening, killing at least two people, the city's military administration said. Mayor Vitali Klitschko put the wounded at 12, including two 16-year-olds, and said people were thought to be trapped at two sites east of the Dnipro. It came a day after a strike on a Kyiv shopping centre killed four.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "It deepens doubts over one of the world's biggest untapped copper-gold projects, already slowed by attacks.",
+          "lead": false,
+          "note": "Single source: Al Jazeera (citing AFP, Reuters). Bugti blames an 'Indian proxy'; India denies backing the group.",
+          "tags": [
+            "Pakistan",
+            "Balochistan",
+            "Barrick",
+            "mining"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Barrick",
+              "level": "low",
+              "dir": "down",
+              "why": "More risk and delay at its 50%-owned Reko Diq project."
+            }
+          ],
+          "id": "world-reko-diq-hostages-2026-12-05",
+          "headline": "Fighters take hostages, including foreigners, at Barrick's Reko Diq mine in Pakistan",
+          "summary": "Armed fighters stormed a camp at the Reko Diq copper-gold project in Balochistan and took several people hostage, Balochistan's chief minister Sarfraz Bugti said. Australia says at least two Australians are among the captives. The Balochistan Liberation Front says it carried out the attack. Barrick, which owns half of the project, confirmed the attack.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "US",
+            "Bolton",
+            "courts"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-bolton-sentenced-2026-12-04",
+          "headline": "Ex-US security adviser John Bolton gets six months in prison over secret papers",
+          "summary": "A federal judge in Maryland sentenced John Bolton, 78, to six months in prison for keeping classified defence information and sharing it with family. The judge refused his plea for probation; prosecutors had sought five years. Bolton pleaded guilty in June and said he was sorry.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T10:22:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/former-us-nsa-john-bolton-sentenced-to-six-months-in-prison/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: SpaceNews.",
+          "tags": [
+            "Varda",
+            "space",
+            "pharma"
+          ],
+          "image": {
+            "url": "https://spacenews.com/wp-content/uploads/2026/12/varda-w7.jpeg",
+            "credit": "Varda Space Industries",
+            "source_url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/",
+            "alt": "Varda's W-7 capsule spacecraft in a clean room before launch"
+          },
+          "impact": [],
+          "id": "built-varda-ninth-capsule-2026-12-04",
+          "headline": "Varda brings home its ninth space factory capsule, its third return in a month",
+          "summary": "Varda Space Industries returned its ninth capsule from orbit on December 4, its third re-entry in a single month. Varda's capsules test making medicines in microgravity and bring the results back to Earth.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T00:43:28+00:00",
+          "sources": [
+            {
+              "name": "SpaceNews",
+              "url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "Non-Farm Employment Change",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-6K",
+      "vs_forecast": "worse",
+      "why": "Jobs fell instead of rising, cutting bets on a big Fed hike and weighing on the dollar.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Unemployment Rate",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "4.0%",
+      "vs_forecast": "better",
+      "why": "The jobless rate dipped, but mainly because fewer people were looking for work.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Average Hourly Earnings m/m",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "worse",
+      "why": "Slower pay growth eases inflation worries and is mildly negative for the dollar.",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Employment Change",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "24.0K",
+      "vs_forecast": "better",
+      "why": "Canada added more jobs than expected, which supports the Canadian dollar.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Unemployment Rate",
+      "date": "2026-12-04T08:30:00-05:00",
+      "impact": "High",
+      "actual": "6.4%",
+      "vs_forecast": "better",
+      "why": "Joblessness fell to 6.4% from 6.7%, though partly as fewer people searched for work.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Prelim UoM Consumer Sentiment",
+      "date": "2026-12-04T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "55.7",
+      "vs_forecast": "better",
+      "why": "US consumer mood hit a 10-month high, a mild support for the dollar.",
+      "source": {
+        "name": "Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}

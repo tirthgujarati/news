@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-05-morning",
+  "edition_id": "2026-12-05-midday",
   "date": "2026-12-05",
-  "slot": "morning",
-  "title": "Saturday Morning Edition",
-  "generated_at": "2026-12-05T07:38:06+05:30",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-05T13:40:28+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$43,414",
-      "change": "-16.36%",
+      "value": "$44,636",
+      "change": "-1.59%",
       "dir": "down",
-      "as_of": "2026-12-05T02:01:22+00:00",
+      "as_of": "2026-12-05T08:08:35+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,28 +289,65 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-asean-e-visa-2026-12-04",
-          "headline": "India offers free 30-day multiple-entry e-visas to citizens of all 11 ASEAN nations",
-          "summary": "Tourism Minister Gajendra Singh Shekhawat said PM Modi launched free 30-day multiple-entry e-visas for visitors from all ASEAN countries. The aim is to make trips cheaper and easier, with a focus on Buddhist pilgrimage sites such as Bodh Gaya, Sarnath and Kushinagar.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
-          "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-04T21:25:00+05:30",
           "tags": [
-            "visa",
-            "ASEAN",
-            "tourism"
+            "Welspun",
+            "textiles",
+            "Gujarat",
+            "exports"
           ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/26.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/",
+            "alt": "PM Narendra Modi speaking by video in front of Indian flags"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Welspun Living",
+              "level": "low",
+              "dir": "up",
+              "why": "A large new plant adds home textile capacity for export."
+            }
+          ],
+          "id": "indian-welspun-kutch-unit-2026-12-05",
+          "headline": "Modi opens Welspun's new home textile unit in Kutch, set to employ over 5,000",
+          "summary": "PM Narendra Modi opened Welspun's new home textile unit in Kutch, Gujarat, by video. He said the plant would make Welspun the world's largest home textile company and create direct jobs for more than 5,000 people. He urged the industry to use India's new free trade deals to export more garments, home furnishings and carpets.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T13:12:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-extends-30-day-multiple-entry-free-e-visas-for-citizens-of-11-asean-countries/"
+              "url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/"
             }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Parliament",
+            "Winter Session"
           ],
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "indian-winter-session-dates-2026-12-05",
+          "headline": "Parliament's Winter Session will run from December 21 to 30",
+          "summary": "Parliamentary Affairs Minister Kiren Rijiju said President Droupadi Murmu has approved calling both Houses for a Winter Session from December 21 to 30. He said the Christmas holiday will be kept in mind when sittings are planned.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T10:30:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/parliaments-winter-session-scheduled-from-december-21-to-30/"
+            }
+          ]
         }
       ]
     },
@@ -319,93 +356,51 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-nasdaq-ai-chip-selloff-2026-12-04",
-          "headline": "Wall Street closes lower as Nvidia sinks 7.8%, wiping out the week's gains",
-          "summary": "Update at the close: the S&P 500 fell 1.5% to 7,297.07, the Nasdaq Composite 2.4% to 24,186.78 and the Dow 396 points (0.8%) to 50,760.79; the Nasdaq 100 lost about 2.6%. Nvidia fell 7.8%, Broadcom 7.9%, AMD 8% and CoreWeave 12.2%, after a report that OpenAI is behind its fourth-quarter revenue targets. Ulta Beauty (+5.9%) and Kroger (+3.8%) rose on strong results.",
-          "why_it_matters": "A deep AI-chip sell-off with Asia's Kospi down 5% on Friday raises the risk of a weak start for tech stocks next week.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-04T22:11:12+00:00",
+          "why_it_matters": "New governance trouble at the market's biggest chip stock, a day after it fell 7.8%, could weigh on the Nasdaq when trading resumes on Monday.",
+          "lead": true,
+          "note": "Single source for the SEC filing details: Al Jazeera. CFO Dive earlier reported the 10-Q was held back over the Huang inquiry.",
           "tags": [
-            "Wall Street",
             "Nvidia",
-            "AI",
-            "chips"
-          ],
-          "sources": [
-            {
-              "name": "AP",
-              "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC"
-            }
+            "Jensen Huang",
+            "SEC",
+            "Congress"
           ],
           "image": {
-            "url": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/3836/files/2026/11/gettyimages-2306070285-1200x675.jpg",
-            "credit": "Michael M. Santiago/Getty Images",
-            "source_url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
-            "alt": "Traders talk on the floor of the New York Stock Exchange"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13733b52d5-1796436795.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+            "alt": "Jensen Huang raises his hand to be sworn in at a US Senate hearing"
           },
           "impact": [
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "high",
-              "dir": "down",
-              "why": "Chip and AI stocks led a 2.6% drop."
-            },
             {
               "on": "company",
               "detail": "Nvidia",
               "level": "high",
               "dir": "down",
-              "why": "Fell 7.8%, the heaviest weight on the market."
+              "why": "A control weakness and a late filing add to the CEO scandal."
             },
             {
               "on": "index",
-              "detail": "S&P 500",
+              "detail": "NASDAQ 100",
               "level": "medium",
               "dir": "down",
-              "why": "Fell 1.5% even though more stocks rose than fell."
+              "why": "Nvidia is the index's largest weight after Friday's chip sell-off."
             }
-          ]
-        },
-        {
-          "id": "us-umich-sentiment-december-2026-12-04",
-          "headline": "US consumer mood climbs to 55.7, a 10-month high; inflation expectations ease",
-          "summary": "The University of Michigan's early December reading rose to 55.7 from 51.0, above the forecast of about 53.4. Shoppers now expect 3.5% inflation over the next year, down from 3.7% in November, AP said.",
-          "why_it_matters": "Lower inflation expectations ease pressure on the Fed to raise rates by more than a quarter point next week.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-04T10:00:00-05:00",
-          "tags": [
-            "US economy",
-            "inflation",
-            "Fed"
           ],
+          "id": "us-nvidia-controls-huang-transcript-2026-12-05",
+          "headline": "Nvidia reports 'material weaknesses' in controls as Huang transcript is released",
+          "summary": "Nvidia told the SEC its internal controls have material weaknesses: senior managers did not report personal relationships as company rules require. It will file its quarterly report late, within a five-day extension. Separately, two House committee chairs released a summary of Jensen Huang's closed-door testimony from December 2. They say he answered \"I don't know\" 122 times and showed \"wilful blindness\" on national security.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
           "sources": [
             {
-              "name": "AP",
-              "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
             },
             {
-              "name": "Advisor Perspectives",
-              "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "rates",
-              "level": "low",
-              "dir": "down",
-              "why": "Softer inflation expectations cut the case for a bigger Fed hike."
+              "name": "CFO Dive",
+              "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
             }
           ]
         }
@@ -421,33 +416,13 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-bitcoin-crash-44k-2026-12-04",
-          "headline": "Bitcoin crashes about 16% to near $43,400, its lowest in nearly three years",
-          "summary": "Bitcoin fell below $46,000 on Friday afternoon and kept sliding to near $43,400 by Saturday morning, about 16% down in 24 hours and wiping out all gains since US spot bitcoin ETFs launched in January 2024. Ether fell about 14% to near $1,365. Lender Maple Finance's CEO told CoinDesk that margin calls are going out across the industry.",
-          "why_it_matters": "A crash this deep forces borrowers who pledged bitcoin to post more cash or sell, which can feed further falls.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
+          "why_it_matters": "Margin calls on Bitcoin-backed loans could trigger more forced selling if the price breaks $40,000.",
+          "lead": false,
           "note": null,
-          "published_at": "2026-12-04T20:33:00-05:00",
           "tags": [
             "Bitcoin",
             "crypto",
-            "ether"
-          ],
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            }
+            "liquidations"
           ],
           "image": null,
           "impact": [
@@ -456,49 +431,23 @@
               "detail": "Bitcoin",
               "level": "high",
               "dir": "down",
-              "why": "Fell about 16% in a day to its lowest since early 2024."
-            },
-            {
-              "on": "crypto",
-              "detail": "Ether",
-              "level": "high",
-              "dir": "down",
-              "why": "Fell about 14% to near $1,365."
+              "why": "Leveraged positions are still being closed out near three-year lows."
             }
-          ]
-        },
-        {
-          "id": "commodities-brent-falls-88-2026-12-04",
-          "headline": "Brent pares its slide, ending about 1.4% lower near $91.6",
-          "summary": "Update: Brent recovered from the near-$88 level seen on Friday evening to end the day down 1.4% at about $91.63 a barrel, AP said; WTI ended near $83.07. Brent has swung between roughly $72 and $114 since the war with Iran began in February.",
-          "why_it_matters": "The drop was much smaller than it looked earlier, so the relief for India's oil import bill is modest.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "Corrects our evening figure: the near-$88 level was intraday, not the close.",
-          "published_at": "2026-12-04T22:11:12+00:00",
-          "tags": [
-            "oil",
-            "Brent"
           ],
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin hits about $41,700 in a fast drop, then steadies near $44,600",
+          "summary": "Update: late Friday Bitcoin fell from near $47,500 to about $41,700 in roughly half an hour, then recovered to about $44,600 by Saturday midday in India. CoinDesk says forced selling of borrowed-money futures drove the slide, about $8.3 billion net since Thursday, much more than spot selling. Traders are watching $40,000.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-04T21:11:00-05:00",
           "sources": [
             {
-              "name": "AP",
-              "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "down",
-              "why": "Brent ended 1.4% lower for the day."
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
             }
           ]
         }
@@ -509,87 +458,90 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-us-f16-crash-hormuz-2026-12-04",
-          "headline": "US F-16 crashes near the Strait of Hormuz; Trump says the pilot was rescued",
-          "summary": "A US Air Force F-16 went down near the Strait of Hormuz on Friday. President Trump said the pilot was rescued in good condition and that it was not yet clear whether the jet was hit or had a technical fault. The cause is under investigation.",
-          "why_it_matters": "If Iran shot the jet down, it would mark a fresh escalation around the world's key oil route.",
-          "importance": 4,
+          "why_it_matters": null,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-05T00:00:42+00:00",
+          "note": "Single source: Al Jazeera (with Reuters photo).",
           "tags": [
-            "Iran war",
-            "Hormuz",
-            "US military"
+            "Ukraine",
+            "Russia",
+            "Kyiv"
           ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T214950Z_632975939_RC281PA6TV5R_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1796442387.jpg?resize=1920%2C1440",
+            "credit": "Valentyn Ogirenko/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+            "alt": "A man stands among the wreckage of a building hit by a missile in Kyiv at night"
+          },
+          "impact": [],
+          "id": "world-kyiv-missile-strike-2026-12-04",
+          "headline": "Russian missile strike on Kyiv kills two and wounds at least 11",
+          "summary": "Russian ballistic missiles hit Kyiv on Friday evening, killing at least two people, the city's military administration said. Mayor Vitali Klitschko put the wounded at 12, including two 16-year-olds, and said people were thought to be trapped at two sites east of the Dnipro. It came a day after a strike on a Kyiv shopping centre killed four.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-            },
-            {
-              "name": "USA Today",
-              "url": "https://www.yahoo.com/news/us/articles/us-pilot-rescued-f-16-000042258.html"
-            },
-            {
-              "name": "Bloomberg",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz"
+              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         },
         {
-          "id": "world-houthis-riyadh-third-night-2026-12-05",
-          "headline": "Saudi-led coalition says it downed a Houthi missile aimed at Riyadh, third night running",
-          "summary": "Yemen's Houthis targeted the Saudi capital Riyadh for a third straight night, and the Saudi-led coalition says its air defences intercepted and destroyed a ballistic missile aimed at the city. No damage was reported.",
-          "why_it_matters": null,
-          "importance": 3,
+          "why_it_matters": "It deepens doubts over one of the world's biggest untapped copper-gold projects, already slowed by attacks.",
           "lead": false,
-          "verified": false,
-          "note": "Claim by the Saudi-led coalition; single source: Al Jazeera.",
-          "published_at": "2026-12-05T00:00:00+03:00",
+          "note": "Single source: Al Jazeera (citing AFP, Reuters). Bugti blames an 'Indian proxy'; India denies backing the group.",
           "tags": [
-            "Saudi Arabia",
-            "Houthis",
-            "Yemen"
+            "Pakistan",
+            "Balochistan",
+            "Barrick",
+            "mining"
           ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Barrick",
+              "level": "low",
+              "dir": "down",
+              "why": "More risk and delay at its 50%-owned Reko Diq project."
+            }
+          ],
+          "id": "world-reko-diq-hostages-2026-12-05",
+          "headline": "Fighters take hostages, including foreigners, at Barrick's Reko Diq mine in Pakistan",
+          "summary": "Armed fighters stormed a camp at the Reko Diq copper-gold project in Balochistan and took several people hostage, Balochistan's chief minister Sarfraz Bugti said. Australia says at least two Australians are among the captives. The Balochistan Liberation Front says it carried out the attack. Barrick, which owns half of the project, confirmed the attack.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-05T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+              "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         },
         {
-          "id": "world-venezuela-gonzalez-returns-2026-12-04",
-          "headline": "Venezuelan opposition leader Edmundo González returns home after two years in exile",
-          "summary": "Edmundo González, 77, landed at Caracas airport to a crowd of cheering supporters. Interim President Delcy Rodríguez called for unity and pledged that all political prisoners would be freed by the end of the year.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-04T00:00:00+03:00",
+          "note": "Single source: All India Radio.",
           "tags": [
-            "Venezuela",
-            "opposition"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile"
-            }
+            "US",
+            "Bolton",
+            "courts"
           ],
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "world-bolton-sentenced-2026-12-04",
+          "headline": "Ex-US security adviser John Bolton gets six months in prison over secret papers",
+          "summary": "A federal judge in Maryland sentenced John Bolton, 78, to six months in prison for keeping classified defence information and sharing it with family. The judge refused his plea for probation; prosecutors had sought five years. Bolton pleaded guilty in June and said he was sorry.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T10:22:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/former-us-nsa-john-bolton-sentenced-to-six-months-in-prison/"
+            }
+          ]
         }
       ]
     },
@@ -598,37 +550,33 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-mda-chorus-radar-satellites-2026-12-04",
-          "headline": "MDA Space launches two radar satellites for its CHORUS Earth-watching constellation",
-          "summary": "A SpaceX Falcon 9 carried two radar imaging satellites for Canada's MDA Space into orbit on Friday. A C-band satellite scans wide areas while an X-band one trails it to take sharp close-ups of chosen targets; with RADARSAT-2 they form the CHORUS system, which MDA expects to start commercial service in 2027.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-04T17:50:00+00:00",
+          "note": "Single source: SpaceNews.",
           "tags": [
+            "Varda",
             "space",
-            "satellites",
-            "radar"
-          ],
-          "sources": [
-            {
-              "name": "MDA Space",
-              "url": "https://finance.yahoo.com/technology/articles/mda-space-successfully-launches-satellites-175000382.html"
-            },
-            {
-              "name": "Via Satellite",
-              "url": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/"
-            }
+            "pharma"
           ],
           "image": {
-            "url": "https://www.satellitetoday.com/wp-content/uploads/2026/12/SpaceX-MDA-Chorus.jpeg",
-            "credit": "SpaceX",
-            "source_url": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/",
-            "alt": "A SpaceX Falcon 9 rocket lifts off carrying the MDA CHORUS satellites"
+            "url": "https://spacenews.com/wp-content/uploads/2026/12/varda-w7.jpeg",
+            "credit": "Varda Space Industries",
+            "source_url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/",
+            "alt": "Varda's W-7 capsule spacecraft in a clean room before launch"
           },
-          "impact": []
+          "impact": [],
+          "id": "built-varda-ninth-capsule-2026-12-04",
+          "headline": "Varda brings home its ninth space factory capsule, its third return in a month",
+          "summary": "Varda Space Industries returned its ninth capsule from orbit on December 4, its third re-entry in a single month. Varda's capsules test making medicines in microgravity and bring the results back to Earth.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-05T00:43:28+00:00",
+          "sources": [
+            {
+              "name": "SpaceNews",
+              "url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/"
+            }
+          ]
         }
       ]
     }
@@ -698,19 +646,6 @@
       "source": {
         "name": "Statistics Canada",
         "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Prelim UoM Consumer Sentiment",
-      "date": "2026-12-04T10:00:00-05:00",
-      "impact": "Medium",
-      "actual": "55.7",
-      "vs_forecast": "better",
-      "why": "US consumer mood hit a 10-month high, a mild support for the dollar.",
-      "source": {
-        "name": "Advisor Perspectives",
-        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
       }
     },
     {
