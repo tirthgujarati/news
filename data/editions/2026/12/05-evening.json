@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-05-evening",
+  "date": "2026-12-05",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-05T20:44:38+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,796.94",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:02:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,733.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,037.35",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:45:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,895.39",
+      "change": "-2.59%",
+      "dir": "down",
+      "as_of": "2026-12-04T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:48:34+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,772.90",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,300.25",
+      "change": "-1.55%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-04T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.68",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:51:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0830",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2988",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.71",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.94",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "RBI",
+        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,820.1",
+      "change": "+1.30%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.50",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.44",
+      "change": "-1.61%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$42,660",
+      "change": "-16.45%",
+      "dir": "down",
+      "as_of": "2026-12-05T15:10:50+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-goyal-canada-cepa-talks-2026-12-05",
+          "headline": "Goyal and Canada's trade minister Sidhu push to speed up India-Canada trade deal",
+          "summary": "Commerce Minister Piyush Goyal met Canada's International Trade Minister Maninder Sidhu in New Delhi. They discussed moving faster on a comprehensive economic partnership agreement (CEPA), more market access and more investment both ways. The talks come ahead of PM Modi's planned visit to Canada. No terms or dates were given.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-05T20:33:00+05:30",
+          "tags": [
+            "Canada",
+            "trade deal",
+            "CEPA",
+            "Goyal"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HYxccMAbIAA0fwL-scaled.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/",
+            "alt": "Piyush Goyal and Maninder Sidhu pose in front of Indian and Canadian flags"
+          },
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-nasdaq-23-hour-trading-2026-12-05",
+          "headline": "Nasdaq starts near round-the-clock US stock trading on Sunday night",
+          "summary": "Nasdaq will trade US stocks 23 hours a day, five days a week, from 9 pm ET on Sunday, December 6 (7:30 am IST Monday). A new overnight session from 9 pm to 4 am ET is added to the pre-market, regular and after-hours sessions, with a one-hour break each day and no weekend trading. NYSE Arca starts its own overnight session the same night.",
+          "why_it_matters": "The new overnight session runs from 7:30 am to 2:30 pm IST, so US stocks can be traded during Indian market hours for the first time on a main exchange.",
+          "importance": 4,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-05T16:03:00+05:30",
+          "tags": [
+            "Nasdaq",
+            "NYSE Arca",
+            "overnight trading",
+            "23/5"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/nasdaq-to-extend-us-stock-market-trading-to-23-hours-a-day/"
+            },
+            {
+              "name": "24/7 Wall St",
+              "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+            },
+            {
+              "name": "Nasdaq",
+              "url": "https://www.nasdaq.com/23-5-trading"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin slides again on Saturday, briefly near $41,000, now about $42,500",
+          "summary": "Update: Bitcoin gave up its Saturday-morning bounce and fell from about $45,000 to a low near $41,000 in the afternoon, India time, before steadying around $42,500. It is down about 16% in 24 hours and near its lowest in almost three years. Traders are watching the $40,000 level.",
+          "why_it_matters": "A break below $40,000 could set off more forced selling of borrowed-money positions and Bitcoin-backed loans.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Lows differ slightly by data source: Yahoo Finance about $40,876, CoinGecko about $41,034.",
+          "published_at": "2026-12-05T20:42:00+05:30",
+          "tags": [
+            "Bitcoin",
+            "crypto",
+            "sell-off"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "high",
+              "dir": "down",
+              "why": "Fresh lows on thin weekend trade keep leveraged holders under pressure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-houthis-farasan-sanaa-2026-12-05",
+          "headline": "Saudi-led coalition says Houthi missile hit a Red Sea port pier; jets strike Sanaa",
+          "summary": "The Saudi-led coalition says a Houthi ballistic missile hit a floating pier at a port in the Farasan Islands off Jizan on Saturday, causing limited damage and no casualties. It says it also downed a drone aimed at the south and two drones fired at Riyadh overnight. Coalition air raids hit Sanaa; Houthi-run media say 12 people were hurt there.",
+          "why_it_matters": "Houthi strikes on Saudi Red Sea ports add to risks for Gulf shipping and oil supply while the US-Iran war goes on.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Damage and casualty figures are claims by each side.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "Yemen",
+            "Houthis",
+            "Saudi Arabia",
+            "Red Sea"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+            "alt": "Armed Houthi supporters chant at a rally in Sanaa against the Saudi-led coalition"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Strikes on Saudi Red Sea ports add a small supply-risk premium."
+            }
+          ]
+        },
+        {
+          "id": "world-china-tunnel-fire-2026-12-05",
+          "headline": "Chinese state TV says truck fire in a Fujian motorway tunnel killed 26",
+          "summary": "A burning semitrailer in the Jikeng tunnel near Ningde, Fujian, killed 26 people late on Friday, state broadcaster CCTV said; most were on a bus stuck behind it. CCTV says the driver unhooked his cab and drove off, leaving the trailer burning, and has been arrested. The fire is out and an investigation has begun.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing CCTV.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "China",
+            "Fujian",
+            "tunnel fire"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-waltz-press-secretary-2026-12-05",
+          "headline": "Trump names UN envoy Mike Waltz as White House press secretary from January 1",
+          "summary": "President Trump picked Mike Waltz, his ambassador to the UN, to be White House press secretary from January 1, the third of his second term. The job has been empty since Karoline Leavitt left in August and her successor was fired within a week. A new UN envoy will be named later.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "US",
+            "Trump",
+            "Waltz",
+            "White House"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-gambia-election-2026-12-05",
+          "headline": "The Gambia votes for president; Barrow seeks a third term, results due Sunday",
+          "summary": "About 1.1 million registered voters in The Gambia chose a president on Saturday. Incumbent Adama Barrow, favoured in polls, faces six rivals led by his former deputy Ousainou Darboe. The electoral commission is expected to announce results on Sunday night.",
+          "why_it_matters": null,
+          "importance": 1,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "Gambia",
+            "election",
+            "Africa"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Nasdaq and NYSE Arca start 23-hour trading at 9 pm ET (7:30 am IST Monday)",
+          "section": "us"
+        },
+        {
+          "text": "Israel: Eisenkot's deadline to form a government",
+          "section": "world"
+        },
+        {
+          "text": "The Gambia: presidential election results expected",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "text": "Manipur Assembly session begins",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}

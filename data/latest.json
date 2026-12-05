@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-05-midday",
+  "edition_id": "2026-12-05-evening",
   "date": "2026-12-05",
-  "slot": "midday",
-  "title": "Saturday Midday Edition",
-  "generated_at": "2026-12-05T13:40:28+05:30",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-05T20:44:38+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,13 +273,13 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$44,636",
-      "change": "-1.59%",
+      "value": "$42,660",
+      "change": "-16.45%",
       "dir": "down",
-      "as_of": "2026-12-05T08:08:35+00:00",
+      "as_of": "2026-12-05T15:10:50+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BTC-USD"
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
       }
     }
   ],
@@ -289,65 +289,34 @@
       "title": "India & Markets",
       "stories": [
         {
+          "id": "indian-goyal-canada-cepa-talks-2026-12-05",
+          "headline": "Goyal and Canada's trade minister Sidhu push to speed up India-Canada trade deal",
+          "summary": "Commerce Minister Piyush Goyal met Canada's International Trade Minister Maninder Sidhu in New Delhi. They discussed moving faster on a comprehensive economic partnership agreement (CEPA), more market access and more investment both ways. The talks come ahead of PM Modi's planned visit to Canada. No terms or dates were given.",
           "why_it_matters": null,
+          "importance": 3,
           "lead": false,
+          "verified": false,
           "note": "Single source: All India Radio.",
+          "published_at": "2026-12-05T20:33:00+05:30",
           "tags": [
-            "Welspun",
-            "textiles",
-            "Gujarat",
-            "exports"
+            "Canada",
+            "trade deal",
+            "CEPA",
+            "Goyal"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/"
+            }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/26.png",
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HYxccMAbIAA0fwL-scaled.jpg",
             "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/",
-            "alt": "PM Narendra Modi speaking by video in front of Indian flags"
+            "source_url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/",
+            "alt": "Piyush Goyal and Maninder Sidhu pose in front of Indian and Canadian flags"
           },
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Welspun Living",
-              "level": "low",
-              "dir": "up",
-              "why": "A large new plant adds home textile capacity for export."
-            }
-          ],
-          "id": "indian-welspun-kutch-unit-2026-12-05",
-          "headline": "Modi opens Welspun's new home textile unit in Kutch, set to employ over 5,000",
-          "summary": "PM Narendra Modi opened Welspun's new home textile unit in Kutch, Gujarat, by video. He said the plant would make Welspun the world's largest home textile company and create direct jobs for more than 5,000 people. He urged the industry to use India's new free trade deals to export more garments, home furnishings and carpets.",
-          "importance": 2,
-          "verified": false,
-          "published_at": "2026-12-05T13:12:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-inaugurates-welspun-home-textile-unit-in-kutch/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "note": "Single source: All India Radio.",
-          "tags": [
-            "Parliament",
-            "Winter Session"
-          ],
-          "image": null,
-          "impact": [],
-          "id": "indian-winter-session-dates-2026-12-05",
-          "headline": "Parliament's Winter Session will run from December 21 to 30",
-          "summary": "Parliamentary Affairs Minister Kiren Rijiju said President Droupadi Murmu has approved calling both Houses for a Winter Session from December 21 to 30. He said the Christmas holiday will be kept in mind when sittings are planned.",
-          "importance": 2,
-          "verified": false,
-          "published_at": "2026-12-05T10:30:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/parliaments-winter-session-scheduled-from-december-21-to-30/"
-            }
-          ]
+          "impact": []
         }
       ]
     },
@@ -356,53 +325,37 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "New governance trouble at the market's biggest chip stock, a day after it fell 7.8%, could weigh on the Nasdaq when trading resumes on Monday.",
-          "lead": true,
-          "note": "Single source for the SEC filing details: Al Jazeera. CFO Dive earlier reported the 10-Q was held back over the Huang inquiry.",
-          "tags": [
-            "Nvidia",
-            "Jensen Huang",
-            "SEC",
-            "Congress"
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13733b52d5-1796436795.jpg?resize=1920%2C1440",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
-            "alt": "Jensen Huang raises his hand to be sworn in at a US Senate hearing"
-          },
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Nvidia",
-              "level": "high",
-              "dir": "down",
-              "why": "A control weakness and a late filing add to the CEO scandal."
-            },
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "down",
-              "why": "Nvidia is the index's largest weight after Friday's chip sell-off."
-            }
-          ],
-          "id": "us-nvidia-controls-huang-transcript-2026-12-05",
-          "headline": "Nvidia reports 'material weaknesses' in controls as Huang transcript is released",
-          "summary": "Nvidia told the SEC its internal controls have material weaknesses: senior managers did not report personal relationships as company rules require. It will file its quarterly report late, within a five-day extension. Separately, two House committee chairs released a summary of Jensen Huang's closed-door testimony from December 2. They say he answered \"I don't know\" 122 times and showed \"wilful blindness\" on national security.",
+          "id": "us-nasdaq-23-hour-trading-2026-12-05",
+          "headline": "Nasdaq starts near round-the-clock US stock trading on Sunday night",
+          "summary": "Nasdaq will trade US stocks 23 hours a day, five days a week, from 9 pm ET on Sunday, December 6 (7:30 am IST Monday). A new overnight session from 9 pm to 4 am ET is added to the pre-market, regular and after-hours sessions, with a one-hour break each day and no weekend trading. NYSE Arca starts its own overnight session the same night.",
+          "why_it_matters": "The new overnight session runs from 7:30 am to 2:30 pm IST, so US stocks can be traded during Indian market hours for the first time on a main exchange.",
           "importance": 4,
-          "verified": false,
-          "published_at": "2026-12-05T00:00:00+00:00",
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-05T16:03:00+05:30",
+          "tags": [
+            "Nasdaq",
+            "NYSE Arca",
+            "overnight trading",
+            "23/5"
+          ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/nasdaq-to-extend-us-stock-market-trading-to-23-hours-a-day/"
             },
             {
-              "name": "CFO Dive",
-              "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+              "name": "24/7 Wall St",
+              "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+            },
+            {
+              "name": "Nasdaq",
+              "url": "https://www.nasdaq.com/23-5-trading"
             }
-          ]
+          ],
+          "image": null,
+          "impact": []
         }
       ]
     },
@@ -416,13 +369,33 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Margin calls on Bitcoin-backed loans could trigger more forced selling if the price breaks $40,000.",
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin slides again on Saturday, briefly near $41,000, now about $42,500",
+          "summary": "Update: Bitcoin gave up its Saturday-morning bounce and fell from about $45,000 to a low near $41,000 in the afternoon, India time, before steadying around $42,500. It is down about 16% in 24 hours and near its lowest in almost three years. Traders are watching the $40,000 level.",
+          "why_it_matters": "A break below $40,000 could set off more forced selling of borrowed-money positions and Bitcoin-backed loans.",
+          "importance": 4,
           "lead": false,
-          "note": null,
+          "verified": true,
+          "note": "Lows differ slightly by data source: Yahoo Finance about $40,876, CoinGecko about $41,034.",
+          "published_at": "2026-12-05T20:42:00+05:30",
           "tags": [
             "Bitcoin",
             "crypto",
-            "liquidations"
+            "sell-off"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+            }
           ],
           "image": null,
           "impact": [
@@ -431,23 +404,7 @@
               "detail": "Bitcoin",
               "level": "high",
               "dir": "down",
-              "why": "Leveraged positions are still being closed out near three-year lows."
-            }
-          ],
-          "id": "commodities-bitcoin-crash-44k-2026-12-04",
-          "headline": "Bitcoin hits about $41,700 in a fast drop, then steadies near $44,600",
-          "summary": "Update: late Friday Bitcoin fell from near $47,500 to about $41,700 in roughly half an hour, then recovered to about $44,600 by Saturday midday in India. CoinDesk says forced selling of borrowed-money futures drove the slide, about $8.3 billion net since Thursday, much more than spot selling. Traders are watching $40,000.",
-          "importance": 4,
-          "verified": true,
-          "published_at": "2026-12-04T21:11:00-05:00",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
+              "why": "Fresh lows on thin weekend trade keep leveraged holders under pressure."
             }
           ]
         }
@@ -458,217 +415,150 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": null,
+          "id": "world-houthis-farasan-sanaa-2026-12-05",
+          "headline": "Saudi-led coalition says Houthi missile hit a Red Sea port pier; jets strike Sanaa",
+          "summary": "The Saudi-led coalition says a Houthi ballistic missile hit a floating pier at a port in the Farasan Islands off Jizan on Saturday, causing limited damage and no casualties. It says it also downed a drone aimed at the south and two drones fired at Riyadh overnight. Coalition air raids hit Sanaa; Houthi-run media say 12 people were hurt there.",
+          "why_it_matters": "Houthi strikes on Saudi Red Sea ports add to risks for Gulf shipping and oil supply while the US-Iran war goes on.",
+          "importance": 3,
           "lead": false,
-          "note": "Single source: Al Jazeera (with Reuters photo).",
+          "verified": false,
+          "note": "Single source: Al Jazeera. Damage and casualty figures are claims by each side.",
+          "published_at": "2026-12-05T00:00:00+00:00",
           "tags": [
-            "Ukraine",
-            "Russia",
-            "Kyiv"
+            "Yemen",
+            "Houthis",
+            "Saudi Arabia",
+            "Red Sea"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+            }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T214950Z_632975939_RC281PA6TV5R_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1796442387.jpg?resize=1920%2C1440",
-            "credit": "Valentyn Ogirenko/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
-            "alt": "A man stands among the wreckage of a building hit by a missile in Kyiv at night"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+            "alt": "Armed Houthi supporters chant at a rally in Sanaa against the Saudi-led coalition"
           },
-          "impact": [],
-          "id": "world-kyiv-missile-strike-2026-12-04",
-          "headline": "Russian missile strike on Kyiv kills two and wounds at least 11",
-          "summary": "Russian ballistic missiles hit Kyiv on Friday evening, killing at least two people, the city's military administration said. Mayor Vitali Klitschko put the wounded at 12, including two 16-year-olds, and said people were thought to be trapped at two sites east of the Dnipro. It came a day after a strike on a Kyiv shopping centre killed four.",
-          "importance": 3,
-          "verified": false,
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "It deepens doubts over one of the world's biggest untapped copper-gold projects, already slowed by attacks.",
-          "lead": false,
-          "note": "Single source: Al Jazeera (citing AFP, Reuters). Bugti blames an 'Indian proxy'; India denies backing the group.",
-          "tags": [
-            "Pakistan",
-            "Balochistan",
-            "Barrick",
-            "mining"
-          ],
-          "image": null,
           "impact": [
             {
-              "on": "company",
-              "detail": "Barrick",
+              "on": "oil",
+              "detail": "Brent",
               "level": "low",
-              "dir": "down",
-              "why": "More risk and delay at its 50%-owned Reko Diq project."
-            }
-          ],
-          "id": "world-reko-diq-hostages-2026-12-05",
-          "headline": "Fighters take hostages, including foreigners, at Barrick's Reko Diq mine in Pakistan",
-          "summary": "Armed fighters stormed a camp at the Reko Diq copper-gold project in Balochistan and took several people hostage, Balochistan's chief minister Sarfraz Bugti said. Australia says at least two Australians are among the captives. The Balochistan Liberation Front says it carried out the attack. Barrick, which owns half of the project, confirmed the attack.",
-          "importance": 3,
-          "verified": false,
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
+              "dir": "up",
+              "why": "Strikes on Saudi Red Sea ports add a small supply-risk premium."
             }
           ]
         },
         {
+          "id": "world-china-tunnel-fire-2026-12-05",
+          "headline": "Chinese state TV says truck fire in a Fujian motorway tunnel killed 26",
+          "summary": "A burning semitrailer in the Jikeng tunnel near Ningde, Fujian, killed 26 people late on Friday, state broadcaster CCTV said; most were on a bus stuck behind it. CCTV says the driver unhooked his cab and drove off, leaving the trailer burning, and has been arrested. The fire is out and an investigation has begun.",
           "why_it_matters": null,
-          "lead": false,
-          "note": "Single source: All India Radio.",
-          "tags": [
-            "US",
-            "Bolton",
-            "courts"
-          ],
-          "image": null,
-          "impact": [],
-          "id": "world-bolton-sentenced-2026-12-04",
-          "headline": "Ex-US security adviser John Bolton gets six months in prison over secret papers",
-          "summary": "A federal judge in Maryland sentenced John Bolton, 78, to six months in prison for keeping classified defence information and sharing it with family. The judge refused his plea for probation; prosecutors had sought five years. Bolton pleaded guilty in June and said he was sorry.",
           "importance": 2,
+          "lead": false,
           "verified": false,
-          "published_at": "2026-12-05T10:22:00+05:30",
+          "note": "Single source: Al Jazeera, citing CCTV.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "China",
+            "Fujian",
+            "tunnel fire"
+          ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/former-us-nsa-john-bolton-sentenced-to-six-months-in-prison/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
             }
-          ]
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-waltz-press-secretary-2026-12-05",
+          "headline": "Trump names UN envoy Mike Waltz as White House press secretary from January 1",
+          "summary": "President Trump picked Mike Waltz, his ambassador to the UN, to be White House press secretary from January 1, the third of his second term. The job has been empty since Karoline Leavitt left in August and her successor was fired within a week. A new UN envoy will be named later.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "US",
+            "Trump",
+            "Waltz",
+            "White House"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-gambia-election-2026-12-05",
+          "headline": "The Gambia votes for president; Barrow seeks a third term, results due Sunday",
+          "summary": "About 1.1 million registered voters in The Gambia chose a president on Saturday. Incumbent Adama Barrow, favoured in polls, faces six rivals led by his former deputy Ousainou Darboe. The electoral commission is expected to announce results on Sunday night.",
+          "why_it_matters": null,
+          "importance": 1,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+00:00",
+          "tags": [
+            "Gambia",
+            "election",
+            "Africa"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+            }
+          ],
+          "image": null,
+          "impact": []
         }
       ]
     },
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "note": "Single source: SpaceNews.",
-          "tags": [
-            "Varda",
-            "space",
-            "pharma"
-          ],
-          "image": {
-            "url": "https://spacenews.com/wp-content/uploads/2026/12/varda-w7.jpeg",
-            "credit": "Varda Space Industries",
-            "source_url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/",
-            "alt": "Varda's W-7 capsule spacecraft in a clean room before launch"
-          },
-          "impact": [],
-          "id": "built-varda-ninth-capsule-2026-12-04",
-          "headline": "Varda brings home its ninth space factory capsule, its third return in a month",
-          "summary": "Varda Space Industries returned its ninth capsule from orbit on December 4, its third re-entry in a single month. Varda's capsules test making medicines in microgravity and bring the results back to Earth.",
-          "importance": 2,
-          "verified": false,
-          "published_at": "2026-12-05T00:43:28+00:00",
-          "sources": [
-            {
-              "name": "SpaceNews",
-              "url": "https://spacenews.com/varda-completes-third-reentry-in-one-month/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
-  "forex_results": [
-    {
-      "country": "USD",
-      "title": "Non-Farm Employment Change",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "actual": "-6K",
-      "vs_forecast": "worse",
-      "why": "Jobs fell instead of rising, cutting bets on a big Fed hike and weighing on the dollar.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Unemployment Rate",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "actual": "4.0%",
-      "vs_forecast": "better",
-      "why": "The jobless rate dipped, but mainly because fewer people were looking for work.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Average Hourly Earnings m/m",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "actual": "0.2%",
-      "vs_forecast": "worse",
-      "why": "Slower pay growth eases inflation worries and is mildly negative for the dollar.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-      }
-    },
-    {
-      "country": "CAD",
-      "title": "Employment Change",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "actual": "24.0K",
-      "vs_forecast": "better",
-      "why": "Canada added more jobs than expected, which supports the Canadian dollar.",
-      "source": {
-        "name": "Statistics Canada",
-        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
-      }
-    },
-    {
-      "country": "CAD",
-      "title": "Unemployment Rate",
-      "date": "2026-12-04T08:30:00-05:00",
-      "impact": "High",
-      "actual": "6.4%",
-      "vs_forecast": "better",
-      "why": "Joblessness fell to 6.4% from 6.7%, though partly as fewer people searched for work.",
-      "source": {
-        "name": "Statistics Canada",
-        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Prelim UoM Consumer Sentiment",
-      "date": "2026-12-04T10:00:00-05:00",
-      "impact": "Medium",
-      "actual": "55.7",
-      "vs_forecast": "better",
-      "why": "US consumer mood hit a 10-month high, a mild support for the dollar.",
-      "source": {
-        "name": "Advisor Perspectives",
-        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report"
-      }
-    }
-  ],
+  "forex_results": [],
   "week_ahead": [
     {
       "date": "2026-12-06",
       "events": [
         {
+          "text": "Nasdaq and NYSE Arca start 23-hour trading at 9 pm ET (7:30 am IST Monday)",
+          "section": "us"
+        },
+        {
           "text": "Israel: Eisenkot's deadline to form a government",
           "section": "world"
+        },
+        {
+          "text": "The Gambia: presidential election results expected",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "text": "Manipur Assembly session begins",
+          "section": "indian"
         }
       ]
     },
