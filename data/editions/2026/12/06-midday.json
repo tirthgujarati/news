@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06-midday",
+  "date": "2026-12-06",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-06T13:39:57+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,796.94",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:02:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,733.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,037.35",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:45:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,895.39",
+      "change": "-2.59%",
+      "dir": "down",
+      "as_of": "2026-12-04T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:48:34+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,772.90",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,300.25",
+      "change": "-1.55%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-04T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.68",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:51:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0830",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2988",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.71",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.94",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "RBI",
+        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,820.1",
+      "change": "+1.30%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.50",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.44",
+      "change": "-1.61%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$43,952",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-06T08:07:17+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio. Provisional trends as of 11:40 AM; final results awaited.",
+          "image": null,
+          "impact": [],
+          "id": "indian-ladakh-hill-council-results-2026-12-06",
+          "headline": "Congress leads early count in Ladakh's first eight-council hill polls",
+          "summary": "Votes are being counted for Ladakh's eight Autonomous Hill Development Councils. By 11:40 AM, trends or results were in for 93 of 100 seats: Congress 48, independents 24, BJP 17 and National Conference 4. Congress leads in Leh, Changthang, Sham and Nubra; independents in Kargil and Sankoo; BJP in Zanskar.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-06T13:18:00+05:30",
+          "tags": [
+            "Ladakh",
+            "LAHDC",
+            "elections",
+            "Congress",
+            "BJP"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/vote-counting-for-lahdc-elections-to-be-taken-up-today/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "id": "indian-israel-fta-jerusalem-2026-12-06",
+          "headline": "India and Israel resume free trade talks in Jerusalem",
+          "summary": "A new round of India-Israel free trade agreement talks starts in Jerusalem on Sunday, after two rounds in New Delhi. Negotiators will cover tariff cuts, market access, services trade and intellectual property. India's goods trade with Israel was $3.93 billion last fiscal year, and a bilateral investment treaty took effect in July.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T08:47:00+05:30",
+          "tags": [
+            "trade",
+            "Israel",
+            "FTA"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-israel-to-resume-fta-negotiations-in-jerusalem-today-focusing-on-tariff-cuts-market-access-and-services-trade/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "A direct Houthi threat to Saudi Aramco adds to Gulf supply risk while Hormuz tanker attacks are already lifting the oil risk premium.",
+          "lead": true,
+          "note": "Houthi claims of heavy damage on Farasan and in Riyadh are not independently confirmed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+            "alt": "Houthi supporters raise rifles and daggers at a protest in Sanaa"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Threats against Aramco add a supply-risk premium to Gulf crude."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer oil would raise India's import bill and weigh on the rupee."
+            }
+          ],
+          "id": "world-houthis-farasan-sanaa-2026-12-05",
+          "headline": "Houthis threaten Aramco's Riyadh office as Saudi-led coalition vows 'decisive' response",
+          "summary": "Update: after Saturday's missile hit on a Farasan port pier, the Saudi-led coalition announced a \"decisive military response\" and told civilians to leave the Yemen Petroleum Company's al-Sabaha fuel site in Sanaa. Houthi spokesman Yahya Saree says the group will strike Aramco's Riyadh offices and the Al Faisaliah tower if Sanaa is hit, and warned airlines that Saudi airspace is unsafe.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-05T20:55:00+05:30",
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Aramco",
+            "Yemen",
+            "Red Sea"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/saudi-led-coalition-announces-military-response-after-houthi-attacks-on-farasan-island/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+            },
+            {
+              "name": "TRT World",
+              "url": "https://www.trtworld.com/article/eb952a59c22d"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A regional push to restart US-Iran talks is the main path to easing the Hormuz risk that keeps oil high.",
+          "lead": false,
+          "note": "Reports differ: some outlets describe only a four-nation meeting (Saudi Arabia, Egypt, Pakistan, Turkiye); Iran's attendance rests on Saudi and Egyptian accounts.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "down",
+              "why": "Any opening for US-Iran talks would ease Hormuz supply fears."
+            }
+          ],
+          "id": "world-doha-regional-ministers-2026-12-06",
+          "headline": "Saudi Arabia says six regional ministers, including Iran's, back more diplomacy in Doha",
+          "summary": "Saudi Arabia says the foreign ministers of Saudi Arabia, Iran, Turkiye, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and called for stronger efforts to calm the region. Egypt's Ahram Online says they discussed reviving US-Iran talks. Iran's Abbas Araghchi says a lack of trust is the main obstacle to ending the war with the US.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "Doha Forum",
+            "Iran war",
+            "Saudi Arabia",
+            "diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+            },
+            {
+              "name": "Ahram Online",
+              "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585181"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "id": "world-israel-eisenkot-deadline-2026-12-06",
+          "headline": "Ultra-Orthodox leaders weigh Eisenkot's offer hours before his coalition deadline",
+          "summary": "Update: leaders of the ultra-Orthodox UTJ party met to discuss Gadi Eisenkot's coalition offer, which centres on military-service exemptions. Eisenkot's bloc holds 47 of 120 seats and must tell President Herzog by 11:59 pm Israel time on Sunday (3:29 am IST Monday) that he has a government. He has promised a minority emergency government if he falls short.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Eisenkot",
+            "coalition",
+            "UTJ"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Claim by Israel; single source: Al Jazeera. Hamas has not confirmed.",
+          "image": null,
+          "impact": [],
+          "id": "world-israel-hamas-sabih-2026-12-06",
+          "headline": "Israel says it killed Hamas military chief Nafez Sabih in Gaza City strike",
+          "summary": "Prime Minister Netanyahu and Defence Minister Katz say an air strike on a Gaza City apartment killed Nafez Sabih, whom they call head of Hamas's armed wing. A hospital source told Al Jazeera at least four people were killed. Hamas has not commented; a relative confirmed his death.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Gaza",
+            "Hamas"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "id": "world-drc-uvira-fighting-2026-12-06",
+          "headline": "Fighting in eastern Congo nears Uvira as Kabila-led rebels advance",
+          "summary": "Clashes between Congo's army and the FRN, a rebel movement led by former president Joseph Kabila, have spread across the Ruzizi Plain towards Uvira in South Kivu. The IRC says at least 1,725 people have fled into Burundi since Monday, most of them children.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "DR Congo",
+            "Uvira",
+            "Kabila",
+            "Burundi"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Nasdaq and NYSE Arca start 23-hour trading at 9 pm ET (7:30 am IST Monday)",
+          "section": "us"
+        },
+        {
+          "text": "Israel: Eisenkot's mandate to form a government ends at midnight",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "text": "Invest Telangana Global Summit begins in Hyderabad",
+          "section": "indian"
+        },
+        {
+          "text": "Manipur Assembly session begins",
+          "section": "indian"
+        },
+        {
+          "text": "BoE Governor Bailey speaks",
+          "section": "forex"
+        },
+        {
+          "text": "ECB President-designate Hernandez de Cos speaks",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "Nagaland Assembly emergent session",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}

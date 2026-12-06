@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-06-morning",
+  "edition_id": "2026-12-06-midday",
   "date": "2026-12-06",
-  "slot": "morning",
-  "title": "Sunday Morning Edition",
-  "generated_at": "2026-12-06T07:34:21+05:30",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-06T13:39:57+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$43,490",
-      "change": "+0.32%",
-      "dir": "up",
-      "as_of": "2026-12-06T02:01:17+00:00",
+      "value": "$43,952",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-06T08:07:17+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,106 +289,54 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-desh-viraat-fujairah-2026-12-05",
-          "headline": "Indian-flagged tanker Desh Viraat hit by projectile off Fujairah; all 33 crew safe",
-          "summary": "Shipping Minister Sarbananda Sonowal says the Indian-flagged crude tanker MT Desh Viraat was struck by an unknown projectile at Fujairah anchorage in the UAE on Saturday, and all 33 Indian crew are safe. UK maritime agency UKMTO reported a tanker hit 18 nautical miles east of Fujairah that caught fire; the fire was put out and the crew were safe. Separately, Iran's Revolutionary Guards say five tankers caught fire in the Strait of Hormuz after explosions.",
-          "why_it_matters": "Attacks on tankers near the Hormuz exit, including an Indian ship, raise freight and insurance costs for the crude India imports and could lift oil when markets reopen.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": "No one has claimed the Fujairah strike. The five-tanker fire in Hormuz is a claim by Iran's IRGC navy, not independently confirmed.",
-          "published_at": "2026-12-05T13:45:00+05:30",
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio. Provisional trends as of 11:40 AM; final results awaited.",
+          "image": null,
+          "impact": [],
+          "id": "indian-ladakh-hill-council-results-2026-12-06",
+          "headline": "Congress leads early count in Ladakh's first eight-council hill polls",
+          "summary": "Votes are being counted for Ladakh's eight Autonomous Hill Development Councils. By 11:40 AM, trends or results were in for 93 of 100 seats: Congress 48, independents 24, BJP 17 and National Conference 4. Congress leads in Leh, Changthang, Sham and Nubra; independents in Kargil and Sankoo; BJP in Zanskar.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-06T13:18:00+05:30",
           "tags": [
-            "tanker",
-            "Fujairah",
-            "Hormuz",
-            "shipping",
-            "Iran war"
+            "Ladakh",
+            "LAHDC",
+            "elections",
+            "Congress",
+            "BJP"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indian-flagged-tanker-mt-desh-viraat-targeted-at-fujairah-anchorage-all-33-indian-crew-safe/"
-            },
-            {
-              "name": "Reuters via gCaptain",
-              "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
-            "credit": "Stringer/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-            "alt": "Fire glows on a distant ship in the hazy Strait of Hormuz, with two boats in front, seen from Musandam, Oman"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "up",
-              "why": "More tanker strikes near Hormuz raise the risk premium on Gulf crude."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "Dearer oil would raise India's import bill and weigh on the rupee."
+              "url": "https://newsonair.gov.in/vote-counting-for-lahdc-elections-to-be-taken-up-today/"
             }
           ]
         },
         {
-          "id": "indian-pakistan-balochistan-claim-2026-12-05",
-          "headline": "India rejects Pakistan's claim that Indian proxies attacked a Balochistan mine",
-          "summary": "Pakistani officials blamed a recent attack on a mining project in Balochistan on what they called Indian proxies. Indian government sources rejected this as baseless propaganda and said Pakistan should fix its own problems.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio, citing government sources.",
-          "published_at": "2026-12-05T21:22:00+05:30",
-          "tags": [
-            "Pakistan",
-            "Balochistan",
-            "diplomacy"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-rejects-pakistans-baseless-claims-over-balochistan-mine-attack/"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "indian-dgp-conference-tirupati-2026-12-05",
-          "headline": "Modi joins police chiefs' conference in Tirupati on terror, cybercrime and drugs",
-          "summary": "PM Modi took part in the 61st conference of India's top police officers at IISER Tirupati, opened by Home Minister Amit Shah the day before. The three-day meeting covers counter-terrorism, cybercrime, drug trafficking, coastal security and a policing vision for 2047.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-05T21:17:00+05:30",
+          "image": null,
+          "impact": [],
+          "id": "indian-israel-fta-jerusalem-2026-12-06",
+          "headline": "India and Israel resume free trade talks in Jerusalem",
+          "summary": "A new round of India-Israel free trade agreement talks starts in Jerusalem on Sunday, after two rounds in New Delhi. Negotiators will cover tariff cuts, market access, services trade and intellectual property. India's goods trade with Israel was $3.93 billion last fiscal year, and a bilateral investment treaty took effect in July.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T08:47:00+05:30",
           "tags": [
-            "Modi",
-            "police",
-            "security"
+            "trade",
+            "Israel",
+            "FTA"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/"
+              "url": "https://newsonair.gov.in/india-israel-to-resume-fta-negotiations-in-jerusalem-today-focusing-on-tariff-cuts-market-access-and-services-trade/"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
@@ -405,143 +353,183 @@
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": [
-        {
-          "id": "commodities-bitcoin-crash-44k-2026-12-04",
-          "headline": "Bitcoin steadies near $43,500 on Sunday after Saturday's dip toward $41,000",
-          "summary": "Update: Bitcoin held its ground overnight and traded near $43,500 early on Sunday, India time, slightly up over 24 hours. On Saturday it had briefly fallen to about $41,000. It remains near its lowest in almost three years.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-06T07:31:00+05:30",
-          "tags": [
-            "Bitcoin",
-            "crypto"
-          ],
-          "sources": [
-            {
-              "name": "CoinGecko",
-              "url": "https://www.coingecko.com/en/coins/bitcoin"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "crypto",
-              "detail": "Bitcoin",
-              "level": "low",
-              "dir": "mixed",
-              "why": "A pause after a steep fall; the $40,000 level is still the key test."
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "id": "world-doha-forum-iran-war-2026-12-05",
-          "headline": "At Doha Forum, Qatar urges dialogue and UN chief calls for end to the Iran war",
-          "summary": "Opening the Doha Forum, Qatar's Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani said dialogue must come first to save lives. UN chief Antonio Guterres called for ending the US-Israel war on Iran under international law and for free shipping through the Strait of Hormuz. Iran's Foreign Minister Abbas Araghchi told the forum the US had failed to reach its war goals.",
-          "why_it_matters": "Any opening for US-Iran talks would ease the Hormuz risk that is keeping oil prices high.",
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-05T00:00:00+03:00",
+          "why_it_matters": "A direct Houthi threat to Saudi Aramco adds to Gulf supply risk while Hormuz tanker attacks are already lifting the oil risk premium.",
+          "lead": true,
+          "note": "Houthi claims of heavy damage on Farasan and in Riyadh are not independently confirmed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+            "alt": "Houthi supporters raise rifles and daggers at a protest in Sanaa"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Threats against Aramco add a supply-risk premium to Gulf crude."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer oil would raise India's import bill and weigh on the rupee."
+            }
+          ],
+          "id": "world-houthis-farasan-sanaa-2026-12-05",
+          "headline": "Houthis threaten Aramco's Riyadh office as Saudi-led coalition vows 'decisive' response",
+          "summary": "Update: after Saturday's missile hit on a Farasan port pier, the Saudi-led coalition announced a \"decisive military response\" and told civilians to leave the Yemen Petroleum Company's al-Sabaha fuel site in Sanaa. Houthi spokesman Yahya Saree says the group will strike Aramco's Riyadh offices and the Al Faisaliah tower if Sanaa is hit, and warned airlines that Saudi airspace is unsafe.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-05T20:55:00+05:30",
           "tags": [
-            "Qatar",
+            "Houthis",
+            "Saudi Arabia",
+            "Aramco",
+            "Yemen",
+            "Red Sea"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/saudi-led-coalition-announces-military-response-after-houthi-attacks-on-farasan-island/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+            },
+            {
+              "name": "TRT World",
+              "url": "https://www.trtworld.com/article/eb952a59c22d"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A regional push to restart US-Iran talks is the main path to easing the Hormuz risk that keeps oil high.",
+          "lead": false,
+          "note": "Reports differ: some outlets describe only a four-nation meeting (Saudi Arabia, Egypt, Pakistan, Turkiye); Iran's attendance rests on Saudi and Egyptian accounts.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "down",
+              "why": "Any opening for US-Iran talks would ease Hormuz supply fears."
+            }
+          ],
+          "id": "world-doha-regional-ministers-2026-12-06",
+          "headline": "Saudi Arabia says six regional ministers, including Iran's, back more diplomacy in Doha",
+          "summary": "Saudi Arabia says the foreign ministers of Saudi Arabia, Iran, Turkiye, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and called for stronger efforts to calm the region. Egypt's Ahram Online says they discussed reviving US-Iran talks. Iran's Abbas Araghchi says a lack of trust is the main obstacle to ending the war with the US.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
             "Doha Forum",
             "Iran war",
-            "UN"
+            "Saudi Arabia",
+            "diplomacy"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
             },
             {
-              "name": "Al Jazeera live",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+              "name": "Ahram Online",
+              "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585181"
             }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1920%2C1440",
-            "credit": "Mahmud Hams/AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
-            "alt": "Qatar's Prime Minister speaks into a microphone on stage at the Doha Forum"
-          },
-          "impact": []
+          ]
         },
         {
-          "id": "world-israel-eisenkot-deadline-2026-12-06",
-          "headline": "Israel's Eisenkot faces Sunday midnight deadline to say he can form a government",
-          "summary": "Gadi Eisenkot's mandate to form Israel's next government ends at midnight on Sunday, and he has chosen not to ask for a 14-day extension. His four-party bloc is about 13 seats short of a 61-seat majority, so he is courting the ultra-Orthodox UTJ and Arab-led Ra'am. If he fails, the president can hand the mandate to another lawmaker, most likely Netanyahu.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
-          "verified": false,
           "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-05T00:00:00+03:00",
+          "image": null,
+          "impact": [],
+          "id": "world-israel-eisenkot-deadline-2026-12-06",
+          "headline": "Ultra-Orthodox leaders weigh Eisenkot's offer hours before his coalition deadline",
+          "summary": "Update: leaders of the ultra-Orthodox UTJ party met to discuss Gadi Eisenkot's coalition offer, which centres on military-service exemptions. Eisenkot's bloc holds 47 of 120 seats and must tell President Herzog by 11:59 pm Israel time on Sunday (3:29 am IST Monday) that he has a government. He has promised a minority emergency government if he falls short.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
           "tags": [
             "Israel",
             "Eisenkot",
-            "Netanyahu",
-            "coalition"
+            "coalition",
+            "UTJ"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+              "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Claim by Israel; single source: Al Jazeera. Hamas has not confirmed.",
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "world-israel-hamas-sabih-2026-12-06",
+          "headline": "Israel says it killed Hamas military chief Nafez Sabih in Gaza City strike",
+          "summary": "Prime Minister Netanyahu and Defence Minister Katz say an air strike on a Gaza City apartment killed Nafez Sabih, whom they call head of Hamas's armed wing. A hospital source told Al Jazeera at least four people were killed. Hamas has not commented; a relative confirmed his death.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Gaza",
+            "Hamas"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "id": "world-drc-uvira-fighting-2026-12-06",
+          "headline": "Fighting in eastern Congo nears Uvira as Kabila-led rebels advance",
+          "summary": "Clashes between Congo's army and the FRN, a rebel movement led by former president Joseph Kabila, have spread across the Ruzizi Plain towards Uvira in South Kivu. The IRC says at least 1,725 people have fled into Burundi since Monday, most of them children.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "tags": [
+            "DR Congo",
+            "Uvira",
+            "Kabila",
+            "Burundi"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+            }
+          ]
         }
       ]
     },
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "id": "built-tsmc-arizona-fifth-fab-2026-12-04",
-          "headline": "TSMC breaks ground on fifth Arizona chip factory, adds $100 billion to US plans",
-          "summary": "TSMC broke ground on the fifth factory at its Phoenix, Arizona campus on Friday, with President Trump and the heads of Apple, AMD, Broadcom and Qualcomm present. CEO C.C. Wei announced another $100 billion, taking TSMC's planned US investment to $265 billion. The campus is expected to create 18,000 direct jobs.",
-          "why_it_matters": "TSMC makes over 90% of the world's leading-edge chips, and this moves more of that capacity to the US.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Trump put the total at $365 billion; CNBC reports $265 billion including the new $100 billion.",
-          "published_at": "2026-12-04T14:08:00-05:00",
-          "tags": [
-            "TSMC",
-            "chips",
-            "Arizona",
-            "semiconductors"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
-            }
-          ],
-          "image": null,
-          "impact": []
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
@@ -555,10 +543,6 @@
           "section": "us"
         },
         {
-          "text": "The Gambia: presidential election results expected",
-          "section": "world"
-        },
-        {
           "text": "Israel: Eisenkot's mandate to form a government ends at midnight",
           "section": "world"
         }
@@ -568,8 +552,20 @@
       "date": "2026-12-07",
       "events": [
         {
+          "text": "Invest Telangana Global Summit begins in Hyderabad",
+          "section": "indian"
+        },
+        {
           "text": "Manipur Assembly session begins",
           "section": "indian"
+        },
+        {
+          "text": "BoE Governor Bailey speaks",
+          "section": "forex"
+        },
+        {
+          "text": "ECB President-designate Hernandez de Cos speaks",
+          "section": "forex"
         }
       ]
     },
@@ -588,6 +584,15 @@
         {
           "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
           "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "Nagaland Assembly emergent session",
+          "section": "indian"
         }
       ]
     }
