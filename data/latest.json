@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-05-evening",
-  "date": "2026-12-05",
-  "slot": "evening",
-  "title": "Saturday Evening Edition",
-  "generated_at": "2026-12-05T20:44:38+05:30",
+  "edition_id": "2026-12-06-morning",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "title": "Sunday Morning Edition",
+  "generated_at": "2026-12-06T07:34:21+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$42,660",
-      "change": "-16.45%",
-      "dir": "down",
-      "as_of": "2026-12-05T15:10:50+00:00",
+      "value": "$43,490",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-12-06T02:01:17+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,33 +289,105 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-goyal-canada-cepa-talks-2026-12-05",
-          "headline": "Goyal and Canada's trade minister Sidhu push to speed up India-Canada trade deal",
-          "summary": "Commerce Minister Piyush Goyal met Canada's International Trade Minister Maninder Sidhu in New Delhi. They discussed moving faster on a comprehensive economic partnership agreement (CEPA), more market access and more investment both ways. The talks come ahead of PM Modi's planned visit to Canada. No terms or dates were given.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-05T20:33:00+05:30",
+          "id": "indian-desh-viraat-fujairah-2026-12-05",
+          "headline": "Indian-flagged tanker Desh Viraat hit by projectile off Fujairah; all 33 crew safe",
+          "summary": "Shipping Minister Sarbananda Sonowal says the Indian-flagged crude tanker MT Desh Viraat was struck by an unknown projectile at Fujairah anchorage in the UAE on Saturday, and all 33 Indian crew are safe. UK maritime agency UKMTO reported a tanker hit 18 nautical miles east of Fujairah that caught fire; the fire was put out and the crew were safe. Separately, Iran's Revolutionary Guards say five tankers caught fire in the Strait of Hormuz after explosions.",
+          "why_it_matters": "Attacks on tankers near the Hormuz exit, including an Indian ship, raise freight and insurance costs for the crude India imports and could lift oil when markets reopen.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "No one has claimed the Fujairah strike. The five-tanker fire in Hormuz is a claim by Iran's IRGC navy, not independently confirmed.",
+          "published_at": "2026-12-05T13:45:00+05:30",
           "tags": [
-            "Canada",
-            "trade deal",
-            "CEPA",
-            "Goyal"
+            "tanker",
+            "Fujairah",
+            "Hormuz",
+            "shipping",
+            "Iran war"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/"
+              "url": "https://newsonair.gov.in/indian-flagged-tanker-mt-desh-viraat-targeted-at-fujairah-anchorage-all-33-indian-crew-safe/"
+            },
+            {
+              "name": "Reuters via gCaptain",
+              "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
             }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HYxccMAbIAA0fwL-scaled.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/commerce-minister-piyush-goyal-holds-talks-with-canadian-trade-minister-maninder-sidhu-in-new-delhi/",
-            "alt": "Piyush Goyal and Maninder Sidhu pose in front of Indian and Canadian flags"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
+            "credit": "Stringer/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+            "alt": "Fire glows on a distant ship in the hazy Strait of Hormuz, with two boats in front, seen from Musandam, Oman"
           },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "More tanker strikes near Hormuz raise the risk premium on Gulf crude."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer oil would raise India's import bill and weigh on the rupee."
+            }
+          ]
+        },
+        {
+          "id": "indian-pakistan-balochistan-claim-2026-12-05",
+          "headline": "India rejects Pakistan's claim that Indian proxies attacked a Balochistan mine",
+          "summary": "Pakistani officials blamed a recent attack on a mining project in Balochistan on what they called Indian proxies. Indian government sources rejected this as baseless propaganda and said Pakistan should fix its own problems.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing government sources.",
+          "published_at": "2026-12-05T21:22:00+05:30",
+          "tags": [
+            "Pakistan",
+            "Balochistan",
+            "diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-rejects-pakistans-baseless-claims-over-balochistan-mine-attack/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-dgp-conference-tirupati-2026-12-05",
+          "headline": "Modi joins police chiefs' conference in Tirupati on terror, cybercrime and drugs",
+          "summary": "PM Modi took part in the 61st conference of India's top police officers at IISER Tirupati, opened by Home Minister Amit Shah the day before. The three-day meeting covers counter-terrorism, cybercrime, drug trafficking, coastal security and a policing vision for 2047.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-05T21:17:00+05:30",
+          "tags": [
+            "Modi",
+            "police",
+            "security"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/"
+            }
+          ],
+          "image": null,
           "impact": []
         }
       ]
@@ -323,41 +395,7 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "id": "us-nasdaq-23-hour-trading-2026-12-05",
-          "headline": "Nasdaq starts near round-the-clock US stock trading on Sunday night",
-          "summary": "Nasdaq will trade US stocks 23 hours a day, five days a week, from 9 pm ET on Sunday, December 6 (7:30 am IST Monday). A new overnight session from 9 pm to 4 am ET is added to the pre-market, regular and after-hours sessions, with a one-hour break each day and no weekend trading. NYSE Arca starts its own overnight session the same night.",
-          "why_it_matters": "The new overnight session runs from 7:30 am to 2:30 pm IST, so US stocks can be traded during Indian market hours for the first time on a main exchange.",
-          "importance": 4,
-          "lead": true,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-05T16:03:00+05:30",
-          "tags": [
-            "Nasdaq",
-            "NYSE Arca",
-            "overnight trading",
-            "23/5"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/nasdaq-to-extend-us-stock-market-trading-to-23-hours-a-day/"
-            },
-            {
-              "name": "24/7 Wall St",
-              "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
-            },
-            {
-              "name": "Nasdaq",
-              "url": "https://www.nasdaq.com/23-5-trading"
-            }
-          ],
-          "image": null,
-          "impact": []
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
@@ -370,31 +408,26 @@
       "stories": [
         {
           "id": "commodities-bitcoin-crash-44k-2026-12-04",
-          "headline": "Bitcoin slides again on Saturday, briefly near $41,000, now about $42,500",
-          "summary": "Update: Bitcoin gave up its Saturday-morning bounce and fell from about $45,000 to a low near $41,000 in the afternoon, India time, before steadying around $42,500. It is down about 16% in 24 hours and near its lowest in almost three years. Traders are watching the $40,000 level.",
-          "why_it_matters": "A break below $40,000 could set off more forced selling of borrowed-money positions and Bitcoin-backed loans.",
-          "importance": 4,
+          "headline": "Bitcoin steadies near $43,500 on Sunday after Saturday's dip toward $41,000",
+          "summary": "Update: Bitcoin held its ground overnight and traded near $43,500 early on Sunday, India time, slightly up over 24 hours. On Saturday it had briefly fallen to about $41,000. It remains near its lowest in almost three years.",
+          "why_it_matters": null,
+          "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Lows differ slightly by data source: Yahoo Finance about $40,876, CoinGecko about $41,034.",
-          "published_at": "2026-12-05T20:42:00+05:30",
+          "note": null,
+          "published_at": "2026-12-06T07:31:00+05:30",
           "tags": [
             "Bitcoin",
-            "crypto",
-            "sell-off"
+            "crypto"
           ],
           "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            },
             {
               "name": "CoinGecko",
               "url": "https://www.coingecko.com/en/coins/bitcoin"
             },
             {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
             }
           ],
           "image": null,
@@ -402,9 +435,9 @@
             {
               "on": "crypto",
               "detail": "Bitcoin",
-              "level": "high",
-              "dir": "down",
-              "why": "Fresh lows on thin weekend trade keep leveraged holders under pressure."
+              "level": "low",
+              "dir": "mixed",
+              "why": "A pause after a steep fall; the $40,000 level is still the key test."
             }
           ]
         }
@@ -415,111 +448,59 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-houthis-farasan-sanaa-2026-12-05",
-          "headline": "Saudi-led coalition says Houthi missile hit a Red Sea port pier; jets strike Sanaa",
-          "summary": "The Saudi-led coalition says a Houthi ballistic missile hit a floating pier at a port in the Farasan Islands off Jizan on Saturday, causing limited damage and no casualties. It says it also downed a drone aimed at the south and two drones fired at Riyadh overnight. Coalition air raids hit Sanaa; Houthi-run media say 12 people were hurt there.",
-          "why_it_matters": "Houthi strikes on Saudi Red Sea ports add to risks for Gulf shipping and oil supply while the US-Iran war goes on.",
+          "id": "world-doha-forum-iran-war-2026-12-05",
+          "headline": "At Doha Forum, Qatar urges dialogue and UN chief calls for end to the Iran war",
+          "summary": "Opening the Doha Forum, Qatar's Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani said dialogue must come first to save lives. UN chief Antonio Guterres called for ending the US-Israel war on Iran under international law and for free shipping through the Strait of Hormuz. Iran's Foreign Minister Abbas Araghchi told the forum the US had failed to reach its war goals.",
+          "why_it_matters": "Any opening for US-Iran talks would ease the Hormuz risk that is keeping oil prices high.",
           "importance": 3,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera. Damage and casualty figures are claims by each side.",
-          "published_at": "2026-12-05T00:00:00+00:00",
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+03:00",
           "tags": [
-            "Yemen",
-            "Houthis",
-            "Saudi Arabia",
-            "Red Sea"
+            "Qatar",
+            "Doha Forum",
+            "Iran war",
+            "UN"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+              "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+            },
+            {
+              "name": "Al Jazeera live",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
-            "alt": "Armed Houthi supporters chant at a rally in Sanaa against the Saudi-led coalition"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1920%2C1440",
+            "credit": "Mahmud Hams/AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+            "alt": "Qatar's Prime Minister speaks into a microphone on stage at the Doha Forum"
           },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Strikes on Saudi Red Sea ports add a small supply-risk premium."
-            }
-          ]
-        },
-        {
-          "id": "world-china-tunnel-fire-2026-12-05",
-          "headline": "Chinese state TV says truck fire in a Fujian motorway tunnel killed 26",
-          "summary": "A burning semitrailer in the Jikeng tunnel near Ningde, Fujian, killed 26 people late on Friday, state broadcaster CCTV said; most were on a bus stuck behind it. CCTV says the driver unhooked his cab and drove off, leaving the trailer burning, and has been arrested. The fire is out and an investigation has begun.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera, citing CCTV.",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "tags": [
-            "China",
-            "Fujian",
-            "tunnel fire"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26"
-            }
-          ],
-          "image": null,
           "impact": []
         },
         {
-          "id": "world-waltz-press-secretary-2026-12-05",
-          "headline": "Trump names UN envoy Mike Waltz as White House press secretary from January 1",
-          "summary": "President Trump picked Mike Waltz, his ambassador to the UN, to be White House press secretary from January 1, the third of his second term. The job has been empty since Karoline Leavitt left in August and her successor was fired within a week. A new UN envoy will be named later.",
+          "id": "world-israel-eisenkot-deadline-2026-12-06",
+          "headline": "Israel's Eisenkot faces Sunday midnight deadline to say he can form a government",
+          "summary": "Gadi Eisenkot's mandate to form Israel's next government ends at midnight on Sunday, and he has chosen not to ask for a 14-day extension. His four-party bloc is about 13 seats short of a 61-seat majority, so he is courting the ultra-Orthodox UTJ and Arab-led Ra'am. If he fails, the president can hand the mandate to another lawmaker, most likely Netanyahu.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-05T00:00:00+00:00",
+          "published_at": "2026-12-05T00:00:00+03:00",
           "tags": [
-            "US",
-            "Trump",
-            "Waltz",
-            "White House"
+            "Israel",
+            "Eisenkot",
+            "Netanyahu",
+            "coalition"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-gambia-election-2026-12-05",
-          "headline": "The Gambia votes for president; Barrow seeks a third term, results due Sunday",
-          "summary": "About 1.1 million registered voters in The Gambia chose a president on Saturday. Incumbent Adama Barrow, favoured in polls, faces six rivals led by his former deputy Ousainou Darboe. The electoral commission is expected to announce results on Sunday night.",
-          "why_it_matters": null,
-          "importance": 1,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "tags": [
-            "Gambia",
-            "election",
-            "Africa"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"
+              "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
             }
           ],
           "image": null,
@@ -530,7 +511,37 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "id": "built-tsmc-arizona-fifth-fab-2026-12-04",
+          "headline": "TSMC breaks ground on fifth Arizona chip factory, adds $100 billion to US plans",
+          "summary": "TSMC broke ground on the fifth factory at its Phoenix, Arizona campus on Friday, with President Trump and the heads of Apple, AMD, Broadcom and Qualcomm present. CEO C.C. Wei announced another $100 billion, taking TSMC's planned US investment to $265 billion. The campus is expected to create 18,000 direct jobs.",
+          "why_it_matters": "TSMC makes over 90% of the world's leading-edge chips, and this moves more of that capacity to the US.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Trump put the total at $365 billion; CNBC reports $265 billion including the new $100 billion.",
+          "published_at": "2026-12-04T14:08:00-05:00",
+          "tags": [
+            "TSMC",
+            "chips",
+            "Arizona",
+            "semiconductors"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -544,11 +555,11 @@
           "section": "us"
         },
         {
-          "text": "Israel: Eisenkot's deadline to form a government",
+          "text": "The Gambia: presidential election results expected",
           "section": "world"
         },
         {
-          "text": "The Gambia: presidential election results expected",
+          "text": "Israel: Eisenkot's mandate to form a government ends at midnight",
           "section": "world"
         }
       ]

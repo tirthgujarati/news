@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06-morning",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "title": "Sunday Morning Edition",
+  "generated_at": "2026-12-06T07:34:21+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,796.94",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:02:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,733.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,037.35",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:45:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,895.39",
+      "change": "-2.59%",
+      "dir": "down",
+      "as_of": "2026-12-04T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:48:34+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,772.90",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,300.25",
+      "change": "-1.55%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-04T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.68",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:51:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0830",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2988",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.71",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.94",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "RBI",
+        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,820.1",
+      "change": "+1.30%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.50",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.44",
+      "change": "-1.61%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$43,490",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-12-06T02:01:17+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-desh-viraat-fujairah-2026-12-05",
+          "headline": "Indian-flagged tanker Desh Viraat hit by projectile off Fujairah; all 33 crew safe",
+          "summary": "Shipping Minister Sarbananda Sonowal says the Indian-flagged crude tanker MT Desh Viraat was struck by an unknown projectile at Fujairah anchorage in the UAE on Saturday, and all 33 Indian crew are safe. UK maritime agency UKMTO reported a tanker hit 18 nautical miles east of Fujairah that caught fire; the fire was put out and the crew were safe. Separately, Iran's Revolutionary Guards say five tankers caught fire in the Strait of Hormuz after explosions.",
+          "why_it_matters": "Attacks on tankers near the Hormuz exit, including an Indian ship, raise freight and insurance costs for the crude India imports and could lift oil when markets reopen.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "No one has claimed the Fujairah strike. The five-tanker fire in Hormuz is a claim by Iran's IRGC navy, not independently confirmed.",
+          "published_at": "2026-12-05T13:45:00+05:30",
+          "tags": [
+            "tanker",
+            "Fujairah",
+            "Hormuz",
+            "shipping",
+            "Iran war"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-flagged-tanker-mt-desh-viraat-targeted-at-fujairah-anchorage-all-33-indian-crew-safe/"
+            },
+            {
+              "name": "Reuters via gCaptain",
+              "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
+            "credit": "Stringer/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+            "alt": "Fire glows on a distant ship in the hazy Strait of Hormuz, with two boats in front, seen from Musandam, Oman"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "More tanker strikes near Hormuz raise the risk premium on Gulf crude."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer oil would raise India's import bill and weigh on the rupee."
+            }
+          ]
+        },
+        {
+          "id": "indian-pakistan-balochistan-claim-2026-12-05",
+          "headline": "India rejects Pakistan's claim that Indian proxies attacked a Balochistan mine",
+          "summary": "Pakistani officials blamed a recent attack on a mining project in Balochistan on what they called Indian proxies. Indian government sources rejected this as baseless propaganda and said Pakistan should fix its own problems.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing government sources.",
+          "published_at": "2026-12-05T21:22:00+05:30",
+          "tags": [
+            "Pakistan",
+            "Balochistan",
+            "diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-rejects-pakistans-baseless-claims-over-balochistan-mine-attack/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-dgp-conference-tirupati-2026-12-05",
+          "headline": "Modi joins police chiefs' conference in Tirupati on terror, cybercrime and drugs",
+          "summary": "PM Modi took part in the 61st conference of India's top police officers at IISER Tirupati, opened by Home Minister Amit Shah the day before. The three-day meeting covers counter-terrorism, cybercrime, drug trafficking, coastal security and a policing vision for 2047.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-05T21:17:00+05:30",
+          "tags": [
+            "Modi",
+            "police",
+            "security"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-participates-in-all-india-conference-of-dgp-and-igp-in-tirupati-focus-on-internal-and-external-security/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin steadies near $43,500 on Sunday after Saturday's dip toward $41,000",
+          "summary": "Update: Bitcoin held its ground overnight and traded near $43,500 early on Sunday, India time, slightly up over 24 hours. On Saturday it had briefly fallen to about $41,000. It remains near its lowest in almost three years.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-06T07:31:00+05:30",
+          "tags": [
+            "Bitcoin",
+            "crypto"
+          ],
+          "sources": [
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "low",
+              "dir": "mixed",
+              "why": "A pause after a steep fall; the $40,000 level is still the key test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-doha-forum-iran-war-2026-12-05",
+          "headline": "At Doha Forum, Qatar urges dialogue and UN chief calls for end to the Iran war",
+          "summary": "Opening the Doha Forum, Qatar's Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani said dialogue must come first to save lives. UN chief Antonio Guterres called for ending the US-Israel war on Iran under international law and for free shipping through the Strait of Hormuz. Iran's Foreign Minister Abbas Araghchi told the forum the US had failed to reach its war goals.",
+          "why_it_matters": "Any opening for US-Iran talks would ease the Hormuz risk that is keeping oil prices high.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+03:00",
+          "tags": [
+            "Qatar",
+            "Doha Forum",
+            "Iran war",
+            "UN"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
+            },
+            {
+              "name": "Al Jazeera live",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1920%2C1440",
+            "credit": "Mahmud Hams/AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+            "alt": "Qatar's Prime Minister speaks into a microphone on stage at the Doha Forum"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-israel-eisenkot-deadline-2026-12-06",
+          "headline": "Israel's Eisenkot faces Sunday midnight deadline to say he can form a government",
+          "summary": "Gadi Eisenkot's mandate to form Israel's next government ends at midnight on Sunday, and he has chosen not to ask for a 14-day extension. His four-party bloc is about 13 seats short of a 61-seat majority, so he is courting the ultra-Orthodox UTJ and Arab-led Ra'am. If he fails, the president can hand the mandate to another lawmaker, most likely Netanyahu.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-05T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Eisenkot",
+            "Netanyahu",
+            "coalition"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-tsmc-arizona-fifth-fab-2026-12-04",
+          "headline": "TSMC breaks ground on fifth Arizona chip factory, adds $100 billion to US plans",
+          "summary": "TSMC broke ground on the fifth factory at its Phoenix, Arizona campus on Friday, with President Trump and the heads of Apple, AMD, Broadcom and Qualcomm present. CEO C.C. Wei announced another $100 billion, taking TSMC's planned US investment to $265 billion. The campus is expected to create 18,000 direct jobs.",
+          "why_it_matters": "TSMC makes over 90% of the world's leading-edge chips, and this moves more of that capacity to the US.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Trump put the total at $365 billion; CNBC reports $265 billion including the new $100 billion.",
+          "published_at": "2026-12-04T14:08:00-05:00",
+          "tags": [
+            "TSMC",
+            "chips",
+            "Arizona",
+            "semiconductors"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Nasdaq and NYSE Arca start 23-hour trading at 9 pm ET (7:30 am IST Monday)",
+          "section": "us"
+        },
+        {
+          "text": "The Gambia: presidential election results expected",
+          "section": "world"
+        },
+        {
+          "text": "Israel: Eisenkot's mandate to form a government ends at midnight",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "text": "Manipur Assembly session begins",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}
