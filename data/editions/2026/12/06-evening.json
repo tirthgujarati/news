@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-06-evening",
+  "date": "2026-12-06",
+  "slot": "evening",
+  "title": "Sunday Evening Edition",
+  "generated_at": "2026-12-06T20:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,698.90",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,796.94",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:02:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,118.75",
+      "change": "+1.33%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,733.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,037.35",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-04T10:01:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:45:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,895.39",
+      "change": "-2.59%",
+      "dir": "down",
+      "as_of": "2026-12-04T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.77%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:48:34+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,772.90",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:30:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-04T19:59:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.98",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-04T17:52:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-marginally-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.68",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:51:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0830",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2988",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-04T22:29:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.71",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.94",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "RBI",
+        "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,820.1",
+      "change": "+1.30%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.50",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$91.44",
+      "change": "-1.61%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:30+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "dir": "down",
+      "as_of": "2026-12-04T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$46,073",
+      "change": "+8.06%",
+      "dir": "up",
+      "as_of": "2026-12-06T15:12:13+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Closing prices, which settle F&O contracts and fund NAVs, will be set by a new auction from Monday's session.",
+          "lead": false,
+          "note": "Single source: All India Radio (citing SEBI's October 15 framework and NSE circulars of December 3).",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/NSE.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/revised-cas-timings-fo-settlement-rules-to-take-effect-from-tomorrow/",
+            "alt": "The National Stock Exchange building in Mumbai"
+          },
+          "impact": [],
+          "tags": [
+            "NSE",
+            "SEBI",
+            "F&O",
+            "closing auction"
+          ],
+          "id": "indian-nse-closing-auction-2026-12-06",
+          "headline": "NSE's shorter closing auction and later stock F&O close start Monday",
+          "summary": "From December 7, NSE's closing auction session is cut from 20 to 10 minutes, running 3:30 to 3:40 pm, with the order window closing at a random time between 3:38 and 3:40 pm. Stock derivatives will trade until 3:45 pm every day, including expiry days; expiring index contracts still stop at 3:30 pm on expiry day.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-06T16:30:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/revised-cas-timings-fo-settlement-rules-to-take-effect-from-tomorrow/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A second month of foreign buying supports the Nifty and the rupee after heavy selling in September and October.",
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Steady foreign buying adds demand for large Indian stocks."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Equity inflows bring dollars in, which supports the rupee."
+            }
+          ],
+          "tags": [
+            "FPI",
+            "equities",
+            "foreign flows"
+          ],
+          "id": "indian-fpi-december-inflow-2026-12-06",
+          "headline": "Foreign investors put ₹12,733 crore into Indian shares in December's first four days",
+          "summary": "Depository data show foreign portfolio investors bought a net ₹12,733 crore of Indian equities in the first four trading days of December, after a record of over ₹1.56 lakh crore in November. This year's net equity outflow has narrowed to about ₹1.26 lakh crore. They pulled ₹6,055 crore out of Indian debt so far this month.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-06T15:27:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/fpis-infuse-%e2%82%b912733-crore-into-indian-equities-in-december/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Ladakh",
+            "LAHDC",
+            "elections",
+            "Congress",
+            "BJP"
+          ],
+          "id": "indian-ladakh-hill-council-results-2026-12-06",
+          "headline": "Congress wins 50 of 97 seats in Ladakh's hill council polls",
+          "summary": "Update: final results are in. Congress won 50 seats, independents 23, BJP 20 and National Conference 4; three Kargil seats had no nominations. Congress has clear majorities in Leh, Changthang, Sham and Drass, independents lead Kargil and Sankoo, BJP holds Zanskar, and Nubra is hung.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-06T19:57:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/congress-emerges-as-single-largest-party-in-lahdc-elections-wins-50-seats/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Modi",
+            "police",
+            "DGP conference",
+            "cybercrime"
+          ],
+          "id": "indian-dgp-conference-tirupati-2026-12-05",
+          "headline": "Modi asks for a 10-year plan to modernise police as Tirupati meeting ends",
+          "summary": "Update: closing the three-day police chiefs' conference, PM Modi called for a 10-year roadmap to modernise police forces. He asked for better tracing of digital payments in fraud cases, with recovering victims' money treated as seriously as arrests, and more state coordination on interstate crime and drugs.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-06T20:17:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-calls-for-comprehensive-10-year-roadmap-to-modernise-police-forces-strengthen-indias-internal-security/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Prices from CoinGecko and Yahoo Finance agree. The OpenAI-Anthropic timeline is from Al Jazeera only.",
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "medium",
+              "dir": "up",
+              "why": "A sharp rebound after a three-year low; a fragile bounce so far."
+            }
+          ],
+          "tags": [
+            "Bitcoin",
+            "crypto",
+            "encryption"
+          ],
+          "id": "commodities-bitcoin-crash-44k-2026-12-04",
+          "headline": "Bitcoin bounces about 8% to near $46,000 on Sunday",
+          "summary": "Update: Bitcoin climbed from about $43,500 this morning to near $46,100 by 8:40 pm IST, up about 8% in 24 hours, after Saturday's dip toward $41,000. It is still far below the $58,900 it fetched five days ago. On Saturday, OpenAI and Anthropic said they are speeding up their move to new encryption, aiming for the first half of 2027.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-06T15:12:13+00:00",
+          "sources": [
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "More tanker fires and attacks on Saudi Arabia keep a risk premium on Gulf crude, which India buys heavily, before markets open Monday.",
+          "lead": true,
+          "note": "Claims by Iran and the Saudi-led coalition; not independently confirmed. UKMTO separately reported tanker attacks off Fujairah on Friday and Saturday.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
+            "credit": "Stringer/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+            "alt": "A burning vessel in the haze of the Strait of Hormuz, seen from Musandam, Oman, with boats in front"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Tanker fires and Gulf attacks add to the supply-risk premium on crude."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer oil raises India's import bill and weighs on the rupee."
+            }
+          ],
+          "tags": [
+            "Hormuz",
+            "Iran",
+            "tankers",
+            "Houthis",
+            "Saudi Arabia",
+            "oil"
+          ],
+          "id": "world-hormuz-tankers-houthi-drones-2026-12-06",
+          "headline": "Iran now says six tankers caught fire in Hormuz; Saudi coalition downs Houthi drones",
+          "summary": "Update: Iran now says six oil tankers exploded and caught fire trying to pass the Strait of Hormuz, up from the five its Guards named on Saturday. No ship names have been given. The Saudi-led coalition says it destroyed several Houthi drones aimed at Saudi Arabia, a day after the Houthis threatened Aramco's Riyadh offices.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-06T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "text": "Nasdaq and NYSE Arca start 23-hour trading at 9 pm ET (7:30 am IST Monday)",
+          "section": "us"
+        },
+        {
+          "text": "Israel: Eisenkot's mandate to form a government ends at midnight",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "text": "NSE's 10-minute closing auction and 3:45 pm stock F&O close take effect",
+          "section": "indian"
+        },
+        {
+          "text": "Invest Telangana Global Summit begins in Hyderabad",
+          "section": "indian"
+        },
+        {
+          "text": "Manipur Assembly session begins",
+          "section": "indian"
+        },
+        {
+          "text": "BoE Governor Bailey speaks",
+          "section": "forex"
+        },
+        {
+          "text": "ECB President-designate Hernandez de Cos speaks",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Tata Steel's deadline to file its APL Apollo open-offer letter",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "US Federal Reserve rate decision; a 25 bp hike is expected",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "Nagaland Assembly emergent session",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
