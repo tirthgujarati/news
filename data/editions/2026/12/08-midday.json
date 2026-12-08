@@ -1,0 +1,1080 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-08-midday",
+  "date": "2026-12-08",
+  "slot": "midday",
+  "title": "Tuesday Midday Edition",
+  "generated_at": "2026-12-08T13:44:11+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "26,005.95",
+      "change": "+1.19%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:05+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,796.86",
+      "change": "+1.19%",
+      "dir": "up",
+      "as_of": "2026-12-08T07:59:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,212.60",
+      "change": "+0.15%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,855.40",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,870.70",
+      "change": "+0.76%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,222.54",
+      "change": "-1.02%",
+      "dir": "down",
+      "as_of": "2026-12-07T21:00:00+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,454.18",
+      "change": "-1.64%",
+      "dir": "down",
+      "as_of": "2026-12-07T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,420.60",
+      "change": "-0.67%",
+      "dir": "down",
+      "as_of": "2026-12-07T21:00:00+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,725.26",
+      "change": "-1.72%",
+      "dir": "down",
+      "as_of": "2026-12-07T21:30:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,256.00",
+      "change": "+0.34%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:04:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.00%",
+      "change": "-0.36%",
+      "dir": "down",
+      "as_of": "2026-12-07T19:59:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.56",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-12-08T08:14:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.57",
+      "change": "-0.23%",
+      "dir": "down",
+      "as_of": "2026-12-08T08:14:02+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0867",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-08T08:14:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2998",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.49",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.71",
+      "change": "-0.18%",
+      "dir": "down",
+      "as_of": "2026-12-08T08:04:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,807.8",
+      "change": "+0.61%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:04:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$45.90",
+      "change": "+1.86%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:03:44+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$90.64",
+      "change": "+0.83%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:04:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$82.26",
+      "change": "+0.82%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:04:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$47,568",
+      "change": "+0.35%",
+      "dir": "up",
+      "as_of": "2026-12-08T08:14:04+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Indian shares are holding Monday's gains as falling oil and a firmer rupee offset caution before Thursday's Fed decision.",
+          "lead": true,
+          "note": "12:45 pm levels from BusinessLine; later levels from Yahoo Finance market data.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "up",
+              "why": "IT extends Monday's 4.6% jump as investors rotate out of US AI stocks.",
+              "companies": [
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Up about 2.6% at midday, among the top Nifty gainers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCLTech",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Up about 2.6% at midday, among the top Nifty gainers.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Up about 0.3-0.4% by midday, near the 26,000 mark."
+            },
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "low",
+              "dir": "down",
+              "why": "Banks slightly lower; rate-sensitive stocks still weigh the RBI's 50 bp hike."
+            }
+          ],
+          "tags": [
+            "Nifty",
+            "Sensex",
+            "IT",
+            "Titan",
+            "Fed"
+          ],
+          "id": "indian-nifty-26000-midday-2026-12-08",
+          "headline": "Nifty crosses 26,000 at midday as IT stocks and Titan lead; banks lag",
+          "summary": "After a slightly lower open, the Sensex was up 385 points (0.46%) at 84,863 and the Nifty up 113 points (0.44%) at 26,034 at 12:45 pm. Titan (+3.4%), HCLTech and Infosys (+2.6% each) led, while BEL, Max Healthcare and Adani Enterprises fell about 2%. Bank Nifty was slightly lower; by 1:40 pm the Nifty had eased to about 25,983.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-08T12:45:00+05:30",
+          "sources": [
+            {
+              "name": "BusinessLine (via TheReader)",
+              "url": "https://thereader.ai/news/market/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited-6b17b3369b9280974b639e03"
+            },
+            {
+              "name": "News24 (ANI)",
+              "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-flat-as-falling-crude-prices-offer-support-ahead-of-us-fed-decision/960998"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "AMCA is India's first home-built fifth-generation fighter, and the prototype award would be a major private-sector defence win.",
+          "lead": false,
+          "note": "The award itself is not officially confirmed; the companies say the outcome has not been communicated to them. Share moves from Yahoo Finance.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Bharat Forge",
+              "level": "high",
+              "dir": "up",
+              "why": "Leads the consortium reported to have won the prototype contract."
+            },
+            {
+              "on": "indian_stocks",
+              "detail": "Defence",
+              "level": "medium",
+              "dir": "up",
+              "why": "A large fighter programme for private firms lifts defence names."
+            }
+          ],
+          "tags": [
+            "defence",
+            "AMCA",
+            "Bharat Forge",
+            "Data Patterns"
+          ],
+          "id": "indian-amca-bharat-forge-data-patterns-2026-12-08",
+          "headline": "Bharat Forge, Data Patterns jump on AMCA reports; firms say no official word yet",
+          "summary": "Data Patterns rose about 10% and Bharat Forge about 7.5% after reports that their consortium with BEML won the roughly ₹15,000-crore job to build five prototypes of India's AMCA stealth fighter. In exchange filings, both firms confirmed they bid and that commercial bids were opened on December 7, but said they have not been told the result. The other bidders were Tata Advanced Systems and an L&T-led group that includes BEL.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-08T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "Business Upturn",
+              "url": "https://businessupturn.com/business/data-patterns-clarifies-reports-on-rs-15-000-crore-amca-project-win-says-official-confirmation-awaited/"
+            },
+            {
+              "name": "Punjab Kesari (IANS)",
+              "url": "https://english.punjabkesari.com/business/bharat-forge-data-patterns-say-not-informed-of-amca-fighter-jet-deal-bid-outcome"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-31-pts-lg-india-au-bank-fortis-wockhardt-va-tech-matangi-among-top-stocks-in-focus-571754-2026-12-08"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "up",
+              "why": "A higher growth outlook supports confidence in Indian assets."
+            }
+          ],
+          "tags": [
+            "GDP",
+            "S&P",
+            "economy"
+          ],
+          "id": "indian-sp-fy28-growth-7-2-2026-12-07",
+          "headline": "S&P Global raises India's FY28 growth forecast to 7.2%",
+          "summary": "S&P Global Ratings lifted its forecast for India's growth in 2027-28 by 0.2 percentage point to 7.2% and kept 7% for the current year. It credited exports, public investment, consumption and credit growth, but warned that higher input costs may reach consumers in the second half of FY27.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-07T21:25:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/sp-global-ratings-raises-indias-fy28-growth-forecast-to-7-2-from-7/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "IndiGo",
+              "symbol": "INDIGO",
+              "level": "low",
+              "dir": "down",
+              "why": "Loses Saudi routes for the rest of December."
+            }
+          ],
+          "tags": [
+            "IndiGo",
+            "Saudi Arabia",
+            "aviation"
+          ],
+          "id": "indian-indigo-saudi-flights-2026-12-08",
+          "headline": "IndiGo suspends Riyadh and Dammam flights until December 31",
+          "summary": "IndiGo has halted its flights to and from Riyadh and Dammam until the end of December, citing the situation on the ground and operational reasons. Passengers can take a full refund or move to another flight.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-08T06:38:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indigo-suspends-flights-to-and-from-riyadh-and-dammam-amid-operational-concerns/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "The AI-led sell-off in US tech is pushing global investors toward cheaper markets such as Indian IT.",
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "down",
+              "why": "Tesla and Nvidia, two big Nasdaq names, fell 10% and 5%."
+            },
+            {
+              "on": "company",
+              "detail": "Tesla",
+              "level": "high",
+              "dir": "down",
+              "why": "Merger with SpaceX is off for now."
+            }
+          ],
+          "tags": [
+            "Tesla",
+            "SpaceX",
+            "Nvidia",
+            "Wall Street"
+          ],
+          "id": "us-tesla-spacex-talks-end-stocks-fall-2026-12-07",
+          "headline": "Wall Street falls as Tesla sinks 10% after SpaceX merger talks end",
+          "summary": "The S&P 500 lost 1.0% and the Nasdaq 100 1.6% on Monday, and the Dow fell 0.7% for a third straight loss. Tesla dropped 10.4% to $368 after it and SpaceX ended merger talks, saying they could not agree on terms including valuation. Nvidia fell more than 5% as Vice President Vance urged Congress to tighten chip export controls, and AI cloud firms like CoreWeave also slid.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-07T16:44:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A hike, and the Fed's hints for 2027, will set the dollar and US yields that drive foreign money into and out of India.",
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "A quarter-point hike to 4.00-4.25% is almost fully priced."
+            },
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "low",
+              "dir": "up",
+              "why": "Futures recover part of Monday's losses."
+            }
+          ],
+          "tags": [
+            "Fed",
+            "futures",
+            "rates"
+          ],
+          "id": "us-fed-meeting-begins-futures-2026-12-08",
+          "headline": "US futures edge up as the Fed starts a two-day meeting; a hike is expected",
+          "summary": "S&P 500 futures were up about 0.4% at 7,259 in Asian hours on Tuesday as the Fed began its two-day meeting. CME FedWatch put the chance of a quarter-point hike to 4.00-4.25% at about 96%, despite Friday's weak jobs report. The decision is due at 12:30 am IST on Thursday.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-08T13:30:00+05:30",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "Cheaper oil cuts India's import bill and eases pressure on the rupee ahead of the Fed.",
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "down",
+              "why": "Lower oil and steady flows firm the rupee."
+            }
+          ],
+          "tags": [
+            "rupee",
+            "USD/INR",
+            "oil"
+          ],
+          "id": "forex-rupee-firms-oil-2026-12-08",
+          "headline": "Rupee firms to about 92.5 per dollar as oil slips below $90",
+          "summary": "The rupee opened 14 paise stronger at 92.59 per dollar against Monday's close of 92.73, and was near 92.49 at 12:45 pm. Brent crude falling below $90 and steady stock markets helped. The rupee had also gained 25 paise on Monday.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-08T12:45:00+05:30",
+          "sources": [
+            {
+              "name": "News24 (ANI)",
+              "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-flat-as-falling-crude-prices-offer-support-ahead-of-us-fed-decision/960998"
+            },
+            {
+              "name": "BusinessLine (via TheReader)",
+              "url": "https://thereader.ai/news/market/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited-6b17b3369b9280974b639e03"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/sensex-gains-681-points-nifty-climbs-222-points-rupee-appreciates-25-paise-against-us-dollar/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Reserve Bank of Australia. AUD level from Yahoo Finance market data.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "AUD/USD",
+              "level": "low",
+              "dir": "mixed",
+              "why": "An expected hold with firm wording; little reaction."
+            }
+          ],
+          "tags": [
+            "RBA",
+            "AUD",
+            "rates"
+          ],
+          "id": "forex-rba-holds-4-85-2026-12-08",
+          "headline": "RBA holds rates at 4.85% and says policy must stay restrictive",
+          "summary": "Australia's central bank kept its cash rate at 4.85% in a unanimous vote, as expected, after five hikes this year. It said inflation is still high and broad and will stay above 3% for most of 2027, so financial conditions need to stay tight for a time. The Australian dollar barely moved, near $0.658.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-08T00:00:00+11:00",
+          "sources": [
+            {
+              "name": "Reserve Bank of Australia",
+              "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/AUDUSD%3DX"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Rate hike is priced in; the Fed's 2027 signal decides the next move."
+            }
+          ],
+          "tags": [
+            "dollar",
+            "yen",
+            "euro"
+          ],
+          "id": "forex-dollar-steady-yen-160-2026-12-08",
+          "headline": "Dollar index steady near 104.7 before the Fed; yen stays weak above 160",
+          "summary": "The dollar index was near 104.7 on Tuesday, off the 21-month high it touched before Friday's weak US jobs data. The yen stayed above 160 per dollar and the euro was near $1.086. Saxo and BBH say the bar for a more hawkish Fed surprise is high, which could cap the dollar.",
+          "importance": 2,
+          "verified": true,
+          "published_at": "2026-12-08T13:30:00+05:30",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": "Every drop in crude helps India's trade deficit, the rupee and fuel retailers' margins.",
+          "lead": false,
+          "note": null,
+          "image": {
+            "url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/67f9da26-faf3-4596-8493-590d182969a0.webp",
+            "credit": "Romulo Tangbawan",
+            "source_url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
+            "alt": "An oil pumpjack in a dry field under a blue sky (file photo)"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "down",
+              "why": "Supply glut signs outweigh Gulf shipping risk.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Buys crude to refine, so cheaper oil widens fuel margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Same: refiner and fuel retailer.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "A smaller oil import bill supports the rupee."
+            }
+          ],
+          "tags": [
+            "oil",
+            "Brent",
+            "OPEC+",
+            "Hormuz"
+          ],
+          "id": "commodities-oil-fourth-fall-2026-12-08",
+          "headline": "Brent slips below $90 for a fourth straight fall as supply glut fears grow",
+          "summary": "Brent crude fell to about $89.6 a barrel on Tuesday morning, its lowest since November 24, before steadying near $90.5 by early afternoon in India. Traders say supply now meets or exceeds demand, OPEC+ is keeping quotas into 2027 and Saudi Aramco cut January prices for Asia to multi-decade lows, outweighing new tanker attacks in Hormuz.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-08T10:04:00+03:00",
+          "sources": [
+            {
+              "name": "Arab News (Reuters)",
+              "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
+            },
+            {
+              "name": "HDFC Sky",
+              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "up",
+              "why": "Up about 1.6-1.8% in global and MCX trade."
+            },
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Small gain as weak US jobs data limits bets on more hikes after this week.",
+              "companies": [
+                {
+                  "symbol": "TITAN",
+                  "name": "Titan",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Jewellery maker; shares track gold prices and wedding-season demand.",
+                  "basis": "exposure"
+                }
+              ]
+            }
+          ],
+          "tags": [
+            "gold",
+            "silver",
+            "MCX",
+            "Titan"
+          ],
+          "id": "commodities-gold-silver-fed-2026-12-08",
+          "headline": "Gold near $3,800 and silver up 1.6% as the Fed meets; jewellers rally",
+          "summary": "US gold futures were near $3,800 an ounce on Tuesday afternoon in India, up about 0.4%, and silver rose about 1.6% to $45.8. On MCX, gold was near ₹1,30,200 per 10 grams at 12:45 pm, up 0.5%, and silver rose 1.8%. Jewellery stocks extended Monday's gains, with Titan up about 3.4%.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-08T12:45:00+05:30",
+          "sources": [
+            {
+              "name": "BusinessLine (via TheReader)",
+              "url": "https://thereader.ai/news/market/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited-6b17b3369b9280974b639e03"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/stocks/jewellery-stocks-rally-ahead-of-us-fed-rate-decision-titan-kalyan-jewellers-pc-jeweller-gain/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Range-bound before the Fed decision."
+            }
+          ],
+          "tags": [
+            "bitcoin",
+            "crypto"
+          ],
+          "id": "commodities-bitcoin-47k-2026-12-08",
+          "headline": "Bitcoin steadies near $47,500 after its weekend crash",
+          "summary": "Bitcoin traded near $47,500 on Tuesday, little changed on the day, after recovering from a slide to about $41,000 at the weekend. Traders are waiting for the Fed decision early Thursday IST.",
+          "importance": 2,
+          "verified": true,
+          "published_at": "2026-12-08T13:37:00+05:30",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "CoinCodex",
+              "url": "https://coincodex.com/article/96599/daily-market-update-for-december-08-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Attacks on Gulf gas and oil shipping threaten LNG supplies that India imports from Qatar.",
+          "lead": false,
+          "note": "The strike is confirmed by UKMTO and the operator; Qatar's blame on Iran and the IRGC mine claim are not independently confirmed.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Adds shipping risk, though a supply glut is keeping prices down."
+            }
+          ],
+          "tags": [
+            "Qatar",
+            "Iran",
+            "Hormuz",
+            "LNG"
+          ],
+          "id": "world-qatar-lng-tanker-hormuz-2026-12-08",
+          "headline": "Qatari LNG tanker hit and set on fire in Hormuz; Qatar blames Iran",
+          "summary": "The Qatari gas carrier Umm Slal, owned by Nakilat, was struck by an unidentified projectile northeast of Khasab, Oman, and caught fire; no crew were hurt. Qatar's foreign ministry says Iran targeted the ship and called it a hostile act. Separately, Iran's Revolutionary Guards say three oil tankers hit mines in the strait on Monday.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-08T10:41:00+03:00",
+          "sources": [
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-its-lng-tanker-in-gulf-3015623"
+            },
+            {
+              "name": "The Peninsula",
+              "url": "https://thepeninsulaqatar.com/article/08/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-gas-carrier-umm-slal"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+            },
+            {
+              "name": "Arab News (Reuters)",
+              "url": "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Iran",
+            "Trump",
+            "US"
+          ],
+          "id": "world-trump-iran-no-deal-needed-2026-12-08",
+          "headline": "Trump says the US no longer needs a deal with Iran; Tehran calls for 'real peace'",
+          "summary": "President Trump says Washington doesn't need to deal with Iran anymore and that Tehran has 'no oil'. Iran says it wants a deal that brings real peace but warns it is ready to fight back hard.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-08T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b17385e-1796683870.jpg?resize=770%2C513&quality=80",
+            "credit": "NASA via Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope",
+            "alt": "Roman telescope image of galaxies NGC 1317 and Fornax A among stars"
+          },
+          "impact": [],
+          "tags": [
+            "NASA",
+            "space",
+            "telescope"
+          ],
+          "id": "built-nasa-roman-first-images-2026-12-07",
+          "headline": "NASA shows the first images from its Roman space telescope",
+          "summary": "NASA released the first images from the Nancy Grace Roman Space Telescope, including a 10-billion-pixel mosaic of the Milky Way's centre with 300 million stars. Roman sees an area 100 times wider than Hubble, has fuel for at least 22 years and is expected to find about 100,000 new planets. Full science work starts next month.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-07T00:00:00-08:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+            },
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "AUD",
+      "title": "Cash Rate",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "actual": "4.85%",
+      "vs_forecast": "in_line",
+      "why": "RBA held as expected after five hikes this year; little effect on the Australian dollar.",
+      "source": {
+        "name": "Reserve Bank of Australia",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      }
+    },
+    {
+      "country": "AUD",
+      "title": "RBA Rate Statement",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Said policy must stay restrictive for a time to tame inflation, with no new signal of more hikes.",
+      "source": {
+        "name": "Reserve Bank of Australia",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-08",
+      "events": [
+        {
+          "text": "Fed's two-day policy meeting begins",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "RBNZ rate decision, 6:30 am IST; hike to 3.00% expected",
+          "section": "forex"
+        },
+        {
+          "text": "ECB President Lagarde speaks, 2:40 pm IST",
+          "section": "forex"
+        },
+        {
+          "text": "Bank of Canada decision, 8:15 pm IST; hike to 2.75% expected",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "events": [
+        {
+          "text": "Fed decision 12:30 am IST, press conference 1 am; hike to 4.00-4.25% expected",
+          "section": "us"
+        },
+        {
+          "text": "SNB rate decision, 2 pm IST; hold at 0% expected",
+          "section": "forex"
+        },
+        {
+          "text": "US November CPI, 7 pm IST; 3.7% a year forecast",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "UK monthly GDP for October, 12:30 pm IST",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "text": "India November CPI inflation data",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
