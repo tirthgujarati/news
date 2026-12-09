@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-09-morning",
+  "date": "2026-12-09",
+  "slot": "morning",
+  "title": "Wednesday Morning Edition",
+  "generated_at": "2026-12-09T07:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,935.35",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-08T10:12:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,406.94",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2026-12-08T16:47:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,155.65",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-12-08T10:12:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,775.40",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2026-12-08T10:12:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,913.05",
+      "change": "+0.83%",
+      "dir": "up",
+      "as_of": "2026-12-08T10:12:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,257.08",
+      "change": "+0.48%",
+      "dir": "up",
+      "as_of": "2026-12-08T16:00:00-05:00",
+      "source": {
+        "name": "AP via La Nacion",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,691.38",
+      "change": "+0.90%",
+      "dir": "up",
+      "as_of": "2026-12-08T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,738.80",
+      "change": "+0.63%",
+      "dir": "up",
+      "as_of": "2026-12-08T16:00:00-05:00",
+      "source": {
+        "name": "AP via La Nacion",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,716.49",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-08T16:00:00-05:00",
+      "source": {
+        "name": "AP via La Nacion",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,237.75",
+      "change": "-0.33%",
+      "dir": "down",
+      "as_of": "2026-12-09T01:51:21+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.00%",
+      "change": "0.00%",
+      "dir": "flat",
+      "as_of": "2026-12-08T19:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.53",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-09T01:41:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.58",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-09T01:58:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0871",
+      "change": "+0.04%",
+      "dir": "up",
+      "as_of": "2026-12-09T02:01:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.3021",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-09T02:01:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "160.89",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-09T02:01:22+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.74",
+      "change": "-0.01%",
+      "dir": "down",
+      "as_of": "2026-12-09T01:51:13+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,769.4",
+      "change": "-0.73%",
+      "dir": "down",
+      "as_of": "2026-12-09T01:51:17+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,30,050",
+      "change": "+0.39%",
+      "dir": "up",
+      "as_of": "2026-12-08T16:47:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$44.73",
+      "change": "-1.38%",
+      "dir": "down",
+      "as_of": "2026-12-09T01:51:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$90.85",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-09T01:47:14+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$82.31",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-09T01:51:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$47,772",
+      "change": "+1.01%",
+      "dir": "up",
+      "as_of": "2026-12-09T02:01:18+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-modi-carney-trade-deal-2026-12-08",
+          "headline": "Modi and Carney expected to finalise India-Canada trade deal in Ottawa on Saturday",
+          "summary": "Al Jazeera reports that PM Modi and Canada's Mark Carney are expected to finalise a trade agreement in Ottawa on Saturday, a deal it says could double two-way trade in four years. Modi lands in Toronto on Friday for his first Canada visit since 2015, but Sikh groups have called the trip a betrayal and Carney has not confirmed he will attend Modi's rally.",
+          "why_it_matters": "A signed deal would reset ties broken in 2023 and open a large new market for Indian exporters.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. New since last edition: the expected Saturday signing and Sikh groups' protest.",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "tags": [
+            "India",
+            "Canada",
+            "Trade deal",
+            "Modi",
+            "Carney"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440",
+            "credit": "Reuters",
+            "source_url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns",
+            "alt": "Mark Carney and Narendra Modi shake hands in front of an Indian flag"
+          },
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "up",
+              "why": "A trade pact could lift exports to Canada over the next few years."
+            }
+          ]
+        },
+        {
+          "id": "indian-rbi-loan-rate-disclosure-draft-2026-12-08",
+          "headline": "RBI proposes common rules for how lenders disclose loan interest rates",
+          "summary": "The RBI issued nine draft directions to bring loan-rate disclosure rules for banks, small finance banks, co-operative banks, NBFCs, housing finance companies and other lenders under one framework, replacing separate rules for banks and microfinance. Comments are open until December 29.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: RBI.",
+          "published_at": "2026-12-08T00:00:00+05:30",
+          "tags": [
+            "RBI",
+            "Banks",
+            "NBFC",
+            "Loans"
+          ],
+          "sources": [
+            {
+              "name": "RBI",
+              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64150"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-maharashtra-ratifies-women-quota-bill-2026-12-08",
+          "headline": "Maharashtra ratifies the women's quota and seat-expansion amendment",
+          "summary": "Both houses of Maharashtra's legislature approved by voice vote the 132nd Constitutional Amendment Bill, which Parliament passed last week to expand seats and reserve a third of them for women. CM Devendra Fadnavis said it would add over 275 Lok Sabha seats for women. The amendment needs approval from at least half the states before it can take effect.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. Update: state ratification has begun after Parliament passed the bill on December 3.",
+          "published_at": "2026-12-08T20:32:00+05:30",
+          "tags": [
+            "Parliament",
+            "Women's quota",
+            "Delimitation",
+            "Maharashtra"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-fed-decision-trump-lowest-rates-2026-12-09",
+          "headline": "Fed set to raise rates tonight as Trump demands the world's lowest rates",
+          "summary": "The Fed announces its decision at 12:30 am IST, with a quarter-point hike to 4.00-4.25% widely expected; CME FedWatch put the odds near 95%. Late on Tuesday Trump said on Truth Social that the US should have the lowest interest rate of any country. Chair Kevin Warsh speaks after the decision, and the Fed's 2027 rate path is the key signal.",
+          "why_it_matters": "A hike and a hawkish 2027 path would firm the dollar and Treasury yields, pressuring the rupee, gold and Indian rate-sensitive stocks.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Hike odds from CME FedWatch as reported by FXStreet; Trump's post reported by CNBC.",
+          "published_at": "2026-12-08T20:04:00-05:00",
+          "tags": [
+            "Fed",
+            "Trump",
+            "Rates",
+            "Warsh",
+            "FOMC"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "rates",
+              "level": "high",
+              "dir": "up",
+              "why": "A hike to 4.00-4.25% keeps US yields near 5%."
+            },
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "medium",
+              "dir": "up",
+              "why": "A hawkish Fed tends to lift the dollar."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Higher US rates pull money out of emerging markets, weakening the rupee."
+            },
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "down",
+              "why": "Higher rates make non-yielding gold less attractive."
+            }
+          ]
+        },
+        {
+          "id": "us-stocks-close-higher-nasdaq-2026-12-08",
+          "headline": "Wall Street ends higher as tech rebounds; Nasdaq up 0.8% before the Fed",
+          "summary": "The S&P 500 rose 0.5% to 7,257, the Dow gained 318 points (0.6%) to 50,739 and the Nasdaq Composite added 0.8%, as tech recovered from a two-day sell-off. Small caps lagged, with the Russell 2000 down 0.3%. After hours, Synopsys rose about 6% on strong guidance and Lululemon fell over 7% on a weak outlook.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-08T16:00:00-05:00",
+          "tags": [
+            "S&P 500",
+            "Nasdaq",
+            "Dow",
+            "Synopsys",
+            "Lululemon"
+          ],
+          "sources": [
+            {
+              "name": "AP via La Nacion",
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "up",
+              "why": "Tech-led rebound lifted the Nasdaq 0.8% into the Fed decision."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "up",
+              "why": "Positive US close supports early sentiment for Indian IT."
+            }
+          ]
+        },
+        {
+          "id": "us-nvidia-filing-deadline-china-chips-2026-12-08",
+          "headline": "Nvidia faces 10-Q deadline today as US charges executive over chip smuggling to China",
+          "summary": "Nvidia must file its delayed quarterly report by Wednesday after citing weaknesses in its financial controls; the stock fell for a fifth day to $129.86. US prosecutors charged Chinese executive Shuwei Shao with routing Nvidia GPUs to China through front companies. S&P has Nvidia's AA rating on watch for a possible downgrade.",
+          "why_it_matters": "Nvidia is the largest weight in the Nasdaq, so its filing and governance troubles can swing US tech and AI-linked stocks.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-08T16:17:00-05:00",
+          "tags": [
+            "Nvidia",
+            "Jensen Huang",
+            "Export controls",
+            "Chips"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Filing due Wednesday; a clean report could ease fears, a delay would deepen them."
+            },
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Nvidia's swings move the whole AI trade."
+            }
+          ]
+        },
+        {
+          "id": "us-samsung-buys-modexus-2026-12-08",
+          "headline": "Samsung agrees to buy US data-centre cooling firm Modexus for $14.5 billion",
+          "summary": "Samsung Electronics will buy all of Modexus Solutions, which makes air and liquid cooling for AI data centres, in its biggest deal ever. Modexus shares jumped 23% after hours while Samsung fell about 2% in Seoul. The deal is expected to close in mid-2027.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: CNBC.",
+          "published_at": "2026-12-08T18:24:00-05:00",
+          "tags": [
+            "Samsung",
+            "Modexus",
+            "AI",
+            "Data centres",
+            "M&A"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Modexus",
+              "level": "high",
+              "dir": "up",
+              "why": "Buyout price sent Modexus shares up 23% after hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rbnz-hikes-3-percent-2026-12-09",
+          "headline": "New Zealand raises rates to 3% and says more hikes are likely",
+          "summary": "The Reserve Bank of New Zealand lifted its cash rate by a quarter point to 3%, as markets expected, and said further increases are likely, though not at every meeting. It was the bank's last decision of 2026.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-09T14:00:00+13:00",
+          "tags": [
+            "RBNZ",
+            "NZD",
+            "Rates"
+          ],
+          "sources": [
+            {
+              "name": "Reserve Bank of New Zealand",
+              "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+            },
+            {
+              "name": "investingLive",
+              "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/"
+            },
+            {
+              "name": "NBR",
+              "url": "https://www.nbr.co.nz/economics/further-ocr-hikes-likely-warns-rbnz/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NZD/USD",
+              "level": "medium",
+              "dir": "up",
+              "why": "A hawkish signal of more hikes supports the kiwi dollar."
+            }
+          ]
+        },
+        {
+          "id": "forex-china-cpi-november-2026-12-09",
+          "headline": "China's inflation slows to 0.6% in November; factory prices rise 5.3%",
+          "summary": "China's consumer prices rose 0.6% from a year earlier in November, as forecast and down from 0.7% in October. Factory-gate prices rose 5.3%, a little above the 5.2% forecast but below October's multi-year high of 5.7%.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: CNBC.",
+          "published_at": "2026-12-08T20:40:00-05:00",
+          "tags": [
+            "China",
+            "Inflation",
+            "Yuan"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/CNY",
+              "level": "low",
+              "dir": "mixed",
+              "why": "In-line data gives the yuan little new direction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-gold-silver-slip-fed-2026-12-09",
+          "headline": "Gold slips 0.7% to about $3,770 and silver falls 1.4% before the Fed",
+          "summary": "Gold futures fell 0.7% to about $3,769 an ounce in early Asian trade and silver lost 1.4% to $44.7, as traders braced for a US rate hike tonight. FXStreet put spot gold near $3,750. Gold had touched a three-week high on Monday.",
+          "why_it_matters": "Indian gold prices and gold-loan and jewellery stocks follow global gold, and a hawkish Fed could push it lower still.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Futures prices from Yahoo Finance; FXStreet quotes spot gold, which trades slightly lower.",
+          "published_at": "2026-12-09T01:51:00+00:00",
+          "tags": [
+            "Gold",
+            "Silver",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "down",
+              "why": "Expected Fed hike weighs on non-yielding gold."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "down",
+              "why": "Silver fell 1.4% with gold before the Fed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-senate-saudi-nuclear-deal-2026-12-08",
+          "headline": "US Senate fails, 49-50, to block Trump's nuclear deal with Saudi Arabia",
+          "summary": "The Senate fell one vote short of advancing a resolution to block a 30-year pact to help Saudi Arabia build a civilian nuclear programme with US technology. Critics say the deal opens a path to Saudi uranium enrichment and lacks the IAEA's stricter inspection rules. It is expected to take effect by mid-December unless Congress acts.",
+          "why_it_matters": "It deepens US-Saudi ties during the Gulf war and could start a nuclear race in the region.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-08T00:00:00-05:00",
+          "tags": [
+            "US",
+            "Saudi Arabia",
+            "Nuclear",
+            "Senate"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440",
+            "credit": "Aaron Schwartz/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+            "alt": "The US Capitol dome in Washington under a blue sky"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-houthi-missiles-riyadh-tower-2026-12-09",
+          "headline": "Saudi-led coalition says it downed two Houthi missiles; a Riyadh tower damaged",
+          "summary": "The Saudi-led coalition says Yemen's Houthis fired two ballistic missiles at Riyadh early on Wednesday and that a tower in the city was damaged, without naming it. The US also widened sanctions on Iran, targeting dozens of people, firms and vessels.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by the Saudi-led coalition; damage not independently confirmed.",
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Iran",
+            "Sanctions"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Attacks on Saudi Arabia keep a risk premium in crude."
+            }
+          ]
+        },
+        {
+          "id": "world-france-no-confidence-budget-2026-12-08",
+          "headline": "French PM Lecornu faces no-confidence vote after forcing budget through",
+          "summary": "France's Socialists filed a no-confidence motion after PM Sebastien Lecornu pushed part of the 2027 social security budget through without a vote; France Unbowed plans another. Marine Le Pen's National Rally signalled it may let the government survive after Lecornu agreed to keep pensions linked to inflation.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-08T00:00:00+00:00",
+          "tags": [
+            "France",
+            "Budget",
+            "Lecornu"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "EUR/USD",
+              "level": "low",
+              "dir": "mixed",
+              "why": "French political risk can weigh on the euro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-eutelsat-oneweb-32-satellites-2026-12-07",
+          "headline": "Eutelsat launches first 32 next-generation OneWeb satellites",
+          "summary": "A SpaceX Falcon 9 carried 32 new OneWeb internet satellites, built by Airbus in Toulouse, into orbit from California, and Eutelsat says all 32 are sending signals. It is the first launch of a 669-satellite renewal of the OneWeb network, which competes with Starlink.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-07T07:50:00-08:00",
+          "tags": [
+            "Eutelsat",
+            "OneWeb",
+            "Airbus",
+            "SpaceX",
+            "Satellites"
+          ],
+          "sources": [
+            {
+              "name": "Via Satellite",
+              "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/"
+            },
+            {
+              "name": "Eutelsat via MarketScreener",
+              "url": "https://www.marketscreener.com/news/eutelsat-announces-launch-of-32-new-oneweb-low-earth-orbit-satellites-ce7851d3df8df221"
+            },
+            {
+              "name": "Telecom Review Europe",
+              "url": "https://www.telecomrevieweurope.com/articles/satellite-and-broadcasting/eutelsat-launches-32-new-oneweb-satellites-in-major-constellation-renewal-milestone/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "AUD",
+      "title": "Cash Rate",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "actual": "4.85%",
+      "vs_forecast": "in_line",
+      "why": "RBA held as expected after five hikes this year; little effect on the Australian dollar.",
+      "source": {
+        "name": "Reserve Bank of Australia",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      }
+    },
+    {
+      "country": "AUD",
+      "title": "RBA Rate Statement",
+      "date": "2026-12-07T22:30:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Said policy must stay restrictive for a time to tame inflation, with no new signal of more hikes.",
+      "source": {
+        "name": "Reserve Bank of Australia",
+        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+      }
+    },
+    {
+      "country": "NZD",
+      "title": "Official Cash Rate",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "3.00%",
+      "vs_forecast": "in_line",
+      "why": "RBNZ hiked a quarter point to 3% as expected.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    },
+    {
+      "country": "NZD",
+      "title": "RBNZ Monetary Policy Statement",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Said further rate rises are likely to be needed, which supports the kiwi dollar.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    },
+    {
+      "country": "NZD",
+      "title": "RBNZ Rate Statement",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Signalled more hikes ahead, though not necessarily at every meeting; supportive for NZD.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "text": "ECB President Lagarde speaks, 2:40 pm IST",
+          "section": "forex"
+        },
+        {
+          "text": "Bank of Canada decision, 8:15 pm IST; hike to 2.75% expected",
+          "section": "forex"
+        },
+        {
+          "text": "Nvidia's delayed quarterly report due",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "events": [
+        {
+          "text": "Fed decision 12:30 am IST, press conference 1 am; hike to 4.00-4.25% expected",
+          "section": "us"
+        },
+        {
+          "text": "SNB rate decision, 2 pm IST; hold at 0% expected",
+          "section": "forex"
+        },
+        {
+          "text": "US November CPI, 7 pm IST; 3.7% a year forecast",
+          "section": "us"
+        },
+        {
+          "text": "PM Modi begins four-nation visit in Prague",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "UK monthly GDP for October, 12:30 pm IST",
+          "section": "forex"
+        },
+        {
+          "text": "US government funding deadline; shutdown risk from Dec 12",
+          "section": "us"
+        },
+        {
+          "text": "PM Modi arrives in Toronto, Canada",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "text": "India November CPI inflation data",
+          "section": "indian"
+        },
+        {
+          "text": "Modi-Carney talks in Ottawa; trade deal expected",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "text": "G20 Leaders' Summit in Miami",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
