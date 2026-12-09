@@ -1,0 +1,791 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-09-evening",
+  "date": "2026-12-09",
+  "slot": "evening",
+  "title": "Wednesday Evening Edition",
+  "generated_at": "2026-12-09T20:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,963.35",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-09T10:11:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,507.89",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-09T16:22:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,295.95",
+      "change": "+0.22%",
+      "dir": "up",
+      "as_of": "2026-12-09T10:11:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,776.95",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-09T10:11:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,836.65",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2026-12-09T10:11:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,279.92",
+      "change": "+0.31%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,880.14",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,879.88",
+      "change": "+0.28%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,736.82",
+      "change": "+0.75%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:01:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "-0.50%",
+      "dir": "down",
+      "as_of": "2026-12-09T15:01:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.43",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-09T15:00:43+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.66",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-09T15:13:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0893",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.3061",
+      "change": "+0.48%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.15",
+      "change": "+0.51%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:33+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.63",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2026-12-09T15:06:31+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,819.9",
+      "change": "+0.60%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:06:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,29,800",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:40:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$46.20",
+      "change": "+2.84%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:06:29+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$83.18",
+      "change": "+1.08%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:06:33+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$50,516",
+      "change": "+6.81%",
+      "dir": "up",
+      "as_of": "2026-12-09T15:16:21+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Markets are holding steady but heavy foreign selling and the Fed tonight keep the mood cautious for Thursday.",
+          "lead": true,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "up",
+              "why": "IT was the best sector, up 1.4%, led by HCL Tech and Infosys.",
+              "companies": [
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Among the Nifty's top gainers today.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Among the Nifty's top gainers today.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "medium",
+              "dir": "up",
+              "why": "The PSU bank index rose 1.36%."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY FMCG",
+              "level": "low",
+              "dir": "down",
+              "why": "FMCG was the weakest sector, down 0.83%."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Choppy trade before the Fed; heavy FII selling is a drag."
+            }
+          ],
+          "note": "Sensex close is 84,507.89 per Kotak Neo and 84,512.45 per Metro Vaartha; the snapshot uses Kotak Neo. FII figure from Metro Vaartha only.",
+          "id": "indian-sensex-nifty-choppy-close-2026-12-09",
+          "headline": "Sensex and Nifty end slightly higher after a choppy day; IT and PSU banks lead",
+          "summary": "The Sensex rose about 100 points (0.12%) to 84,508 and the Nifty gained 28 points to 25,963, after swinging between gains and losses before tonight's Fed decision. Nifty IT rose 1.4% and PSU banks 1.4%, while FMCG fell 0.8%; Eternal, HCL Tech and Infosys led, and Adani Enterprises, ONGC and NTPC lagged. Foreign investors sold shares worth about ₹10,230 crore on Tuesday, exchange data show.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-09T16:22:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "IT",
+            "PSU banks",
+            "FII"
+          ],
+          "sources": [
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"
+            },
+            {
+              "name": "Metro Vaartha",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-rises-10-paise-to-close-at-9254-against-us-dollar"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Nipah kills 40-75% of those infected, so containment in Telangana is being watched closely.",
+          "lead": false,
+          "image": null,
+          "impact": [],
+          "note": "Outbreak confirmed by both sources; the latest death and quarantine counts are from Al Jazeera (Business Today reported two deaths on Dec 7).",
+          "id": "indian-nipah-telangana-quarantine-2026-12-09",
+          "headline": "Nipah outbreak in Telangana: at least four dead, over 400 people quarantined",
+          "summary": "At least four people who tested positive for Nipah have died in Telangana's Jagtial district, the state's first outbreak, and two more patients are being treated. Over 400 people are in quarantine. Officials suspect palm toddy drunk at a gathering last month, and toddy sales were halted.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "Nipah",
+            "Telangana",
+            "Health"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/nipah-scare-in-telangana-two-dead-some-test-positive-govt-halts-toddy-sales-571750-2026-12-07"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "The Fed's hike and its forecasts tonight will set the tone for Indian IT stocks and the rupee on Thursday.",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "rates",
+              "level": "high",
+              "dir": "up",
+              "why": "A quarter-point Fed hike tonight is almost fully expected."
+            },
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Tech is rebounding, but the Fed's forecasts could swing it."
+            }
+          ],
+          "note": "CNBC reported a small dip right after the open; index levels are from Yahoo Finance data at 10:15 am ET.",
+          "id": "us-stocks-edge-up-before-fed-hike-2026-12-09",
+          "headline": "Wall Street edges higher in early trade as a Fed hike tonight looks certain",
+          "summary": "US stocks were mixed at the open but turned higher: by 10:15 am ET the S&P 500 was up about 0.3% near 7,280 and the Nasdaq 100 up 0.7%. The Fed decides at 2 pm ET (12:30 am IST), with a quarter-point hike to 4-4.25% about 95% priced in, plus new rate forecasts. Synopsys rose on strong results; Lululemon, GameStop and memory chipmakers fell.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-09T10:07:00-05:00",
+          "tags": [
+            "Fed",
+            "S&P 500",
+            "Nasdaq",
+            "Warsh"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "low",
+              "dir": "mixed",
+              "why": "The smuggling case and delayed filing keep pressure on the shares."
+            }
+          ],
+          "note": "Single source: Al Jazeera. Claim by Megaspeed; not independently confirmed. Update: the morning edition reported the US charges.",
+          "id": "us-megaspeed-denies-ties-nvidia-case-2026-12-09",
+          "headline": "Megaspeed says the man charged over Nvidia chip smuggling never worked for it",
+          "summary": "Singapore-based Megaspeed says Shuwei 'Sam' Shao, charged on Tuesday with diverting Nvidia technology to China, has never been its employee, and it may sue him for using its name. Nvidia, under scrutiny over the case, is due to file its delayed quarterly report.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "Nvidia",
+            "Megaspeed",
+            "China",
+            "Chips"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "A firmer rupee eases import costs, but a hawkish Fed could reverse it quickly.",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "The rupee gained on firmer stocks and lower crude."
+            }
+          ],
+          "note": "Metro Vaartha puts the close at 92.54, up 10 paise from 92.64; All India Radio had Tuesday's close at 92.54. Yahoo Finance showed 92.43 in the evening.",
+          "id": "forex-rupee-firms-92-5-2026-12-09",
+          "headline": "Rupee firms to about 92.5 per dollar on steady stocks and softer crude",
+          "summary": "The rupee strengthened to around 92.5 per dollar, after opening at 92.72, helped by firm local stocks and lower crude, with the dollar index slightly weaker near 104.6. Traders expect the Fed's commentary tonight to drive the next move.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-09T11:55:00+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "Metro Vaartha",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-rises-10-paise-to-close-at-9254-against-us-dollar"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/CAD",
+              "level": "low",
+              "dir": "mixed",
+              "why": "The hike was expected, so the effect on the Canadian dollar is limited."
+            }
+          ],
+          "note": "Single source: Bank of Canada (official). The hike matched forecasts.",
+          "id": "forex-bank-of-canada-hikes-2-75-2026-12-09",
+          "headline": "Bank of Canada raises its rate by a quarter point to 2.75%",
+          "summary": "The Bank of Canada lifted its policy rate to 2.75%, its second hike in a row, saying the economy has held up better than expected and inflation, at 3.1% in October, is still too high. It gave no promise of more hikes and said future moves depend on the data.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-09T09:45:00-05:00",
+          "tags": [
+            "Bank of Canada",
+            "CAD",
+            "Rates"
+          ],
+          "sources": [
+            {
+              "name": "Bank of Canada",
+              "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "high",
+              "dir": "up",
+              "why": "Bitcoin rose about 7% in a day, back above $50,000."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "up",
+              "why": "Silver gained nearly 3% before the Fed decision."
+            }
+          ],
+          "note": "Silver move from Yahoo Finance market data only.",
+          "id": "commodities-bitcoin-back-above-50000-2026-12-09",
+          "headline": "Bitcoin jumps about 7% back above $50,000 before the Fed",
+          "summary": "Bitcoin rose back above $50,000 on Wednesday, about 25% above last Friday's lows, and ether climbed about 8% to around $1,528. CoinDesk pointed to signs of a market bottom; no single news trigger was clear. Silver also rose nearly 3% to about $46.2 an ounce.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-09T10:13:00-05:00",
+          "tags": [
+            "Bitcoin",
+            "Ether",
+            "Crypto",
+            "Silver"
+          ],
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "A change of government in Israel could alter the course of the conflict with Iran that is driving oil prices.",
+          "lead": false,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b15dca924e3-1796594857.jpg?resize=1920%2C1440",
+            "credit": "Abir Sultan/EPA",
+            "source_url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+            "alt": "Gadi Eisenkot walking in the Knesset chamber (file photo, December 2)"
+          },
+          "impact": [],
+          "note": "Single source: Al Jazeera.",
+          "id": "world-knesset-confidence-vote-eisenkot-2026-12-09",
+          "headline": "Israel's Knesset sets Thursday confidence vote on Eisenkot's new government",
+          "summary": "The Knesset will vote on Thursday on Gadi Eisenkot's emergency government, which needs 61 of 120 seats after October's election gave no one a majority. His bloc has 47 members and may lean on Arab-led parties and possibly United Torah Judaism; the vote could turn on a single member after one ally quit on Tuesday. Caretaker PM Netanyahu urged supporters to protest.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "Israel",
+            "Eisenkot",
+            "Netanyahu",
+            "Knesset"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "image": null,
+          "impact": [],
+          "note": "Single source: Al Jazeera.",
+          "id": "world-lebanon-hezbollah-protests-roads-reopen-2026-12-09",
+          "headline": "Beirut roads reopen after the largest day of Hezbollah supporters' protests",
+          "summary": "Roads in Lebanon reopened after a ninth and largest day of protests by Hezbollah supporters, during which the army fired tear gas at crowds. There is no sign yet of an end to the standoff between Hezbollah and the government.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Protests"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "NZD",
+      "title": "Official Cash Rate",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "3.00%",
+      "vs_forecast": "in_line",
+      "why": "RBNZ hiked a quarter point to 3% as expected.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    },
+    {
+      "country": "NZD",
+      "title": "RBNZ Monetary Policy Statement",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Said further rate rises are likely to be needed, which supports the kiwi dollar.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    },
+    {
+      "country": "NZD",
+      "title": "RBNZ Rate Statement",
+      "date": "2026-12-08T20:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Signalled more hikes ahead, though not necessarily at every meeting; supportive for NZD.",
+      "source": {
+        "name": "Reserve Bank of New Zealand",
+        "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Overnight Rate",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "actual": "2.75%",
+      "vs_forecast": "in_line",
+      "why": "Bank of Canada hiked a quarter point to 2.75% as expected.",
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "BOC Rate Statement",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Said growth and inflation justify the hike but gave no promise of more; future moves depend on data.",
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-10",
+      "events": [
+        {
+          "text": "Fed decision 12:30 am IST, press conference 1 am; hike to 4.00-4.25% expected",
+          "section": "us"
+        },
+        {
+          "text": "SNB rate decision, 2 pm IST; hold at 0% expected",
+          "section": "forex"
+        },
+        {
+          "text": "US November CPI, 7 pm IST; 3.7% a year forecast",
+          "section": "us"
+        },
+        {
+          "text": "PM Modi begins four-nation visit in Prague",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "UK monthly GDP for October, 12:30 pm IST",
+          "section": "forex"
+        },
+        {
+          "text": "US government funding deadline; shutdown risk from Dec 12",
+          "section": "us"
+        },
+        {
+          "text": "PM Modi arrives in Toronto, Canada",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "text": "India November CPI inflation data",
+          "section": "indian"
+        },
+        {
+          "text": "Modi-Carney talks in Ottawa; trade deal expected",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "text": "G20 Leaders' Summit in Miami",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
