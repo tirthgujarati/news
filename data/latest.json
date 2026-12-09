@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-09-morning",
+  "edition_id": "2026-12-09-midday",
   "date": "2026-12-09",
-  "slot": "morning",
-  "title": "Wednesday Morning Edition",
-  "generated_at": "2026-12-09T07:45:00+05:30",
+  "slot": "midday",
+  "title": "Wednesday Midday Edition",
+  "generated_at": "2026-12-09T13:50:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,935.35",
-      "change": "+0.05%",
-      "dir": "up",
-      "as_of": "2026-12-08T10:12:03+00:00",
+      "value": "25,866.65",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-12-09T08:12:16+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,406.94",
-      "change": "-0.08%",
-      "dir": "down",
-      "as_of": "2026-12-08T16:47:00+05:30",
+      "value": "84,432.42",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-09T07:57:17+00:00",
       "source": {
-        "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,155.65",
+      "value": "64,046.80",
       "change": "-0.17%",
       "dir": "down",
-      "as_of": "2026-12-08T10:12:03+00:00",
+      "as_of": "2026-12-09T08:12:17+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,775.40",
-      "change": "-0.10%",
+      "value": "28,671.00",
+      "change": "-0.36%",
       "dir": "down",
-      "as_of": "2026-12-08T10:12:03+00:00",
+      "as_of": "2026-12-09T08:12:19+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,913.05",
-      "change": "+0.83%",
-      "dir": "up",
-      "as_of": "2026-12-08T10:12:03+00:00",
+      "value": "62,697.80",
+      "change": "-0.34%",
+      "dir": "down",
+      "as_of": "2026-12-09T08:12:18+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -117,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,237.75",
-      "change": "-0.33%",
+      "value": "7,221.75",
+      "change": "-0.55%",
       "dir": "down",
-      "as_of": "2026-12-09T01:51:21+00:00",
+      "as_of": "2026-12-09T08:02:21+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -141,10 +141,10 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.53",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-09T01:41:10+00:00",
+      "value": "92.49",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-09T08:11:58+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/INR%3DX"
@@ -153,10 +153,10 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "100.58",
-      "change": "+0.03%",
-      "dir": "up",
-      "as_of": "2026-12-09T01:58:09+00:00",
+      "value": "100.45",
+      "change": "-0.28%",
+      "dir": "down",
+      "as_of": "2026-12-09T08:11:58+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0871",
-      "change": "+0.04%",
-      "dir": "up",
-      "as_of": "2026-12-09T02:01:10+00:00",
+      "value": "1.0864",
+      "change": "-0.06%",
+      "dir": "down",
+      "as_of": "2026-12-09T08:12:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.3021",
-      "change": "+0.08%",
+      "value": "1.3024",
+      "change": "+0.20%",
       "dir": "up",
-      "as_of": "2026-12-09T02:01:10+00:00",
+      "as_of": "2026-12-09T08:12:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "160.89",
-      "change": "+0.11%",
+      "value": "161.14",
+      "change": "+0.51%",
       "dir": "up",
-      "as_of": "2026-12-09T02:01:22+00:00",
+      "as_of": "2026-12-09T08:12:25+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "104.74",
-      "change": "-0.01%",
-      "dir": "down",
-      "as_of": "2026-12-09T01:51:13+00:00",
+      "value": "104.78",
+      "change": "+0.04%",
+      "dir": "up",
+      "as_of": "2026-12-09T08:02:24+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,769.4",
-      "change": "-0.73%",
+      "value": "$3,786.2",
+      "change": "-0.29%",
       "dir": "down",
-      "as_of": "2026-12-09T01:51:17+00:00",
+      "as_of": "2026-12-09T08:02:20+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -249,10 +249,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$44.73",
-      "change": "-1.38%",
-      "dir": "down",
-      "as_of": "2026-12-09T01:51:16+00:00",
+      "value": "$45.25",
+      "change": "+0.73%",
+      "dir": "up",
+      "as_of": "2026-12-09T08:02:18+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -261,34 +261,34 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$90.85",
-      "change": "+0.11%",
-      "dir": "up",
-      "as_of": "2026-12-09T01:47:14+00:00",
+      "value": "$90.75",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-09T06:19:00+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/energy/oil/oil-prices-fall-on-rising-global-supply-outlook-fed-rate-expectations/61450"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$82.31",
-      "change": "+0.02%",
-      "dir": "up",
-      "as_of": "2026-12-09T01:51:01+00:00",
+      "value": "$81.20",
+      "change": "-1.32%",
+      "dir": "down",
+      "as_of": "2026-12-09T06:19:00+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/CL%3DF"
+        "name": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/energy/oil/oil-prices-fall-on-rising-global-supply-outlook-fed-rate-expectations/61450"
       }
     },
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,772",
-      "change": "+1.01%",
+      "value": "$48,038",
+      "change": "+1.57%",
       "dir": "up",
-      "as_of": "2026-12-09T02:01:18+00:00",
+      "as_of": "2026-12-09T08:12:25+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -301,92 +301,142 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-modi-carney-trade-deal-2026-12-08",
-          "headline": "Modi and Carney expected to finalise India-Canada trade deal in Ottawa on Saturday",
-          "summary": "Al Jazeera reports that PM Modi and Canada's Mark Carney are expected to finalise a trade agreement in Ottawa on Saturday, a deal it says could double two-way trade in four years. Modi lands in Toronto on Friday for his first Canada visit since 2015, but Sikh groups have called the trip a betrayal and Carney has not confirmed he will attend Modi's rally.",
-          "why_it_matters": "A signed deal would reset ties broken in 2023 and open a large new market for Indian exporters.",
+          "why_it_matters": "Indian stocks are marking time until the Fed decision tonight, with state-run banks the one clear bright spot.",
+          "lead": true,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "medium",
+              "dir": "up",
+              "why": "The PSU bank index rose about 2% by noon, leading the market.",
+              "companies": [
+                {
+                  "symbol": "SBIN",
+                  "name": "SBI",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Named among the top contributors to the Nifty's gains at noon.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "PNB",
+                  "name": "PNB",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Among the top Nifty gainers in early trade.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "CANBK",
+                  "name": "Canara Bank",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Among the top Nifty gainers in early trade.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Traders are holding back before the Fed's expected rate hike tonight."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY AUTO",
+              "level": "low",
+              "dir": "down",
+              "why": "Auto was the weakest sector, down about 0.7% by noon."
+            }
+          ],
+          "note": "Index levels at noon from DSIJ; the 1:40 pm Nifty level is from Yahoo Finance market data. Opening moves confirmed by Kotak Neo.",
+          "id": "indian-psu-banks-lead-fed-caution-2026-12-09",
+          "headline": "PSU banks lift Sensex at midday, but Nifty slips as traders wait for the Fed",
+          "summary": "Around noon the Sensex was up about 190 points at 84,600 and the Nifty near 25,960, led by a 2% jump in the PSU bank index, with Eternal, Infosys and SBI the main gainers. By 1:40 pm the Nifty had slipped about 0.3% to near 25,867 while the Sensex held flat, as caution built ahead of tonight's expected US rate hike. Auto stocks lagged and the midcap index was down.",
           "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera. New since last edition: the expected Saturday signing and Sikh groups' protest.",
-          "published_at": "2026-12-08T00:00:00+00:00",
+          "verified": true,
+          "published_at": "2026-12-09T12:10:00+05:30",
           "tags": [
-            "India",
-            "Canada",
-            "Trade deal",
-            "Modi",
-            "Carney"
+            "Sensex",
+            "Nifty",
+            "PSU banks",
+            "Fed"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns"
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/sensex-gains-192-points-nifty-50-nears-26000-psu-banks-lead-the-rally-60873"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/stock-market-update-9-december-2026-sensex-gains-over-300-points-nifty-50-below-25950-in-early-trading/"
             }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440",
-            "credit": "Reuters",
-            "source_url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns",
-            "alt": "Mark Carney and Narendra Modi shake hands in front of an Indian flag"
-          },
+          ]
+        },
+        {
+          "why_it_matters": "Another upgrade after S&P's, but the inflation warning keeps pressure on the RBI to stay tight.",
+          "lead": false,
+          "image": null,
           "impact": [
             {
               "on": "india_economy",
               "level": "low",
               "dir": "up",
-              "why": "A trade pact could lift exports to Canada over the next few years."
+              "why": "A higher growth forecast supports the outlook, though inflation stays a worry."
+            }
+          ],
+          "note": null,
+          "id": "indian-adb-raises-india-growth-7-1-2026-12-09",
+          "headline": "ADB lifts India's growth forecast for this year to 7.1%, keeps next year at 7.1%",
+          "summary": "The Asian Development Bank slightly raised its forecast for India's growth in the year to March 2027 to 7.1% and kept 7.1% for the year after, citing strong household spending and infrastructure investment. It flagged that retail inflation is above the RBI's 6% upper limit and warned that a sharp slowdown in AI investment could cut growth across developing Asia by about 1 percentage point next year.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-09T13:08:00+05:30",
+          "tags": [
+            "ADB",
+            "GDP",
+            "Growth forecast",
+            "Inflation"
+          ],
+          "sources": [
+            {
+              "name": "Asian Development Bank",
+              "url": "https://www.adb.org/news/growth-developing-asia-and-pacific-holds-steady-even-headwinds-persist"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/adb-raises-indias-fy26-growth-forecast-to-7-1-citing-strong-consumption-and-infrastructure-investment/"
             }
           ]
         },
         {
-          "id": "indian-rbi-loan-rate-disclosure-draft-2026-12-08",
-          "headline": "RBI proposes common rules for how lenders disclose loan interest rates",
-          "summary": "The RBI issued nine draft directions to bring loan-rate disclosure rules for banks, small finance banks, co-operative banks, NBFCs, housing finance companies and other lenders under one framework, replacing separate rules for banks and microfinance. Comments are open until December 29.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: RBI.",
-          "published_at": "2026-12-08T00:00:00+05:30",
-          "tags": [
-            "RBI",
-            "Banks",
-            "NBFC",
-            "Loans"
-          ],
-          "sources": [
-            {
-              "name": "RBI",
-              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64150"
-            }
-          ],
           "image": null,
-          "impact": []
-        },
-        {
-          "id": "indian-maharashtra-ratifies-women-quota-bill-2026-12-08",
-          "headline": "Maharashtra ratifies the women's quota and seat-expansion amendment",
-          "summary": "Both houses of Maharashtra's legislature approved by voice vote the 132nd Constitutional Amendment Bill, which Parliament passed last week to expand seats and reserve a third of them for women. CM Devendra Fadnavis said it would add over 275 Lok Sabha seats for women. The amendment needs approval from at least half the states before it can take effect.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
+          "impact": [],
+          "note": "Single source: All India Radio.",
+          "id": "indian-nia-court-hafiz-saeed-proclaimed-offender-2026-12-09",
+          "headline": "NIA court declares Hafiz Saeed and Lakhvi proclaimed offenders in 26/11 case",
+          "summary": "A special NIA court declared Lashkar-e-Taiba chief Hafiz Saeed and commander Zaki-ur-Rehman Lakhvi proclaimed offenders in the 2008 Mumbai terror attacks case.",
+          "importance": 2,
           "verified": false,
-          "note": "Single source: All India Radio. Update: state ratification has begun after Parliament passed the bill on December 3.",
-          "published_at": "2026-12-08T20:32:00+05:30",
+          "published_at": "2026-12-09T00:00:00+05:30",
           "tags": [
-            "Parliament",
-            "Women's quota",
-            "Delimitation",
-            "Maharashtra"
+            "26/11",
+            "NIA",
+            "Terrorism",
+            "Pakistan"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/maharashtra-ratifies-132nd-constitutional-amendment-bill-linked-to-delimitation-and-womens-reservation/"
+              "url": "https://newsonair.gov.in/nia-court-declares-let-chief-hafiz-saeed-and-commander-zaki-ur-rehman-lakhvi-proclaimed-offenders-in-26-11-mumbai-terror-attacks/"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
@@ -395,190 +445,73 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-fed-decision-trump-lowest-rates-2026-12-09",
-          "headline": "Fed set to raise rates tonight as Trump demands the world's lowest rates",
-          "summary": "The Fed announces its decision at 12:30 am IST, with a quarter-point hike to 4.00-4.25% widely expected; CME FedWatch put the odds near 95%. Late on Tuesday Trump said on Truth Social that the US should have the lowest interest rate of any country. Chair Kevin Warsh speaks after the decision, and the Fed's 2027 rate path is the key signal.",
-          "why_it_matters": "A hike and a hawkish 2027 path would firm the dollar and Treasury yields, pressuring the rupee, gold and Indian rate-sensitive stocks.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": "Hike odds from CME FedWatch as reported by FXStreet; Trump's post reported by CNBC.",
-          "published_at": "2026-12-08T20:04:00-05:00",
-          "tags": [
-            "Fed",
-            "Trump",
-            "Rates",
-            "Warsh",
-            "FOMC"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/08/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
-            }
-          ],
+          "why_it_matters": "A weak tech mood plus a likely rate hike tonight sets up a nervous US session that Indian IT stocks will feel tomorrow.",
+          "lead": false,
           "image": null,
           "impact": [
             {
-              "on": "rates",
-              "level": "high",
-              "dir": "up",
-              "why": "A hike to 4.00-4.25% keeps US yields near 5%."
-            },
-            {
               "on": "index",
-              "detail": "DXY",
-              "level": "medium",
-              "dir": "up",
-              "why": "A hawkish Fed tends to lift the dollar."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
-              "dir": "up",
-              "why": "Higher US rates pull money out of emerging markets, weakening the rupee."
-            },
-            {
-              "on": "gold",
+              "detail": "US FUTURES",
               "level": "medium",
               "dir": "down",
-              "why": "Higher rates make non-yielding gold less attractive."
+              "why": "Futures fell before an expected Fed hike."
+            },
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "down",
+              "why": "Chip stocks sold off in Asia and Nvidia's delayed filing is in focus."
             }
-          ]
-        },
-        {
-          "id": "us-stocks-close-higher-nasdaq-2026-12-08",
-          "headline": "Wall Street ends higher as tech rebounds; Nasdaq up 0.8% before the Fed",
-          "summary": "The S&P 500 rose 0.5% to 7,257, the Dow gained 318 points (0.6%) to 50,739 and the Nasdaq Composite added 0.8%, as tech recovered from a two-day sell-off. Small caps lagged, with the Russell 2000 down 0.3%. After hours, Synopsys rose about 6% on strong guidance and Lululemon fell over 7% on a weak outlook.",
-          "why_it_matters": null,
+          ],
+          "note": "Single source: CNBC.",
+          "id": "us-futures-slip-asia-chips-fall-fed-2026-12-09",
+          "headline": "US futures slip and Asian chip stocks slide hours before the Fed decision",
+          "summary": "S&P 500 futures were down about 0.4% and Nasdaq 100 futures about 0.8% early Wednesday, as traders waited for the Fed's decision at 2 pm ET, with a quarter-point hike to 4-4.25% about 95% priced in. In Asia, Tokyo Electron fell 8% and Advantest over 5%, while Samsung and SK Hynix dropped nearly 3%. Nvidia, down five sessions in a row, is due to file its delayed quarterly report.",
           "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-08T16:00:00-05:00",
+          "verified": false,
+          "published_at": "2026-12-09T02:48:00-05:00",
           "tags": [
-            "S&P 500",
-            "Nasdaq",
-            "Dow",
-            "Synopsys",
-            "Lululemon"
+            "Fed",
+            "Futures",
+            "Chips",
+            "Nvidia"
           ],
           "sources": [
-            {
-              "name": "AP via La Nacion",
-              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1282026-nid08122026/"
-            },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "up",
-              "why": "Tech-led rebound lifted the Nasdaq 0.8% into the Fed decision."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
+              "on": "company",
+              "detail": "Spotify",
               "level": "low",
               "dir": "up",
-              "why": "Positive US close supports early sentiment for Indian IT."
-            }
-          ]
-        },
-        {
-          "id": "us-nvidia-filing-deadline-china-chips-2026-12-08",
-          "headline": "Nvidia faces 10-Q deadline today as US charges executive over chip smuggling to China",
-          "summary": "Nvidia must file its delayed quarterly report by Wednesday after citing weaknesses in its financial controls; the stock fell for a fifth day to $129.86. US prosecutors charged Chinese executive Shuwei Shao with routing Nvidia GPUs to China through front companies. S&P has Nvidia's AA rating on watch for a possible downgrade.",
-          "why_it_matters": "Nvidia is the largest weight in the Nasdaq, so its filing and governance troubles can swing US tech and AI-linked stocks.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-08T16:17:00-05:00",
-          "tags": [
-            "Nvidia",
-            "Jensen Huang",
-            "Export controls",
-            "Chips"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+              "why": "Cost cuts were taken calmly; shares edged up after hours."
             }
           ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Nvidia",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "Filing due Wednesday; a clean report could ease fears, a delay would deepen them."
-            },
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "Nvidia's swings move the whole AI trade."
-            }
-          ]
-        },
-        {
-          "id": "us-samsung-buys-modexus-2026-12-08",
-          "headline": "Samsung agrees to buy US data-centre cooling firm Modexus for $14.5 billion",
-          "summary": "Samsung Electronics will buy all of Modexus Solutions, which makes air and liquid cooling for AI data centres, in its biggest deal ever. Modexus shares jumped 23% after hours while Samsung fell about 2% in Seoul. The deal is expected to close in mid-2027.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
           "note": "Single source: CNBC.",
-          "published_at": "2026-12-08T18:24:00-05:00",
+          "id": "us-spotify-cuts-5-percent-jobs-2026-12-09",
+          "headline": "Spotify to cut about 5% of staff and close its Netherlands office",
+          "summary": "Spotify plans to cut about 400 jobs, roughly 5% of its workforce, close its Netherlands office and make further cuts in 2027. Its shares were up slightly after hours.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-09T00:00:00-05:00",
           "tags": [
-            "Samsung",
-            "Modexus",
-            "AI",
-            "Data centres",
-            "M&A"
+            "Spotify",
+            "Layoffs"
           ],
           "sources": [
             {
               "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Modexus",
-              "level": "high",
-              "dir": "up",
-              "why": "Buyout price sent Modexus shares up 23% after hours."
+              "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
             }
           ]
         }
@@ -589,74 +522,42 @@
       "title": "Forex",
       "stories": [
         {
-          "id": "forex-rbnz-hikes-3-percent-2026-12-09",
-          "headline": "New Zealand raises rates to 3% and says more hikes are likely",
-          "summary": "The Reserve Bank of New Zealand lifted its cash rate by a quarter point to 3%, as markets expected, and said further increases are likely, though not at every meeting. It was the bank's last decision of 2026.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-09T14:00:00+13:00",
-          "tags": [
-            "RBNZ",
-            "NZD",
-            "Rates"
-          ],
-          "sources": [
-            {
-              "name": "Reserve Bank of New Zealand",
-              "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent"
-            },
-            {
-              "name": "investingLive",
-              "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/"
-            },
-            {
-              "name": "NBR",
-              "url": "https://www.nbr.co.nz/economics/further-ocr-hikes-likely-warns-rbnz/"
-            }
-          ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "NZD/USD",
-              "level": "medium",
-              "dir": "up",
-              "why": "A hawkish signal of more hikes supports the kiwi dollar."
-            }
-          ]
-        },
-        {
-          "id": "forex-china-cpi-november-2026-12-09",
-          "headline": "China's inflation slows to 0.6% in November; factory prices rise 5.3%",
-          "summary": "China's consumer prices rose 0.6% from a year earlier in November, as forecast and down from 0.7% in October. Factory-gate prices rose 5.3%, a little above the 5.2% forecast but below October's multi-year high of 5.7%.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: CNBC.",
-          "published_at": "2026-12-08T20:40:00-05:00",
-          "tags": [
-            "China",
-            "Inflation",
-            "Yuan"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/CNY",
+              "detail": "USD/INR",
               "level": "low",
               "dir": "mixed",
-              "why": "In-line data gives the yuan little new direction."
+              "why": "A Fed hike could lift the dollar, but the rupee is steady for now."
+            }
+          ],
+          "note": "Open from Kotak Neo, noon level from DSIJ, Tuesday's close from All India Radio.",
+          "id": "forex-rupee-steady-92-5-fed-2026-12-09",
+          "headline": "Rupee holds near 92.5 per dollar as markets wait for the Fed",
+          "summary": "The rupee opened weaker at 92.67 per dollar but recovered to about 92.53 by noon and was near 92.49 at 1:40 pm, little changed from Tuesday's 92.54 close. The dollar index was steady near 104.8 ahead of the Fed's expected rate hike tonight.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-09T12:10:00+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/sensex-gains-192-points-nifty-50-nears-26000-psu-banks-lead-the-rally-60873"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/stock-market-update-9-december-2026-sensex-gains-over-300-points-nifty-50-below-25950-in-early-trading/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rupee-appreciates-by-19-paise-against-us-dollar/"
             }
           ]
         }
@@ -667,43 +568,36 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-gold-silver-slip-fed-2026-12-09",
-          "headline": "Gold slips 0.7% to about $3,770 and silver falls 1.4% before the Fed",
-          "summary": "Gold futures fell 0.7% to about $3,769 an ounce in early Asian trade and silver lost 1.4% to $44.7, as traders braced for a US rate hike tonight. FXStreet put spot gold near $3,750. Gold had touched a three-week high on Monday.",
-          "why_it_matters": "Indian gold prices and gold-loan and jewellery stocks follow global gold, and a hawkish Fed could push it lower still.",
-          "importance": 3,
+          "why_it_matters": "Softer crude helps India's import bill and the rupee, but Gulf shipping risks keep prices jumpy.",
           "lead": false,
-          "verified": true,
-          "note": "Futures prices from Yahoo Finance; FXStreet quotes spot gold, which trades slightly lower.",
-          "published_at": "2026-12-09T01:51:00+00:00",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "down",
+              "why": "Supply outlook is loosening while a Fed hike could firm the dollar."
+            }
+          ],
+          "note": "Single source: Anadolu Agency. Trading Economics described Brent as steady near $91 at a later time.",
+          "id": "commodities-oil-eases-supply-outlook-fed-2026-12-09",
+          "headline": "Oil eases as the EIA sees a supply glut and the Fed is set to hike",
+          "summary": "Brent was down 0.2% at $90.75 and WTI down 1.3% at $81.20 a barrel in Asian trade. The US EIA now sees global stocks building by over 1.2 million barrels a day this quarter and Brent falling below $90 by mid-2027, while a likely Fed hike could strengthen the dollar. New US sanctions on Iran's oil shipping limited the fall.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-09T10:46:00+03:00",
           "tags": [
-            "Gold",
-            "Silver",
+            "Oil",
+            "Brent",
+            "WTI",
+            "EIA",
             "Fed"
           ],
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/GC%3DF"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "gold",
-              "level": "medium",
-              "dir": "down",
-              "why": "Expected Fed hike weighs on non-yielding gold."
-            },
-            {
-              "on": "silver",
-              "level": "medium",
-              "dir": "down",
-              "why": "Silver fell 1.4% with gold before the Fed."
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/energy/oil/oil-prices-fall-on-rising-global-supply-outlook-fed-rate-expectations/61450"
             }
           ]
         }
@@ -714,101 +608,64 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-senate-saudi-nuclear-deal-2026-12-08",
-          "headline": "US Senate fails, 49-50, to block Trump's nuclear deal with Saudi Arabia",
-          "summary": "The Senate fell one vote short of advancing a resolution to block a 30-year pact to help Saudi Arabia build a civilian nuclear programme with US technology. Critics say the deal opens a path to Saudi uranium enrichment and lacks the IAEA's stricter inspection rules. It is expected to take effect by mid-December unless Congress acts.",
-          "why_it_matters": "It deepens US-Saudi ties during the Gulf war and could start a nuclear race in the region.",
-          "importance": 4,
+          "why_it_matters": "Strikes on Riyadh's landmark towers raise the risk premium on Gulf oil and shipping.",
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-08T00:00:00-05:00",
-          "tags": [
-            "US",
-            "Saudi Arabia",
-            "Nuclear",
-            "Senate"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal"
-            },
-            {
-              "name": "The Hill",
-              "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/"
-            }
-          ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440",
-            "credit": "Aaron Schwartz/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
-            "alt": "The US Capitol dome in Washington under a blue sky"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18ba67-1796782695.jpg?resize=1920%2C1356",
+            "credit": "Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+            "alt": "Riyadh's Kingdom Tower seen from a busy highway (file photo)"
           },
-          "impact": []
-        },
-        {
-          "id": "world-houthi-missiles-riyadh-tower-2026-12-09",
-          "headline": "Saudi-led coalition says it downed two Houthi missiles; a Riyadh tower damaged",
-          "summary": "The Saudi-led coalition says Yemen's Houthis fired two ballistic missiles at Riyadh early on Wednesday and that a tower in the city was damaged, without naming it. The US also widened sanctions on Iran, targeting dozens of people, firms and vessels.",
-          "why_it_matters": null,
-          "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Claim by the Saudi-led coalition; damage not independently confirmed.",
-          "published_at": "2026-12-09T00:00:00+00:00",
-          "tags": [
-            "Saudi Arabia",
-            "Houthis",
-            "Iran",
-            "Sanctions"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
-            }
-          ],
-          "image": null,
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "Attacks on Saudi Arabia keep a risk premium in crude."
+              "why": "Attacks on Saudi targets add to Gulf supply worries."
             }
-          ]
-        },
-        {
-          "id": "world-france-no-confidence-budget-2026-12-08",
-          "headline": "French PM Lecornu faces no-confidence vote after forcing budget through",
-          "summary": "France's Socialists filed a no-confidence motion after PM Sebastien Lecornu pushed part of the 2027 social security budget through without a vote; France Unbowed plans another. Marine Le Pen's National Rally signalled it may let the government survive after Lecornu agreed to keep pensions linked to inflation.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
+          ],
+          "note": "Single source: Al Jazeera (citing Saudi authorities, AFP and Reuters). Update: the morning edition reported tower damage; injuries (13) and the tower's name are new.",
+          "id": "world-houthi-missiles-riyadh-tower-2026-12-09",
+          "headline": "Saudi civil defence says 13 hurt as Houthi projectile hits Riyadh's Kingdom Tower",
+          "summary": "Saudi Civil Defence says seven Saudis and six foreign residents were injured after a projectile struck the Kingdom Tower in central Riyadh. The Saudi-led coalition says it intercepted two ballistic missiles aimed at the city; the Houthis had urged the tower's evacuation a day earlier. The tower's owner, Prince Alwaleed bin Talal, confirmed the hit and ordered repairs.",
+          "importance": 4,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-08T00:00:00+00:00",
+          "published_at": "2026-12-09T00:00:00+00:00",
           "tags": [
-            "France",
-            "Budget",
-            "Lecornu"
+            "Houthis",
+            "Saudi Arabia",
+            "Riyadh",
+            "Yemen"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+              "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
           "image": null,
-          "impact": [
+          "impact": [],
+          "note": "Single source: Al Jazeera (AFP).",
+          "id": "world-eu-kill-switch-china-trade-2026-12-09",
+          "headline": "EU to unveil a 'kill switch' for faster import bans in a trade war with China",
+          "summary": "The European Commission is due on Wednesday to propose tools that would let the EU ban imports from a third country much faster than current rules allow, aimed at protecting industry if tensions with China escalate. France and Germany have pushed for tougher defences; the EU's trade deficit with China was about one billion euros a day last year.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "tags": [
+            "EU",
+            "China",
+            "Trade"
+          ],
+          "sources": [
             {
-              "on": "index",
-              "detail": "EUR/USD",
-              "level": "low",
-              "dir": "mixed",
-              "why": "French political risk can weigh on the euro."
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china"
             }
           ]
         }
@@ -819,70 +676,44 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-eutelsat-oneweb-32-satellites-2026-12-07",
-          "headline": "Eutelsat launches first 32 next-generation OneWeb satellites",
-          "summary": "A SpaceX Falcon 9 carried 32 new OneWeb internet satellites, built by Airbus in Toulouse, into orbit from California, and Eutelsat says all 32 are sending signals. It is the first launch of a 669-satellite renewal of the OneWeb network, which competes with Starlink.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
+          "image": {
+            "url": "https://assets.aboutamazon.com/dims4/default/27d5194/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fc2%2F4d%2Fc744ff54487983e86c429fe8ad45%2Famazon-delivery-robots-hero-v14-lm.jpg",
+            "credit": "Amazon",
+            "source_url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+            "alt": "A delivery associate with a parcel, Amazon's wheeled delivery robot on a path, and a box at a doorstep"
+          },
+          "impact": [],
           "note": null,
-          "published_at": "2026-12-07T07:50:00-08:00",
+          "id": "built-amazon-delivery-robots-austin-2026-12-07",
+          "headline": "Amazon tests four-legged delivery robots on Austin streets",
+          "summary": "Amazon has started a small field test in Austin, Texas, of robots that carry parcels from delivery vans to customers' doors, working alongside drivers. They come from Rivr, a Swiss robotics firm Amazon bought this year, which says the robots can climb stairs and step over curbs. Amazon says they are meant to help drivers, not replace them, and customers can opt out.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-08T10:45:00-05:00",
           "tags": [
-            "Eutelsat",
-            "OneWeb",
-            "Airbus",
-            "SpaceX",
-            "Satellites"
+            "Amazon",
+            "Robots",
+            "Delivery",
+            "Rivr"
           ],
           "sources": [
             {
-              "name": "Via Satellite",
-              "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/"
+              "name": "Amazon",
+              "url": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"
             },
             {
-              "name": "Eutelsat via MarketScreener",
-              "url": "https://www.marketscreener.com/news/eutelsat-announces-launch-of-32-new-oneweb-low-earth-orbit-satellites-ce7851d3df8df221"
-            },
-            {
-              "name": "Telecom Review Europe",
-              "url": "https://www.telecomrevieweurope.com/articles/satellite-and-broadcasting/eutelsat-launches-32-new-oneweb-satellites-in-major-constellation-renewal-milestone/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     }
   ],
   "weekend_special": null,
   "forex_results": [
-    {
-      "country": "AUD",
-      "title": "Cash Rate",
-      "date": "2026-12-07T22:30:00-05:00",
-      "impact": "High",
-      "actual": "4.85%",
-      "vs_forecast": "in_line",
-      "why": "RBA held as expected after five hikes this year; little effect on the Australian dollar.",
-      "source": {
-        "name": "Reserve Bank of Australia",
-        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
-      }
-    },
-    {
-      "country": "AUD",
-      "title": "RBA Rate Statement",
-      "date": "2026-12-07T22:30:00-05:00",
-      "impact": "High",
-      "actual": "Neutral",
-      "vs_forecast": "in_line",
-      "why": "Said policy must stay restrictive for a time to tame inflation, with no new signal of more hikes.",
-      "source": {
-        "name": "Reserve Bank of Australia",
-        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
-      }
-    },
     {
       "country": "NZD",
       "title": "Official Cash Rate",
