@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-10-midday",
+  "date": "2026-12-10",
+  "slot": "midday",
+  "title": "Thursday Midday Edition",
+  "generated_at": "2026-12-10T13:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,802.65",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,219.70",
+      "change": "-0.35%",
+      "dir": "down",
+      "as_of": "2026-12-10T07:55:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,120.55",
+      "change": "-0.27%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,598.35",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,391.15",
+      "change": "-0.71%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,258.07",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-09T21:52:42+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,852.44",
+      "change": "+0.60%",
+      "dir": "up",
+      "as_of": "2026-12-09T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,735.17",
+      "change": "-0.01%",
+      "dir": "down",
+      "as_of": "2026-12-09T21:52:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,734.85",
+      "change": "+0.68%",
+      "dir": "up",
+      "as_of": "2026-12-09T21:30:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,221.25",
+      "change": "-0.59%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:00:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.94%",
+      "change": "-1.34%",
+      "dir": "down",
+      "as_of": "2026-12-09T19:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.71",
+      "change": "+0.14%",
+      "dir": "up",
+      "as_of": "2026-12-10T08:10:02+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "100.67",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0862",
+      "change": "-0.30%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.3020",
+      "change": "-0.22%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:10:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.01",
+      "change": "0.00%",
+      "dir": "flat",
+      "as_of": "2026-12-10T08:10:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "104.78",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-10T08:00:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$699.4bn",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-11-27T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,788.5",
+      "change": "-0.35%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:00:06+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,29,701/10g",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-10T09:00:00+05:30",
+      "source": {
+        "name": "Mint (MCX opening price)",
+        "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$45.35",
+      "change": "-1.18%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:00:05+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$82.07",
+      "change": "+0.07%",
+      "dir": "up",
+      "as_of": "2026-12-10T08:00:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$48,396",
+      "change": "-0.23%",
+      "dir": "down",
+      "as_of": "2026-12-10T08:09:50+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Cheaper access to Europe could lift Indian exports of textiles, engineering goods and other products as US tariffs bite.",
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18eaf3c3-1796795123.jpg?resize=1920%2C1440",
+            "credit": "Lisa Marie David/Getty Images",
+            "source_url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+            "alt": "PM Narendra Modi greets from the door of his aircraft on arrival in Manila (file photo)"
+          },
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "up",
+              "why": "Tariff cuts on over 90% of goods in a €180 billion trade relationship should help exports."
+            }
+          ],
+          "id": "indian-india-eu-fta-cleared-by-eu-council-2026-12-09",
+          "headline": "EU clears signing of its trade deal with India; Modi to sign it in Brussels on Dec 16",
+          "summary": "The Council of the European Union on Wednesday authorised the signing of the India-EU free trade agreement, the biggest trade deal either side has made. It will cut or remove tariffs on more than 90% of goods in a relationship worth about €180 billion a year. PM Modi began a four-nation tour in Prague on Thursday and is due to sign the pact in Brussels on December 16.",
+          "importance": 5,
+          "published_at": "2026-12-09T00:00:00+01:00",
+          "tags": [
+            "India-EU FTA",
+            "Trade",
+            "Modi",
+            "European Union"
+          ],
+          "sources": [
+            {
+              "name": "Council of the EU",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+            },
+            {
+              "name": "DD News",
+              "url": "https://ddnews.gov.in/en/eu-council-authorises-signing-of-india-eu-fta-ahead-of-pm-modis-visit-pact-hailed-as-mother-of-all-deals/"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "The Fed's signal of more US hikes in 2027 and weak Nasdaq futures are weighing on tech-heavy Indian stocks.",
+          "lead": false,
+          "verified": true,
+          "note": "Midday levels from BusinessLine at 1:20 pm; Yahoo Finance data at 1:40 pm show the Nifty near 25,803.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "down",
+              "why": "IT was the worst-performing sector at midday as US tech futures fell.",
+              "companies": [
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the main Nifty losers at midday.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the main Nifty losers at midday.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Broad selling, led by IT, Reliance and Bharti Airtel."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "up",
+              "why": "PSU bank shares gained over 1%, the best sector at midday."
+            }
+          ],
+          "id": "indian-sensex-nifty-midday-it-drag-2026-12-10",
+          "headline": "Sensex and Nifty slip at midday as IT shares drag; PSU banks gain",
+          "summary": "At 1:20 pm the Sensex was down 337 points (0.40%) at 84,175 and the Nifty 50 down 144 points (0.55%) at 25,820, after a slightly higher start. IT was the weakest sector, with Infosys and HCL Tech among the biggest losers, while Reliance fell 1.5% and Bharti Airtel 1.4%. PSU bank shares rose over 1%, and M&M, Maruti and BEL led the gainers.",
+          "importance": 4,
+          "published_at": "2026-12-10T13:20:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "IT stocks",
+            "PSU banks"
+          ],
+          "sources": [
+            {
+              "name": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "SAIL",
+              "level": "medium",
+              "dir": "down",
+              "why": "The floor price is below the market price and adds a large supply of shares."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "low",
+              "dir": "down",
+              "why": "SAIL's slide weighs on metal shares."
+            }
+          ],
+          "id": "indian-sail-ofs-opens-2026-12-10",
+          "headline": "Government's SAIL stake sale opens to big investors; bids beat the base size",
+          "summary": "The government's offer to sell up to 7% of Steel Authority of India at a floor price of ₹148 a share opened for institutions on Thursday, with retail bidding on Friday. Bids for about 14.53 crore shares beat the 13.01 crore base offer by 11:10 am. The full sale could raise about ₹4,200 crore; SAIL shares fell 4.7% to ₹154.50.",
+          "importance": 3,
+          "published_at": "2026-12-10T13:13:11+05:30",
+          "tags": [
+            "SAIL",
+            "Disinvestment",
+            "OFS"
+          ],
+          "sources": [
+            {
+              "name": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/markets/goverments-up-to-7-offer-for-sale-in-sail-opens-for-institutional-buyers/article71798653.ece"
+            },
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/market/stock-market-news/why-is-sail-share-price-falling-after-ofs-announcement-and-what-it-means-for-retail-investors-experts-decode-11796877424178.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Domestic fund buying has been the market's cushion against foreign selling, so a sharp slowdown matters.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: BusinessLine (AMFI data).",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "down",
+              "why": "Large-cap funds saw net outflows, so less domestic money is buying big stocks."
+            }
+          ],
+          "id": "indian-equity-mf-inflows-plunge-november-2026-12-10",
+          "headline": "Equity mutual fund inflows fall 79% in November to their lowest since May 2023",
+          "summary": "Net inflows into equity mutual funds dropped to ₹6,929 crore in November from ₹32,994 crore in October, AMFI data show, the 69th straight month of inflows. Large-cap funds saw ₹3,521 crore of outflows, while mid-cap and small-cap funds drew ₹3,801 crore and ₹5,258 crore. Gold and silver ETFs each took in over ₹9,000 crore.",
+          "importance": 3,
+          "published_at": "2026-12-10T13:16:01+05:30",
+          "tags": [
+            "Mutual funds",
+            "AMFI",
+            "SIP"
+          ],
+          "sources": [
+            {
+              "name": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/markets/equity-mutual-fund-inflows-plunge-79-to-6929-cr-in-nov-profit-booking-weighs/article71798655.ece"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [],
+          "id": "indian-spicejet-shares-suspended-bse-2026-12-10",
+          "headline": "BSE suspends trading in SpiceJet shares; airline appeals to the SAT",
+          "summary": "The BSE suspended trading in SpiceJet on Thursday after the airline missed listing deadlines for its March and June quarter results. Its late March-quarter results showed a ₹705 crore loss, its auditors gave no opinion and its auditor resigned. SpiceJet has moved the Securities Appellate Tribunal against the suspension and plans to resume flights on December 11.",
+          "importance": 3,
+          "published_at": "2026-12-10T11:23:32+05:30",
+          "tags": [
+            "SpiceJet",
+            "BSE",
+            "Aviation"
+          ],
+          "sources": [
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/market/stock-market-news/spicejet-shares-suspended-from-trading-on-bse-over-penal-reasons-11796881530923.html"
+            },
+            {
+              "name": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/economy/logistics/bse-suspends-trading-in-spicejet-stock/article71798349.ece"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "A hot CPI reading would back the Fed's plan for more hikes and could hit tech shares further.",
+          "lead": false,
+          "verified": true,
+          "note": "Trump's comment reported by CNBC only.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "medium",
+              "dir": "down",
+              "why": "Futures are lower as traders trim risk before the CPI report."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "The CPI print will decide whether yields resume rising after the Fed hike."
+            }
+          ],
+          "id": "us-futures-lower-ahead-of-cpi-2026-12-10",
+          "headline": "US stock futures stay lower ahead of November inflation data",
+          "summary": "S&P 500 futures were down about 0.6% at 7,221 at 1:30 pm IST, recovering part of an overnight drop of over 1% after the Fed's hawkish rate outlook. The November CPI report is due at 7 pm IST; economists polled by Dow Jones expect prices up 3.7% from a year earlier. President Trump criticised the Fed's hike on Truth Social and called for lower rates.",
+          "importance": 4,
+          "published_at": "2026-12-10T02:00:00-05:00",
+          "tags": [
+            "US futures",
+            "CPI",
+            "Fed",
+            "Trump"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "Traders now fear the Fed's extra hikes could push the RBI to tighten again in February.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "The rupee lost its early gains as the dollar stayed firm after the Fed."
+            },
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "up",
+              "why": "Bond yields rose on worries the RBI may need to hike again."
+            }
+          ],
+          "id": "forex-rupee-slips-after-firm-open-2026-12-10",
+          "headline": "Rupee gives up early gains and trades near 92.7 per dollar",
+          "summary": "The rupee opened at 92.52 per dollar and touched 92.46 in early trade, helped by cheaper oil and lower US yields, but slipped to about 92.67 by late morning against Wednesday's close of 92.58. The dollar index jumped to a 21-month high of 105.25 after the Fed hike before easing to about 104.6. India's 10-year bond yield rose to 7.27% from 7.23% at the open.",
+          "importance": 4,
+          "published_at": "2026-12-10T11:27:57+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Bonds",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/market/rupee-gains-bond-rally-fades-as-markets-weigh-us-fed-s-hawkish-signals-11796881128976.html"
+            },
+            {
+              "name": "Economic Times (PTI)",
+              "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "down",
+              "why": "Higher US rates and a firm dollar make gold less attractive."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "down",
+              "why": "Silver fell about 1% on the same rate worries."
+            }
+          ],
+          "id": "commodities-mcx-gold-silver-dip-after-fed-2026-12-10",
+          "headline": "MCX gold and silver open lower after the Fed's hawkish rate outlook",
+          "summary": "MCX gold opened at ₹1,29,701 per 10 grams against Wednesday's close of ₹1,30,082, and silver fell about ₹1,200 to near ₹1,59,534 per kg. COMEX gold traded near $3,790 an ounce by midday. Analysts said the Fed's projection of two more hikes in 2027 and a firmer dollar are weighing on prices.",
+          "importance": 3,
+          "published_at": "2026-12-10T09:31:04+05:30",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Escalation near the Red Sea raises risks for a key shipping route for India's trade and oil.",
+          "lead": false,
+          "verified": false,
+          "note": "Strike count is a claim by Yemen's government; reported by Al Jazeera only.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a03bf8c87-1796867007.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+            "alt": "Smoke rises over Sanaa behind a billboard of Houthi leader Abdel-Malik al-Houthi, December 8"
+          },
+          "impact": [],
+          "id": "world-saudi-strikes-sanaa-houthis-2026-12-10",
+          "headline": "Yemen's government says 133 air strikes hit Houthi targets in Sanaa in a day",
+          "summary": "Yemen's Saudi-backed government says 133 air strikes hit Houthi command centres, weapons depots and drone and missile sites in Sanaa over 24 hours. Al Jazeera's reporter in Sanaa said Saudi Arabia has also stepped up strikes on Hodeidah, the port of Mocha and northern provinces, as the two sides trade heavier blows.",
+          "importance": 3,
+          "published_at": "2026-12-10T03:42:56+00:00",
+          "tags": [
+            "Yemen",
+            "Houthis",
+            "Saudi Arabia"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP, Anadolu and Reuters).",
+          "image": null,
+          "impact": [],
+          "id": "world-ukraine-us-europe-peace-talks-2026-12-10",
+          "headline": "Ukraine says it agreed positions with the US and Europe for the next peace talks",
+          "summary": "Kyiv's chief negotiator Rustem Umerov says Ukrainian, US, European and NATO officials agreed positions for the next rounds of talks to end the war with Russia, and discussed security guarantees and a post-war rebuilding plan. US envoy Jared Kushner backed the account but warned that significant challenges remain.",
+          "importance": 3,
+          "published_at": "2026-12-10T02:05:53+00:00",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Peace talks"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "id": "world-rubio-sudan-90-day-ceasefire-2026-12-10",
+          "headline": "Rubio calls for an immediate 90-day ceasefire in Sudan",
+          "summary": "US Secretary of State Marco Rubio called for an immediate 90-day truce in Sudan's war between the army and the RSF, which he called a proxy war, and said aid must at least reach civilians. The call came days after the UAE quit a four-nation group trying to end the conflict.",
+          "importance": 2,
+          "published_at": "2026-12-10T02:00:56+00:00",
+          "tags": [
+            "Sudan",
+            "Rubio",
+            "Ceasefire"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "CAD",
+      "title": "Overnight Rate",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "actual": "2.75%",
+      "vs_forecast": "in_line",
+      "why": "Bank of Canada hiked a quarter point to 2.75% as expected.",
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "BOC Rate Statement",
+      "date": "2026-12-09T09:45:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Said growth and inflation justify the hike but gave no promise of more; future moves depend on data.",
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Federal Funds Rate",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "actual": "4.25%",
+      "vs_forecast": "in_line",
+      "why": "Fed hiked a quarter point to 4-4.25% as expected, a unanimous vote.",
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "FOMC Statement",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Called inflation elevated and growth strong, backing tighter policy; supportive for the dollar.",
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "FOMC Economic Projections",
+      "date": "2026-12-09T14:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Median rate path rose to 4.6% for end-2027 from 4.1%, implying two more hikes; dollar-positive.",
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "FOMC Press Conference",
+      "date": "2026-12-09T14:30:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Warsh said inflation is too high but not worsening, a softer tone than the dot plot.",
+      "source": {
+        "name": "Mint (Bloomberg)",
+        "url": "https://www.livemint.com/market/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes-11796860560199.html"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-10",
+      "events": [
+        {
+          "text": "SNB rate decision, 2 pm IST; hold at 0% expected",
+          "section": "forex"
+        },
+        {
+          "text": "US November CPI, 7 pm IST; 3.7% a year forecast",
+          "section": "us"
+        },
+        {
+          "text": "Israel's Knesset votes on Eisenkot's new government",
+          "section": "world"
+        },
+        {
+          "text": "PM Modi in Prague, first stop of four-nation tour",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "text": "UK monthly GDP for October, 12:30 pm IST",
+          "section": "forex"
+        },
+        {
+          "text": "US government funding deadline at midnight Friday (US time)",
+          "section": "us"
+        },
+        {
+          "text": "PM Modi's rally in Toronto, Canada",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "text": "India November CPI inflation data",
+          "section": "indian"
+        },
+        {
+          "text": "Modi-Carney talks in Ottawa; trade deal expected",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "text": "G20 Leaders' Summit in Miami",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "text": "India-EU free trade agreement to be signed in Brussels",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "text": "India-EU free trade agreement to be signed in Brussels",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
