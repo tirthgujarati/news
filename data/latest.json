@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-11-morning",
+  "edition_id": "2026-12-11-midday",
   "date": "2026-12-11",
-  "slot": "morning",
-  "title": "Friday Morning Edition",
-  "generated_at": "2026-12-11T07:36:00+05:30",
+  "slot": "midday",
+  "title": "Friday Midday Edition",
+  "generated_at": "2026-12-11T13:45:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,719.45",
-      "change": "-0.94%",
-      "dir": "down",
-      "as_of": "2026-12-10T15:30:00+05:30",
+      "value": "25,883.85",
+      "change": "+0.64%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:07+00:00",
       "source": {
-        "name": "DT Next (PTI)",
-        "url": "https://www.dtnext.in/news/business/sensex-tumbles-673-points-nifty-snaps-4-day-rally-as-feds-hawkish-stance-weighs"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "83,839.77",
-      "change": "-0.80%",
-      "dir": "down",
-      "as_of": "2026-12-10T15:30:00+05:30",
+      "value": "84,431.66",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-11T07:52:06+00:00",
       "source": {
-        "name": "DT Next (PTI)",
-        "url": "https://www.dtnext.in/news/business/sensex-tumbles-673-points-nifty-snaps-4-day-rally-as-feds-hawkish-stance-weighs"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "63,869.55",
-      "change": "-0.66%",
-      "dir": "down",
-      "as_of": "2026-12-10T10:11:09+00:00",
+      "value": "64,290.35",
+      "change": "+0.66%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,524.75",
-      "change": "-0.88%",
-      "dir": "down",
-      "as_of": "2026-12-10T10:11:09+00:00",
+      "value": "28,846.30",
+      "change": "+1.13%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,282.25",
-      "change": "-0.88%",
+      "value": "62,220.65",
+      "change": "-0.10%",
       "dir": "down",
-      "as_of": "2026-12-10T10:11:09+00:00",
+      "as_of": "2026-12-11T08:07:28+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -117,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,018.00",
-      "change": "-0.50%",
+      "value": "7,011.00",
+      "change": "-0.60%",
       "dir": "down",
-      "as_of": "2026-12-11T01:51:19+00:00",
+      "as_of": "2026-12-11T07:57:26+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -141,22 +141,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.75",
-      "change": "+0.18%",
-      "dir": "up",
-      "as_of": "2026-12-10T15:30:00+05:30",
+      "value": "92.47",
+      "change": "-0.20%",
+      "dir": "down",
+      "as_of": "2026-12-11T08:07:22+00:00",
       "source": {
-        "name": "Deccan Herald (PTI)",
-        "url": "https://www.deccanherald.com/business/markets/rupee-falls-17-paise-to-close-at-9275-against-us-dollar-4249252"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.91",
-      "change": "-0.74%",
-      "dir": "down",
-      "as_of": "2026-12-11T01:58:07+00:00",
+      "value": "99.98",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:25+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0783",
-      "change": "-1.00%",
-      "dir": "down",
-      "as_of": "2026-12-11T02:01:07+00:00",
+      "value": "1.0814",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2917",
-      "change": "-1.02%",
-      "dir": "down",
-      "as_of": "2026-12-11T02:01:07+00:00",
+      "value": "1.2941",
+      "change": "+0.23%",
+      "dir": "up",
+      "as_of": "2026-12-11T08:07:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,13 +189,25 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.59",
-      "change": "+0.31%",
-      "dir": "up",
-      "as_of": "2026-12-11T02:01:20+00:00",
+      "value": "161.17",
+      "change": "-0.22%",
+      "dir": "down",
+      "as_of": "2026-12-11T08:07:26+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "105.32",
+      "change": "-0.33%",
+      "dir": "down",
+      "as_of": "2026-12-11T07:57:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
       }
     },
     {
@@ -213,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,678.1",
-      "change": "-1.81%",
+      "value": "$3,716.2",
+      "change": "-0.79%",
       "dir": "down",
-      "as_of": "2026-12-11T01:51:20+00:00",
+      "as_of": "2026-12-11T07:57:24+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -225,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$42.80",
-      "change": "-3.42%",
+      "value": "$43.42",
+      "change": "-2.05%",
       "dir": "down",
-      "as_of": "2026-12-11T01:51:20+00:00",
+      "as_of": "2026-12-11T07:57:11+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -237,10 +249,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$89.16",
-      "change": "-1.13%",
+      "value": "$86.58",
+      "change": "-3.99%",
       "dir": "down",
-      "as_of": "2026-12-11T01:50:34+00:00",
+      "as_of": "2026-12-11T07:56:58+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BZ%3DF"
@@ -249,10 +261,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$80.80",
-      "change": "-1.35%",
+      "value": "$78.58",
+      "change": "-4.07%",
       "dir": "down",
-      "as_of": "2026-12-11T01:51:17+00:00",
+      "as_of": "2026-12-11T07:57:26+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -261,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,212",
-      "change": "-3.37%",
+      "value": "$46,318",
+      "change": "-1.19%",
       "dir": "down",
-      "as_of": "2026-12-11T02:01:13+00:00",
+      "as_of": "2026-12-11T08:07:26+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,36 +289,82 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "It opens doors for Indian defence, rail and nuclear firms in Central Europe days before India signs its EU trade deal.",
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/MoUs.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-and-czech-republic-sign-seven-agreements-to-expand-bilateral-cooperation/",
-            "alt": "PM Modi watches as India's foreign minister shakes hands with a Czech official after exchanging agreements in Prague"
-          },
-          "impact": [],
-          "tags": [
-            "Modi",
-            "Czech Republic",
-            "Trade",
-            "Defence"
-          ],
-          "id": "indian-india-czech-strategic-partnership-2026-12-11",
-          "importance": 4,
-          "headline": "India and Czech Republic become strategic partners, sign 7 pacts, aim to double trade",
-          "summary": "PM Modi and Czech PM Andrej Babiš upgraded ties to a strategic partnership in Prague. The two sides signed four MoUs on nuclear energy, environment, defence industry and railways, plus letters of intent on health and sport. They aim to double two-way trade from about $4 billion a year by 2030.",
-          "published_at": "2026-12-11T04:29:00+05:30",
-          "sources": [
+          "why_it_matters": "India held up as the rest of Asia fell, a sign local buyers are absorbing the global sell-off, though IT stays exposed to the US AI rout.",
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-and-czech-republic-sign-seven-agreements-to-expand-bilateral-cooperation/"
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Domestic buying lifted the index despite steep losses across Asia."
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/new-delhi-and-prague-decide-to-double-bilateral-trade-by-2030-from-4bn-annually/"
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "down",
+              "why": "The US sell-off in AI and tech shares weighs on Indian IT exporters.",
+              "companies": [
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Earns most of its revenue from US and European clients' tech spending.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Same: a large share of revenue comes from North American clients.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY AUTO",
+              "level": "low",
+              "dir": "up",
+              "why": "Autos gained about 1%, among the best sectors at midday."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "low",
+              "dir": "down",
+              "why": "Metals fell about 1% with weaker global commodity prices."
+            }
+          ],
+          "id": "indian-nifty-sensex-shrug-off-asia-rout-2026-12-11",
+          "headline": "Sensex, Nifty shake off a weak start and rise as most of Asia sinks",
+          "summary": "After opening lower on Wall Street's slump, Indian shares turned up: by 1:37 pm the Nifty was 0.6% higher near 25,884 and the Sensex up about 0.7% near 84,430, while Korea and Taiwan lost over 5%. Bank and financial stocks led and autos rose about 1%, but Nifty IT fell about 0.7% and metals about 1% on the global AI sell-off.",
+          "importance": 5,
+          "published_at": "2026-12-11T08:07:07+00:00",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Midday",
+            "IT stocks"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
             }
           ]
         }
@@ -317,69 +375,34 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "A global tech and AI sell-off plus high US rates could hit Indian IT shares and foreign flows when Dalal Street opens today.",
-          "lead": true,
-          "verified": true,
-          "note": null,
+          "why_it_matters": "A shutdown would delay US data releases and add to pressure on markets already hit by the Fed hike and AI fears.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "high",
-              "dir": "down",
-              "why": "AI and chip stocks led a 3% fall on worries over funding for AI data centres."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "high",
-              "dir": "down",
-              "why": "Tech shares sold off in the US, Japan, Korea and Taiwan, a weak cue for Indian IT."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY 50",
-              "level": "medium",
-              "dir": "down",
-              "why": "Asian markets fell 3-4% at Friday's open, a weak lead for Indian stocks."
-            },
-            {
-              "on": "company",
-              "detail": "Nvidia",
-              "level": "medium",
-              "dir": "down",
-              "why": "Fell about 5.5% to near its 2026 low and slipped further after hours."
+              "detail": "US FUTURES",
+              "level": "low",
+              "dir": "mixed",
+              "why": "A last-minute deal would ease worries; a shutdown would add to risk aversion."
             }
           ],
+          "id": "us-house-passes-stopgap-funding-2026-12-09",
+          "headline": "Shutdown deadline is tonight: Senate to vote Friday on the House stopgap bill",
+          "summary": "New since Wednesday: Senate leader John Thune said the Senate will vote on Friday on the House-passed bill that funds most of the government until March 19, after Democrats blocked a procedural vote on a larger package. Funding runs out at the end of Friday, US time; if the Senate changes the bill, it must go back to the House.",
+          "importance": 3,
+          "published_at": "2026-12-11T00:00:00+03:00",
           "tags": [
-            "Wall Street",
-            "AI",
-            "Nvidia",
-            "Nscale",
-            "Asia markets"
+            "US Congress",
+            "Shutdown",
+            "Budget"
           ],
-          "id": "us-wall-street-ai-financing-selloff-2026-12-10",
-          "importance": 5,
-          "headline": "Wall Street's worst day in weeks: Dow sinks 1,587 points, rout spreads to Asia",
-          "summary": "The S&P 500 fell 2.9% to 7,046.57, the Dow 3.1% to 49,148.59 and the Nasdaq 3% as Nscale paused work on a West Virginia AI data centre while it seeks funding, reviving fears over AI spending, a day after the Fed's hike. Nvidia lost about 5.5%. In Asia on Friday the Kospi opened down about 4% and the Nikkei about 3%, while US futures slipped again.",
-          "published_at": "2026-12-10T18:43:00-05:00",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "La Nacion (AP)",
-              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
-            },
-            {
-              "name": "Investing.com (Reuters)",
-              "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
             }
           ]
         }
@@ -390,49 +413,74 @@
       "title": "Forex",
       "stories": [
         {
-          "why_it_matters": null,
+          "why_it_matters": "Cheaper oil cuts India's import bill, which supports the rupee even while the dollar is strong worldwide.",
           "lead": false,
-          "verified": false,
-          "note": "Single source: Reuters (via Investing.com); prices checked against Yahoo Finance.",
+          "verified": true,
+          "note": null,
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "EUR/USD",
+              "detail": "USD/INR",
               "level": "medium",
               "dir": "down",
-              "why": "Risk-off buying of dollars pushed the euro to a 21-month low."
-            },
-            {
-              "on": "index",
-              "detail": "USD/JPY",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "Weak yen near 161.5, but Tokyo's warning raises the risk of intervention."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "A firmer dollar and global risk-off may weigh on the rupee."
+              "why": "Falling crude and foreign inflows help the rupee against the dollar."
             }
           ],
+          "id": "forex-rupee-firms-oil-drop-2026-12-11",
+          "headline": "Rupee firms to about 92.47 per dollar as oil slides",
+          "summary": "The rupee gained about 0.2% against the dollar by early afternoon, trading near 92.47 after Thursday's close near 92.66, as crude fell around 4%. Traders cited foreign fund inflows, and the dollar index eased about 0.3% from Thursday's high.",
+          "importance": 4,
+          "published_at": "2026-12-11T08:07:22+00:00",
           "tags": [
-            "Euro",
-            "Yen",
-            "Dollar",
-            "Intervention"
+            "Rupee",
+            "USD/INR",
+            "Oil"
           ],
-          "id": "forex-euro-lowest-since-march-2025-yen-warning-2026-12-11",
-          "importance": 3,
-          "headline": "Euro sinks to lowest since March 2025; Japan warns on 'excessive' yen moves",
-          "summary": "The euro fell 1.2% on Thursday to near $1.077, its weakest since March 2025, and the pound lost 1.1% to about $1.29 as investors sought the dollar's safety. With the yen near 161.5 per dollar, Japan's currency chief Atsushi Mimura said excessive moves were likely to correct, raising talk of intervention.",
-          "published_at": "2026-12-11T00:00:00+08:00",
           "sources": [
             {
-              "name": "Investing.com (Reuters)",
-              "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/news/indian-rupee-flattens-as-lower-oil-prices-offset-surging-us-dollar-202612110601"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "GBP/USD",
+              "level": "low",
+              "dir": "down",
+              "why": "Weaker-than-expected growth makes Bank of England rate cuts more likely."
+            }
+          ],
+          "id": "forex-uk-gdp-flat-october-2026-12-11",
+          "headline": "UK economy stalls in October, missing forecasts for small growth",
+          "summary": "Britain's GDP did not grow in October after 0.2% growth in September; economists had expected 0.1%. Services shrank 0.1%, while production rose 0.3% and construction 0.7%. Over the three months to October the economy grew 0.6%.",
+          "importance": 3,
+          "published_at": "2026-12-11T07:00:00+00:00",
+          "tags": [
+            "UK",
+            "GDP",
+            "Pound"
+          ],
+          "sources": [
+            {
+              "name": "Office for National Statistics",
+              "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+            },
+            {
+              "name": "City AM",
+              "url": "https://www.cityam.com/uk-economy-posts-zero-growth-in-october-ahead-of-tough-winter/"
             }
           ]
         }
@@ -443,51 +491,71 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Lower global prices point to cheaper gold and silver on MCX and in Indian jewellery markets today.",
+          "why_it_matters": "Every drop in crude eases India's import bill, inflation and fuel-cost pressure on refiners and airlines.",
           "lead": false,
           "verified": true,
           "note": null,
           "image": null,
           "impact": [
             {
-              "on": "gold",
-              "level": "high",
-              "dir": "down",
-              "why": "Higher US rates and a firmer dollar make non-yielding gold less attractive."
-            },
-            {
-              "on": "silver",
-              "level": "high",
-              "dir": "down",
-              "why": "Fell more than gold as the sell-off hit industrial metals demand hopes."
-            },
-            {
               "on": "oil",
               "detail": "Brent",
-              "level": "medium",
+              "level": "high",
               "dir": "down",
-              "why": "Risk-off selling pushed crude lower in Asian trade."
-            }
-          ],
-          "tags": [
-            "Gold",
-            "Silver",
-            "Crude oil",
-            "Fed"
-          ],
-          "id": "commodities-gold-silver-oil-slide-2026-12-11",
-          "importance": 4,
-          "headline": "Gold drops below $3,700 and silver slides 3% as markets sell off; oil also falls",
-          "summary": "Gold futures fell about 1.7% to near $3,680 an ounce and silver about 3% to under $43 as investors sold assets after the Fed hinted at more hikes and stocks slumped. US crude fell about 1.5% to near $81 and Brent to about $89.",
-          "published_at": "2026-12-11T00:00:00+08:00",
-          "sources": [
-            {
-              "name": "Investing.com (Reuters)",
-              "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+              "why": "Hopes of de-escalation in the Iran war cut the war-risk premium in crude.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Buys crude to refine, so cheaper oil widens fuel margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Same: refiner and fuel retailer.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Sells crude, so it earns less per barrel.",
+                  "basis": "exposure"
+                }
+              ]
             },
             {
-              "name": "FXStreet",
-              "url": "https://fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104"
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "A lower oil bill supports the rupee."
+            }
+          ],
+          "id": "commodities-oil-falls-iran-hopes-2026-12-11",
+          "headline": "Oil drops about 4%: Brent near $86.6 on hopes the Iran war eases",
+          "summary": "Brent fell about 4% to near $86.6 a barrel and US crude to about $78.6 by early afternoon in India, extending losses after the US House voted again to end the war on Iran and Israel got a new government. The morning edition had Brent near $89.",
+          "importance": 5,
+          "published_at": "2026-12-11T07:56:58+00:00",
+          "tags": [
+            "Oil",
+            "Brent",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
             }
           ]
         }
@@ -498,116 +566,79 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "A new Israeli leader could change the course of the Gaza ceasefire and regional talks that sway oil prices.",
+          "why_it_matters": "The sell-off shows how far worries over AI spending and higher US rates have spread across Asia's chip-heavy markets.",
           "lead": false,
           "verified": true,
           "note": null,
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b21d30664-1796940243.jpg?resize=1920%2C1440",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
-            "alt": "Gadi Eisenkot embraces a colleague in the Knesset"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26345093692145-1796965063.jpg?resize=1200%2C800&quality=80",
+            "credit": "Eugene Hoshiko/AP",
+            "source_url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+            "alt": "People walk past an electronic board in Tokyo showing the Nikkei index down over 3%"
           },
-          "impact": [],
-          "tags": [
-            "Israel",
-            "Eisenkot",
-            "Netanyahu"
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "medium",
+              "dir": "down",
+              "why": "Asian chipmakers' losses add to pressure on US chip stocks."
+            }
           ],
-          "id": "world-eisenkot-wins-vote-netanyahu-out-2026-12-10",
+          "id": "world-asia-markets-plunge-ai-rates-2026-12-11",
+          "headline": "Asian markets plunge: Korea and Taiwan lose over 5% as chip stocks crash",
+          "summary": "South Korea's Kospi fell 5.4% and Taiwan's Taiex 5.3% on Friday, while Japan's Nikkei lost 3.8% and Australia's market 2.4%. SK Hynix fell about 8%, Samsung about 6% and TSMC about 4.7% after Wall Street's AI-led rout and the Fed's signal of more rate hikes. India was a rare gainer.",
           "importance": 4,
-          "headline": "Eisenkot wins Knesset vote 58-50, ending Netanyahu's time as Israel's PM",
-          "summary": "Israel's parliament backed Gadi Eisenkot's minority government by 58 votes to 50, with 12 abstentions, making the former army chief prime minister. Trump called to congratulate him, and PM Modi also sent congratulations.",
-          "published_at": "2026-12-10T00:00:00+03:00",
+          "published_at": "2026-12-11T00:00:00+03:00",
+          "tags": [
+            "Asia",
+            "Stocks",
+            "Chips",
+            "AI"
+          ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government"
+              "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/gadi-eisenkot-becomes-new-pm-of-israel-pm-modi-congratulates-him/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "verified": false,
-          "note": "Claim by Trump; no details or Chinese confirmation yet. Single source: Al Jazeera.",
+          "verified": true,
+          "note": null,
           "image": null,
-          "impact": [],
-          "tags": [
-            "US",
-            "China",
-            "Trade",
-            "Tariffs"
+          "impact": [
+            {
+              "on": "oil",
+              "level": "low",
+              "dir": "down",
+              "why": "Political pressure to end the war adds to hopes of calmer oil supply."
+            }
           ],
-          "id": "world-trump-extend-china-trade-truce-2026-12-10",
+          "id": "world-us-house-votes-end-iran-war-2026-12-11",
+          "headline": "US House votes 213-208 again to end the war on Iran; four Republicans join",
+          "summary": "The House passed Thomas Massie's resolution directing US forces to stop fighting Iran without approval from Congress, its fourth such vote since the war began in February. It sets no deadline and cuts no funding, and the White House opposed it. Democrats take control of both chambers on January 3.",
           "importance": 4,
-          "headline": "Trump says the US will extend its trade truce with China",
-          "summary": "Trump told reporters the truce, due to end on January 10, would be extended and that China will buy more soybeans. He gave no length or terms, and China had not responded.",
-          "published_at": "2026-12-10T00:00:00+03:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Claims by Putin; disputed by Ukraine. Single source: Al Jazeera.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Russia",
-            "Ukraine",
-            "Putin"
-          ],
-          "id": "world-putin-donetsk-year-end-presser-2026-12-10",
-          "importance": 3,
-          "headline": "Putin says capturing all of Donetsk is 'inevitable', aims to finish by spring",
-          "summary": "At his year-end news conference Putin said Russia's main goal is to take the rest of Donetsk by spring and gave no date for ending the war. Ukraine rejected the claim, and he also accused the UK and France of planning a Kaliningrad blockade, which both deny.",
-          "published_at": "2026-12-10T00:00:00+03:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "image": null,
-          "impact": [],
+          "published_at": "2026-12-11T00:00:00+03:00",
           "tags": [
             "Iran",
-            "Energy",
-            "US"
+            "US Congress",
+            "War"
           ],
-          "id": "world-iran-closes-schools-power-shortage-2026-12-10",
-          "importance": 2,
-          "headline": "Iran shuts schools in five provinces as power shortages worsen",
-          "summary": "Iran closed some schools and universities in at least five provinces to save energy, also citing flu outbreaks. Its army spokesman said US forces keep adding equipment in the region and that Iran is ready for war.",
-          "published_at": "2026-12-10T00:00:00+03:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure"
+              "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/nightly-news/video/house-adopts-war-powers-resolution-to-limit-trump-s-military-actions-against-iran-76383813745"
             }
           ]
         }
@@ -616,37 +647,24 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: CNBC.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Amazon",
-            "Relativity Space",
-            "Rockets",
-            "Satellites"
-          ],
-          "id": "built-amazon-relativity-terran-r-launches-2026-12-10",
-          "importance": 3,
-          "headline": "Amazon books 28 launches on Relativity's reusable Terran R rocket for Leo satellites",
-          "summary": "Amazon signed a multi-billion-dollar deal for 28 launches of its Leo internet satellites on Relativity Space's Terran R, a reusable rocket that can lift over 20 tonnes to low orbit. Flights start in 2028; a week ago Amazon booked 120 launches from Blue Origin.",
-          "published_at": "2026-12-10T10:00:00-05:00",
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html"
-            }
-          ]
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
   "forex_results": [
+    {
+      "country": "GBP",
+      "title": "GDP m/m",
+      "date": "2026-12-11T02:00:00-05:00",
+      "impact": "High",
+      "actual": "0.0%",
+      "vs_forecast": "worse",
+      "why": "UK growth stalled against a 0.1% forecast, which weighs on the pound.",
+      "source": {
+        "name": "Office for National Statistics",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+      }
+    },
     {
       "country": "USD",
       "title": "CPI m/m",
