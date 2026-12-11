@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-11-midday",
+  "edition_id": "2026-12-11-evening",
   "date": "2026-12-11",
-  "slot": "midday",
-  "title": "Friday Midday Edition",
-  "generated_at": "2026-12-11T13:45:00+05:30",
+  "slot": "evening",
+  "title": "Friday Evening Edition",
+  "generated_at": "2026-12-11T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,883.85",
-      "change": "+0.64%",
+      "value": "25,921.80",
+      "change": "+0.79%",
       "dir": "up",
-      "as_of": "2026-12-11T08:07:07+00:00",
+      "as_of": "2026-12-11T10:11:01+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,431.66",
-      "change": "+0.71%",
+      "value": "84,605",
+      "change": "+0.91%",
       "dir": "up",
-      "as_of": "2026-12-11T07:52:06+00:00",
+      "as_of": "2026-12-11T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,290.35",
-      "change": "+0.66%",
+      "value": "64,552.90",
+      "change": "+1.07%",
       "dir": "up",
-      "as_of": "2026-12-11T08:07:07+00:00",
+      "as_of": "2026-12-11T10:11:01+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,846.30",
-      "change": "+1.13%",
+      "value": "28,920.05",
+      "change": "+1.39%",
       "dir": "up",
-      "as_of": "2026-12-11T08:07:07+00:00",
+      "as_of": "2026-12-11T10:11:01+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,220.65",
-      "change": "-0.10%",
-      "dir": "down",
-      "as_of": "2026-12-11T08:07:28+00:00",
+      "value": "62,360.75",
+      "change": "+0.1%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -69,10 +69,10 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,046.57",
-      "change": "-2.91%",
+      "value": "7,043.55",
+      "change": "-0.04%",
       "dir": "down",
-      "as_of": "2026-12-10T21:26:47+00:00",
+      "as_of": "2026-12-11T15:11:37+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "25,980.12",
-      "change": "-3.25%",
-      "dir": "down",
-      "as_of": "2026-12-10T22:15:59+00:00",
+      "value": "26,068.15",
+      "change": "+0.34%",
+      "dir": "up",
+      "as_of": "2026-12-11T15:11:48+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "49,148.59",
-      "change": "-3.13%",
+      "value": "49,133.64",
+      "change": "-0.03%",
       "dir": "down",
-      "as_of": "2026-12-10T21:31:14+00:00",
+      "as_of": "2026-12-11T15:11:47+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,34 +105,22 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,653.03",
-      "change": "-2.99%",
+      "value": "2,640.62",
+      "change": "-0.47%",
       "dir": "down",
-      "as_of": "2026-12-10T21:32:00+00:00",
+      "as_of": "2026-12-11T14:56:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,011.00",
-      "change": "-0.60%",
-      "dir": "down",
-      "as_of": "2026-12-11T07:57:26+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "4.93%",
-      "change": "-0.16%",
+      "value": "4.88%",
+      "change": "-1.05%",
       "dir": "down",
-      "as_of": "2026-12-10T19:59:56+00:00",
+      "as_of": "2026-12-11T14:56:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -141,22 +129,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.47",
-      "change": "-0.20%",
+      "value": "92.43",
+      "change": "-0.37%",
       "dir": "down",
-      "as_of": "2026-12-11T08:07:22+00:00",
+      "as_of": "2026-12-11T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/INR%3DX"
+        "name": "Business Standard",
+        "url": "https://business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.98",
-      "change": "+0.21%",
-      "dir": "up",
-      "as_of": "2026-12-11T08:07:25+00:00",
+      "value": "99.62",
+      "change": "-1.03%",
+      "dir": "down",
+      "as_of": "2026-12-11T15:08:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0814",
-      "change": "+0.42%",
-      "dir": "up",
-      "as_of": "2026-12-11T08:07:10+00:00",
+      "value": "1.0793",
+      "change": "-0.89%",
+      "dir": "down",
+      "as_of": "2026-12-11T15:11:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2941",
-      "change": "+0.23%",
-      "dir": "up",
-      "as_of": "2026-12-11T08:07:10+00:00",
+      "value": "1.2926",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-11T15:11:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.17",
-      "change": "-0.22%",
-      "dir": "down",
-      "as_of": "2026-12-11T08:07:26+00:00",
+      "value": "161.15",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-11T15:11:49+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.32",
-      "change": "-0.33%",
+      "value": "105.45",
+      "change": "-0.21%",
       "dir": "down",
-      "as_of": "2026-12-11T07:57:25+00:00",
+      "as_of": "2026-12-11T15:01:49+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,22 +201,22 @@
     {
       "id": "fx_reserves",
       "label": "India forex reserves",
-      "value": "$699.4bn",
-      "change": "-0.21%",
+      "value": "$698.5bn",
+      "change": "-0.11%",
       "dir": "down",
-      "as_of": "2026-11-27T00:00:00+05:30",
+      "as_of": "2026-12-04T00:00:00+05:30",
       "source": {
         "name": "All India Radio",
-        "url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
       }
     },
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,716.2",
-      "change": "-0.79%",
+      "value": "$3,710.4",
+      "change": "-0.95%",
       "dir": "down",
-      "as_of": "2026-12-11T07:57:24+00:00",
+      "as_of": "2026-12-11T15:01:49+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +225,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.42",
-      "change": "-2.05%",
+      "value": "$42.97",
+      "change": "-2.14%",
       "dir": "down",
-      "as_of": "2026-12-11T07:57:11+00:00",
+      "as_of": "2026-12-11T15:01:49+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,10 +237,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$86.58",
-      "change": "-3.99%",
+      "value": "$82.14",
+      "change": "-8.92%",
       "dir": "down",
-      "as_of": "2026-12-11T07:56:58+00:00",
+      "as_of": "2026-12-11T15:01:50+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BZ%3DF"
@@ -261,10 +249,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$78.58",
-      "change": "-4.07%",
+      "value": "$76.09",
+      "change": "-7.11%",
       "dir": "down",
-      "as_of": "2026-12-11T07:57:26+00:00",
+      "as_of": "2026-12-11T15:01:51+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$46,318",
-      "change": "-1.19%",
+      "value": "$45,932",
+      "change": "-2.02%",
       "dir": "down",
-      "as_of": "2026-12-11T08:07:26+00:00",
+      "as_of": "2026-12-11T15:11:47+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,41 +277,64 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "India held up as the rest of Asia fell, a sign local buyers are absorbing the global sell-off, though IT stays exposed to the US AI rout.",
-          "lead": true,
+          "why_it_matters": "India ended up while Korea and Taiwan sank over 5%, helped by a sharp drop in oil, but the IT drag shows the US tech sell-off still bites.",
+          "lead": false,
           "verified": true,
-          "note": null,
-          "image": null,
+          "note": "Sensex close from All India Radio (84,605); Yahoo Finance's last tick shows 84,623.56.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/NSE-and-BSE-announce-one-hour-special-trading-session-on-Diwali.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/",
+            "alt": "The Bombay Stock Exchange tower in Mumbai seen through trees (file photo)"
+          },
           "impact": [
             {
               "on": "index",
-              "detail": "NIFTY 50",
+              "detail": "BANK NIFTY",
               "level": "medium",
               "dir": "up",
-              "why": "Domestic buying lifted the index despite steep losses across Asia."
+              "why": "Bank Nifty rose about 1.1%, with Axis Bank up 2.8% and top banks up 1.3%.",
+              "companies": [
+                {
+                  "symbol": "AXISBANK",
+                  "name": "Axis Bank",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Top Sensex gainer, up 2.8% on the day.",
+                  "basis": "direct"
+                }
+              ]
             },
             {
               "on": "index",
               "detail": "NIFTY IT",
               "level": "medium",
               "dir": "down",
-              "why": "The US sell-off in AI and tech shares weighs on Indian IT exporters.",
+              "why": "IT fell about 0.9% as the US AI-led tech sell-off weighed on exporters.",
               "companies": [
-                {
-                  "symbol": "TCS",
-                  "name": "TCS",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Earns most of its revenue from US and European clients' tech spending.",
-                  "basis": "exposure"
-                },
                 {
                   "symbol": "INFY",
                   "name": "Infosys",
                   "level": "medium",
                   "dir": "down",
-                  "why": "Same: a large share of revenue comes from North American clients.",
-                  "basis": "exposure"
+                  "why": "Fell 1.6%; earns most revenue from US and European clients.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell 1.6%, among the biggest Sensex losers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "low",
+                  "dir": "down",
+                  "why": "Fell 1%; heavily tied to US clients' tech spending.",
+                  "basis": "direct"
                 }
               ]
             },
@@ -332,39 +343,77 @@
               "detail": "NIFTY AUTO",
               "level": "low",
               "dir": "up",
-              "why": "Autos gained about 1%, among the best sectors at midday."
+              "why": "Autos rose about 1.5%, led by Mahindra & Mahindra.",
+              "companies": [
+                {
+                  "symbol": "M&M",
+                  "name": "Mahindra & Mahindra",
+                  "level": "low",
+                  "dir": "up",
+                  "why": "Rose 2.4%, among the top Sensex gainers.",
+                  "basis": "direct"
+                }
+              ]
             },
             {
               "on": "index",
-              "detail": "NIFTY METAL",
+              "detail": "NIFTY REALTY",
               "level": "low",
-              "dir": "down",
-              "why": "Metals fell about 1% with weaker global commodity prices."
+              "dir": "up",
+              "why": "Realty gained about 1.3%."
             }
           ],
-          "id": "indian-nifty-sensex-shrug-off-asia-rout-2026-12-11",
-          "headline": "Sensex, Nifty shake off a weak start and rise as most of Asia sinks",
-          "summary": "After opening lower on Wall Street's slump, Indian shares turned up: by 1:37 pm the Nifty was 0.6% higher near 25,884 and the Sensex up about 0.7% near 84,430, while Korea and Taiwan lost over 5%. Bank and financial stocks led and autos rose about 1%, but Nifty IT fell about 0.7% and metals about 1% on the global AI sell-off.",
-          "importance": 5,
-          "published_at": "2026-12-11T08:07:07+00:00",
           "tags": [
             "Sensex",
             "Nifty",
-            "Midday",
+            "Closing",
             "IT stocks"
           ],
+          "id": "indian-nifty-sensex-shrug-off-asia-rout-2026-12-11",
+          "headline": "Sensex jumps 765 points, Nifty closes near 25,922 as banks and autos lead",
+          "summary": "Indian shares held their midday gains to close higher: the Sensex rose 765 points (0.9%) to 84,605 and the Nifty 202 points (0.8%) to 25,922. Axis Bank, IndiGo and Mahindra & Mahindra led, while IT fell again, with Infosys and HCL Tech down 1.6%. Small caps slipped 0.4% and more shares fell than rose.",
+          "importance": 5,
+          "published_at": "2026-12-11T18:26:00+05:30",
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
             },
             {
               "name": "Yahoo Finance",
               "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A deal would restore ties broken in 2023 and could open Canadian oil, gas and farm trade with India.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Modi",
+            "Canada",
+            "Trade deal"
+          ],
+          "id": "indian-modi-canada-visit-2026-12-11",
+          "headline": "Modi arrives in Canada seeking a trade deal; talks with Carney on Saturday",
+          "summary": "Prime Minister Modi began a two-day visit to Canada in Toronto on Friday, his first official trip there in over a decade, with a diaspora rally at the Rogers Centre. He meets PM Mark Carney in Ottawa on Saturday, where both sides hope to agree a trade deal. Sikh groups plan protests and Carney is skipping the rally.",
+          "importance": 4,
+          "published_at": "2026-12-11T06:00:00-05:00",
+          "sources": [
+            {
+              "name": "Reuters (via KFGO)",
+              "url": "https://kfgo.com/2026/12/11/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests/"
+            },
+            {
+              "name": "Global News",
+              "url": "https://globalnews.ca/news/12187657/modi-visit-carney-economy/"
+            },
+            {
+              "name": "Deccan Herald (PTI)",
+              "url": "https://www.deccanherald.com/india/prime-minister-narendra-modi-to-seek-trade-deal-in-canada-as-mark-carney-skips-rally-and-sikhs-plan-protests-4250680"
             }
           ]
         }
@@ -375,34 +424,76 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "A shutdown would delay US data releases and add to pressure on markets already hit by the Fed hike and AI fears.",
+          "why_it_matters": "A pause after the AI-led sell-off; the Fed's hawkish hike keeps hopes of a year-end rally low.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "low",
+              "dir": "up",
+              "why": "Chip and big-tech shares bounced slightly after Thursday's 3% drop."
+            },
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "down",
+              "why": "The US 10-year yield fell to about 4.88% as oil dropped."
+            }
+          ],
+          "tags": [
+            "Wall Street",
+            "Nasdaq",
+            "Dow"
+          ],
+          "id": "us-wall-street-flat-open-after-rout-2026-12-11",
+          "headline": "Wall Street opens flat after Thursday's rout; Nasdaq edges up, oil sinks",
+          "summary": "US stocks steadied after Thursday's slump, when the Dow lost almost 1,600 points: by about 10 am New York time the Nasdaq 100 was up about 0.3% and the S&P 500 and Dow were near flat. Micron and Meta rose, while GameStop fell about 13% premarket on a share sale and RH nearly 10% after cutting its outlook. All three indexes are on course to lose over 3% this week.",
+          "importance": 4,
+          "published_at": "2026-12-11T09:56:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
           "lead": false,
           "verified": false,
           "note": "Single source: Al Jazeera.",
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "US FUTURES",
-              "level": "low",
-              "dir": "mixed",
-              "why": "A last-minute deal would ease worries; a shutdown would add to risk aversion."
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "down",
+              "why": "Political pressure over chip smuggling adds to the sell-off in its shares."
             }
           ],
-          "id": "us-house-passes-stopgap-funding-2026-12-09",
-          "headline": "Shutdown deadline is tonight: Senate to vote Friday on the House stopgap bill",
-          "summary": "New since Wednesday: Senate leader John Thune said the Senate will vote on Friday on the House-passed bill that funds most of the government until March 19, after Democrats blocked a procedural vote on a larger package. Funding runs out at the end of Friday, US time; if the Senate changes the bill, it must go back to the House.",
-          "importance": 3,
-          "published_at": "2026-12-11T00:00:00+03:00",
           "tags": [
-            "US Congress",
-            "Shutdown",
-            "Budget"
+            "Nvidia",
+            "China",
+            "Export controls"
           ],
+          "id": "us-nvidia-huang-china-chip-safeguards-2026-12-11",
+          "headline": "Nvidia's Huang promises to keep ownership of cloud AI systems to stop China leaks",
+          "summary": "Nvidia CEO Jensen Huang told a closed House Intelligence Committee hearing that Nvidia will keep ownership of AI systems it supplies to cloud providers and check where its chips are, to stop them reaching China. Cloud firms must name their end users. Lawmakers from both parties were not satisfied.",
+          "importance": 3,
+          "published_at": "2026-12-11T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+              "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china"
             }
           ]
         }
@@ -413,10 +504,10 @@
       "title": "Forex",
       "stories": [
         {
-          "why_it_matters": "Cheaper oil cuts India's import bill, which supports the rupee even while the dollar is strong worldwide.",
+          "why_it_matters": "Cheaper oil cuts India's import bill, the rupee's biggest pressure point.",
           "lead": false,
           "verified": true,
-          "note": null,
+          "note": "Business Standard gives 92.43 (final); PTI 92.45 (provisional).",
           "image": null,
           "impact": [
             {
@@ -424,63 +515,50 @@
               "detail": "USD/INR",
               "level": "medium",
               "dir": "down",
-              "why": "Falling crude and foreign inflows help the rupee against the dollar."
+              "why": "Lower oil and foreign inflows lifted the rupee against the dollar."
             }
           ],
-          "id": "forex-rupee-firms-oil-drop-2026-12-11",
-          "headline": "Rupee firms to about 92.47 per dollar as oil slides",
-          "summary": "The rupee gained about 0.2% against the dollar by early afternoon, trading near 92.47 after Thursday's close near 92.66, as crude fell around 4%. Traders cited foreign fund inflows, and the dollar index eased about 0.3% from Thursday's high.",
-          "importance": 4,
-          "published_at": "2026-12-11T08:07:22+00:00",
           "tags": [
             "Rupee",
-            "USD/INR",
-            "Oil"
+            "Dollar",
+            "Forex"
           ],
+          "id": "forex-rupee-closes-92-43-2026-12-11",
+          "headline": "Rupee gains about 30 paise to close near 92.43 per dollar as oil slides",
+          "summary": "The rupee closed at about 92.43 per dollar, up from 92.77, as falling crude and foreign inflows helped. PTI put the provisional close at 92.45. Dealers say more inflows could support it, but US rate hikes and possible RBI dollar buying may cap gains.",
+          "importance": 4,
+          "published_at": "2026-12-11T15:30:00+05:30",
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/INR%3DX"
+              "name": "Business Standard",
+              "url": "https://business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
             },
             {
-              "name": "FXStreet",
-              "url": "https://fxstreet.com/news/indian-rupee-flattens-as-lower-oil-prices-offset-surging-us-dollar-202612110601"
+              "name": "Deccan Herald (PTI)",
+              "url": "https://www.deccanherald.com/business/markets/rupee-rebounds-to-9245-against-dollar-as-crude-oil-prices-slide-4250636"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: All India Radio, citing RBI data.",
           "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "GBP/USD",
-              "level": "low",
-              "dir": "down",
-              "why": "Weaker-than-expected growth makes Bank of England rate cuts more likely."
-            }
-          ],
-          "id": "forex-uk-gdp-flat-october-2026-12-11",
-          "headline": "UK economy stalls in October, missing forecasts for small growth",
-          "summary": "Britain's GDP did not grow in October after 0.2% growth in September; economists had expected 0.1%. Services shrank 0.1%, while production rose 0.3% and construction 0.7%. Over the three months to October the economy grew 0.6%.",
-          "importance": 3,
-          "published_at": "2026-12-11T07:00:00+00:00",
+          "impact": [],
           "tags": [
-            "UK",
-            "GDP",
-            "Pound"
+            "Forex reserves",
+            "RBI"
           ],
+          "id": "forex-india-reserves-698-5bn-2026-12-11",
+          "headline": "India's forex reserves dip $0.8 billion to $698.5 billion",
+          "summary": "RBI data show reserves fell by $0.8 billion to $698.5 billion in the week to December 4. Foreign currency assets dropped $5.4 billion, but gold holdings rose $4.7 billion to $95.9 billion.",
+          "importance": 3,
+          "published_at": "2026-12-11T17:54:00+05:30",
           "sources": [
             {
-              "name": "Office for National Statistics",
-              "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
-            },
-            {
-              "name": "City AM",
-              "url": "https://www.cityam.com/uk-economy-posts-zero-growth-in-october-ahead-of-tough-winter/"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
             }
           ]
         }
@@ -491,10 +569,10 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Every drop in crude eases India's import bill, inflation and fuel-cost pressure on refiners and airlines.",
-          "lead": false,
+          "why_it_matters": "Every drop in crude eases India's import bill, inflation and fuel costs for refiners, airlines and paint makers.",
+          "lead": true,
           "verified": true,
-          "note": null,
+          "note": "Latest price from Yahoo Finance data; All India Radio had Brent at $85.04 (-5.7%) at 5:52 pm IST.",
           "image": null,
           "impact": [
             {
@@ -502,12 +580,12 @@
               "detail": "Brent",
               "level": "high",
               "dir": "down",
-              "why": "Hopes of de-escalation in the Iran war cut the war-risk premium in crude.",
+              "why": "Peace hopes in the Iran war stripped out much of oil's war-risk premium.",
               "companies": [
                 {
                   "symbol": "BPCL",
                   "name": "BPCL",
-                  "level": "medium",
+                  "level": "high",
                   "dir": "up",
                   "why": "Buys crude to refine, so cheaper oil widens fuel margins.",
                   "basis": "exposure"
@@ -515,7 +593,7 @@
                 {
                   "symbol": "IOC",
                   "name": "Indian Oil",
-                  "level": "medium",
+                  "level": "high",
                   "dir": "up",
                   "why": "Same: refiner and fuel retailer.",
                   "basis": "exposure"
@@ -533,25 +611,40 @@
             {
               "on": "index",
               "detail": "USD/INR",
-              "level": "low",
+              "level": "medium",
               "dir": "down",
-              "why": "A lower oil bill supports the rupee."
+              "why": "A smaller oil bill supports the rupee."
+            },
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "up",
+              "why": "Cheaper fuel eases inflation and the trade deficit."
             }
           ],
-          "id": "commodities-oil-falls-iran-hopes-2026-12-11",
-          "headline": "Oil drops about 4%: Brent near $86.6 on hopes the Iran war eases",
-          "summary": "Brent fell about 4% to near $86.6 a barrel and US crude to about $78.6 by early afternoon in India, extending losses after the US House voted again to end the war on Iran and Israel got a new government. The morning edition had Brent near $89.",
-          "importance": 5,
-          "published_at": "2026-12-11T07:56:58+00:00",
           "tags": [
             "Oil",
             "Brent",
-            "Iran"
+            "Iran",
+            "IEA"
           ],
+          "id": "commodities-oil-falls-iran-hopes-2026-12-11",
+          "headline": "Oil plunges about 9%: Brent near $82, lowest since August",
+          "summary": "Oil's slide deepened through the day: Brent was near $82 a barrel and US crude near $76 by the US morning, down about 9% and 7%, after $86.6 at midday in India. Traders cut the war-risk premium after the US House voted to end the Iran war and Israel changed government. The IEA said world oil supply fell 2.3 million barrels a day in November.",
+          "importance": 5,
+          "published_at": "2026-12-11T15:01:50+00:00",
           "sources": [
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/oil-prices-down-5/"
+            },
+            {
+              "name": "All India Radio (IEA report)",
+              "url": "https://newsonair.gov.in/global-oil-supply-falls-by-almost-2-3-million-barrel-day-in-november-compared-to-october/"
             },
             {
               "name": "Yahoo Finance",
@@ -566,79 +659,114 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "The sell-off shows how far worries over AI spending and higher US rates have spread across Asia's chip-heavy markets.",
+          "why_it_matters": "It widens Iran's grip on a route that once carried a fifth of the world's oil, even as markets bet on peace.",
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Claims by Iran's Gulf Strait Authority and IRGC; not independently confirmed. Single source: Al Jazeera.",
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26345093692145-1796965063.jpg?resize=1200%2C800&quality=80",
-            "credit": "Eugene Hoshiko/AP",
-            "source_url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-            "alt": "People walk past an electronic board in Tokyo showing the Nikkei index down over 3%"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440",
+            "credit": "AP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+            "alt": "An LPG tanker burning at sea near the Strait of Hormuz (file photo)"
           },
           "impact": [
             {
-              "on": "us_stocks",
-              "detail": "Chips",
-              "level": "medium",
-              "dir": "down",
-              "why": "Asian chipmakers' losses add to pressure on US chip stocks."
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "New shipping curbs keep some supply risk in oil despite peace hopes."
             }
           ],
-          "id": "world-asia-markets-plunge-ai-rates-2026-12-11",
-          "headline": "Asian markets plunge: Korea and Taiwan lose over 5% as chip stocks crash",
-          "summary": "South Korea's Kospi fell 5.4% and Taiwan's Taiex 5.3% on Friday, while Japan's Nikkei lost 3.8% and Australia's market 2.4%. SK Hynix fell about 8%, Samsung about 6% and TSMC about 4.7% after Wall Street's AI-led rout and the Fed's signal of more rate hikes. India was a rare gainer.",
-          "importance": 4,
-          "published_at": "2026-12-11T00:00:00+03:00",
           "tags": [
-            "Asia",
-            "Stocks",
-            "Chips",
-            "AI"
+            "Iran",
+            "Hormuz",
+            "Shipping"
           ],
+          "id": "world-iran-hormuz-ban-israel-ports-2026-12-11",
+          "headline": "Iran says ships calling at Israeli ports will be barred from Hormuz for 2 years",
+          "summary": "Iran's new Gulf Strait Authority says ships that stop at Israeli ports from January 1 will be barred from the Strait of Hormuz for up to 24 months. Iran's IRGC navy also says tankers hit sea mines and caught fire in the strait on Friday. The US and Israel had not responded.",
+          "importance": 4,
+          "published_at": "2026-12-11T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
+              "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
             },
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+              "name": "Al Jazeera live",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing Ukrainian officials.",
           "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "level": "low",
-              "dir": "down",
-              "why": "Political pressure to end the war adds to hopes of calmer oil supply."
-            }
-          ],
-          "id": "world-us-house-votes-end-iran-war-2026-12-11",
-          "headline": "US House votes 213-208 again to end the war on Iran; four Republicans join",
-          "summary": "The House passed Thomas Massie's resolution directing US forces to stop fighting Iran without approval from Congress, its fourth such vote since the war began in February. It sets no deadline and cuts no funding, and the White House opposed it. Democrats take control of both chambers on January 3.",
-          "importance": 4,
-          "published_at": "2026-12-11T00:00:00+03:00",
+          "impact": [],
           "tags": [
-            "Iran",
-            "US Congress",
+            "Ukraine",
+            "Russia",
             "War"
           ],
+          "id": "world-russia-strikes-ukraine-16-killed-2026-12-11",
+          "headline": "Russian strikes kill at least 16 across Ukraine, hit Kyiv bridge and power plants",
+          "summary": "Ukrainian officials say Russian attacks killed at least 16 people, including five on a bus in Zaporizhzhia. Zelenskyy says Russia fired 16 ballistic missiles at Kyiv and Dnipro within an hour, damaging Kyiv's Southern Bridge, and power plants were hit. Ukraine struck back at Russia's Ust-Luga port.",
+          "importance": 4,
+          "published_at": "2026-12-11T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
-            },
+              "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Israel",
+            "Netanyahu",
+            "Eisenkot"
+          ],
+          "id": "world-netanyahu-calls-protests-eisenkot-2026-12-11",
+          "headline": "Ousted Netanyahu calls supporters to protest against Eisenkot's new government",
+          "summary": "A day after losing a 58-50 Knesset vote, Benjamin Netanyahu urged supporters to rally in Tel Aviv on Saturday night and vowed to bring down the new government quickly. A pro-Eisenkot rally is planned nearby.",
+          "importance": 3,
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "sources": [
             {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/nightly-news/video/house-adopts-war-powers-resolution-to-limit-trump-s-military-actions-against-iran-76383813745"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the final result: Al Jazeera. Earlier games confirmed by Daryo.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Chess",
+            "Gukesh"
+          ],
+          "id": "world-sindarov-beats-gukesh-chess-title-2026-12-10",
+          "headline": "India's Gukesh loses world chess title to Uzbekistan's Sindarov, 21",
+          "summary": "Javokhir Sindarov beat defending champion Gukesh Dommaraju 7.5-5.5 in Geneva, sealing the 14-game match with a game to spare on Thursday. He led from the fifth game.",
+          "importance": 2,
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
             }
           ]
         }
@@ -647,7 +775,32 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: US FDA.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "FDA",
+            "Cancer",
+            "J&J"
+          ],
+          "id": "built-fda-tecvayli-myeloma-2026-12-10",
+          "headline": "FDA clears J&J's Tecvayli for earlier use in blood cancer multiple myeloma",
+          "summary": "The US FDA approved Janssen's teclistamab (Tecvayli) for adults whose multiple myeloma returned after one earlier line of treatment. In a 593-patient trial, patients on standard drugs went 8.2 months before their disease worsened; the teclistamab group has not yet reached that point.",
+          "importance": 3,
+          "published_at": "2026-12-10T00:00:00-05:00",
+          "sources": [
+            {
+              "name": "US FDA",
+              "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -664,112 +817,9 @@
         "name": "Office for National Statistics",
         "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
       }
-    },
-    {
-      "country": "USD",
-      "title": "CPI m/m",
-      "date": "2026-12-10T08:30:00-05:00",
-      "impact": "High",
-      "actual": "-0.1%",
-      "vs_forecast": "in_line",
-      "why": "Prices dipped on cheaper petrol, exactly as forecast.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "CPI y/y",
-      "date": "2026-12-10T08:30:00-05:00",
-      "impact": "High",
-      "actual": "3.7%",
-      "vs_forecast": "in_line",
-      "why": "Yearly inflation held at 3.7%, as expected; still high enough to back more Fed hikes.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Core CPI m/m",
-      "date": "2026-12-10T08:30:00-05:00",
-      "impact": "High",
-      "actual": "0.2%",
-      "vs_forecast": "in_line",
-      "why": "Core prices rose 0.2%, in line with forecasts.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-      }
-    },
-    {
-      "country": "USD",
-      "title": "Core CPI y/y",
-      "date": "2026-12-10T08:30:00-05:00",
-      "impact": "High",
-      "actual": "2.9%",
-      "vs_forecast": "in_line",
-      "why": "Core inflation at 2.9% a year, as forecast.",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-      }
-    },
-    {
-      "country": "CHF",
-      "title": "SNB Policy Rate",
-      "date": "2026-12-10T03:30:00-05:00",
-      "impact": "High",
-      "actual": "0.00%",
-      "vs_forecast": "in_line",
-      "why": "SNB kept its rate at 0% as expected.",
-      "source": {
-        "name": "Swiss National Bank",
-        "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
-      }
-    },
-    {
-      "country": "CHF",
-      "title": "SNB Monetary Policy Assessment",
-      "date": "2026-12-10T03:30:00-05:00",
-      "impact": "High",
-      "actual": "Neutral",
-      "vs_forecast": "in_line",
-      "why": "Noted rising inflation but kept policy steady and stayed ready to act in currency markets.",
-      "source": {
-        "name": "Swiss National Bank",
-        "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
-      }
     }
   ],
   "week_ahead": [
-    {
-      "date": "2026-12-11",
-      "events": [
-        {
-          "text": "UK monthly GDP for October, 12:30 pm IST",
-          "section": "forex"
-        },
-        {
-          "text": "SAIL offer for sale opens for retail investors",
-          "section": "indian"
-        },
-        {
-          "text": "US government funding deadline at midnight Friday (US time)",
-          "section": "us"
-        },
-        {
-          "text": "PM Modi's rally in Toronto, Canada",
-          "section": "indian"
-        },
-        {
-          "text": "Fed Governor Waller speaks, 12:30 am IST Saturday",
-          "section": "us"
-        }
-      ]
-    },
     {
       "date": "2026-12-12",
       "events": [
@@ -780,6 +830,10 @@
         {
           "text": "Modi-Carney talks in Ottawa; trade deal expected",
           "section": "indian"
+        },
+        {
+          "text": "Fed Governor Waller speaks, 12:30 am IST",
+          "section": "us"
         }
       ]
     },
