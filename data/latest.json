@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-12-morning",
+  "edition_id": "2026-12-12-midday",
   "date": "2026-12-12",
-  "slot": "morning",
-  "title": "Saturday Morning Edition",
-  "generated_at": "2026-12-12T07:35:37+05:30",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-12T13:58:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,512",
-      "change": "+0.62%",
+      "value": "$47,507",
+      "change": "+1.22%",
       "dir": "up",
-      "as_of": "2026-12-12T02:01:08+00:00",
+      "as_of": "2026-12-12T08:08:01+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,36 +289,44 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "A trade pact could come out of the Ottawa talks; both sides aim to lift two-way trade to C$70 billion by 2030.",
-          "lead": false,
+          "why_it_matters": "Indian IT services firms are among the largest H-1B users, so higher pay floors could raise their US staffing costs.",
+          "lead": true,
           "verified": true,
-          "note": "Update: Modi has now reached Toronto and held his rally; the Ottawa talks are next.",
+          "note": "Effective date (February) is from All India Radio; Fox Business did not give one.",
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/cats-16.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/pm-modi-reaches-toronto-on-second-leg-of-four-nation-visit/",
-            "alt": "PM Modi greets with folded hands at the door of his aircraft"
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/931/506/us-labor-secretary-keith-sonderling.jpg",
+            "credit": "Finn Gomez/Getty Images",
+            "source_url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers",
+            "alt": "US Labor Secretary Keith Sonderling speaks at a podium"
           },
-          "impact": [],
-          "tags": [
-            "Modi",
-            "Canada",
-            "Trade deal",
-            "Diplomacy"
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "down",
+              "why": "Higher H-1B pay floors raise US staffing costs for Indian IT service firms."
+            }
           ],
-          "id": "indian-modi-canada-visit-2026-12-11",
-          "headline": "Modi holds Toronto rally as Sikh protesters gather; Carney talks in Ottawa today",
-          "summary": "PM Modi reached Toronto, where Foreign Minister Anita Anand and Trade Minister Maninder Sidhu received him, and addressed a community rally at the Rogers Centre. Pro-Khalistan protesters gathered across the street, demanding accountability for the 2023 killing of Sikh activist Hardeep Singh Nijjar. Modi meets PM Mark Carney in Ottawa on Saturday as both sides try to finish a trade deal.",
+          "tags": [
+            "H-1B",
+            "US visas",
+            "IT services",
+            "Jobs"
+          ],
+          "id": "indian-us-h1b-wage-floor-rule-2026-12-10",
+          "headline": "US raises minimum pay for H-1B workers, a cost hit for Indian IT firms",
+          "summary": "The US Labor Department issued a final rule that lifts the minimum wages employers must pay H-1B workers and some green card applicants, replacing a 2005 formula. Entry-level pay floors rise from the 17th to the 34th percentile of local wages, and the top tier to the 88th. All India Radio says the rule is expected to take effect in February.",
           "importance": 4,
-          "published_at": "2026-12-12T01:55:21+05:30",
+          "published_at": "2026-12-10T16:00:00-05:00",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-reaches-toronto-on-second-leg-of-four-nation-visit/"
+              "url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
             }
           ]
         },
@@ -330,19 +338,20 @@
           "image": null,
           "impact": [],
           "tags": [
-            "Women's reservation",
-            "Delimitation",
-            "Constitution"
+            "Shipping",
+            "Gujarat",
+            "EU",
+            "Trade"
           ],
-          "id": "indian-womens-quota-ratified-states-2026-12-11",
-          "headline": "Delhi, Haryana, Rajasthan, Sikkim and Tripura ratify women's quota amendment",
-          "summary": "Five more legislatures approved the Constitution (132nd Amendment) Bill, which links 33% reservation for women in the Lok Sabha and state assemblies to fresh delimitation. Delhi's chief minister said 14 states had already ratified it. In Tripura, opposition and tribal parties raised worries about how delimitation could affect northeastern seats.",
+          "id": "indian-alang-yards-eu-ship-recycling-list-2026-12-12",
+          "headline": "EU adds two Alang ship recycling yards in Gujarat to its approved list",
+          "summary": "EU member states backed a European Commission proposal to put two ship recycling yards at Alang-Sosiya on the European List of Ship Recycling Facilities, after inspections found them compliant. India becomes the first South Asian and first non-OECD country with yards approved under the EU rules. External Affairs Minister S. Jaishankar thanked the EU.",
           "importance": 3,
-          "published_at": "2026-12-11T20:45:55+05:30",
+          "published_at": "2026-12-12T08:54:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/fivemore-states-ratify-legislation-related-to-womens-reservation-and-delimitation/"
+              "url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/"
             }
           ]
         },
@@ -350,23 +359,23 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio, citing the Commerce Ministry.",
+          "note": "Single source: All India Radio, citing the Chief Minister's post.",
           "image": null,
           "impact": [],
           "tags": [
-            "Trade",
-            "Israel",
-            "FTA"
+            "UCC",
+            "Madhya Pradesh",
+            "Law"
           ],
-          "id": "indian-india-israel-fta-third-round-2026-12-11",
-          "headline": "India and Israel finish third round of free trade talks in Jerusalem",
-          "summary": "The Commerce Ministry said the round, held from December 6 to 9, saw constructive talks across all negotiating tracks. It follows rounds in New Delhi in February and July. No date was given for a final deal.",
+          "id": "indian-mp-ucc-president-assent-2026-12-12",
+          "headline": "President approves Madhya Pradesh's Uniform Civil Code law, says CM Mohan Yadav",
+          "summary": "Chief Minister Mohan Yadav says President Droupadi Murmu has given assent to the Madhya Pradesh Uniform Civil Code Bill, 2026, making it the fourth state after Uttarakhand, Gujarat and Assam. The law makes marriage registration compulsory, bans polygamy and triple talaq, requires live-in couples to register within a month, and gives sons and daughters equal inheritance rights. Scheduled Tribes are exempt.",
           "importance": 2,
-          "published_at": "2026-12-11T20:10:00+05:30",
+          "published_at": "2026-12-12T08:51:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/third-round-of-fta-talks-between-india-and-israel-concludes-successfully/"
+              "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
             }
           ]
         }
@@ -375,111 +384,7 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "why_it_matters": "The tech bounce after Thursday's rout may ease pressure on Indian IT shares on Monday, but a hawkish Fed still weighs.",
-          "lead": false,
-          "verified": true,
-          "note": "Update: Friday's close; the previous edition had only the flat open.",
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "up",
-              "why": "Chip stocks bounced back, lifting the Nasdaq 100 about 1.3%."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "low",
-              "dir": "up",
-              "why": "A US tech rebound tends to help Indian IT firms that earn mostly from US clients."
-            }
-          ],
-          "tags": [
-            "Wall Street",
-            "Nasdaq",
-            "Chips",
-            "Weekly"
-          ],
-          "id": "us-wall-street-friday-close-2026-12-11",
-          "headline": "Nasdaq jumps 1.1% as chips rebound, but S&P 500 and Dow log second weekly loss",
-          "summary": "The Nasdaq rose 1.1% to 23,587.96 and the S&P 500 0.3% to 7,066.17 on Friday, while the Dow slipped 155 points to 48,993.88 as oil majors Chevron and Exxon fell over 5%. Micron gained 6% and Meta nearly 6%. The S&P 500 and Dow each lost more than 3% on the week.",
-          "importance": 4,
-          "published_at": "2026-12-11T16:20:00-05:00",
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Congress",
-            "Shutdown",
-            "Budget"
-          ],
-          "id": "us-senate-stopgap-averts-shutdown-2026-12-11",
-          "headline": "Senate passes stopgap bill hours before deadline, averting a US shutdown",
-          "summary": "Senators voted 82-14 to keep most of the government funded at current levels until March 19, after the House passed it 344-74. A Democratic move to cut funding for offensive operations against Iran failed. The bill goes to President Trump to sign.",
-          "importance": 3,
-          "published_at": "2026-12-11T18:58:00-07:00",
-          "sources": [
-            {
-              "name": "NPR",
-              "url": "https://www.krwg.org/national-news/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Reuters.",
-          "image": null,
-          "impact": [
-            {
-              "on": "rates",
-              "level": "low",
-              "dir": "up",
-              "why": "Backs the Fed's plan for more hikes in 2027, keeping US yields high."
-            }
-          ],
-          "tags": [
-            "Fed",
-            "Waller",
-            "Interest rates"
-          ],
-          "id": "us-waller-backs-hike-signals-more-2026-12-11",
-          "headline": "Fed's Waller says he backed quarter-point hike; projections signal more in 2027",
-          "summary": "Fed Governor Christopher Waller said he supported this week's quarter-point rise instead of pushing for half a point, because the new projections already send a strongly hawkish message of two to three more hikes next year. He said next steps depend on incoming data.",
-          "importance": 3,
-          "published_at": "2026-12-11T15:25:00-05:00",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://wtvbam.com/2026/12/11/feds-waller-says-he-supported-quarter-point-hike-with-projections-sending-the-right-hawkish-signal/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
@@ -489,127 +394,37 @@
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": [
-        {
-          "why_it_matters": "Cheaper crude eases India's import bill and supports the rupee and fuel retailers.",
-          "lead": false,
-          "verified": true,
-          "note": "Update: Friday's close. Prices from Yahoo Finance; a late CNBC update showed Brent at $88.32, likely a different contract month.",
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "down",
-              "why": "Hopes for Iran de-escalation drained the war-risk premium from crude."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "A smaller oil import bill supports the rupee."
-            }
-          ],
-          "tags": [
-            "Oil",
-            "Brent",
-            "Iran"
-          ],
-          "id": "commodities-oil-falls-iran-hopes-2026-12-11",
-          "headline": "Oil ends Friday about 6% lower; Brent near $83, lowest since August",
-          "summary": "Brent finished near $82.7 a barrel and WTI near $77, both down about 6% on the day, as hopes grew for de-escalation in the Iran conflict. Energy shares fell in New York, with Chevron and ExxonMobil each down more than 5%.",
-          "importance": 4,
-          "published_at": "2026-12-11T16:20:00-05:00",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/oil-prices-down-5/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "It is the first truce both sides have backed in months and could be a step toward wider peace talks.",
-          "lead": true,
-          "verified": true,
-          "note": null,
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12ae5334767-1796386387.jpg",
-            "credit": "AP Photo/Evgeniy Maloletka",
-            "source_url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
-            "alt": "Two men with brooms stand in a flat ripped open by a Russian drone strike in Chabany, Ukraine"
-          },
-          "impact": [],
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "Ceasefire",
-            "Trump"
-          ],
-          "id": "world-ukraine-holiday-ceasefires-2026-12-11",
-          "headline": "Putin and Zelenskyy back holiday ceasefires; 3,404-prisoner swap set",
-          "summary": "After a 45-minute call with Putin, Trump said Russia agreed to truces from December 31 to January 2 and January 6 to 8; a December 24 to 26 pause is being considered. Zelenskyy said Ukraine supports the plan, and both sides will swap 1,702 prisoners each, set for December 15 to 16. It came on one of the war's deadliest days, with Russian drone strikes on buses in Zaporizhzhia killing at least 25.",
-          "importance": 5,
-          "published_at": "2026-12-11T21:26:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-            },
-            {
-              "name": "Axios",
-              "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
-            },
-            {
-              "name": "RFE/RL",
-              "url": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html"
-            }
-          ]
-        },
-        {
           "why_it_matters": null,
           "lead": false,
-          "verified": false,
-          "note": "Claim by the Saudi-led coalition; not independently confirmed.",
+          "verified": true,
+          "note": null,
           "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Attacks on Saudi Arabia keep some Gulf supply risk in crude prices."
-            }
-          ],
+          "impact": [],
           "tags": [
-            "Yemen",
-            "Houthis",
-            "Saudi Arabia"
+            "Somalia",
+            "Africa",
+            "Security"
           ],
-          "id": "world-houthi-missiles-riyadh-2026-12-12",
-          "headline": "Saudi-led coalition says it shot down two Houthi missiles aimed at Riyadh",
-          "summary": "Coalition spokesman Turki al-Maliki says air defences destroyed two ballistic missiles fired at the Saudi capital just after midnight, hours after the Houthis threatened it. Fighting in Yemen is escalating, with pressure growing on the besieged city of Taiz.",
+          "id": "world-somalia-military-aircraft-crash-2026-12-11",
+          "headline": "Somali army aircraft crash near Baidoa kills all 13 on board",
+          "summary": "A Somali National Army aircraft crashed in southern Somalia while returning to Mogadishu from Baidoa, killing all 13 people on board, the defence ministry said on Friday. It gave no cause and did not say who was on board. The army is fighting forces loyal to a former regional leader for control of Baidoa.",
           "importance": 3,
           "published_at": "2026-12-12T00:00:00+03:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/somali-military-helicopter-crash-kills-13-people-in-baidoa/"
             }
           ]
         },
@@ -617,23 +432,23 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera, citing Milwaukee police.",
+          "note": "Single source: Al Jazeera, reporting Ryanair's statement.",
           "image": null,
           "impact": [],
           "tags": [
-            "US",
-            "Shooting",
-            "Milwaukee"
+            "Cybersecurity",
+            "Airlines",
+            "Europe"
           ],
-          "id": "world-milwaukee-mosque-shooting-2026-12-11",
-          "headline": "Gunman kills one at Milwaukee mosque in what police call a targeted attack",
-          "summary": "A 19-year-old wearing body armour marked with a swastika shot two people outside the Islamic Dawah Center before Friday prayers, killing one. An armed person shot the attacker, who later died. Milwaukee's police chief called it a targeted attack on the Muslim community.",
+          "id": "world-ryanair-apexx-data-breach-2026-12-11",
+          "headline": "Ryanair says a breach at payment firm Apexx exposed data of 500,000 customers",
+          "summary": "Ryanair says a breach at its London-based payment provider Apexx exposed personal details of about 500,000 customers, but no payment card data. The airline says it is telling affected customers and has stopped using Apexx until the issue is resolved. Wizz Air, Gumtree and Nestle also reported data breaches this week.",
           "importance": 2,
-          "published_at": "2026-12-11T20:32:00+00:00",
+          "published_at": "2026-12-12T00:00:00+03:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+              "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
             }
           ]
         }
@@ -647,19 +462,6 @@
   ],
   "weekend_special": null,
   "forex_results": [
-    {
-      "country": "GBP",
-      "title": "GDP m/m",
-      "date": "2026-12-11T02:00:00-05:00",
-      "impact": "High",
-      "actual": "0.0%",
-      "vs_forecast": "worse",
-      "why": "UK growth stalled against a 0.1% forecast, which weighs on the pound.",
-      "source": {
-        "name": "Office for National Statistics",
-        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
-      }
-    },
     {
       "country": "USD",
       "title": "FOMC Member Waller Speaks",

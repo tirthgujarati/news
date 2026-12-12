@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-12-midday",
+  "date": "2026-12-12",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-12T13:58:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,921.80",
+      "change": "+0.79%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,605",
+      "change": "+0.91%",
+      "dir": "up",
+      "as_of": "2026-12-11T15:30:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,552.90",
+      "change": "+1.07%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,920.05",
+      "change": "+1.39%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,360.75",
+      "change": "+0.1%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,066.17",
+      "change": "+0.28%",
+      "dir": "up",
+      "as_of": "2026-12-11T16:00:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,312.85",
+      "change": "+1.28%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "48,993.88",
+      "change": "-0.31%",
+      "dir": "down",
+      "as_of": "2026-12-11T16:00:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,646.16",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:30:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,082.75",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-11T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.88%",
+      "change": "-0.93%",
+      "dir": "down",
+      "as_of": "2026-12-11T19:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.43",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-11T15:30:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.58",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2026-12-11T22:28:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0791",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:29:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2918",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:29:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.37",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:47+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "105.49",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$698.5bn",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-04T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,753.4",
+      "change": "+0.2%",
+      "dir": "up",
+      "as_of": "2026-12-11T21:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$43.89",
+      "change": "-0.99%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$82.74",
+      "change": "-6.16%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:33+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$76.95",
+      "change": "-6.06%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$47,507",
+      "change": "+1.22%",
+      "dir": "up",
+      "as_of": "2026-12-12T08:08:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Indian IT services firms are among the largest H-1B users, so higher pay floors could raise their US staffing costs.",
+          "lead": true,
+          "verified": true,
+          "note": "Effective date (February) is from All India Radio; Fox Business did not give one.",
+          "image": {
+            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/931/506/us-labor-secretary-keith-sonderling.jpg",
+            "credit": "Finn Gomez/Getty Images",
+            "source_url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers",
+            "alt": "US Labor Secretary Keith Sonderling speaks at a podium"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "medium",
+              "dir": "down",
+              "why": "Higher H-1B pay floors raise US staffing costs for Indian IT service firms."
+            }
+          ],
+          "tags": [
+            "H-1B",
+            "US visas",
+            "IT services",
+            "Jobs"
+          ],
+          "id": "indian-us-h1b-wage-floor-rule-2026-12-10",
+          "headline": "US raises minimum pay for H-1B workers, a cost hit for Indian IT firms",
+          "summary": "The US Labor Department issued a final rule that lifts the minimum wages employers must pay H-1B workers and some green card applicants, replacing a 2005 formula. Entry-level pay floors rise from the 17th to the 34th percentile of local wages, and the top tier to the 88th. All India Radio says the rule is expected to take effect in February.",
+          "importance": 4,
+          "published_at": "2026-12-10T16:00:00-05:00",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Shipping",
+            "Gujarat",
+            "EU",
+            "Trade"
+          ],
+          "id": "indian-alang-yards-eu-ship-recycling-list-2026-12-12",
+          "headline": "EU adds two Alang ship recycling yards in Gujarat to its approved list",
+          "summary": "EU member states backed a European Commission proposal to put two ship recycling yards at Alang-Sosiya on the European List of Ship Recycling Facilities, after inspections found them compliant. India becomes the first South Asian and first non-OECD country with yards approved under the EU rules. External Affairs Minister S. Jaishankar thanked the EU.",
+          "importance": 3,
+          "published_at": "2026-12-12T08:54:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing the Chief Minister's post.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "UCC",
+            "Madhya Pradesh",
+            "Law"
+          ],
+          "id": "indian-mp-ucc-president-assent-2026-12-12",
+          "headline": "President approves Madhya Pradesh's Uniform Civil Code law, says CM Mohan Yadav",
+          "summary": "Chief Minister Mohan Yadav says President Droupadi Murmu has given assent to the Madhya Pradesh Uniform Civil Code Bill, 2026, making it the fourth state after Uttarakhand, Gujarat and Assam. The law makes marriage registration compulsory, bans polygamy and triple talaq, requires live-in couples to register within a month, and gives sons and daughters equal inheritance rights. Scheduled Tribes are exempt.",
+          "importance": 2,
+          "published_at": "2026-12-12T08:51:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Somalia",
+            "Africa",
+            "Security"
+          ],
+          "id": "world-somalia-military-aircraft-crash-2026-12-11",
+          "headline": "Somali army aircraft crash near Baidoa kills all 13 on board",
+          "summary": "A Somali National Army aircraft crashed in southern Somalia while returning to Mogadishu from Baidoa, killing all 13 people on board, the defence ministry said on Friday. It gave no cause and did not say who was on board. The army is fighting forces loyal to a former regional leader for control of Baidoa.",
+          "importance": 3,
+          "published_at": "2026-12-12T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/somali-military-helicopter-crash-kills-13-people-in-baidoa/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, reporting Ryanair's statement.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Cybersecurity",
+            "Airlines",
+            "Europe"
+          ],
+          "id": "world-ryanair-apexx-data-breach-2026-12-11",
+          "headline": "Ryanair says a breach at payment firm Apexx exposed data of 500,000 customers",
+          "summary": "Ryanair says a breach at its London-based payment provider Apexx exposed personal details of about 500,000 customers, but no payment card data. The airline says it is telling affected customers and has stopped using Apexx until the issue is resolved. Wizz Air, Gumtree and Nestle also reported data breaches this week.",
+          "importance": 2,
+          "published_at": "2026-12-12T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "FOMC Member Waller Speaks",
+      "date": "2026-12-11T14:00:00-05:00",
+      "impact": "Medium",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Waller said the Fed's projections rightly signal more hikes in 2027, which supports the dollar.",
+      "source": {
+        "name": "Reuters",
+        "url": "https://wtvbam.com/2026/12/11/feds-waller-says-he-supported-quarter-point-hike-with-projections-sending-the-right-hawkish-signal/"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "text": "Modi-Carney talks in Ottawa; trade deal in focus",
+          "section": "indian"
+        },
+        {
+          "text": "India November CPI inflation data",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "text": "G20 Leaders' Summit in Miami (Dec 14-15)",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "events": [
+        {
+          "text": "Russia-Ukraine swap of 3,404 prisoners due (Dec 15-16)",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "text": "India-EU free trade agreement to be signed in Brussels",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
