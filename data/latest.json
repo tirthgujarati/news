@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-12-midday",
+  "edition_id": "2026-12-12-evening",
   "date": "2026-12-12",
-  "slot": "midday",
-  "title": "Saturday Midday Edition",
-  "generated_at": "2026-12-12T13:58:00+05:30",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-12T20:44:23+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -112,18 +112,6 @@
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
-      }
-    },
-    {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,082.75",
-      "change": "+0.42%",
-      "dir": "up",
-      "as_of": "2026-12-11T21:59:59+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
       }
     },
     {
@@ -273,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,507",
-      "change": "+1.22%",
+      "value": "$48,092",
+      "change": "+3.02%",
       "dir": "up",
-      "as_of": "2026-12-12T08:08:01+00:00",
+      "as_of": "2026-12-12T15:11:50+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,93 +277,40 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "Indian IT services firms are among the largest H-1B users, so higher pay floors could raise their US staffing costs.",
+          "why_it_matters": "It is the biggest change to India's Parliament in decades and starts the seat redrawing that decides the next general election map.",
           "lead": true,
           "verified": true,
-          "note": "Effective date (February) is from All India Radio; Fox Business did not give one.",
+          "note": "All India Radio gives the 2051 date and about 273 seats for women; Business Standard reports the Delimitation Commission is expected to be notified this month.",
           "image": {
-            "url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/931/506/us-labor-secretary-keith-sonderling.jpg",
-            "credit": "Finn Gomez/Getty Images",
-            "source_url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers",
-            "alt": "US Labor Secretary Keith Sonderling speaks at a podium"
+            "url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1d3d0f6514c-president-droupadi-murmu-has-given-her-assent-to-the-constitution-132nd-amendment-bill--2026-122446105-16x9.png",
+            "credit": "Business Today",
+            "source_url": "https://businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
+            "alt": "President Droupadi Murmu seated at a desk beside the Indian flag"
           },
-          "impact": [
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "medium",
-              "dir": "down",
-              "why": "Higher H-1B pay floors raise US staffing costs for Indian IT service firms."
-            }
-          ],
+          "impact": [],
           "tags": [
-            "H-1B",
-            "US visas",
-            "IT services",
-            "Jobs"
+            "Parliament",
+            "Women's reservation",
+            "Delimitation",
+            "Constitution"
           ],
-          "id": "indian-us-h1b-wage-floor-rule-2026-12-10",
-          "headline": "US raises minimum pay for H-1B workers, a cost hit for Indian IT firms",
-          "summary": "The US Labor Department issued a final rule that lifts the minimum wages employers must pay H-1B workers and some green card applicants, replacing a 2005 formula. Entry-level pay floors rise from the 17th to the 34th percentile of local wages, and the top tier to the 88th. All India Radio says the rule is expected to take effect in February.",
-          "importance": 4,
-          "published_at": "2026-12-10T16:00:00-05:00",
+          "id": "indian-delimitation-womens-quota-assent-2026-12-12",
+          "headline": "President signs women's quota and delimitation laws; Lok Sabha to grow to 850 seats",
+          "summary": "President Droupadi Murmu gave assent to the Constitution (107th Amendment) Act, the Delimitation Act and a Union Territories law, after more than half the states ratified the amendment. Women get 33% of seats in the Lok Sabha and state assemblies, and the Lok Sabha's maximum size rises from 543 to 850. A Delimitation Commission will now redraw constituencies; the new map holds until 2051.",
+          "importance": 5,
+          "published_at": "2026-12-12T17:57:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/"
+              "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/"
             },
             {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Shipping",
-            "Gujarat",
-            "EU",
-            "Trade"
-          ],
-          "id": "indian-alang-yards-eu-ship-recycling-list-2026-12-12",
-          "headline": "EU adds two Alang ship recycling yards in Gujarat to its approved list",
-          "summary": "EU member states backed a European Commission proposal to put two ship recycling yards at Alang-Sosiya on the European List of Ship Recycling Facilities, after inspections found them compliant. India becomes the first South Asian and first non-OECD country with yards approved under the EU rules. External Affairs Minister S. Jaishankar thanked the EU.",
-          "importance": 3,
-          "published_at": "2026-12-12T08:54:00+05:30",
-          "sources": [
+              "name": "Business Standard",
+              "url": "https://business-standard.com/amp/india-news/president-gives-assent-to-3-legislation-for-women-s-quota-delimitation-126121200718_1.html"
+            },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio, citing the Chief Minister's post.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "UCC",
-            "Madhya Pradesh",
-            "Law"
-          ],
-          "id": "indian-mp-ucc-president-assent-2026-12-12",
-          "headline": "President approves Madhya Pradesh's Uniform Civil Code law, says CM Mohan Yadav",
-          "summary": "Chief Minister Mohan Yadav says President Droupadi Murmu has given assent to the Madhya Pradesh Uniform Civil Code Bill, 2026, making it the fourth state after Uttarakhand, Gujarat and Assam. The law makes marriage registration compulsory, bans polygamy and triple talaq, requires live-in couples to register within a month, and gives sons and daughters equal inheritance rights. Scheduled Tribes are exempt.",
-          "importance": 2,
-          "published_at": "2026-12-12T08:51:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
+              "name": "Business Today",
+              "url": "https://businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
             }
           ]
         }
@@ -404,27 +339,68 @@
           "why_it_matters": null,
           "lead": false,
           "verified": true,
-          "note": null,
+          "note": "Death and injury counts differ between sources and are still rising; the defence minister said sabotage is not ruled out.",
+          "image": {
+            "url": "https://www.rte.ie/images/00258101-1600.jpg",
+            "credit": "RTÉ",
+            "source_url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+            "alt": "Aerial view of a burning factory building with its roof blown off"
+          },
+          "impact": [],
+          "tags": [
+            "Serbia",
+            "Europe",
+            "Explosion"
+          ],
+          "id": "world-serbia-explosives-factory-blast-2026-12-12",
+          "headline": "Blasts at Serbian explosives factory near Belgrade kill at least 7, injure over 1,000",
+          "summary": "A series of explosions tore through the Prva Iskra plant in Baric, about 30 km from Belgrade, from around 3:30 am local time, and the town was evacuated. Serbia's Interior Ministry said the blast began in a building used to dry explosives and the cause is not yet known. Early counts were 7 dead and about 1,300 hurt; later reports from CBC and ABC Australia put the toll at 11 dead and 1,600 hurt.",
+          "importance": 4,
+          "published_at": "2026-12-12T08:06:46+00:00",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/powerful-explosion-at-serbian-defence-industry-facility-injures-atleast-300-people/"
+            },
+            {
+              "name": "RTÉ",
+              "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
+            },
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+            },
+            {
+              "name": "CBC",
+              "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "The blast and deaths are confirmed by several outlets; Russia's role is Ukraine's claim and not independently confirmed.",
           "image": null,
           "impact": [],
           "tags": [
-            "Somalia",
-            "Africa",
-            "Security"
+            "Ukraine",
+            "Russia",
+            "War"
           ],
-          "id": "world-somalia-military-aircraft-crash-2026-12-11",
-          "headline": "Somali army aircraft crash near Baidoa kills all 13 on board",
-          "summary": "A Somali National Army aircraft crashed in southern Somalia while returning to Mogadishu from Baidoa, killing all 13 people on board, the defence ministry said on Friday. It gave no cause and did not say who was on board. The army is fighting forces loyal to a former regional leader for control of Baidoa.",
+          "id": "world-kyiv-car-bomb-general-killed-2026-12-11",
+          "headline": "Kyiv car bomb kills Ukrainian general and three others; Ukraine blames Russia",
+          "summary": "An explosion on a central Kyiv street on Thursday afternoon killed Brigadier General Serhii Sirchenko, a deputy commander of Operational Command North, and three others. Ukrainian officials called it a terrorist act by Russia and opened a criminal case; Russia has not commented. The same day a Russian strike on a bus in southeastern Ukraine killed about 20 people.",
           "importance": 3,
-          "published_at": "2026-12-12T00:00:00+03:00",
+          "published_at": "2026-12-11T00:00:00+02:00",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+              "name": "PBS NewsHour (AP)",
+              "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/somali-military-helicopter-crash-kills-13-people-in-baidoa/"
+              "name": "Meduza",
+              "url": "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general"
             }
           ]
         },
@@ -432,23 +408,24 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera, reporting Ryanair's statement.",
+          "note": "Claim by Houthi authorities; not independently confirmed. Houthi outlets have given higher counts.",
           "image": null,
           "impact": [],
           "tags": [
-            "Cybersecurity",
-            "Airlines",
-            "Europe"
+            "Yemen",
+            "Saudi Arabia",
+            "Houthis",
+            "Middle East"
           ],
-          "id": "world-ryanair-apexx-data-breach-2026-12-11",
-          "headline": "Ryanair says a breach at payment firm Apexx exposed data of 500,000 customers",
-          "summary": "Ryanair says a breach at its London-based payment provider Apexx exposed personal details of about 500,000 customers, but no payment card data. The airline says it is telling affected customers and has stopped using Apexx until the issue is resolved. Wizz Air, Gumtree and Nestle also reported data breaches this week.",
-          "importance": 2,
+          "id": "world-yemen-saada-prison-strike-2026-12-12",
+          "headline": "Houthis say Saudi strike on Saada prison killed at least 41",
+          "summary": "Houthi health authorities said on Saturday that at least 41 people were killed and more than two dozen hurt in an airstrike on a Houthi-run prison in Saada, northern Yemen, up from 32 earlier. They blamed Saudi Arabia. The death toll has not been independently confirmed.",
+          "importance": 3,
           "published_at": "2026-12-12T00:00:00+03:00",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+              "name": "AP (via The Hill)",
+              "url": "https://thehill.com/homenews/ap/ap-international/ap-death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news-2/"
             }
           ]
         }
@@ -477,19 +454,6 @@
     }
   ],
   "week_ahead": [
-    {
-      "date": "2026-12-12",
-      "events": [
-        {
-          "text": "Modi-Carney talks in Ottawa; trade deal in focus",
-          "section": "indian"
-        },
-        {
-          "text": "India November CPI inflation data",
-          "section": "indian"
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "events": [

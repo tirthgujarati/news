@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-12-evening",
+  "date": "2026-12-12",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-12T20:44:23+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,921.80",
+      "change": "+0.79%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,605",
+      "change": "+0.91%",
+      "dir": "up",
+      "as_of": "2026-12-11T15:30:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,552.90",
+      "change": "+1.07%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,920.05",
+      "change": "+1.39%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,360.75",
+      "change": "+0.1%",
+      "dir": "up",
+      "as_of": "2026-12-11T10:11:01+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,066.17",
+      "change": "+0.28%",
+      "dir": "up",
+      "as_of": "2026-12-11T16:00:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,312.85",
+      "change": "+1.28%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "48,993.88",
+      "change": "-0.31%",
+      "dir": "down",
+      "as_of": "2026-12-11T16:00:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,646.16",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:30:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.88%",
+      "change": "-0.93%",
+      "dir": "down",
+      "as_of": "2026-12-11T19:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.43",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-11T15:30:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.58",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2026-12-11T22:28:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0791",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:29:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2918",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-11T22:29:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.37",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:47+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "105.49",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$698.5bn",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-04T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,753.4",
+      "change": "+0.2%",
+      "dir": "up",
+      "as_of": "2026-12-11T21:59:55+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$43.89",
+      "change": "-0.99%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$82.74",
+      "change": "-6.16%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:33+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$76.95",
+      "change": "-6.06%",
+      "dir": "down",
+      "as_of": "2026-12-11T21:59:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$48,092",
+      "change": "+3.02%",
+      "dir": "up",
+      "as_of": "2026-12-12T15:11:50+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "It is the biggest change to India's Parliament in decades and starts the seat redrawing that decides the next general election map.",
+          "lead": true,
+          "verified": true,
+          "note": "All India Radio gives the 2051 date and about 273 seats for women; Business Standard reports the Delimitation Commission is expected to be notified this month.",
+          "image": {
+            "url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1d3d0f6514c-president-droupadi-murmu-has-given-her-assent-to-the-constitution-132nd-amendment-bill--2026-122446105-16x9.png",
+            "credit": "Business Today",
+            "source_url": "https://businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12",
+            "alt": "President Droupadi Murmu seated at a desk beside the Indian flag"
+          },
+          "impact": [],
+          "tags": [
+            "Parliament",
+            "Women's reservation",
+            "Delimitation",
+            "Constitution"
+          ],
+          "id": "indian-delimitation-womens-quota-assent-2026-12-12",
+          "headline": "President signs women's quota and delimitation laws; Lok Sabha to grow to 850 seats",
+          "summary": "President Droupadi Murmu gave assent to the Constitution (107th Amendment) Act, the Delimitation Act and a Union Territories law, after more than half the states ratified the amendment. Women get 33% of seats in the Lok Sabha and state assemblies, and the Lok Sabha's maximum size rises from 543 to 850. A Delimitation Commission will now redraw constituencies; the new map holds until 2051.",
+          "importance": 5,
+          "published_at": "2026-12-12T17:57:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/president-murmu-gives-assent-to-delimitation-bills-linked-to-womens-reservation/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://business-standard.com/amp/india-news/president-gives-assent-to-3-legislation-for-women-s-quota-delimitation-126121200718_1.html"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "Death and injury counts differ between sources and are still rising; the defence minister said sabotage is not ruled out.",
+          "image": {
+            "url": "https://www.rte.ie/images/00258101-1600.jpg",
+            "credit": "RTÉ",
+            "source_url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+            "alt": "Aerial view of a burning factory building with its roof blown off"
+          },
+          "impact": [],
+          "tags": [
+            "Serbia",
+            "Europe",
+            "Explosion"
+          ],
+          "id": "world-serbia-explosives-factory-blast-2026-12-12",
+          "headline": "Blasts at Serbian explosives factory near Belgrade kill at least 7, injure over 1,000",
+          "summary": "A series of explosions tore through the Prva Iskra plant in Baric, about 30 km from Belgrade, from around 3:30 am local time, and the town was evacuated. Serbia's Interior Ministry said the blast began in a building used to dry explosives and the cause is not yet known. Early counts were 7 dead and about 1,300 hurt; later reports from CBC and ABC Australia put the toll at 11 dead and 1,600 hurt.",
+          "importance": 4,
+          "published_at": "2026-12-12T08:06:46+00:00",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/powerful-explosion-at-serbian-defence-industry-facility-injures-atleast-300-people/"
+            },
+            {
+              "name": "RTÉ",
+              "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
+            },
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+            },
+            {
+              "name": "CBC",
+              "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "The blast and deaths are confirmed by several outlets; Russia's role is Ukraine's claim and not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "War"
+          ],
+          "id": "world-kyiv-car-bomb-general-killed-2026-12-11",
+          "headline": "Kyiv car bomb kills Ukrainian general and three others; Ukraine blames Russia",
+          "summary": "An explosion on a central Kyiv street on Thursday afternoon killed Brigadier General Serhii Sirchenko, a deputy commander of Operational Command North, and three others. Ukrainian officials called it a terrorist act by Russia and opened a criminal case; Russia has not commented. The same day a Russian strike on a bus in southeastern Ukraine killed about 20 people.",
+          "importance": 3,
+          "published_at": "2026-12-11T00:00:00+02:00",
+          "sources": [
+            {
+              "name": "PBS NewsHour (AP)",
+              "url": "https://www.pbs.org/newshour/world/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Houthi authorities; not independently confirmed. Houthi outlets have given higher counts.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Yemen",
+            "Saudi Arabia",
+            "Houthis",
+            "Middle East"
+          ],
+          "id": "world-yemen-saada-prison-strike-2026-12-12",
+          "headline": "Houthis say Saudi strike on Saada prison killed at least 41",
+          "summary": "Houthi health authorities said on Saturday that at least 41 people were killed and more than two dozen hurt in an airstrike on a Houthi-run prison in Saada, northern Yemen, up from 32 earlier. They blamed Saudi Arabia. The death toll has not been independently confirmed.",
+          "importance": 3,
+          "published_at": "2026-12-12T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "AP (via The Hill)",
+              "url": "https://thehill.com/homenews/ap/ap-international/ap-death-toll-from-strike-on-houthi-run-prison-climbs-to-41-and-more-mideast-news-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "FOMC Member Waller Speaks",
+      "date": "2026-12-11T14:00:00-05:00",
+      "impact": "Medium",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Waller said the Fed's projections rightly signal more hikes in 2027, which supports the dollar.",
+      "source": {
+        "name": "Reuters",
+        "url": "https://wtvbam.com/2026/12/11/feds-waller-says-he-supported-quarter-point-hike-with-projections-sending-the-right-hawkish-signal/"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "text": "G20 Leaders' Summit in Miami (Dec 14-15)",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "events": [
+        {
+          "text": "Russia-Ukraine swap of 3,404 prisoners due (Dec 15-16)",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "text": "India-EU free trade agreement to be signed in Brussels",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
