@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-13-morning",
+  "edition_id": "2026-12-13-midday",
   "date": "2026-12-13",
-  "slot": "morning",
-  "title": "Sunday Morning Edition",
-  "generated_at": "2026-12-13T07:34:57+05:30",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-13T13:58:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,842",
-      "change": "+0.71%",
+      "value": "$48,588",
+      "change": "+2.34%",
       "dir": "up",
-      "as_of": "2026-12-13T02:02:27+00:00",
+      "as_of": "2026-12-13T08:06:45+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -278,24 +278,24 @@
       "stories": [
         {
           "id": "indian-india-canada-cepa-concluded-2026-12-13",
-          "headline": "India and Canada finish talks on a trade pact covering over 95% of trade",
-          "summary": "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA) during PM Modi's visit to Ottawa; Piyush Goyal and Canada's trade minister Maninder Sidhu exchanged a joint statement as Modi and Mark Carney looked on. Canada's PM office says the pact will cut or remove barriers on over 95% of trade and aims to more than double two-way trade to C$70 billion by 2030. The leaders also signed defence, customs and security pacts and agreed to hold annual summits.",
-          "why_it_matters": "It is India's next big trade deal after the UK and EU pacts, and it reopens Canadian energy and uranium supplies after years of frosty ties.",
+          "headline": "India-Canada pact: Canada to give duty-free entry on over 97% of tariff lines",
+          "summary": "New since the morning: All India Radio says Canada will offer duty-free access on over 97% of its tariff lines under the India-Canada CEPA, whose talks closed in Ottawa. Canada's PM office says the deal cuts barriers on over 95% of trade, targets about C$70 billion in two-way trade by 2030, and lists a C$2.6 billion deal for Cameco to supply about 22 million pounds of uranium to India from 2027 to 2035.",
+          "why_it_matters": "Near-total duty-free access to Canada helps Indian exporters, and the uranium deal secures fuel for India's nuclear plants.",
           "importance": 5,
           "lead": true,
           "verified": true,
-          "note": "Canada's PM office gives the C$70 billion target and 95% figure; All India Radio confirms the deal and the pacts. The legal text is not public yet.",
-          "published_at": "2026-12-13T06:42:00+05:30",
+          "note": "The 97% tariff-line figure is from All India Radio; Canada's PM office gives the 95%-of-trade and uranium figures. The legal text is not public yet.",
+          "published_at": "2026-12-13T08:53:00+05:30",
           "tags": [
             "Trade deal",
             "Canada",
             "CEPA",
-            "Modi visit"
+            "Uranium"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement/"
+              "url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/"
             },
             {
               "name": "Prime Minister of Canada",
@@ -305,7 +305,7 @@
           "image": {
             "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/cepa.jpg",
             "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement/",
+            "source_url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/",
             "alt": "Piyush Goyal and Maninder Sidhu shake hands holding folders as Modi and Carney stand beside them"
           },
           "impact": [
@@ -313,7 +313,7 @@
               "on": "india_economy",
               "level": "low",
               "dir": "up",
-              "why": "Lower tariffs on most India-Canada trade could lift exports over the next few years."
+              "why": "Duty-free access on most Canadian tariff lines could lift Indian exports over the next few years."
             }
           ]
         }
@@ -322,37 +322,7 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "id": "us-senate-stopgap-averts-shutdown-2026-12-11",
-          "headline": "Trump signs stopgap bill, so no US shutdown; next deadline in March",
-          "summary": "New since Saturday: President Trump says he signed the stopgap funding bill the Senate passed 82-14 on Friday, keeping most federal agencies funded for about three months. It also adds money for Navy shipbuilding and military cyber and AI work and fully funds Veterans Affairs for the year.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source for the signing: Al Jazeera.",
-          "published_at": "2026-12-12T00:00:00-05:00",
-          "tags": [
-            "Shutdown",
-            "Congress",
-            "Budget"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d981add90-1797101594.jpg",
-            "credit": "Aaron Schwartz/AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
-            "alt": "Donald Trump speaking to reporters outdoors with a US flag behind him"
-          },
-          "impact": []
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
@@ -364,20 +334,53 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-bessent-iran-oil-china-2026-12-13",
-          "headline": "US Treasury's Bessent says the blockade has cut Iran's oil exports to China",
-          "summary": "US Treasury Secretary Scott Bessent says the US blockade of Iranian ports has effectively cut off Iran's oil sales to China, its main buyer. He gave no figures. Separately, an Iranian commander says Iran has rebuilt the air defences destroyed in US and Israeli strikes.",
+          "id": "commodities-hormuz-tanker-indian-crew-2026-12-13",
+          "headline": "Tanker with 19 Indian crew hit by unknown projectile in Hormuz; all safe",
+          "summary": "Shipping minister Sarbananda Sonowal says all 19 Indian crew of the Marshall Islands-flagged oil tanker MT Captain Leon are safe and unhurt after it was hit by an unknown projectile on Friday while crossing the Strait of Hormuz. No one has said who fired it, and damage to the ship is not known.",
+          "why_it_matters": "Fresh attacks on tankers in Hormuz keep shipping and insurance risk high for India's oil imports.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing the shipping minister.",
+          "published_at": "2026-12-13T08:44:00+05:30",
+          "tags": [
+            "Hormuz",
+            "Tanker",
+            "Shipping",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/all-19-indian-crew-members-safe-following-attack-on-their-marshall-islands-flagged-oil-tanker-in-strait-of-hormuz/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Another tanker strike in Hormuz adds a small risk premium to crude."
+            }
+          ]
+        },
+        {
+          "id": "commodities-houthi-drone-riyadh-2026-12-13",
+          "headline": "Saudi-led coalition says it shot down a Houthi drone aimed at Riyadh",
+          "summary": "The Saudi-led coalition backing Yemen's government says it downed a Houthi drone heading for Riyadh. Fighting in Yemen continues, with two killed in Houthi-held Hodeidah and four in Aden. Iran's foreign minister Abbas Araghchi arrived in Libya for talks.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Claims by the US Treasury and an Iranian commander; not independently confirmed.",
+          "note": "Claim by the Saudi-led coalition; not independently confirmed. Single source: Al Jazeera.",
           "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Iran",
-            "Oil",
-            "China",
-            "Sanctions"
+            "Saudi Arabia",
+            "Houthis",
+            "Yemen",
+            "Iran"
           ],
           "sources": [
             {
@@ -395,81 +398,107 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-serbia-explosives-factory-blast-2026-12-12",
-          "headline": "Serbia factory blast toll rises to 11 dead and over 1,700 hurt; 3 days of mourning",
-          "summary": "The toll from Saturday's blasts at the Prva Iskra explosives plant in Baric, near Belgrade, rose to at least 11 dead, including a firefighter, up from 7. Caretaker PM Djuro Macut says 1,772 people are being treated in hospitals. Officials say the first blast hit a unit that dries explosives; Obrenovac is under a state of emergency and its tap water is unsafe, and national mourning runs Sunday to Tuesday.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "All India Radio says over 1,600 injured; Al Jazeera's later figure from the PM is 1,772. The cause is not yet known.",
-          "published_at": "2026-12-12T21:44:00+05:30",
-          "tags": [
-            "Serbia",
-            "Explosion",
-            "Disaster"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/powerful-explosion-at-serbian-defence-industry-facility-injures-atleast-300-people/"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T061922Z_1165180586_RC266PA8BOIA_RTRMADP_3_SERBIA-EXPLOSION-1797057033.jpg",
-            "credit": "Gavrilo Andric/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
-            "alt": "A firefighter sprays water on burning buildings at night near the blast site in Baric"
-          },
-          "impact": []
-        },
-        {
-          "id": "world-germany-afd-saxony-anhalt-protests-2026-12-12",
-          "headline": "Tens of thousands protest in Germany after AfD wins a state premiership",
-          "summary": "Protests were held in more than 40 German cities after the far-right AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt, the first far-right state leader since the Nazi era. Police counted over 20,000 in Hamburg and 8,000 in Berlin; organiser Campact says 130,000 took part and wants the party banned.",
+          "id": "world-belgium-de-wever-resigns-2026-12-12",
+          "headline": "Belgian PM Bart De Wever quits after coalition fails to agree a budget",
+          "summary": "Belgium's PM Bart De Wever resigned after his five-party coalition missed his year-end deadline to agree next year's budget. The Royal Palace says the King accepted it and asked the government to stay on for day-to-day business. It is not yet clear if Belgium will hold a fresh election.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-12T00:00:00+01:00",
+          "note": "Single source for the accepted resignation: All India Radio. De Wever first offered to resign on 2 November over the same budget dispute (VRT).",
+          "published_at": "2026-12-13T10:40:00+05:30",
           "tags": [
-            "Germany",
-            "AfD",
-            "Protests"
+            "Belgium",
+            "Government",
+            "Budget"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/belgium-pm-bart-de-wever-resigns-after-coalition-fails-to-agree-on-budget/"
+            },
+            {
+              "name": "VRT",
+              "url": "https://www.vrt.be/vrtnws/en/2026/11/02/prime-minister-de-wever-offers-resignation-to-king-filip/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/bart.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/belgium-pm-bart-de-wever-resigns-after-coalition-fails-to-agree-on-budget/",
+            "alt": "Bart De Wever in a dark suit and red tie sitting at a desk with hands clasped"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-trump-ukraine-visit-2026-12-13",
+          "headline": "Trump says he will visit Ukraine once peace is restored",
+          "summary": "Trump says he will go to Ukraine once the war ends, after Zelensky renewed his invitation in a phone call on Friday. Zelensky's office says the call ran over 50 minutes with Rubio, Witkoff and Kushner taking part, and Trump says he urged Zelensky to finalise a peace deal. The war is expected to come up at the G20 summit in Miami from Monday.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-13T10:38:00+05:30",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Trump",
+            "Peace talks"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-president-trump-says-he-will-visit-ukraine-once-peace-is-restored/"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-israel-rival-rallies-eisenkot-2026-12-12",
-          "headline": "Rival rallies in Tel Aviv for and against Eisenkot's new government; 24 arrested",
-          "summary": "Thousands rallied for and against PM Gadi Eisenkot's new minority government on Saturday. Police used water cannon on protesters blocking a highway, with Itamar Ben-Gvir among them, and arrested 24 people; a larger crowd celebrated the end of Netanyahu's government.",
+          "id": "world-haiti-carrefour-evacuation-2026-12-13",
+          "headline": "Haiti evacuates thousands by boat from Carrefour as troops fight gangs",
+          "summary": "Haitian authorities moved thousands of people by boat out of Carrefour, a city of about 500,000 near Port-au-Prince, as Haitian, Salvadoran and private security forces battle gangs there. Evacuees are being taken to schools in Leogane. The IOM says over 2,800 people in the area were displaced from 1 to 9 December.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (citing The Times of Israel and AP).",
-          "published_at": "2026-12-13T00:00:00+02:00",
+          "note": "Single source: Al Jazeera (with AP and Reuters reporting).",
+          "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Israel",
-            "Eisenkot",
-            "Protests"
+            "Haiti",
+            "Gangs",
+            "Evacuation"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+              "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-milwaukee-mosque-shooting-2026-12-11",
+          "headline": "Milwaukee mosque attack: US mosques in 29 states get bomb threats, says CAIR",
+          "summary": "New since Friday: US media name the gunman killed by a guard at Milwaukee's Islamic Dawah Center as a 19-year-old wearing armour with a swastika. CAIR says dozens of mosques and Islamic schools in 29 states then got bomb threats; it is unclear if they are linked. Trump called the shooting a terrible thing and praised the guard.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AP reporting). The bomb threat count is CAIR's.",
+          "published_at": "2026-12-13T00:00:00+03:00",
+          "tags": [
+            "US",
+            "Milwaukee",
+            "Mosque",
+            "Shooting"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
             }
           ],
           "image": null,
@@ -480,32 +509,7 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "id": "built-openai-gpt-6-3-astra-2026-12-11",
-          "headline": "OpenAI releases GPT-6.3 Astra, its first model to understand audio and video directly",
-          "summary": "OpenAI's new flagship model reads audio and video natively instead of through transcripts, and a new persistent mode lets it work on one task for up to a day. API speed is up 25% at unchanged prices of $8 in and $40 out per million tokens, and paid ChatGPT plans get 3x the usage of GPT-6.2.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: OpenAI. Benchmark figures are the company's own.",
-          "published_at": "2026-12-11T00:00:00-08:00",
-          "tags": [
-            "AI",
-            "OpenAI",
-            "Launch"
-          ],
-          "sources": [
-            {
-              "name": "OpenAI",
-              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-            }
-          ],
-          "image": null,
-          "impact": []
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
@@ -517,6 +521,10 @@
         {
           "text": "G20 Leaders' Summit in Miami (Dec 14-15)",
           "section": "world"
+        },
+        {
+          "text": "Canada CPI for November",
+          "section": "forex"
         }
       ]
     },
@@ -526,6 +534,14 @@
         {
           "text": "Russia-Ukraine swap of 3,404 prisoners due (Dec 15-16)",
           "section": "world"
+        },
+        {
+          "text": "US producer prices (PPI)",
+          "section": "us"
+        },
+        {
+          "text": "UK jobs and wage data",
+          "section": "forex"
         }
       ]
     },
@@ -535,6 +551,32 @@
         {
           "text": "India-EU free trade agreement to be signed in Brussels",
           "section": "indian"
+        },
+        {
+          "text": "US retail sales",
+          "section": "us"
+        },
+        {
+          "text": "UK inflation (CPI)",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "events": [
+        {
+          "text": "Bank of England and ECB rate decisions",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "events": [
+        {
+          "text": "Bank of Japan rate decision",
+          "section": "forex"
         }
       ]
     }
