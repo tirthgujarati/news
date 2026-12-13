@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-13-midday",
+  "edition_id": "2026-12-13-evening",
   "date": "2026-12-13",
-  "slot": "midday",
-  "title": "Sunday Midday Edition",
-  "generated_at": "2026-12-13T13:58:00+05:30",
+  "slot": "evening",
+  "title": "Sunday Evening Edition",
+  "generated_at": "2026-12-13T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$48,588",
-      "change": "+2.34%",
-      "dir": "up",
-      "as_of": "2026-12-13T08:06:45+00:00",
+      "value": "$47,992",
+      "change": "-0.22%",
+      "dir": "down",
+      "as_of": "2026-12-13T15:12:43+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -277,43 +277,118 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-india-canada-cepa-concluded-2026-12-13",
-          "headline": "India-Canada pact: Canada to give duty-free entry on over 97% of tariff lines",
-          "summary": "New since the morning: All India Radio says Canada will offer duty-free access on over 97% of its tariff lines under the India-Canada CEPA, whose talks closed in Ottawa. Canada's PM office says the deal cuts barriers on over 95% of trade, targets about C$70 billion in two-way trade by 2030, and lists a C$2.6 billion deal for Cameco to supply about 22 million pounds of uranium to India from 2027 to 2035.",
-          "why_it_matters": "Near-total duty-free access to Canada helps Indian exporters, and the uranium deal secures fuel for India's nuclear plants.",
+          "id": "indian-india-canada-21-agreements-2026-12-13",
+          "headline": "India and Canada sign 21 pacts on defence, security, energy and tech",
+          "summary": "Beyond the trade pact reported this morning, Modi's Ottawa visit produced 21 agreements and initiatives. They include a defence cooperation arrangement, a pact to protect classified information, a customs assistance agreement, a joint task force on terrorism and organised crime, and an Oil India research deal with a Canadian centre. Modi said the two sides will also work on uranium supply and small modular reactors.",
+          "why_it_matters": "Ties that froze in 2023 now cover defence and energy supply, giving India another source of crude, LNG and uranium.",
           "importance": 5,
           "lead": true,
           "verified": true,
-          "note": "The 97% tariff-line figure is from All India Radio; Canada's PM office gives the 95%-of-trade and uranium figures. The legal text is not public yet.",
-          "published_at": "2026-12-13T08:53:00+05:30",
+          "note": "New since midday: the full list of outcomes and the joint statement. CEPA legal text is still not public.",
+          "published_at": "2026-12-13T20:00:00+05:30",
           "tags": [
-            "Trade deal",
             "Canada",
-            "CEPA",
-            "Uranium"
+            "Defence",
+            "Energy",
+            "Diplomacy"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/"
+              "url": "https://newsonair.gov.in/21-agreements-signed-in-trade-investment-energy-critical-minerals-defence-and-technology/"
             },
             {
-              "name": "Prime Minister of Canada",
-              "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+              "name": "PMO India",
+              "url": "https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement/"
+            },
+            {
+              "name": "PMO India (outcomes)",
+              "url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-pms-visit-to-canada/"
             }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/cepa.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-and-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement-canada-to-offer-duty-free-access-to-over-97-of-tariff-lines/",
-            "alt": "Piyush Goyal and Maninder Sidhu shake hands holding folders as Modi and Carney stand beside them"
+            "url": "https://www.pmindia.gov.in/wp-content/uploads/2026/12/H20261213223129.jpg",
+            "credit": "PIB / PMO India",
+            "source_url": "https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-pms-visit-to-canada/",
+            "alt": "Piyush Goyal shakes hands with a Canadian minister as Modi and Carney applaud in Ottawa"
           },
           "impact": [
             {
               "on": "india_economy",
               "level": "low",
               "dir": "up",
-              "why": "Duty-free access on most Canadian tariff lines could lift Indian exports over the next few years."
+              "why": "Wider energy and defence ties with Canada add supply options for crude, LNG and uranium."
+            }
+          ]
+        },
+        {
+          "id": "indian-fpi-inflows-december-2026-12-13",
+          "headline": "Foreign investors put ₹16,743 crore into Indian shares so far in December",
+          "summary": "Depository data show FPIs bought ₹11,757 crore of shares on exchanges and about ₹4,986 crore through IPOs and other primary deals this month. Their net selling for 2026 has narrowed to about ₹1.21 lakh crore. They pulled ₹5,688 crore out of Indian debt in December.",
+          "why_it_matters": "Steady foreign buying supports large-cap stocks and the rupee going into Monday.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (citing depository data). AIR prints the primary figure as '4.986 crore'; it is read as ₹4,986 crore since the parts add up to ₹16,743 crore.",
+          "published_at": "2026-12-13T16:58:00+05:30",
+          "tags": [
+            "FPI",
+            "Flows",
+            "Equities"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/fpis-infuse-%e2%82%b916743-crore-into-indian-equities-in-december-so-far/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Foreign money returning to Indian shares supports large caps."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Equity inflows bring dollars in, which helps the rupee."
+            }
+          ]
+        },
+        {
+          "id": "indian-raw-sugar-duty-free-imports-2026-12-13",
+          "headline": "India allows duty-free raw sugar imports with no volume cap until July 2027",
+          "summary": "The DGFT changed the import policy so raw sugar can come in duty-free either under the existing 10 lakh tonne quota, valid until 31 March 2027, or with a registration certificate for shipments cleared by 31 July 2027. The DGFT will set out how to get the certificates later.",
+          "why_it_matters": "Unlimited duty-free raw sugar could ease domestic prices but add competition for Indian mills.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, describing a DGFT notification that was not opened directly.",
+          "published_at": "2026-12-13T13:58:00+05:30",
+          "tags": [
+            "Sugar",
+            "Imports",
+            "DGFT"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-permits-duty-free-raw-sugar-imports-without-volume-cap-until-july-31-2027/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Sugar",
+              "level": "low",
+              "dir": "down",
+              "why": "More duty-free imports could cap local sugar prices that mills earn."
             }
           ]
         }
@@ -322,7 +397,37 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": []
+      "stories": [
+        {
+          "id": "us-vance-globalism-over-2026-12-13",
+          "headline": "Vance tells CEOs at G20 business meet the 'era of globalism is over'",
+          "summary": "US Vice President JD Vance told business leaders in Doral, Florida, that the US will not go back to treating factory closures as efficiency. He warned that if firms do not share AI-driven gains with workers, the country could turn to socialism. CEOs including Apple's Tim Cook and JPMorgan's Jamie Dimon attended.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing AFP and Reuters). US markets are closed for the weekend; futures open Sunday evening US time.",
+          "published_at": "2026-12-13T00:00:00+03:00",
+          "tags": [
+            "Vance",
+            "Trade",
+            "G20"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346817997174-1797142108.jpg",
+            "credit": "Kylie Cooper / Pool via AP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
+            "alt": "JD Vance speaks at a podium with the vice-presidential seal at the G20 business summit"
+          },
+          "impact": []
+        }
+      ]
     },
     {
       "id": "forex",
@@ -334,53 +439,20 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-hormuz-tanker-indian-crew-2026-12-13",
-          "headline": "Tanker with 19 Indian crew hit by unknown projectile in Hormuz; all safe",
-          "summary": "Shipping minister Sarbananda Sonowal says all 19 Indian crew of the Marshall Islands-flagged oil tanker MT Captain Leon are safe and unhurt after it was hit by an unknown projectile on Friday while crossing the Strait of Hormuz. No one has said who fired it, and damage to the ship is not known.",
-          "why_it_matters": "Fresh attacks on tankers in Hormuz keep shipping and insurance risk high for India's oil imports.",
-          "importance": 3,
+          "id": "commodities-irgc-tankers-mines-hormuz-2026-12-13",
+          "headline": "Iran's IRGC says three tankers hit naval mines in Hormuz since Saturday night",
+          "summary": "Iran's Revolutionary Guards say three tankers struck mines in the Strait of Hormuz since Saturday night. The claim comes after this morning's report of a tanker with 19 Indian crew being hit by a projectile there. Ship names and damage have not been independently confirmed.",
+          "why_it_matters": "More attacks on Hormuz shipping could push oil back up after Friday's 6% fall, hurting India's import bill and the rupee.",
+          "importance": 4,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio, citing the shipping minister.",
-          "published_at": "2026-12-13T08:44:00+05:30",
-          "tags": [
-            "Hormuz",
-            "Tanker",
-            "Shipping",
-            "Oil"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/all-19-indian-crew-members-safe-following-attack-on-their-marshall-islands-flagged-oil-tanker-in-strait-of-hormuz/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Another tanker strike in Hormuz adds a small risk premium to crude."
-            }
-          ]
-        },
-        {
-          "id": "commodities-houthi-drone-riyadh-2026-12-13",
-          "headline": "Saudi-led coalition says it shot down a Houthi drone aimed at Riyadh",
-          "summary": "The Saudi-led coalition backing Yemen's government says it downed a Houthi drone heading for Riyadh. Fighting in Yemen continues, with two killed in Houthi-held Hodeidah and four in Aden. Iran's foreign minister Abbas Araghchi arrived in Libya for talks.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Claim by the Saudi-led coalition; not independently confirmed. Single source: Al Jazeera.",
+          "note": "Claim by Iran's IRGC; not independently confirmed. Photo is an earlier tanker fire (November), used by the source page.",
           "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Saudi Arabia",
-            "Houthis",
-            "Yemen",
-            "Iran"
+            "Hormuz",
+            "Iran",
+            "Oil",
+            "Shipping"
           ],
           "sources": [
             {
@@ -388,8 +460,46 @@
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
             }
           ],
-          "image": null,
-          "impact": []
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261121__D89A3MJ__v3__HighRes__TopshotWarIranUsIsraelOmanEnvironmentSwim-1-1-1796118555.jpg",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+            "alt": "Black smoke and flames rise from an LPG tanker at sea in an earlier attack in November"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Mine strikes raise the risk to Gulf supply through Hormuz.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Buys crude to refine, so costlier oil squeezes margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Same: refiner and fuel retailer.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher oil raises India's import bill and weighs on the rupee."
+            }
+          ]
         }
       ]
     },
@@ -398,107 +508,112 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-belgium-de-wever-resigns-2026-12-12",
-          "headline": "Belgian PM Bart De Wever quits after coalition fails to agree a budget",
-          "summary": "Belgium's PM Bart De Wever resigned after his five-party coalition missed his year-end deadline to agree next year's budget. The Royal Palace says the King accepted it and asked the government to stay on for day-to-day business. It is not yet clear if Belgium will hold a fresh election.",
-          "why_it_matters": null,
-          "importance": 3,
+          "id": "world-g20-putin-video-2026-12-13",
+          "headline": "Trump says Putin will join Miami G20 by video; Zelenskyy angry at Ukraine's exclusion",
+          "summary": "Trump says Putin will take part in the G20 summit, which opens Monday at his Doral resort, by video, while Foreign Minister Lavrov attends in person. Moscow has not confirmed the video plan. Ukraine was not invited, and Zelenskyy criticised that. Modi reaches Miami tonight for the summit.",
+          "why_it_matters": "Talks on the Ukraine war, trade and energy at the G20 can move oil and global markets this week.",
+          "importance": 4,
           "lead": false,
           "verified": false,
-          "note": "Single source for the accepted resignation: All India Radio. De Wever first offered to resign on 2 November over the same budget dispute (VRT).",
-          "published_at": "2026-12-13T10:40:00+05:30",
+          "note": "Claim by Trump; the Kremlin had not confirmed video participation. Single source: Al Jazeera (citing AFP, AP, Reuters).",
+          "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Belgium",
-            "Government",
-            "Budget"
+            "G20",
+            "Russia",
+            "Ukraine",
+            "Trump"
           ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/belgium-pm-bart-de-wever-resigns-after-coalition-fails-to-agree-on-budget/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
             },
             {
-              "name": "VRT",
-              "url": "https://www.vrt.be/vrtnws/en/2026/11/02/prime-minister-de-wever-offers-resignation-to-king-filip/"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-reach-miami-in-united-states-tonight-for-21st-g20-leaders-summit/"
             }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/bart.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/belgium-pm-bart-de-wever-resigns-after-coalition-fails-to-agree-on-budget/",
-            "alt": "Bart De Wever in a dark suit and red tie sitting at a desk with hands clasped"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg",
+            "credit": "Yuri Gripas / EPA",
+            "source_url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+            "alt": "Donald Trump stands in front of a US flag against a blue sky"
           },
           "impact": []
         },
         {
-          "id": "world-trump-ukraine-visit-2026-12-13",
-          "headline": "Trump says he will visit Ukraine once peace is restored",
-          "summary": "Trump says he will go to Ukraine once the war ends, after Zelensky renewed his invitation in a phone call on Friday. Zelensky's office says the call ran over 50 minutes with Rubio, Witkoff and Kushner taking part, and Trump says he urged Zelensky to finalise a peace deal. The war is expected to come up at the G20 summit in Miami from Monday.",
+          "id": "world-serbia-explosives-factory-blast-2026-12-12",
+          "headline": "Serbia factory blast toll rises to 13; over 1,700 injured",
+          "summary": "Rescuers found two more bodies on Sunday in houses near the Prva Iskra explosives plant in Baric, near Belgrade, raising the death toll from 11 to 13. At least 1,772 people were hurt. The cause is still unknown, and Serbia's security council met on Sunday.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-13T10:38:00+05:30",
+          "verified": true,
+          "note": "New since the morning: toll up to 13. The latest toll is from Al Jazeera; All India Radio had 11.",
+          "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Ukraine",
-            "Russia",
-            "Trump",
-            "Peace talks"
+            "Serbia",
+            "Explosion"
           ],
           "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+            },
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/us-president-trump-says-he-will-visit-ukraine-once-peace-is-restored/"
+              "url": "https://newsonair.gov.in/serbia-declares-three-days-of-national-mourning-after-blast-kills-11/"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-haiti-carrefour-evacuation-2026-12-13",
-          "headline": "Haiti evacuates thousands by boat from Carrefour as troops fight gangs",
-          "summary": "Haitian authorities moved thousands of people by boat out of Carrefour, a city of about 500,000 near Port-au-Prince, as Haitian, Salvadoran and private security forces battle gangs there. Evacuees are being taken to schools in Leogane. The IOM says over 2,800 people in the area were displaced from 1 to 9 December.",
+          "id": "world-eisenkot-oct7-inquiry-2026-12-13",
+          "headline": "Israel's PM Eisenkot to set up state inquiry into October 7 attack",
+          "summary": "Israeli Prime Minister Gadi Eisenkot told the Supreme Court president he will approve a state commission of inquiry into the October 7, 2023 attack at Monday's cabinet meeting. His predecessor Netanyahu had resisted an independent probe.",
           "why_it_matters": null,
-          "importance": 2,
+          "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera (with AP and Reuters reporting).",
+          "verified": true,
+          "note": null,
           "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "Haiti",
-            "Gangs",
-            "Evacuation"
+            "Israel",
+            "Eisenkot",
+            "Inquiry"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+              "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures"
+            },
+            {
+              "name": "Al-Monitor",
+              "url": "https://al-monitor.com/originals/2026/12/netanyahu-may-face-october-7-reckoning-eisenkot-lines-state-probe"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-milwaukee-mosque-shooting-2026-12-11",
-          "headline": "Milwaukee mosque attack: US mosques in 29 states get bomb threats, says CAIR",
-          "summary": "New since Friday: US media name the gunman killed by a guard at Milwaukee's Islamic Dawah Center as a 19-year-old wearing armour with a swastika. CAIR says dozens of mosques and Islamic schools in 29 states then got bomb threats; it is unclear if they are linked. Trump called the shooting a terrible thing and praised the guard.",
+          "id": "world-nigeria-atiku-attack-2026-12-13",
+          "headline": "Nigeria's ADC says its candidate Atiku survived an assassination attempt",
+          "summary": "Atiku Abubakar's African Democratic Congress says gunmen fired on his convoy in Port Harcourt on Saturday after trucks blocked the road, and two supporters were killed. Atiku faces President Tinubu in January's election.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (with AP reporting). The bomb threat count is CAIR's.",
+          "note": "Claim by Atiku's ADC party; not independently confirmed.",
           "published_at": "2026-12-13T00:00:00+03:00",
           "tags": [
-            "US",
-            "Milwaukee",
-            "Mosque",
-            "Shooting"
+            "Nigeria",
+            "Election"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
+              "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
             }
           ],
           "image": null,
@@ -525,6 +640,10 @@
         {
           "text": "Canada CPI for November",
           "section": "forex"
+        },
+        {
+          "text": "Israel cabinet to approve state inquiry into October 7 attack",
+          "section": "world"
         }
       ]
     },
