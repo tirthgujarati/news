@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-14-midday",
+  "edition_id": "2026-12-14-evening",
   "date": "2026-12-14",
-  "slot": "midday",
-  "title": "Monday Midday Edition",
-  "generated_at": "2026-12-14T13:50:00+05:30",
+  "slot": "evening",
+  "title": "Monday Evening Edition",
+  "generated_at": "2026-12-14T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,871.00",
-      "change": "-0.20%",
-      "dir": "down",
-      "as_of": "2026-12-14T13:37:11+05:30",
+      "value": "25,931.50",
+      "change": "+0.04%",
+      "dir": "up",
+      "as_of": "2026-12-14T15:41:19+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,317.12",
-      "change": "-0.34%",
+      "value": "84,602.55",
+      "change": "-0.003%",
       "dir": "down",
-      "as_of": "2026-12-14T13:22:10+05:30",
+      "as_of": "2026-12-14T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,151.40",
-      "change": "-0.62%",
+      "value": "64,391.65",
+      "change": "-0.25%",
       "dir": "down",
-      "as_of": "2026-12-14T13:37:12+05:30",
+      "as_of": "2026-12-14T15:41:20+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,872.90",
-      "change": "-0.16%",
-      "dir": "down",
-      "as_of": "2026-12-14T13:37:13+05:30",
+      "value": "28,977.75",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-14T15:41:20+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,240.55",
-      "change": "-0.19%",
+      "value": "62,346.75",
+      "change": "-0.02%",
       "dir": "down",
-      "as_of": "2026-12-14T13:37:12+05:30",
+      "as_of": "2026-12-14T15:41:20+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -69,22 +69,22 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,066.17",
-      "change": "+0.28%",
+      "value": "7,112.41",
+      "change": "+0.65%",
       "dir": "up",
-      "as_of": "2026-12-11T16:00:00-05:00",
+      "as_of": "2026-12-14T15:16:35+00:00",
       "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
       }
     },
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "26,312.85",
-      "change": "+1.28%",
+      "value": "26,614.59",
+      "change": "+1.15%",
       "dir": "up",
-      "as_of": "2026-12-11T22:15:59+00:00",
+      "as_of": "2026-12-14T15:16:31+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,22 +93,22 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "48,993.88",
-      "change": "-0.31%",
-      "dir": "down",
-      "as_of": "2026-12-11T16:00:00-05:00",
+      "value": "49,115.60",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-14T15:16:35+00:00",
       "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
       }
     },
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,646.16",
-      "change": "-0.26%",
-      "dir": "down",
-      "as_of": "2026-12-11T21:30:07+00:00",
+      "value": "2,661.55",
+      "change": "+0.58%",
+      "dir": "up",
+      "as_of": "2026-12-14T15:01:35+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -117,10 +117,10 @@
     {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "4.88%",
-      "change": "-0.93%",
-      "dir": "down",
-      "as_of": "2026-12-11T19:59:55+00:00",
+      "value": "4.89%",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-14T15:01:32+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -129,22 +129,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.12",
-      "change": "-0.34%",
+      "value": "92.19",
+      "change": "-0.35%",
       "dir": "down",
-      "as_of": "2026-12-14T13:37:13+05:30",
+      "as_of": "2026-12-14T17:00:37+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/INR%3DX"
+        "name": "PTI via Daily Excelsior",
+        "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.23",
-      "change": "-0.47%",
+      "value": "99.09",
+      "change": "-0.61%",
       "dir": "down",
-      "as_of": "2026-12-14T13:37:08+05:30",
+      "as_of": "2026-12-14T20:45:42+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -153,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0775",
-      "change": "+0.12%",
-      "dir": "up",
-      "as_of": "2026-12-14T13:36:44+05:30",
+      "value": "1.0752",
+      "change": "-0.09%",
+      "dir": "down",
+      "as_of": "2026-12-14T20:45:42+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2899",
-      "change": "-0.07%",
+      "value": "1.2863",
+      "change": "-0.35%",
       "dir": "down",
-      "as_of": "2026-12-14T13:36:44+05:30",
+      "as_of": "2026-12-14T20:45:42+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.66",
-      "change": "+0.06%",
+      "value": "161.83",
+      "change": "+0.17%",
       "dir": "up",
-      "as_of": "2026-12-14T13:37:13+05:30",
+      "as_of": "2026-12-14T20:46:33+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.63",
-      "change": "+0.11%",
+      "value": "105.83",
+      "change": "+0.31%",
       "dir": "up",
-      "as_of": "2026-12-14T13:27:05+05:30",
+      "as_of": "2026-12-14T20:36:33+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -201,7 +201,7 @@
     {
       "id": "fx_reserves",
       "label": "India forex reserves",
-      "value": "$698.5bn",
+      "value": "$698.6bn",
       "change": "-0.11%",
       "dir": "down",
       "as_of": "2026-12-04T00:00:00+05:30",
@@ -213,10 +213,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,724.9",
-      "change": "-0.50%",
+      "value": "$3,703.3",
+      "change": "-1.08%",
       "dir": "down",
-      "as_of": "2026-12-14T13:27:10+05:30",
+      "as_of": "2026-12-14T20:36:32+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -225,22 +225,34 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.15",
-      "change": "-0.34%",
+      "value": "$42.65",
+      "change": "-1.48%",
       "dir": "down",
-      "as_of": "2026-12-14T13:27:12+05:30",
+      "as_of": "2026-12-14T20:36:30+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
       }
     },
     {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$85.54",
+      "change": "+0.91%",
+      "dir": "up",
+      "as_of": "2026-12-14T20:36:05+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$77.74",
-      "change": "+0.70%",
+      "value": "$78.19",
+      "change": "+1.28%",
       "dir": "up",
-      "as_of": "2026-12-14T13:27:12+05:30",
+      "as_of": "2026-12-14T20:36:30+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -249,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,281",
-      "change": "-0.64%",
+      "value": "$47,031",
+      "change": "-1.17%",
       "dir": "down",
-      "as_of": "2026-12-14T13:37:13+05:30",
+      "as_of": "2026-12-14T20:46:31+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -265,226 +277,89 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "The order covers retirees of all banks in the 1993 IBA pension settlement, so state lenders face extra pension costs that could dent profits.",
-          "note": "Index and share moves are from Yahoo Finance quotes at about 1:37 PM IST; the size of the extra pension bill has not been given.",
+          "why_it_matters": "A second month above the RBI's 6% ceiling backs its 50 bp hike on December 4 and keeps more tightening on the table.",
+          "note": "Provisional data; the December figure is due on January 12.",
           "lead": true,
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "PSU BANK",
-              "level": "high",
-              "dir": "down",
-              "why": "Court-ordered pension revision with arrears raises costs for every state-run bank.",
-              "companies": [
-                {
-                  "symbol": "UNIONBANK",
-                  "name": "Union Bank",
-                  "level": "high",
-                  "dir": "down",
-                  "why": "Among the biggest fallers; must revise retiree pensions with arrears.",
-                  "basis": "direct"
-                },
-                {
-                  "symbol": "PNB",
-                  "name": "PNB",
-                  "level": "high",
-                  "dir": "down",
-                  "why": "The case came from former PNB officers; it must pay revised pensions and arrears.",
-                  "basis": "direct"
-                },
-                {
-                  "symbol": "CANBK",
-                  "name": "Canara Bank",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Also covered by the ruling; shares fell over 3%.",
-                  "basis": "direct"
-                }
-              ]
-            },
-            {
-              "on": "index",
-              "detail": "BANK NIFTY",
+              "on": "rates",
               "level": "medium",
-              "dir": "down",
-              "why": "SBI and other state lenders in the index fell on the pension ruling."
-            }
-          ],
-          "id": "indian-psu-banks-pension-ruling-2026-12-14",
-          "headline": "PSU bank shares drop up to 4% after Supreme Court pension order; Nifty slips",
-          "summary": "State-run bank stocks led Monday's fall after the Supreme Court told banks to revise retired staff pensions in line with RBI pensions, with arrears from March 2019. Union Bank, PNB and Canara Bank fell about 4%, and the Nifty PSU Bank index was down about 3% around 1:40 PM. The Nifty 50 was 0.2% lower near 25,871 and the Sensex 0.3% lower, with FII selling also weighing.",
-          "importance": 5,
-          "verified": true,
-          "published_at": "2026-12-14T12:00:57+05:30",
-          "tags": [
-            "PSU banks",
-            "Supreme Court",
-            "Pension",
-            "Nifty"
-          ],
-          "sources": [
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html"
+              "dir": "up",
+              "why": "Inflation above the 6% band keeps the RBI under pressure to stay tight."
             },
-            {
-              "name": "Zee Business",
-              "url": "https://www.zeebiz.com/market-news/news-bank-stocks-rs-48000-crore-market-cap-wiped-out-why-are-sbi-pnb-union-bank-other-psu-bank-stocks-falling-406961"
-            },
-            {
-              "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/market-midday-14-december-2026-sensex-and-nifty-50-trade-in-red-as-profit-booking-and-fii-selling-hit-sentiment/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "Easing but still very high factory-gate prices keep pressure on the RBI ahead of today's retail inflation data.",
-          "note": "Provisional data from the Ministry of Commerce and Industry.",
-          "lead": false,
-          "image": null,
-          "impact": [
             {
               "on": "india_economy",
               "level": "medium",
               "dir": "down",
-              "why": "Wholesale inflation slowed, led by fuel and manufactured goods."
+              "why": "Food prices up 9% squeeze household budgets, most of all in villages."
             }
           ],
-          "id": "indian-wpi-november-11-92-2026-12-14",
-          "headline": "Wholesale inflation eases to 11.92% in November from 12.29%",
-          "summary": "India's wholesale price inflation cooled to 11.92% in November from 12.29% in October, government data showed. Fuel and power inflation eased to 31.22% and manufactured goods to 9.05%, while primary articles edged up to 9.35%. It is the third straight month in double digits. Retail (CPI) inflation is due later today.",
-          "importance": 4,
+          "id": "indian-cpi-november-6-17-2026-12-14",
+          "headline": "Retail inflation rises to 6.17% in November, above RBI's 6% limit again",
+          "summary": "India's consumer price inflation rose to 6.17% in November from 6.09% in October, a 25-month high, official data showed on Monday. Food inflation climbed to 9.04%, with onion prices up about 118% from a year ago. The reading was a little below the 6.3% economists expected.",
+          "importance": 5,
           "verified": true,
-          "published_at": "2026-12-14T12:00:00+05:30",
+          "published_at": "2026-12-14T17:16:43+05:30",
           "tags": [
             "Inflation",
-            "WPI",
+            "CPI",
+            "RBI",
             "Economy"
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/"
-            },
-            {
               "name": "Business Today",
-              "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "It could become one of India's worst mining accidents in years and raises questions over safety at Coal India mines run by private operators.",
-          "note": "Methane as the cause is a preliminary finding by ECL, not yet confirmed.",
-          "lead": false,
-          "image": null,
-          "impact": [],
-          "id": "indian-asansol-coal-mine-blast-2026-12-14",
-          "headline": "Asansol mine blast: two dead, 48 still trapped; IAF flies in rescue help",
-          "summary": "Update: the death toll at Eastern Coalfields' Chinakuri No. 3 mine near Asansol has risen to two, and officials fear 48 miners are still trapped. High carbon monoxide and gas levels are slowing rescuers, and the Air Force has deployed a C-130J aircraft to support the operation. A first probe points to a methane build-up.",
-          "importance": 4,
-          "verified": true,
-          "published_at": "2026-12-14T07:45:28+05:30",
-          "tags": [
-            "West Bengal",
-            "Coal",
-            "Mining",
-            "Accident"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
+              "url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/iaf-deploys-c-130j-aircraft-to-support-rescue-operations-at-chinakuri-mine-in-west-bengal/"
+              "name": "Reuters",
+              "url": "https://ca.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-5011876"
+            },
+            {
+              "name": "MarketScreener (Dow Jones)",
+              "url": "https://marketscreener.com/news/india-inflation-in-november-marked-highest-since-cpi-revamp-ce7850ded989f020"
             }
           ]
         },
         {
           "why_it_matters": null,
-          "note": "Counts differ: Business Standard (PTI) said over 270 cancellations at 8:30 AM; IndiGo later put it at about 300.",
+          "note": "FII figures for Monday were not out at writing; FIIs sold ₹444 crore on Friday.",
           "lead": false,
           "image": null,
           "impact": [
-            {
-              "on": "company",
-              "detail": "IndiGo",
-              "symbol": "INDIGO",
-              "level": "medium",
-              "dir": "down",
-              "why": "Hundreds of cancellations mean refunds and lost revenue for the day."
-            }
-          ],
-          "id": "indian-azure-outage-indigo-cancellations-2026-12-14",
-          "headline": "Microsoft Azure outage forces IndiGo to cancel about 300 flights",
-          "summary": "A global Microsoft Azure outage hit IndiGo's systems overnight, and the airline cancelled around 300 flights, about 12% of Monday's schedule, the aviation ministry said. IndiGo says its systems are back and operations are stabilising, and the ministry says it will ensure full refunds. IndiGo shares were down about 1.7% at midday.",
-          "importance": 3,
-          "verified": true,
-          "published_at": "2026-12-14T09:59:58+05:30",
-          "tags": [
-            "IndiGo",
-            "Aviation",
-            "Microsoft",
-            "Outage"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/civil-aviation-ministry-monitors-indigo-disruptions-after-global-microsoft-azure-outage-steps-up-coordination-for-passengers/"
-            },
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "Haryana holds most of Maruti's car-making capacity, so a long stoppage could dent December sales.",
-          "note": null,
-          "lead": false,
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Maruti",
-              "symbol": "MARUTI",
-              "level": "medium",
-              "dir": "down",
-              "why": "Lost production days at its main Haryana plants could cut volumes."
-            },
             {
               "on": "index",
-              "detail": "NIFTY AUTO",
-              "level": "low",
+              "detail": "PSU BANK",
+              "level": "medium",
               "dir": "down",
-              "why": "Maruti is a heavyweight in the auto index."
+              "why": "State banks stayed weak on the court-ordered pension revision; index ended 2.59% lower."
             }
           ],
-          "id": "indian-maruti-supplier-fire-2026-12-14",
-          "headline": "Maruti Suzuki says supplier fire may hit output at its Haryana plants",
-          "summary": "Maruti Suzuki told the exchanges that a fire on December 12 at a supplier's premises has disrupted component supplies, so production at its Haryana plants is likely to be hit. It is still assessing the impact; its Gujarat plant is not affected. The shares fell as much as 3.1% on Monday before paring losses to about 1%.",
-          "importance": 3,
+          "id": "indian-markets-flat-close-2026-12-14",
+          "headline": "Nifty ends flat at 25,931 as late buying offsets PSU bank slide",
+          "summary": "The Nifty 50 closed 10 points higher at 25,931.50 and the Sensex ended almost unchanged at 84,602.55 after a late recovery from early losses. The Nifty PSU Bank index finished 2.59% lower after the Supreme Court pension order. Sun Pharma, Bajaj Finserv and M&M led gains; Trent, ITC and Infosys fell most.",
+          "importance": 4,
           "verified": true,
-          "published_at": "2026-12-14T10:36:20+05:30",
+          "published_at": "2026-12-14T16:34:31+05:30",
           "tags": [
-            "Maruti Suzuki",
-            "Auto",
-            "Supply chain"
+            "Nifty",
+            "Sensex",
+            "PSU banks",
+            "Markets"
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/markets/news/maruti-suzuki-shares-fall-over-3-as-supplier-fire-threatens-production-126121400241_1.html"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"
             },
             {
               "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/market-midday-14-december-2026-sensex-and-nifty-50-trade-in-red-as-profit-booking-and-fii-selling-hit-sentiment/"
+              "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+            },
+            {
+              "name": "PTI via Daily Excelsior",
+              "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar"
             }
           ]
         }
@@ -495,39 +370,46 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "An 11-hour cloud outage that grounded flights is a reliability blow for Microsoft as investors question big AI and cloud spending.",
-          "note": "Mitigation time is from Microsoft's incident report (tracking ID YG6T-SK8).",
+          "why_it_matters": "Oracle's results tonight are a test of AI spending worries that hit global and Indian IT stocks last week.",
+          "note": "Intraday moves change quickly; see the snapshot for later levels.",
           "lead": false,
           "image": null,
           "impact": [
             {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "up",
+              "why": "Chip and software stocks bounced after last week's AI-led sell-off."
+            },
+            {
               "on": "company",
-              "detail": "Microsoft",
-              "level": "low",
-              "dir": "down",
-              "why": "A long global outage could bring customer credits and reputational damage."
+              "detail": "Oracle",
+              "level": "high",
+              "dir": "mixed",
+              "why": "Results after the close will show if its debt-funded AI build-out is paying off."
             }
           ],
-          "id": "us-microsoft-azure-outage-2026-12-14",
-          "headline": "Microsoft says Azure storage outage is fixed; no sign of a cyberattack",
-          "summary": "Microsoft says a failure in a server-management agent knocked out part of Azure Storage in many regions from 17:20 UTC Sunday to 04:30 UTC Monday, also hitting virtual machines and databases. It found signs of memory corruption in the agent and no evidence of a cyberattack; the exact trigger is still being investigated.",
-          "importance": 3,
+          "id": "us-wall-street-opens-higher-tech-2026-12-14",
+          "headline": "Wall Street opens higher as tech rebounds; Oracle up ahead of results",
+          "summary": "US stocks rose at Monday's open after two losing weeks, led by tech. Around 10 AM New York time the S&P 500 was up about 0.8% and the Nasdaq about 1.3%, with Oracle up about 6% before its results after the close. The 10-year Treasury yield was near 4.9% as traders weighed more Fed hikes in 2027.",
+          "importance": 4,
           "verified": true,
-          "published_at": "2026-12-14T04:30:00+00:00",
+          "published_at": "2026-12-14T09:30:00-05:00",
           "tags": [
-            "Microsoft",
-            "Azure",
-            "Cloud",
-            "Outage"
+            "Wall Street",
+            "Oracle",
+            "AI",
+            "Nasdaq"
           ],
           "sources": [
             {
-              "name": "Microsoft Azure status",
-              "url": "https://azure.status.microsoft/en-us/status/history/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
             },
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
             }
           ]
         }
@@ -536,46 +418,168 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": "A firmer rupee eases imported inflation at a time when retail inflation is above the RBI's limit.",
+          "note": "PTI puts Friday's close at 92.51; Business Standard uses 92.43 (a 0.27% gain).",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "down",
+              "why": "Inflows and trade-deal hopes pushed the rupee to a nine-month high."
+            }
+          ],
+          "id": "forex-rupee-nine-month-high-2026-12-14",
+          "headline": "Rupee gains 32 paise to 92.19 per dollar, its strongest close in nine months",
+          "summary": "The rupee rose 32 paise to close at 92.19 against the dollar (provisional), helped by foreign inflows, the India-Canada trade deal and lower crude prices. It traded between 92.00 and 92.43. Business Standard says it was the rupee's best level since March and the best-performing Asian currency on the day.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-14T17:00:37+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Forex"
+          ],
+          "sources": [
+            {
+              "name": "PTI via Daily Excelsior",
+              "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "note": null,
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/CAD",
+              "level": "medium",
+              "dir": "up",
+              "why": "Softer inflation lowers the odds of Bank of Canada hikes, weighing on the loonie."
+            }
+          ],
+          "id": "forex-canada-cpi-november-2026-12-14",
+          "headline": "Canada's inflation slows to 2.4% in November, below forecasts",
+          "summary": "Canada's consumer prices rose 2.4% from a year earlier in November, down from 3.1% in October, Statistics Canada said. Prices fell 0.6% in the month, mainly as gasoline got cheaper. The core CPI-median held at 2.0% and CPI-trim eased to 1.7%, both under forecasts.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T08:30:00-05:00",
+          "tags": [
+            "Canada",
+            "CPI",
+            "CAD"
+          ],
+          "sources": [
+            {
+              "name": "Statistics Canada",
+              "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+            },
+            {
+              "name": "Reuters via Yahoo Finance",
+              "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Fresh attacks on ships near Hormuz could slow oil's slide after last week's 6% drop.",
-          "note": "Based on UKMTO's report; the ship's name and who fired are not known. Price from Yahoo Finance.",
+          "why_it_matters": "Any real threat to Hormuz shipping lifts oil, which hurts India's import bill and the rupee.",
+          "note": "Claim by Iran's navy via Tasnim; not independently confirmed. No damage or casualty details given.",
           "lead": false,
           "image": null,
           "impact": [
             {
               "on": "oil",
-              "detail": "WTI",
+              "detail": "Brent",
               "level": "medium",
               "dir": "up",
-              "why": "Another attack near Hormuz adds supply risk after oil's big weekly fall."
+              "why": "Tanker attack claims revive supply worries; Brent bounced from four-month lows."
             }
           ],
-          "id": "commodities-tanker-hit-off-oman-2026-12-14",
-          "headline": "Tanker leaving Hormuz hit by projectile off Oman and catches fire",
-          "summary": "The UK's maritime agency UKMTO said an outbound tanker was struck by an unknown projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 UTC on Monday, starting a fire on board. No casualties were reported and nobody has said who fired. WTI was up about 0.7% near $77.7 at midday India time.",
-          "importance": 3,
-          "verified": true,
-          "published_at": "2026-12-14T10:26:00+04:00",
+          "id": "commodities-iran-four-tankers-ablaze-2026-12-14",
+          "headline": "Iran's navy says four tankers ablaze in Hormuz after hitting mines; US disputes it",
+          "summary": "Iran's navy says four tankers caught fire in the eastern Strait of Hormuz on Monday after striking mines, up from one tanker fire reported this morning. It says the strait stays mined and closed to ships breaking its rules. US Central Command says no ship in recognised sea lanes has hit a mine. Brent rose about 1% to near $85.5.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-14T11:00:15+00:00",
           "tags": [
-            "Oil",
+            "Iran",
             "Hormuz",
-            "Shipping",
-            "Oman"
+            "Oil",
+            "Tankers"
           ],
           "sources": [
             {
-              "name": "Gulf News",
-              "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+              "name": "Reuters via ThePrint",
+              "url": "https://theprint.in/world/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/3126140/"
             },
             {
+              "name": "Reuters via US News",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "note": "Prices are futures quotes from Yahoo Finance at about 8:36 PM IST.",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "down",
+              "why": "A firmer dollar and rate-hike bets cut gold's appeal."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "down",
+              "why": "Silver tracked gold lower."
+            }
+          ],
+          "id": "commodities-gold-silver-fall-dollar-2026-12-14",
+          "headline": "Gold falls about 1% to near $3,700 and silver 1.5% as the dollar firms",
+          "summary": "Gold futures fell about 1.1% to around $3,703 an ounce and silver about 1.5% to $42.65 by early US trade. A stronger dollar, with the dollar index near 105.8, and bets on more Fed hikes weighed on metals. Silver is down about 40% this year, FXStreet says.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T09:36:00+00:00",
+          "tags": [
+            "Gold",
+            "Silver",
+            "Dollar"
+          ],
+          "sources": [
+            {
               "name": "FXStreet",
-              "url": "https://fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
+              "url": "https://fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612140936"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "Kitco",
+              "url": "https://www.kitco.com/charts/silver"
             }
           ]
         }
@@ -586,67 +590,40 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "It is the first strike on Kuwait in weeks and comes as Trump says the US may go on the offensive, raising the risk of a wider Gulf war.",
-          "note": "Claim by Iran's IRGC; damage to the base not independently confirmed. Kuwait confirms drone interceptions.",
+          "why_it_matters": "A Modi-Trump meeting could move the stalled India-US trade deal, which matters for the rupee and exporters.",
+          "note": "Times of side meetings not confirmed at writing.",
           "lead": false,
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "More attacks on Gulf states raise supply risk for crude."
-            }
-          ],
-          "id": "world-irgc-kuwait-base-strike-2026-12-14",
-          "headline": "Iran's IRGC says it hit a US drone centre at Kuwait base; Kuwait condemns attacks",
-          "summary": "Iran's Revolutionary Guards say their missiles and drones destroyed a US drone control centre at Kuwait's Ali Al Salem air base, in reply to what they call a failed US strike on Iran's Hengam Island. Kuwait's army says its air defences intercepted hostile drones, and its foreign ministry condemned repeated Iranian attacks. The US has not commented on damage.",
-          "importance": 4,
-          "verified": false,
-          "published_at": "2026-12-14T05:35:32+00:00",
-          "tags": [
-            "Iran",
-            "Kuwait",
-            "US",
-            "Gulf"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/gulf-tensions-escalate-as-iran-claims-strike-on-us-facility-in-kuwait-us-president-hints-at-further-military-action/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "note": "Magnitude differs: 5.8 (China Earthquake Networks Center) vs 5.4 (USGS).",
-          "lead": false,
-          "image": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1f4bf129ac-1797213169.jpg?resize=1200%2C675",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+            "alt": "Donald Trump speaking in front of a US flag at Trump National Doral Miami"
+          },
           "impact": [],
-          "id": "world-gansu-earthquake-2026-12-14",
-          "headline": "Earthquake in China's Gansu kills at least 61, injures 116",
-          "summary": "A shallow earthquake hit Huining county in Gansu province early on Monday, killing at least 59 there and two in neighbouring Ningxia, Chinese state media said. More than 6,300 houses were damaged or destroyed and people are still trapped in snow-covered rubble. China put the magnitude at 5.8; the USGS at 5.4.",
-          "importance": 3,
+          "id": "world-g20-miami-summit-opens-2026-12-14",
+          "headline": "G20 summit opens in Miami; Putin joins by video, South Africa barred",
+          "summary": "Trump opened the two-day G20 leaders' summit at his Doral resort on Monday, with growth, deregulation and AI on day one and energy security on Tuesday. Putin joins by video while Russia's Lavrov attends; Zelenskyy was not invited and South Africa was barred. Modi is attending and Trump says he will hold talks with him.",
+          "importance": 4,
           "verified": true,
-          "published_at": "2026-12-14T03:02:15+00:00",
+          "published_at": "2026-12-14T00:00:00+03:00",
           "tags": [
-            "China",
-            "Earthquake",
-            "Disaster"
+            "G20",
+            "Trump",
+            "Modi",
+            "Diplomacy"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+              "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/over-60-killed-as-5-8-magnitude-earthquake-jolts-chinas-gansu-province/"
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/us/pm-modi-at-miami-g20-summit-trump-bilateral-talks-india-us-trade-deal-and-global-south-push-in-focus20261214095056/"
             }
           ]
         }
@@ -655,36 +632,96 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "note": "Patients need a genetic test before dosing; price and launch date not given.",
+          "lead": false,
+          "image": null,
+          "impact": [],
+          "id": "built-fda-kindosys-pdcd-2026-12-11",
+          "headline": "FDA approves Kindosys, the first treatment for rare PDC deficiency",
+          "summary": "The US FDA approved Saol Therapeutics' Kindosys (sodium dichloroacetate), the first drug for primary pyruvate dehydrogenase complex deficiency, an inherited disorder that starves the brain of energy in young children. In a survival analysis, treated patients had about 83% lower risk of death over 3.5 years than matched untreated patients.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-11T00:00:00-05:00",
+          "tags": [
+            "FDA",
+            "Rare disease",
+            "Drug"
+          ],
+          "sources": [
+            {
+              "name": "US FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+            },
+            {
+              "name": "Saol Therapeutics (PR Newswire)",
+              "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html"
+            },
+            {
+              "name": "Global Genes",
+              "url": "https://globalgenes.org/raredaily/fda-approves-saols-treatment-for-rare-metabolic-disorder/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
-  "forex_results": [],
-  "week_ahead": [
+  "forex_results": [
     {
-      "date": "2026-12-14",
-      "events": [
-        {
-          "text": "India CPI and WPI inflation for November",
-          "section": "indian"
-        },
-        {
-          "text": "G20 Leaders' Summit in Miami (Dec 14-15); Trump to sign Vietnam trade deal",
-          "section": "world"
-        },
-        {
-          "text": "Oracle results after US close",
-          "section": "us"
-        },
-        {
-          "text": "Canada CPI for November",
-          "section": "forex"
-        }
-      ]
+      "country": "CAD",
+      "title": "CPI m/m",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-0.6%",
+      "vs_forecast": "worse",
+      "why": "Prices fell more than expected as gasoline got cheaper, easing pressure on the Bank of Canada; mildly negative for CAD.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+      }
     },
+    {
+      "country": "CAD",
+      "title": "Median CPI y/y",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "2.0%",
+      "vs_forecast": "worse",
+      "why": "Core inflation held at 2.0%, below the 2.1% forecast, so less need for rate hikes; negative for CAD.",
+      "source": {
+        "name": "Reuters via Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Trimmed CPI y/y",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "1.7%",
+      "vs_forecast": "worse",
+      "why": "Trimmed core inflation eased to 1.7%, under the 1.9% forecast; negative for CAD.",
+      "source": {
+        "name": "Reuters via Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
+      }
+    }
+  ],
+  "week_ahead": [
     {
       "date": "2026-12-15",
       "events": [
+        {
+          "text": "G20 summit closes in Miami; UK takes over the presidency",
+          "section": "world"
+        },
+        {
+          "text": "G20 summit closes in Miami; UK takes over the presidency",
+          "section": "world"
+        },
         {
           "text": "US producer prices (PPI)",
           "section": "us"
@@ -713,6 +750,10 @@
         {
           "text": "UK CPI; euro area and UK flash PMIs",
           "section": "forex"
+        },
+        {
+          "text": "New Zealand GDP (Q3)",
+          "section": "forex"
         }
       ]
     },
@@ -726,6 +767,14 @@
         {
           "text": "Micron results",
           "section": "us"
+        },
+        {
+          "text": "Australia jobs data",
+          "section": "forex"
+        },
+        {
+          "text": "New Zealand GDP (Q3) and Australia jobs data",
+          "section": "forex"
         }
       ]
     },
