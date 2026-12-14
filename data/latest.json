@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-14-morning",
+  "edition_id": "2026-12-14-midday",
   "date": "2026-12-14",
-  "slot": "morning",
-  "title": "Monday Morning Edition",
-  "generated_at": "2026-12-14T07:40:00+05:30",
+  "slot": "midday",
+  "title": "Monday Midday Edition",
+  "generated_at": "2026-12-14T13:50:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,921.80",
-      "change": "+0.79%",
-      "dir": "up",
-      "as_of": "2026-12-11T10:11:01+00:00",
+      "value": "25,871.00",
+      "change": "-0.20%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:37:11+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,605",
-      "change": "+0.91%",
-      "dir": "up",
-      "as_of": "2026-12-11T15:30:00+05:30",
+      "value": "84,317.12",
+      "change": "-0.34%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:22:10+05:30",
       "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,552.90",
-      "change": "+1.07%",
-      "dir": "up",
-      "as_of": "2026-12-11T10:11:01+00:00",
+      "value": "64,151.40",
+      "change": "-0.62%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:37:12+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,920.05",
-      "change": "+1.39%",
-      "dir": "up",
-      "as_of": "2026-12-11T10:11:01+00:00",
+      "value": "28,872.90",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:37:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,360.75",
-      "change": "+0.1%",
-      "dir": "up",
-      "as_of": "2026-12-11T10:11:01+00:00",
+      "value": "62,240.55",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:37:12+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -115,18 +115,6 @@
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,107.50",
-      "change": "+0.55%",
-      "dir": "up",
-      "as_of": "2026-12-14T01:51:22+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "4.88%",
@@ -141,22 +129,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.43",
-      "change": "-0.37%",
+      "value": "92.12",
+      "change": "-0.34%",
       "dir": "down",
-      "as_of": "2026-12-11T15:30:00+05:30",
+      "as_of": "2026-12-14T13:37:13+05:30",
       "source": {
-        "name": "Business Standard",
-        "url": "https://business-standard.com/amp/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.53",
-      "change": "-0.05%",
+      "value": "99.23",
+      "change": "-0.47%",
       "dir": "down",
-      "as_of": "2026-12-14T02:00:41+00:00",
+      "as_of": "2026-12-14T13:37:08+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0782",
-      "change": "-0.08%",
-      "dir": "down",
-      "as_of": "2026-12-14T02:00:41+00:00",
+      "value": "1.0775",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-14T13:36:44+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2908",
-      "change": "-0.08%",
+      "value": "1.2899",
+      "change": "-0.07%",
       "dir": "down",
-      "as_of": "2026-12-14T02:00:41+00:00",
+      "as_of": "2026-12-14T13:36:44+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.34",
-      "change": "-0.02%",
-      "dir": "down",
-      "as_of": "2026-12-14T02:01:25+00:00",
+      "value": "161.66",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-14T13:37:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.57",
-      "change": "+0.06%",
+      "value": "105.63",
+      "change": "+0.11%",
       "dir": "up",
-      "as_of": "2026-12-14T01:51:26+00:00",
+      "as_of": "2026-12-14T13:27:05+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +213,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,734.8",
-      "change": "-0.24%",
+      "value": "$3,724.9",
+      "change": "-0.50%",
       "dir": "down",
-      "as_of": "2026-12-14T01:51:19+00:00",
+      "as_of": "2026-12-14T13:27:10+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,34 +225,22 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.55",
-      "change": "-0.3%",
+      "value": "$43.15",
+      "change": "-0.34%",
       "dir": "down",
-      "as_of": "2026-12-14T01:51:23+00:00",
+      "as_of": "2026-12-14T13:27:12+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
       }
     },
     {
-      "id": "brent",
-      "label": "Brent crude",
-      "value": "$84.77",
-      "change": "-6.0%",
-      "dir": "down",
-      "as_of": "2026-12-11T00:00:00-05:00",
-      "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html"
-      }
-    },
-    {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$77.58",
-      "change": "+0.49%",
+      "value": "$77.74",
+      "change": "+0.70%",
       "dir": "up",
-      "as_of": "2026-12-14T01:51:20+00:00",
+      "as_of": "2026-12-14T13:27:12+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +249,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$47,139",
-      "change": "-0.93%",
+      "value": "$47,281",
+      "change": "-0.64%",
       "dir": "down",
-      "as_of": "2026-12-14T02:01:22+00:00",
+      "as_of": "2026-12-14T13:37:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,15 +265,130 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-asansol-coal-mine-blast-2026-12-14",
-          "headline": "Blast at Asansol coal mine kills one; 49 workers feared trapped",
-          "summary": "An explosion hit the Chinakuri No. 3 underground mine of Eastern Coalfields in Asansol, West Bengal, on Sunday evening. One worker died, four were badly burned and at least 49 are feared trapped. NDRF and a rescue team from Nagpur have been called in.",
-          "why_it_matters": "It could be one of India's worst mining accidents in years and puts mine safety at Coal India units under scrutiny.",
-          "importance": 4,
+          "why_it_matters": "The order covers retirees of all banks in the 1993 IBA pension settlement, so state lenders face extra pension costs that could dent profits.",
+          "note": "Index and share moves are from Yahoo Finance quotes at about 1:37 PM IST; the size of the extra pension bill has not been given.",
           "lead": true,
-          "verified": false,
-          "note": "Single source: All India Radio. Cause (a blast and methane leak) is not yet officially confirmed.",
-          "published_at": "2026-12-14T07:10:00+05:30",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "high",
+              "dir": "down",
+              "why": "Court-ordered pension revision with arrears raises costs for every state-run bank.",
+              "companies": [
+                {
+                  "symbol": "UNIONBANK",
+                  "name": "Union Bank",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Among the biggest fallers; must revise retiree pensions with arrears.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "PNB",
+                  "name": "PNB",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "The case came from former PNB officers; it must pay revised pensions and arrears.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "CANBK",
+                  "name": "Canara Bank",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Also covered by the ruling; shares fell over 3%.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "medium",
+              "dir": "down",
+              "why": "SBI and other state lenders in the index fell on the pension ruling."
+            }
+          ],
+          "id": "indian-psu-banks-pension-ruling-2026-12-14",
+          "headline": "PSU bank shares drop up to 4% after Supreme Court pension order; Nifty slips",
+          "summary": "State-run bank stocks led Monday's fall after the Supreme Court told banks to revise retired staff pensions in line with RBI pensions, with arrears from March 2019. Union Bank, PNB and Canara Bank fell about 4%, and the Nifty PSU Bank index was down about 3% around 1:40 PM. The Nifty 50 was 0.2% lower near 25,871 and the Sensex 0.3% lower, with FII selling also weighing.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-14T12:00:57+05:30",
+          "tags": [
+            "PSU banks",
+            "Supreme Court",
+            "Pension",
+            "Nifty"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html"
+            },
+            {
+              "name": "Zee Business",
+              "url": "https://www.zeebiz.com/market-news/news-bank-stocks-rs-48000-crore-market-cap-wiped-out-why-are-sbi-pnb-union-bank-other-psu-bank-stocks-falling-406961"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/market-midday-14-december-2026-sensex-and-nifty-50-trade-in-red-as-profit-booking-and-fii-selling-hit-sentiment/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Easing but still very high factory-gate prices keep pressure on the RBI ahead of today's retail inflation data.",
+          "note": "Provisional data from the Ministry of Commerce and Industry.",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "down",
+              "why": "Wholesale inflation slowed, led by fuel and manufactured goods."
+            }
+          ],
+          "id": "indian-wpi-november-11-92-2026-12-14",
+          "headline": "Wholesale inflation eases to 11.92% in November from 12.29%",
+          "summary": "India's wholesale price inflation cooled to 11.92% in November from 12.29% in October, government data showed. Fuel and power inflation eased to 31.22% and manufactured goods to 9.05%, while primary articles edged up to 9.35%. It is the third straight month in double digits. Retail (CPI) inflation is due later today.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-14T12:00:00+05:30",
+          "tags": [
+            "Inflation",
+            "WPI",
+            "Economy"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/indias-wholesale-inflation-moderates-to-1192-in-november-202620261214123110/"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "It could become one of India's worst mining accidents in years and raises questions over safety at Coal India mines run by private operators.",
+          "note": "Methane as the cause is a preliminary finding by ECL, not yet confirmed.",
+          "lead": false,
+          "image": null,
+          "impact": [],
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Asansol mine blast: two dead, 48 still trapped; IAF flies in rescue help",
+          "summary": "Update: the death toll at Eastern Coalfields' Chinakuri No. 3 mine near Asansol has risen to two, and officials fear 48 miners are still trapped. High carbon monoxide and gas levels are slowing rescuers, and the Air Force has deployed a C-130J aircraft to support the operation. A first probe points to a methane build-up.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-14T07:45:28+05:30",
           "tags": [
             "West Bengal",
             "Coal",
@@ -306,51 +397,94 @@
           ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/one-dead-four-injured-in-explosion-at-coal-mine-in-west-bengal-49-feared-trapped/"
-            }
-          ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/3-6.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/one-dead-four-injured-in-explosion-at-coal-mine-in-west-bengal-49-feared-trapped/",
-            "alt": "Crowd, police and medical staff outside a West Bengal fire services truck at night"
-          },
-          "impact": []
-        },
-        {
-          "id": "indian-asia-markets-rally-2026-12-14",
-          "headline": "Asian shares rise on Monday: Nikkei up about 2%, Kospi near 2%",
-          "summary": "Japan's Nikkei 225 and Korea's Kospi rose about 2% in early Monday trade, while Hong Kong and China edged up. US stock futures also rose about 0.5% after last week's losses. These are positive cues for the Indian open; CPI data comes out later today.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-13T20:42:00-05:00",
-          "tags": [
-            "Asia",
-            "Markets",
-            "Nikkei"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EN225"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iaf-deploys-c-130j-aircraft-to-support-rescue-operations-at-chinakuri-mine-in-west-bengal/"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "note": "Counts differ: Business Standard (PTI) said over 270 cancellations at 8:30 AM; IndiGo later put it at about 300.",
+          "lead": false,
           "image": null,
           "impact": [
             {
+              "on": "company",
+              "detail": "IndiGo",
+              "symbol": "INDIGO",
+              "level": "medium",
+              "dir": "down",
+              "why": "Hundreds of cancellations mean refunds and lost revenue for the day."
+            }
+          ],
+          "id": "indian-azure-outage-indigo-cancellations-2026-12-14",
+          "headline": "Microsoft Azure outage forces IndiGo to cancel about 300 flights",
+          "summary": "A global Microsoft Azure outage hit IndiGo's systems overnight, and the airline cancelled around 300 flights, about 12% of Monday's schedule, the aviation ministry said. IndiGo says its systems are back and operations are stabilising, and the ministry says it will ensure full refunds. IndiGo shares were down about 1.7% at midday.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T09:59:58+05:30",
+          "tags": [
+            "IndiGo",
+            "Aviation",
+            "Microsoft",
+            "Outage"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/civil-aviation-ministry-monitors-indigo-disruptions-after-global-microsoft-azure-outage-steps-up-coordination-for-passengers/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Haryana holds most of Maruti's car-making capacity, so a long stoppage could dent December sales.",
+          "note": null,
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Maruti",
+              "symbol": "MARUTI",
+              "level": "medium",
+              "dir": "down",
+              "why": "Lost production days at its main Haryana plants could cut volumes."
+            },
+            {
               "on": "index",
-              "detail": "NIFTY 50",
+              "detail": "NIFTY AUTO",
               "level": "low",
-              "dir": "up",
-              "why": "Strong Asian markets and rising US futures usually help the Indian open."
+              "dir": "down",
+              "why": "Maruti is a heavyweight in the auto index."
+            }
+          ],
+          "id": "indian-maruti-supplier-fire-2026-12-14",
+          "headline": "Maruti Suzuki says supplier fire may hit output at its Haryana plants",
+          "summary": "Maruti Suzuki told the exchanges that a fire on December 12 at a supplier's premises has disrupted component supplies, so production at its Haryana plants is likely to be hit. It is still assessing the impact; its Gujarat plant is not affected. The shares fell as much as 3.1% on Monday before paring losses to about 1%.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T10:36:20+05:30",
+          "tags": [
+            "Maruti Suzuki",
+            "Auto",
+            "Supply chain"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/maruti-suzuki-shares-fall-over-3-as-supplier-fire-threatens-production-126121400241_1.html"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/market-news/market-midday-14-december-2026-sensex-and-nifty-50-trade-in-red-as-profit-booking-and-fii-selling-hit-sentiment/"
             }
           ]
         }
@@ -359,7 +493,45 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": "An 11-hour cloud outage that grounded flights is a reliability blow for Microsoft as investors question big AI and cloud spending.",
+          "note": "Mitigation time is from Microsoft's incident report (tracking ID YG6T-SK8).",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Microsoft",
+              "level": "low",
+              "dir": "down",
+              "why": "A long global outage could bring customer credits and reputational damage."
+            }
+          ],
+          "id": "us-microsoft-azure-outage-2026-12-14",
+          "headline": "Microsoft says Azure storage outage is fixed; no sign of a cyberattack",
+          "summary": "Microsoft says a failure in a server-management agent knocked out part of Azure Storage in many regions from 17:20 UTC Sunday to 04:30 UTC Monday, also hitting virtual machines and databases. It found signs of memory corruption in the agent and no evidence of a cyberattack; the exact trigger is still being investigated.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T04:30:00+00:00",
+          "tags": [
+            "Microsoft",
+            "Azure",
+            "Cloud",
+            "Outage"
+          ],
+          "sources": [
+            {
+              "name": "Microsoft Azure status",
+              "url": "https://azure.status.microsoft/en-us/status/history/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/industry/aviation/indigo-cancels-over-270-flights-amid-microsoft-outage-all-you-need-to-know-126121400202_1.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "forex",
@@ -369,34 +541,54 @@
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": "Fresh attacks on ships near Hormuz could slow oil's slide after last week's 6% drop.",
+          "note": "Based on UKMTO's report; the ship's name and who fired are not known. Price from Yahoo Finance.",
+          "lead": false,
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "WTI",
+              "level": "medium",
+              "dir": "up",
+              "why": "Another attack near Hormuz adds supply risk after oil's big weekly fall."
+            }
+          ],
+          "id": "commodities-tanker-hit-off-oman-2026-12-14",
+          "headline": "Tanker leaving Hormuz hit by projectile off Oman and catches fire",
+          "summary": "The UK's maritime agency UKMTO said an outbound tanker was struck by an unknown projectile about 11 nautical miles northeast of Limah, Oman, at 00:05 UTC on Monday, starting a fire on board. No casualties were reported and nobody has said who fired. WTI was up about 0.7% near $77.7 at midday India time.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T10:26:00+04:00",
+          "tags": [
+            "Oil",
+            "Hormuz",
+            "Shipping",
+            "Oman"
+          ],
+          "sources": [
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "id": "world-trump-may-go-offensive-iran-2026-12-14",
-          "headline": "Trump says US 'may go offensive' against Iran; Tehran says it won't give in",
-          "summary": "Trump says the US \"may go offensive and just finish it all off\" against Iran, and that he will veto any defence bill that limits operations there. Iran's foreign minister Abbas Araghchi says Tehran will not bow to US economic pressure, but called for fair talks.",
-          "why_it_matters": "Talk of a new US offensive adds risk to oil supply through Hormuz, which matters for India's import bill and the rupee.",
-          "importance": 4,
+          "why_it_matters": "It is the first strike on Kuwait in weeks and comes as Trump says the US may go on the offensive, raising the risk of a wider Gulf war.",
+          "note": "Claim by Iran's IRGC; damage to the base not independently confirmed. Kuwait confirms drone interceptions.",
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera. Remarks by the two sides; time and place not given.",
-          "published_at": "2026-12-14T00:00:00+03:00",
-          "tags": [
-            "Iran",
-            "US",
-            "War",
-            "Oil"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
-            }
-          ],
           "image": null,
           "impact": [
             {
@@ -404,33 +596,59 @@
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "A wider US-Iran war would raise the risk to Gulf oil supplies."
+              "why": "More attacks on Gulf states raise supply risk for crude."
             }
-          ]
-        },
-        {
-          "id": "world-paul-martin-dies-2026-12-14",
-          "headline": "Former Canadian PM Paul Martin, a founder of the G20, dies at 88",
-          "summary": "Paul Martin, Canada's prime minister from 2003 to 2006, has died at 88, his sons said on Sunday. As finance minister he turned a big deficit into Canada's first surplus in nearly 30 years and was the first chair of the G20 in 1999. His death comes as G20 leaders meet in Miami.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
+          ],
+          "id": "world-irgc-kuwait-base-strike-2026-12-14",
+          "headline": "Iran's IRGC says it hit a US drone centre at Kuwait base; Kuwait condemns attacks",
+          "summary": "Iran's Revolutionary Guards say their missiles and drones destroyed a US drone control centre at Kuwait's Ali Al Salem air base, in reply to what they call a failed US strike on Iran's Hengam Island. Kuwait's army says its air defences intercepted hostile drones, and its foreign ministry condemned repeated Iranian attacks. The US has not commented on damage.",
+          "importance": 4,
           "verified": false,
-          "note": "Single source: Al Jazeera, citing a family statement.",
-          "published_at": "2026-12-14T00:00:00+03:00",
+          "published_at": "2026-12-14T05:35:32+00:00",
           "tags": [
-            "Canada",
-            "G20",
-            "Obituary"
+            "Iran",
+            "Kuwait",
+            "US",
+            "Gulf"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88"
+              "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/gulf-tensions-escalate-as-iran-claims-strike-on-us-facility-in-kuwait-us-president-hints-at-further-military-action/"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "note": "Magnitude differs: 5.8 (China Earthquake Networks Center) vs 5.4 (USGS).",
+          "lead": false,
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "world-gansu-earthquake-2026-12-14",
+          "headline": "Earthquake in China's Gansu kills at least 61, injures 116",
+          "summary": "A shallow earthquake hit Huining county in Gansu province early on Monday, killing at least 59 there and two in neighbouring Ningxia, Chinese state media said. More than 6,300 houses were damaged or destroyed and people are still trapped in snow-covered rubble. China put the magnitude at 5.8; the USGS at 5.4.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-14T03:02:15+00:00",
+          "tags": [
+            "China",
+            "Earthquake",
+            "Disaster"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/over-60-killed-as-5-8-magnitude-earthquake-jolts-chinas-gansu-province/"
+            }
+          ]
         }
       ]
     },
