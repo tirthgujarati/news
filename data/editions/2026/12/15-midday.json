@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-15-midday",
+  "date": "2026-12-15",
+  "slot": "midday",
+  "title": "Tuesday Midday Edition",
+  "generated_at": "2026-12-15T13:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,977.70",
+      "change": "+0.18%",
+      "dir": "up",
+      "as_of": "2026-12-15T13:40:29+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "84,710.66",
+      "change": "+0.13%",
+      "dir": "up",
+      "as_of": "2026-12-15T13:25:35+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "64,256.60",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-15T13:40:36+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,932.15",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-15T13:40:37+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,358.50",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-15T13:40:37+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "6,984.58",
+      "change": "-1.16%",
+      "dir": "down",
+      "as_of": "2026-12-14T16:53:31-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "25,951.63",
+      "change": "-1.37%",
+      "dir": "down",
+      "as_of": "2026-12-14T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "48,499.55",
+      "change": "-1.01%",
+      "dir": "down",
+      "as_of": "2026-12-14T16:53:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,620.58",
+      "change": "-0.97%",
+      "dir": "down",
+      "as_of": "2026-12-14T16:32:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.86%",
+      "change": "-0.49%",
+      "dir": "down",
+      "as_of": "2026-12-14T13:59:52-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.05",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-15T13:40:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.84",
+      "change": "-0.21%",
+      "dir": "down",
+      "as_of": "2026-12-15T08:10:14+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0741",
+      "change": "-0.06%",
+      "dir": "down",
+      "as_of": "2026-12-15T08:09:43+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2835",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2026-12-15T08:09:43+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.81",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-15T08:10:39+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "105.97",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:38-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$698.6bn",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-04T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,732.2",
+      "change": "+1.15%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,26,734",
+      "change": "+0.87%",
+      "dir": "up",
+      "as_of": "2026-12-15T11:17:00+05:30",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-15-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573303-2026-12-15"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$43.05",
+      "change": "+2.21%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$85.12",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:05-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$77.96",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:40-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$44,032",
+      "change": "-3.64%",
+      "dir": "down",
+      "as_of": "2026-12-15T08:10:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-markets-midday-trade-deal-fades-2026-12-15",
+          "headline": "Nifty holds near 26,000 at midday as trade-deal jump fades and Asia slides",
+          "summary": "Sensex opened about 209 points higher at 84,811 and Nifty touched 26,019 on the India-US trade deal, but the gains faded as Asian markets fell on AI worries. By 1:40 PM Nifty was up about 0.2% near 25,978 while Bank Nifty slipped about 0.2%. Tech Mahindra, UltraTech and Titan led gainers; Infosys, BEL and Power Grid lagged.",
+          "why_it_matters": "Indian stocks are shrugging off a sharp sell-off in Korea and Taiwan, helped by the trade deal and foreign buying of about ₹1,742 crore on Monday.",
+          "note": "Business Standard's live blog had Sensex briefly in the red near noon; levels at 1:40 PM are from Yahoo Finance index data.",
+          "importance": 5,
+          "verified": true,
+          "lead": true,
+          "published_at": "2026-12-15T13:40:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Midday",
+            "Trade deal"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Trade-deal hopes and foreign buying offset weak Asian markets."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Tech Mahindra gained while Infosys fell as the global AI trade wobbled."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-200-pts-nifty-crosses-26000-mark-post-india-us-trade-deal-573280-2026-12-15"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            },
+            {
+              "name": "PTI via Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/business/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-12910071"
+            }
+          ]
+        },
+        {
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Asansol mine rescue passes 36 hours; officials differ on how many are trapped",
+          "summary": "Update: rescuers at Eastern Coalfields' Chinakuri mine have restored air up to the 27th level and are trying to reach the 32nd, about 340 metres down, where the blast hit. Methane is slowing them. Chief Minister Suvendu Adhikari told the assembly one worker died and 57 are trapped; ECL's chairman and a state minister say two died and 51 are trapped.",
+          "why_it_matters": null,
+          "note": "Death and trapped figures differ between the state government and Eastern Coalfields.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T11:06:54+05:30",
+          "tags": [
+            "Mine accident",
+            "West Bengal",
+            "Coal"
+          ],
+          "image": null,
+          "impact": [],
+          "sources": [
+            {
+              "name": "AP via News4JAX",
+              "url": "https://www.news4jax.com/news/world/2026/12/15/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/india/bengal-mine-blast-rescue-teams-work-through-night-to-reach-site-57-feared-trapped"
+            },
+            {
+              "name": "India TV",
+              "url": "https://www.indiatvnews.com/west-bengal/news-west-bengal-mine-rescue-operations-reach-27th-level-alternative-route-identified-2026-12-15-1061901"
+            }
+          ]
+        },
+        {
+          "id": "indian-wockhardt-zaynich-launch-2026-12-15",
+          "headline": "Wockhardt launches its new antibiotic Zaynich in India first",
+          "summary": "Wockhardt launched Zaynich, an Indian-discovered antibiotic for complicated urinary tract infections that is already approved in the US. It is available in more than 100 cities and 800 big hospitals, priced about 80% below its expected US price. The shares rose as much as 2.5% before trading about 1% higher.",
+          "why_it_matters": null,
+          "note": "No rupee price has been given.",
+          "importance": 2,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T13:21:00+05:30",
+          "tags": [
+            "Pharma",
+            "Wockhardt",
+            "Antibiotic"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Wockhardt",
+              "level": "low",
+              "dir": "up",
+              "why": "A new drug launch in its home market adds a fresh revenue stream."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Reuters via KWSN",
+              "url": "https://kwsn.com/2026/12/15/wockhardt-launches-zaynich-in-india-for-complicated-urinary-tract-infections/"
+            },
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/wockhardt-shares-gain-3-as-company-launches-new-class-of-antibiotic-in-india-check-details/article-205066/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-nine-month-high-2026-12-14",
+          "headline": "Rupee opens near 92, its strongest since March, after the trade deal",
+          "summary": "Update: the rupee opened at about 91.95 to 92 per dollar on Tuesday, up from Monday's 92.19 close and its strongest level since March, then eased to about 92.02-92.05 by midday. Foreign share buying helped; a firm dollar index near 106 and the record trade deficit capped gains. Dealers see a 91.80-92.60 range.",
+          "why_it_matters": "A firmer rupee lowers import costs, but the record trade gap may limit how far it can rise.",
+          "note": "Reports give the open as 91.95 or 92.00 per dollar.",
+          "importance": 4,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T10:09:58+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Trade deal"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "down",
+              "why": "Trade-deal hopes and foreign inflows push the dollar lower against the rupee."
+            }
+          ],
+          "sources": [
+            {
+              "name": "PTI via Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/business/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-12910071"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        },
+        {
+          "id": "forex-uk-jobless-rises-pay-slows-2026-12-15",
+          "headline": "UK unemployment rises to 4.7% and pay growth slows; pound eases",
+          "summary": "Britain's jobless rate rose to 4.7% in the three months to October, above the 4.6% expected. Total pay growth slowed to 3.3% and regular pay to 3.4%, though the ONS says a payroll data issue may understate pay by about 0.2 points. The pound slipped about 0.1% to $1.2835 ahead of Thursday's Bank of England decision.",
+          "why_it_matters": null,
+          "note": null,
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T12:30:00+05:30",
+          "tags": [
+            "UK",
+            "Jobs",
+            "Pound",
+            "Bank of England"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "GBP/USD",
+              "level": "medium",
+              "dir": "down",
+              "why": "A weaker job market lowers the case for more Bank of England hikes."
+            }
+          ],
+          "sources": [
+            {
+              "name": "ONS",
+              "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/news/euro-gathers-strength-against-british-pound-as-uk-unemployment-rate-unexpectedly-rise-to-47-202612150720"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-bitcoin-one-week-low-2026-12-14",
+          "headline": "Bitcoin drops below $44,000 as the crypto sell-off deepens",
+          "summary": "Update: Bitcoin fell further to about $44,000 by midday in India, down about 3.6% on the day and below the $45,600 seen early on Tuesday. Bloomberg ties the slide to the outlook for higher rates and slower growth. Crypto liquidations topped $600 million in a day.",
+          "why_it_matters": null,
+          "note": "Liquidation totals vary by tracker.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T13:40:35+05:30",
+          "tags": [
+            "Bitcoin",
+            "Crypto"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "high",
+              "dir": "down",
+              "why": "Rate-hike fears and forced selling keep pushing prices lower."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/"
+            }
+          ]
+        },
+        {
+          "id": "commodities-gold-silver-rebound-2026-12-15",
+          "headline": "Gold and silver bounce; MCX gold up about 0.9% ahead of US inflation data",
+          "summary": "Gold rose about 1.1% to near $3,732 an ounce and silver about 2% to $43 after Monday's drop. On MCX, gold futures were up 0.87% at ₹1,26,734 per 10 grams and silver 1.2% at about ₹1,50,184 per kg. Traders are waiting for US producer prices later today.",
+          "why_it_matters": null,
+          "note": "International prices are COMEX futures.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T11:17:00+05:30",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Bargain buying after Monday's fall and West Asia tension support prices."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "up",
+              "why": "Silver is bouncing with gold after a sharp drop."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-15-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573303-2026-12-15"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ]
+        },
+        {
+          "id": "commodities-qatar-lng-carrier-hit-hormuz-2026-12-15",
+          "headline": "Nakilat says its LNG carrier Al Kharsaah was hit by an object in Hormuz",
+          "summary": "Qatar's Nakilat says its jointly owned LNG carrier Al Kharsaah was struck by an unidentified object while crossing the Strait of Hormuz on Monday. No crew were hurt, but the ship was damaged and checks for pollution continue. It comes a week after another Qatari LNG tanker was hit.",
+          "why_it_matters": null,
+          "note": "No one has been named as responsible; the UK's maritime agency says the crew is accounted for.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T09:40:32+05:30",
+          "tags": [
+            "Hormuz",
+            "LNG",
+            "Qatar",
+            "Shipping"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Another attack on Hormuz shipping adds to supply risk."
+            }
+          ],
+          "sources": [
+            {
+              "name": "AP via WSLS",
+              "url": "https://www.wsls.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+            },
+            {
+              "name": "The Peninsula",
+              "url": "https://thepeninsulaqatar.com/article/15/12/2026/nakilat-lng-carrier-al-kharsaah-struck-by-unidentified-object-in-arabian-gulf"
+            },
+            {
+              "name": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-asia-stocks-slide-ai-worries-2026-12-15",
+          "headline": "Asian stocks slide on AI worries; South Korea's Kospi falls about 4%",
+          "summary": "Asian markets followed Wall Street lower on Tuesday on doubts about the AI boom and bets on more rate hikes. Kospi fell about 4% with Samsung Electronics down 4.5%, Taiwan dropped about 2.5%, Hong Kong 1.2% and the Nikkei about 1%.",
+          "why_it_matters": "The tech sell-off is spreading across Asia, a risk for global funds' appetite for emerging markets like India.",
+          "note": "Index levels differ by report time.",
+          "importance": 4,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T08:07:25+05:30",
+          "tags": [
+            "Asia",
+            "Stocks",
+            "AI"
+          ],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/afa3860862deb882a35f26fda514c2ad8aa33965f5097ad787921e6ecc3522c8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Fe4f484e9e56e7587889a837dcd198278.jpg_up.jpg",
+            "credit": "AFP",
+            "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
+            "alt": "Currency dealers look at screens in a Seoul dealing room"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "down",
+              "why": "A global sell-off in AI and tech names weighs on tech stocks."
+            }
+          ],
+          "sources": [
+            {
+              "name": "AFP via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421"
+            }
+          ]
+        },
+        {
+          "id": "world-houthi-missile-riyadh-2026-12-15",
+          "headline": "Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh",
+          "summary": "The Saudi-led coalition says its air defences destroyed a Houthi ballistic missile fired at Riyadh early on Tuesday, a day after it says it stopped a drone attack in the capital. Warnings for Riyadh and the oil-rich Eastern Province were lifted, with no reports of damage.",
+          "why_it_matters": null,
+          "note": "Claim by the Saudi-led coalition; no independent confirmation of the interception.",
+          "importance": 3,
+          "verified": false,
+          "lead": false,
+          "published_at": "2026-12-15T07:39:27+05:30",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Yemen"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Attacks near Saudi oil areas add to Gulf supply risk."
+            }
+          ],
+          "sources": [
+            {
+              "name": "AP via WSLS",
+              "url": "https://www.wsls.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-openai-skydive-2026-12-14",
+          "headline": "OpenAI launches Skydive, which runs your computer from spoken commands",
+          "summary": "OpenAI released Skydive, a ChatGPT desktop feature for Mac that watches the screen and clicks, types and moves between apps as you talk to it. OpenAI says it is more than 10 times faster than its older computer-use tools. It goes first to Pro users outside Europe, the UK and Switzerland and to Business Premium customers.",
+          "why_it_matters": null,
+          "note": "Speed figures are OpenAI's own claims.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T01:04:00+05:30",
+          "tags": [
+            "AI",
+            "OpenAI",
+            "Agents"
+          ],
+          "image": null,
+          "impact": [],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "CAD",
+      "title": "CPI m/m",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "-0.6%",
+      "vs_forecast": "worse",
+      "why": "Prices fell more than expected as gasoline got cheaper, easing pressure on the Bank of Canada; mildly negative for CAD.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Median CPI y/y",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "2.0%",
+      "vs_forecast": "worse",
+      "why": "Core inflation held at 2.0%, below the 2.1% forecast, so less need for rate hikes; negative for CAD.",
+      "source": {
+        "name": "Reuters via Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
+      }
+    },
+    {
+      "country": "CAD",
+      "title": "Trimmed CPI y/y",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "High",
+      "actual": "1.7%",
+      "vs_forecast": "worse",
+      "why": "Trimmed core inflation eased to 1.7%, under the 1.9% forecast; negative for CAD.",
+      "source": {
+        "name": "Reuters via Yahoo Finance",
+        "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Unemployment Rate",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "High",
+      "actual": "4.7%",
+      "vs_forecast": "worse",
+      "why": "Joblessness rose above the 4.6% forecast, which weakens the case for more BoE hikes; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Average Earnings Index 3m/y",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.3%",
+      "vs_forecast": "worse",
+      "why": "Total pay growth slowed to 3.3%, below the 3.4% forecast; softer wages are negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Unemployment Rate",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "High",
+      "actual": "4.7%",
+      "vs_forecast": "worse",
+      "why": "Joblessness rose above the 4.6% forecast, which weakens the case for more BoE hikes; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Average Earnings Index 3m/y",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.3%",
+      "vs_forecast": "worse",
+      "why": "Total pay growth slowed to 3.3%, below the 3.4% forecast; softer wages are negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-15",
+      "events": [
+        {
+          "text": "G20 summit closes in Miami; energy security on the agenda",
+          "section": "world"
+        },
+        {
+          "text": "US producer prices (PPI) for November",
+          "section": "us"
+        },
+        {
+          "text": "Trump-Xi dinner after the G20 closes",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "text": "India-EU free trade agreement to be signed in Brussels",
+          "section": "indian"
+        },
+        {
+          "text": "US retail sales",
+          "section": "us"
+        },
+        {
+          "text": "UK CPI",
+          "section": "forex"
+        },
+        {
+          "text": "New Zealand GDP (Q3)",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "events": [
+        {
+          "text": "Bank of England and ECB rate decisions",
+          "section": "forex"
+        },
+        {
+          "text": "Australia jobs data",
+          "section": "forex"
+        },
+        {
+          "text": "Micron results",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "events": [
+        {
+          "text": "Bank of Japan rate decision",
+          "section": "forex"
+        },
+        {
+          "text": "India forex reserves data",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}

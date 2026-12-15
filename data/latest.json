@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-15-morning",
+  "edition_id": "2026-12-15-midday",
   "date": "2026-12-15",
-  "slot": "morning",
-  "title": "Tuesday Morning Edition",
-  "generated_at": "2026-12-15T07:50:00+05:30",
+  "slot": "midday",
+  "title": "Tuesday Midday Edition",
+  "generated_at": "2026-12-15T13:50:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,931.50",
-      "change": "+0.04%",
+      "value": "25,977.70",
+      "change": "+0.18%",
       "dir": "up",
-      "as_of": "2026-12-14T15:41:19+05:30",
+      "as_of": "2026-12-15T13:40:29+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,602.55",
-      "change": "-0.003%",
-      "dir": "down",
-      "as_of": "2026-12-14T15:30:00+05:30",
+      "value": "84,710.66",
+      "change": "+0.13%",
+      "dir": "up",
+      "as_of": "2026-12-15T13:25:35+05:30",
       "source": {
-        "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,391.65",
-      "change": "-0.25%",
+      "value": "64,256.60",
+      "change": "-0.21%",
       "dir": "down",
-      "as_of": "2026-12-14T15:41:20+05:30",
+      "as_of": "2026-12-15T13:40:36+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,977.75",
-      "change": "+0.20%",
-      "dir": "up",
-      "as_of": "2026-12-14T15:41:20+05:30",
+      "value": "28,932.15",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-15T13:40:37+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,346.75",
-      "change": "-0.02%",
-      "dir": "down",
-      "as_of": "2026-12-14T15:41:20+05:30",
+      "value": "62,358.50",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-15T13:40:37+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -115,18 +115,6 @@
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,065.00",
-      "change": "+1.05%",
-      "dir": "up",
-      "as_of": "2026-12-14T20:51:12-05:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "4.86%",
@@ -141,22 +129,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.19",
-      "change": "-0.35%",
+      "value": "92.05",
+      "change": "-0.16%",
       "dir": "down",
-      "as_of": "2026-12-14T17:00:37+05:30",
+      "as_of": "2026-12-15T13:40:14+05:30",
       "source": {
-        "name": "PTI via Daily Excelsior",
-        "url": "https://www.dailyexcelsior.com/rupee-rises-32-paise-to-close-at-92-19-against-us-dollar"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.01",
-      "change": "-0.04%",
+      "value": "98.84",
+      "change": "-0.21%",
       "dir": "down",
-      "as_of": "2026-12-15T01:10:44+00:00",
+      "as_of": "2026-12-15T08:10:14+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0742",
-      "change": "-0.04%",
+      "value": "1.0741",
+      "change": "-0.06%",
       "dir": "down",
-      "as_of": "2026-12-15T02:00:45+00:00",
+      "as_of": "2026-12-15T08:09:43+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2842",
-      "change": "-0.07%",
+      "value": "1.2835",
+      "change": "-0.12%",
       "dir": "down",
-      "as_of": "2026-12-15T02:00:45+00:00",
+      "as_of": "2026-12-15T08:09:43+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.78",
-      "change": "+0.04%",
+      "value": "161.81",
+      "change": "+0.06%",
       "dir": "up",
-      "as_of": "2026-12-15T02:01:15+00:00",
+      "as_of": "2026-12-15T08:10:39+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.92",
-      "change": "+0.01%",
-      "dir": "flat",
-      "as_of": "2026-12-14T20:51:14-05:00",
+      "value": "105.97",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-15T03:00:38-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,22 +213,34 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,695.5",
-      "change": "+0.16%",
+      "value": "$3,732.2",
+      "change": "+1.15%",
       "dir": "up",
-      "as_of": "2026-12-14T20:51:10-05:00",
+      "as_of": "2026-12-15T03:00:36-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
       }
     },
     {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,26,734",
+      "change": "+0.87%",
+      "dir": "up",
+      "as_of": "2026-12-15T11:17:00+05:30",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-15-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573303-2026-12-15"
+      }
+    },
+    {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$42.19",
-      "change": "+0.17%",
+      "value": "$43.05",
+      "change": "+2.21%",
       "dir": "up",
-      "as_of": "2026-12-14T20:50:58-05:00",
+      "as_of": "2026-12-15T03:00:36-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,10 +249,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$84.83",
-      "change": "+0.06%",
+      "value": "$85.12",
+      "change": "+0.40%",
       "dir": "up",
-      "as_of": "2026-12-14T20:50:04-05:00",
+      "as_of": "2026-12-15T03:00:05-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BZ%3DF"
@@ -261,10 +261,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$77.66",
-      "change": "+0.18%",
+      "value": "$77.96",
+      "change": "+0.57%",
       "dir": "up",
-      "as_of": "2026-12-14T20:51:10-05:00",
+      "as_of": "2026-12-15T03:00:40-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$45,559",
-      "change": "-3.33%",
+      "value": "$44,032",
+      "change": "-3.64%",
       "dir": "down",
-      "as_of": "2026-12-15T02:01:13+00:00",
+      "as_of": "2026-12-15T08:10:35+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,145 +289,122 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-india-us-interim-trade-deal-2026-12-14",
-          "headline": "India and US conclude talks on interim trade deal at G20 in Miami",
-          "summary": "Modi and Trump announced the substantial conclusion of talks on an interim trade pact on Monday, with Piyush Goyal and US trade chief Jamieson Greer signing the joint statement. It gives better US access for about $10 billion of Indian exports and better tariff terms for labour-heavy goods like textiles, leather, toys and gems; India intends to buy $500 billion of US goods over five years. Exact tariff rates are not set yet, and dairy, meat, cereals and GM food stay protected.",
-          "why_it_matters": "It lowers the risk of new US tariffs on India and helps exporters, though the final rates still hang on a pending US Section 301 probe.",
-          "note": "The joint statement names no tariff rate; Al Jazeera cites Modi on an 18% rate, while PTI says rates depend on a Section 301 probe (25%, or 17% with a deal). The deal takes effect only after signing and legal steps.",
+          "id": "indian-markets-midday-trade-deal-fades-2026-12-15",
+          "headline": "Nifty holds near 26,000 at midday as trade-deal jump fades and Asia slides",
+          "summary": "Sensex opened about 209 points higher at 84,811 and Nifty touched 26,019 on the India-US trade deal, but the gains faded as Asian markets fell on AI worries. By 1:40 PM Nifty was up about 0.2% near 25,978 while Bank Nifty slipped about 0.2%. Tech Mahindra, UltraTech and Titan led gainers; Infosys, BEL and Power Grid lagged.",
+          "why_it_matters": "Indian stocks are shrugging off a sharp sell-off in Korea and Taiwan, helped by the trade deal and foreign buying of about ₹1,742 crore on Monday.",
+          "note": "Business Standard's live blog had Sensex briefly in the red near noon; levels at 1:40 PM are from Yahoo Finance index data.",
           "importance": 5,
           "verified": true,
           "lead": true,
-          "published_at": "2026-12-15T05:08:00+05:30",
+          "published_at": "2026-12-15T13:40:00+05:30",
           "tags": [
-            "Trade deal",
-            "India-US",
-            "Tariffs",
-            "G20"
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1200%2C675",
-            "credit": "Mandel Ngan / AFP",
-            "source_url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
-            "alt": "Narendra Modi and Donald Trump shake hands in front of Indian and US flags at the G20 summit in Miami"
-          },
-          "impact": [
-            {
-              "on": "indian_stocks",
-              "detail": "Textiles",
-              "level": "high",
-              "dir": "up",
-              "why": "Textiles, apparel and other labour-heavy exports get better US tariff terms."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
-              "dir": "down",
-              "why": "Less tariff risk and more export hopes support the rupee."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY PHARMA",
-              "level": "low",
-              "dir": "up",
-              "why": "Generic drugs and ingredients keep tariff-free access to the US."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY AUTO",
-              "level": "low",
-              "dir": "up",
-              "why": "Indian auto parts get a preferential US tariff-rate quota."
-            }
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/prime-minister-modi-to-hold-bilateral-talks-with-us-president-donald-trump-later-tonight/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
-            },
-            {
-              "name": "PTI via ThePrint",
-              "url": "https://theprint.in/world/india-us-announce-substantial-conclusion-of-talks-for-interim-trade-pact/3126761/"
-            },
-            {
-              "name": "All India Radio (Goyal)",
-              "url": "https://newsonair.gov.in/india-us-trade-deal-union-minister-piyush-goyal-calls-it-historic-big-win-for-india/"
-            }
-          ]
-        },
-        {
-          "id": "indian-trade-deficit-record-november-2026-12-14",
-          "headline": "India's goods trade deficit hits a record $49.6 billion in November",
-          "summary": "Merchandise imports jumped about 46% from a year ago to $91.7 billion, led by oil, gold, electronics and silver, while goods exports rose 11.2% to $42.1 billion. Gold imports more than doubled to $9.7 billion. Counting services, total exports rose about 10% to $79.5 billion and the overall deficit was $33.5 billion.",
-          "why_it_matters": "A record gap means more dollar demand, which can weigh on the rupee even as the trade deal lifts sentiment.",
-          "note": "Economists had expected a goods deficit near $33.5 billion. All India Radio gives total exports as $79.44 billion; ANI gives $79.48 billion.",
-          "importance": 4,
-          "verified": true,
-          "lead": false,
-          "published_at": "2026-12-14T16:04:57+05:30",
-          "tags": [
-            "Trade",
-            "Exports",
-            "Gold imports",
-            "Economy"
+            "Sensex",
+            "Nifty",
+            "Midday",
+            "Trade deal"
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
+              "detail": "NIFTY 50",
+              "level": "low",
               "dir": "up",
-              "why": "A record import bill raises demand for dollars."
+              "why": "Trade-deal hopes and foreign buying offset weak Asian markets."
             },
             {
-              "on": "india_economy",
-              "level": "medium",
-              "dir": "down",
-              "why": "A wider trade gap adds to pressure on the current account."
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Tech Mahindra gained while Infosys fell as the global AI trade wobbled."
             }
           ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indias-total-exports-rise-over-10-to-79-44-billion-in-november/"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-rises-200-pts-nifty-crosses-26000-mark-post-india-us-trade-deal-573280-2026-12-15"
             },
             {
               "name": "Business Standard",
-              "url": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html"
             },
             {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/indias-november-exports-rise-1022-reach-usd-7948-billion-overall-trade-deficit-widens-to-usd-3354-billion20261214160457/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            },
+            {
+              "name": "PTI via Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/business/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-12910071"
             }
           ]
         },
         {
-          "id": "indian-sailors-dhow-attack-oman-2026-12-15",
-          "headline": "Two Indian sailors missing after attack on a dhow off Oman; India condemns it",
-          "summary": "The UAE-flagged dhow MSV Emirates 5, with 11 Indian crew, was attacked near Khasab off Oman. Six were rescued unhurt, three are in hospital and out of danger, and two are missing. India's foreign ministry called continuing attacks on shipping in the region deeply worrying and urged free navigation.",
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Asansol mine rescue passes 36 hours; officials differ on how many are trapped",
+          "summary": "Update: rescuers at Eastern Coalfields' Chinakuri mine have restored air up to the 27th level and are trying to reach the 32nd, about 340 metres down, where the blast hit. Methane is slowing them. Chief Minister Suvendu Adhikari told the assembly one worker died and 57 are trapped; ECL's chairman and a state minister say two died and 51 are trapped.",
           "why_it_matters": null,
-          "note": "Single source: All India Radio. It does not say who carried out the attack.",
+          "note": "Death and trapped figures differ between the state government and Eastern Coalfields.",
           "importance": 3,
-          "verified": false,
+          "verified": true,
           "lead": false,
-          "published_at": "2026-12-15T02:06:00+05:30",
+          "published_at": "2026-12-15T11:06:54+05:30",
           "tags": [
-            "Shipping",
-            "Oman",
-            "MEA",
-            "Indian sailors"
+            "Mine accident",
+            "West Bengal",
+            "Coal"
           ],
           "image": null,
           "impact": [],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/nine-indian-sailors-rescued-two-missing-after-attack-on-a-ship-off-oman-coast-india-condemns-continuing-attacks-on-commercial-shipping-calling-it-deeply-worrisome/"
+              "name": "AP via News4JAX",
+              "url": "https://www.news4jax.com/news/world/2026/12/15/rescuers-in-india-race-to-reach-dozens-of-workers-trapped-underground-after-coal-mine-explosion/"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/india/bengal-mine-blast-rescue-teams-work-through-night-to-reach-site-57-feared-trapped"
+            },
+            {
+              "name": "India TV",
+              "url": "https://www.indiatvnews.com/west-bengal/news-west-bengal-mine-rescue-operations-reach-27th-level-alternative-route-identified-2026-12-15-1061901"
+            }
+          ]
+        },
+        {
+          "id": "indian-wockhardt-zaynich-launch-2026-12-15",
+          "headline": "Wockhardt launches its new antibiotic Zaynich in India first",
+          "summary": "Wockhardt launched Zaynich, an Indian-discovered antibiotic for complicated urinary tract infections that is already approved in the US. It is available in more than 100 cities and 800 big hospitals, priced about 80% below its expected US price. The shares rose as much as 2.5% before trading about 1% higher.",
+          "why_it_matters": null,
+          "note": "No rupee price has been given.",
+          "importance": 2,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T13:21:00+05:30",
+          "tags": [
+            "Pharma",
+            "Wockhardt",
+            "Antibiotic"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Wockhardt",
+              "level": "low",
+              "dir": "up",
+              "why": "A new drug launch in its home market adds a fresh revenue stream."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Reuters via KWSN",
+              "url": "https://kwsn.com/2026/12/15/wockhardt-launches-zaynich-in-india-for-complicated-urinary-tract-infections/"
+            },
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/wockhardt-shares-gain-3-as-company-launches-new-class-of-antibiotic-in-india-check-details/article-205066/"
             }
           ]
         }
@@ -436,169 +413,213 @@
     {
       "id": "us",
       "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
       "stories": [
         {
-          "id": "us-stocks-close-lower-fed-hike-fears-2026-12-14",
-          "headline": "Wall Street reverses early gains; S&P 500 ends 1.2% lower at 6,985",
-          "summary": "US stocks gave up Monday's early rebound and closed lower, with the S&P 500 down 1.15% at 6,984.58, the Dow down 494 points (1%) at 48,499.55 and the Nasdaq down about 1.2%. Tech and bank shares led the fall on worries about AI funding and Fed officials' signals of more rate hikes next year. The 10-year Treasury yield eased to about 4.85%.",
-          "why_it_matters": "Weak US tech and rate-hike fears can weigh on Indian IT stocks and foreign flows on Tuesday.",
-          "note": "Update to last evening's story on the higher open. US producer prices for November are due Tuesday at 8:30 AM New York time.",
+          "id": "forex-rupee-nine-month-high-2026-12-14",
+          "headline": "Rupee opens near 92, its strongest since March, after the trade deal",
+          "summary": "Update: the rupee opened at about 91.95 to 92 per dollar on Tuesday, up from Monday's 92.19 close and its strongest level since March, then eased to about 92.02-92.05 by midday. Foreign share buying helped; a firm dollar index near 106 and the record trade deficit capped gains. Dealers see a 91.80-92.60 range.",
+          "why_it_matters": "A firmer rupee lowers import costs, but the record trade gap may limit how far it can rise.",
+          "note": "Reports give the open as 91.95 or 92.00 per dollar.",
           "importance": 4,
           "verified": true,
           "lead": false,
-          "published_at": "2026-12-14T16:00:00-05:00",
+          "published_at": "2026-12-15T10:09:58+05:30",
           "tags": [
-            "Wall Street",
-            "Fed",
-            "S&P 500",
-            "Tech"
+            "Rupee",
+            "USD/INR",
+            "Trade deal"
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "NASDAQ 100",
+              "detail": "USD/INR",
               "level": "medium",
               "dir": "down",
-              "why": "Tech led the sell-off on AI funding worries."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "medium",
-              "dir": "down",
-              "why": "Indian IT firms often track US tech mood."
+              "why": "Trade-deal hopes and foreign inflows push the dollar lower against the rupee."
             }
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+              "name": "PTI via Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/business/rupee-rises-15-paise-to-9202-against-us-dollar-in-early-trade-12910071"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
             }
           ]
         },
         {
-          "id": "us-oracle-q2-beat-cloud-2026-12-14",
-          "headline": "Oracle beats forecasts as cloud revenue jumps 80%; shares edge up late",
-          "summary": "Oracle's quarterly revenue rose 38% to $22.1 billion and adjusted earnings were $2.04 a share, both above estimates. Cloud revenue grew 80% to $14.3 billion, and it guided for 36% to 40% revenue growth next quarter. Its order backlog slipped to $638 billion and free cash flow was deeply negative; the shares rose modestly after hours.",
-          "why_it_matters": "Oracle is a test of AI spending, which has swung tech stocks worldwide, including Indian IT.",
-          "note": "Adjusted EPS includes a $2.7 billion gain from selling its Ampere stake. After-hours gains were reported between about 1% and 4%.",
+          "id": "forex-uk-jobless-rises-pay-slows-2026-12-15",
+          "headline": "UK unemployment rises to 4.7% and pay growth slows; pound eases",
+          "summary": "Britain's jobless rate rose to 4.7% in the three months to October, above the 4.6% expected. Total pay growth slowed to 3.3% and regular pay to 3.4%, though the ONS says a payroll data issue may understate pay by about 0.2 points. The pound slipped about 0.1% to $1.2835 ahead of Thursday's Bank of England decision.",
+          "why_it_matters": null,
+          "note": null,
           "importance": 3,
           "verified": true,
           "lead": false,
-          "published_at": "2026-12-14T16:00:00-05:00",
+          "published_at": "2026-12-15T12:30:00+05:30",
           "tags": [
-            "Oracle",
-            "AI",
-            "Cloud",
-            "Earnings"
+            "UK",
+            "Jobs",
+            "Pound",
+            "Bank of England"
           ],
           "image": null,
           "impact": [
             {
-              "on": "company",
-              "detail": "Oracle",
+              "on": "index",
+              "detail": "GBP/USD",
               "level": "medium",
-              "dir": "up",
-              "why": "Revenue, cloud growth and guidance all beat estimates."
+              "dir": "down",
+              "why": "A weaker job market lowers the case for more Bank of England hikes."
             }
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+              "name": "ONS",
+              "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
             },
             {
-              "name": "Reuters via Investing.com",
-              "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878"
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/news/euro-gathers-strength-against-british-pound-as-uk-unemployment-rate-unexpectedly-rise-to-47-202612150720"
             }
           ]
         }
       ]
     },
     {
-      "id": "forex",
-      "title": "Forex",
-      "stories": []
-    },
-    {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-iran-eight-tankers-mines-2026-12-14",
-          "headline": "Iran now says eight tankers hit mines in Hormuz; oil steady near $85",
-          "summary": "Iran's armed forces now say eight tankers struck naval mines in the Strait of Hormuz over the past day, up from four claimed on Monday evening, and reject US claims that the waterway is safe. Security official Mohsen Rezaei threatened to hit any place used by the US or Israel to attack Iran. Brent was little changed near $84.8 early on Tuesday.",
-          "why_it_matters": "Any real threat to Hormuz shipping lifts oil, which hurts India's import bill and the rupee.",
-          "note": "Claim by Iran's armed forces; not independently confirmed. The US earlier said no ship in recognised lanes had hit a mine.",
-          "importance": 4,
-          "verified": false,
-          "lead": false,
-          "published_at": "2026-12-15T00:00:00+03:00",
-          "tags": [
-            "Iran",
-            "Hormuz",
-            "Oil",
-            "Tankers"
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "up",
-              "why": "More mine claims keep a risk premium in oil, though prices held steady."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
-            },
-            {
-              "name": "Al Jazeera (Dec 14 live)",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
-            }
-          ]
-        },
-        {
           "id": "commodities-bitcoin-one-week-low-2026-12-14",
-          "headline": "Bitcoin slides to a one-week low near $45,600 as rate fears hit risk assets",
-          "summary": "Bitcoin fell about 3% to around $45,600 early on Tuesday, its lowest since December 6, after US stocks closed lower. Ether fell about 3% to near $1,425. More than $320 million of crypto bets were liquidated in a day as worries about Fed rate hikes weighed.",
+          "headline": "Bitcoin drops below $44,000 as the crypto sell-off deepens",
+          "summary": "Update: Bitcoin fell further to about $44,000 by midday in India, down about 3.6% on the day and below the $45,600 seen early on Tuesday. Bloomberg ties the slide to the outlook for higher rates and slower growth. Crypto liquidations topped $600 million in a day.",
           "why_it_matters": null,
-          "note": "Prices move fast; the snapshot shows the latest Yahoo Finance quote.",
+          "note": "Liquidation totals vary by tracker.",
           "importance": 3,
           "verified": true,
           "lead": false,
-          "published_at": "2026-12-14T16:42:00-06:00",
+          "published_at": "2026-12-15T13:40:35+05:30",
           "tags": [
             "Bitcoin",
-            "Crypto",
-            "Ether"
+            "Crypto"
           ],
           "image": null,
           "impact": [
             {
               "on": "crypto",
               "detail": "Bitcoin",
-              "level": "medium",
+              "level": "high",
               "dir": "down",
-              "why": "Rate-hike fears and forced selling pushed prices lower."
+              "why": "Rate-hike fears and forced selling keep pushing prices lower."
             }
           ],
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-14-224239674.html"
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
             },
             {
-              "name": "Yahoo Finance quote",
+              "name": "Yahoo Finance",
               "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/"
+            }
+          ]
+        },
+        {
+          "id": "commodities-gold-silver-rebound-2026-12-15",
+          "headline": "Gold and silver bounce; MCX gold up about 0.9% ahead of US inflation data",
+          "summary": "Gold rose about 1.1% to near $3,732 an ounce and silver about 2% to $43 after Monday's drop. On MCX, gold futures were up 0.87% at ₹1,26,734 per 10 grams and silver 1.2% at about ₹1,50,184 per kg. Traders are waiting for US producer prices later today.",
+          "why_it_matters": null,
+          "note": "International prices are COMEX futures.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T11:17:00+05:30",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Bargain buying after Monday's fall and West Asia tension support prices."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "up",
+              "why": "Silver is bouncing with gold after a sharp drop."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-15-check-latest-rates-in-delhi-mumbai-kolkata-other-cities-573303-2026-12-15"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ]
+        },
+        {
+          "id": "commodities-qatar-lng-carrier-hit-hormuz-2026-12-15",
+          "headline": "Nakilat says its LNG carrier Al Kharsaah was hit by an object in Hormuz",
+          "summary": "Qatar's Nakilat says its jointly owned LNG carrier Al Kharsaah was struck by an unidentified object while crossing the Strait of Hormuz on Monday. No crew were hurt, but the ship was damaged and checks for pollution continue. It comes a week after another Qatari LNG tanker was hit.",
+          "why_it_matters": null,
+          "note": "No one has been named as responsible; the UK's maritime agency says the crew is accounted for.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T09:40:32+05:30",
+          "tags": [
+            "Hormuz",
+            "LNG",
+            "Qatar",
+            "Shipping"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Another attack on Hormuz shipping adds to supply risk."
+            }
+          ],
+          "sources": [
+            {
+              "name": "AP via WSLS",
+              "url": "https://www.wsls.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+            },
+            {
+              "name": "The Peninsula",
+              "url": "https://thepeninsulaqatar.com/article/15/12/2026/nakilat-lng-carrier-al-kharsaah-struck-by-unidentified-object-in-arabian-gulf"
+            },
+            {
+              "name": "Khaleej Times",
+              "url": "https://www.khaleejtimes.com/world/mena/qatari-lng-tanker-al-kharsaah-hit-december-14-2026"
             }
           ]
         }
@@ -609,51 +630,79 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-russia-christmas-pause-ukraine-2026-12-14",
-          "headline": "Russia adds a December 24-26 Christmas pause in strikes on Ukraine",
-          "summary": "Russia's defence ministry says Putin approved a halt to artillery, missile and drone attacks on December 24-26, its third holiday pause after New Year and Orthodox Christmas, if Ukraine does the same. A Kremlin envoy said it followed a request from Trump. Zelenskyy welcomed it, saying Ukraine hopes not to return to war after the truce.",
-          "why_it_matters": null,
-          "note": "Single source: Al Jazeera. Ukraine war talks dominated day one of the G20 in Miami; no full ceasefire has been agreed.",
-          "importance": 3,
-          "verified": false,
+          "id": "world-asia-stocks-slide-ai-worries-2026-12-15",
+          "headline": "Asian stocks slide on AI worries; South Korea's Kospi falls about 4%",
+          "summary": "Asian markets followed Wall Street lower on Tuesday on doubts about the AI boom and bets on more rate hikes. Kospi fell about 4% with Samsung Electronics down 4.5%, Taiwan dropped about 2.5%, Hong Kong 1.2% and the Nikkei about 1%.",
+          "why_it_matters": "The tech sell-off is spreading across Asia, a risk for global funds' appetite for emerging markets like India.",
+          "note": "Index levels differ by report time.",
+          "importance": 4,
+          "verified": true,
           "lead": false,
-          "published_at": "2026-12-14T00:00:00+03:00",
+          "published_at": "2026-12-15T08:07:25+05:30",
           "tags": [
-            "Russia",
-            "Ukraine",
-            "Ceasefire",
-            "G20"
+            "Asia",
+            "Stocks",
+            "AI"
           ],
-          "image": null,
-          "impact": [],
+          "image": {
+            "url": "https://s.yimg.com/lo/mysterio/api/afa3860862deb882a35f26fda514c2ad8aa33965f5097ad787921e6ecc3522c8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Fe4f484e9e56e7587889a837dcd198278.jpg_up.jpg",
+            "credit": "AFP",
+            "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html",
+            "alt": "Currency dealers look at screens in a Seoul dealing room"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "down",
+              "why": "A global sell-off in AI and tech names weighs on tech stocks."
+            }
+          ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+              "name": "AFP via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421"
             }
           ]
         },
         {
-          "id": "world-north-korea-nuclear-goals-2026-12-15",
-          "headline": "North Korea says it will speed up its nuclear build-up, names Japan a target",
-          "summary": "Kim Jong Un visited a nuclear weapons base on Monday as a year-long review of the sector ended, state media KCNA says. A senior party official said US and South Korean pressure gives 'further impetus' to its nuclear work, and named Japan an important target after Tokyo deployed new glide missiles in Hokkaido. New measures will be set at a year-end party meeting.",
+          "id": "world-houthi-missile-riyadh-2026-12-15",
+          "headline": "Saudi-led coalition says it shot down a Houthi missile aimed at Riyadh",
+          "summary": "The Saudi-led coalition says its air defences destroyed a Houthi ballistic missile fired at Riyadh early on Tuesday, a day after it says it stopped a drone attack in the capital. Warnings for Riyadh and the oil-rich Eastern Province were lifted, with no reports of damage.",
           "why_it_matters": null,
-          "note": "Claims by North Korean state media; not independently confirmed.",
+          "note": "Claim by the Saudi-led coalition; no independent confirmation of the interception.",
           "importance": 3,
           "verified": false,
           "lead": false,
-          "published_at": "2026-12-15T00:00:00+03:00",
+          "published_at": "2026-12-15T07:39:27+05:30",
           "tags": [
-            "North Korea",
-            "Nuclear",
-            "Japan"
+            "Saudi Arabia",
+            "Houthis",
+            "Yemen"
           ],
           "image": null,
-          "impact": [],
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Attacks near Saudi oil areas add to Gulf supply risk."
+            }
+          ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+              "name": "AP via WSLS",
+              "url": "https://www.wsls.com/news/world/2026/12/15/saudi-arabia-intercepts-a-houthi-missile-headed-for-riyadh-and-other-mideast-news/"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/mena/saudi-coalition-says-intercepted-houthi-ballistic-missile-fired-at-riyadh-1.500783956"
             }
           ]
         }
@@ -662,7 +711,36 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "id": "built-openai-skydive-2026-12-14",
+          "headline": "OpenAI launches Skydive, which runs your computer from spoken commands",
+          "summary": "OpenAI released Skydive, a ChatGPT desktop feature for Mac that watches the screen and clicks, types and moves between apps as you talk to it. OpenAI says it is more than 10 times faster than its older computer-use tools. It goes first to Pro users outside Europe, the UK and Switzerland and to Business Premium customers.",
+          "why_it_matters": null,
+          "note": "Speed figures are OpenAI's own claims.",
+          "importance": 3,
+          "verified": true,
+          "lead": false,
+          "published_at": "2026-12-15T01:04:00+05:30",
+          "tags": [
+            "AI",
+            "OpenAI",
+            "Agents"
+          ],
+          "image": null,
+          "impact": [],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -705,6 +783,58 @@
         "name": "Reuters via Yahoo Finance",
         "url": "https://finance.yahoo.com/news/canadas-annual-inflation-rate-falls-133523758.html"
       }
+    },
+    {
+      "country": "GBP",
+      "title": "Unemployment Rate",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "High",
+      "actual": "4.7%",
+      "vs_forecast": "worse",
+      "why": "Joblessness rose above the 4.6% forecast, which weakens the case for more BoE hikes; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Average Earnings Index 3m/y",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.3%",
+      "vs_forecast": "worse",
+      "why": "Total pay growth slowed to 3.3%, below the 3.4% forecast; softer wages are negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Unemployment Rate",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "High",
+      "actual": "4.7%",
+      "vs_forecast": "worse",
+      "why": "Joblessness rose above the 4.6% forecast, which weakens the case for more BoE hikes; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Average Earnings Index 3m/y",
+      "date": "2026-12-15T02:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.3%",
+      "vs_forecast": "worse",
+      "why": "Total pay growth slowed to 3.3%, below the 3.4% forecast; softer wages are negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+      }
     }
   ],
   "week_ahead": [
@@ -718,10 +848,6 @@
         {
           "text": "US producer prices (PPI) for November",
           "section": "us"
-        },
-        {
-          "text": "UK jobs and wage data",
-          "section": "forex"
         },
         {
           "text": "Trump-Xi dinner after the G20 closes",
