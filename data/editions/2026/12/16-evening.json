@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-16-evening",
+  "date": "2026-12-16",
+  "slot": "evening",
+  "title": "Wednesday Evening Edition",
+  "generated_at": "2026-12-16T20:46:11+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,666.70",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:30:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,536.51",
+      "change": "-1.09%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:30:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/sensex-plunges-923-points-nifty-falls-234-amid-global-risk-aversion-it-stocks-drag20261216155751/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,250.95",
+      "change": "-1.30%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:41:04+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,568.75",
+      "change": "-1.01%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:41:04+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,866.15",
+      "change": "-0.78%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:41:04+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "6,925.54",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-16T10:11:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "26,117.81",
+      "change": "+1.51%",
+      "dir": "up",
+      "as_of": "2026-12-16T10:11:44-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "47,665.74",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2026-12-16T10:11:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,579.15",
+      "change": "-0.25%",
+      "dir": "down",
+      "as_of": "2026-12-16T09:56:55-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.85%",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-16T08:56:55-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.08",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-16T14:33:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.61",
+      "change": "-0.42%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:00:42+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0702",
+      "change": "-0.60%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:11:42+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2764",
+      "change": "-0.66%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:11:42+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.97",
+      "change": "+0.13%",
+      "dir": "up",
+      "as_of": "2026-12-16T15:11:58+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.30",
+      "change": "+0.55%",
+      "dir": "up",
+      "as_of": "2026-12-16T10:01:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$698.6bn",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-04T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "$3,659.1",
+      "change": "-2.11%",
+      "dir": "down",
+      "as_of": "2026-12-16T10:01:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "$42.08",
+      "change": "-2.91%",
+      "dir": "down",
+      "as_of": "2026-12-16T10:01:48-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "brent",
+      "value": "$83.80",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-16T10:01:33-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ=F"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "$77.83",
+      "change": "+2.30%",
+      "dir": "up",
+      "as_of": "2026-12-16T10:01:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "$43,188",
+      "change": "-2.37%",
+      "dir": "down",
+      "as_of": "2026-12-16T15:11:50+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-markets-close-it-drag-2026-12-16",
+          "headline": "Sensex sinks 923 points, Nifty ends at 25,667 as IT stocks slide",
+          "summary": "Sensex closed 923 points (1.09%) lower at 83,536.51 and Nifty fell 234 points (0.9%) to 25,666.70, extending the morning's losses. The Nifty IT index dropped about 2.8% as global tech stocks stayed weak, and Bank Nifty lost about 1.3%. Worries about inflation and US rate hikes kept investors cautious.",
+          "why_it_matters": "It is the market's biggest one-day fall in weeks, and IT and banks, the two heaviest sectors, led it.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-16T15:57:51+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Closing bell",
+            "IT"
+          ],
+          "sources": [
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/sensex-plunges-923-points-nifty-falls-234-amid-global-risk-aversion-it-stocks-drag20261216155751/"
+            },
+            {
+              "name": "Telangana Today (PTI)",
+              "url": "https://telanganatoday.com/sensex-nifty-open-lower-as-it-and-financial-stocks-drag"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "high",
+              "dir": "down",
+              "why": "IT fell about 2.8% as global tech shares stayed under pressure.",
+              "companies": [
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCLTech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the early leaders of the fall, per PTI.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "TECHM",
+                  "name": "Tech Mahindra",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the early leaders of the fall, per PTI.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the early leaders of the fall, per PTI.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "medium",
+              "dir": "down",
+              "why": "Bank Nifty lost about 1.3%, with financial stocks also weak."
+            },
+            {
+              "on": "index",
+              "detail": "SENSEX",
+              "level": "medium",
+              "dir": "down",
+              "why": "Sensex fell 1.09% on broad selling led by IT."
+            }
+          ]
+        },
+        {
+          "id": "indian-india-eu-fta-signing-2026-12-16",
+          "headline": "Modi lands in Brussels to sign the India-EU free trade deal",
+          "summary": "Prime Minister Narendra Modi arrived in Brussels on Wednesday for a two-day visit, with the India-EU trade agreement due to be signed at a summit with EU leaders. A €500 million EU-India climate partnership is to be signed alongside it. After signing, the deal still needs approval from the European Parliament and India, with entry into force targeted for mid-2027.",
+          "why_it_matters": "The pact cuts tariffs on most trade with India's second-largest trading partner, helping exporters of textiles, gems and engineering goods.",
+          "importance": 5,
+          "lead": false,
+          "verified": true,
+          "note": "New since midday: Modi has arrived in Brussels. Completion of the signing had not been reported at the time of writing.",
+          "published_at": "2026-12-16T13:13:53+05:30",
+          "tags": [
+            "India-EU FTA",
+            "Trade",
+            "Modi",
+            "Update"
+          ],
+          "sources": [
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/europe/2026/12/16/indian-prime-minister-modi-arrives-in-brussels-to-sign-trade-deal/"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/europe/india-eu-fta-signing-on-cards-pm-modi-lands-in-brussels20261216131353/"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/pm-modi-in-brussels-to-sign-historic-india-eu-free-trade-pact-4256318"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "up",
+              "why": "Lower EU tariffs should lift Indian exports over the next few years."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY AUTO",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Indian duties on European cars are to fall in steps within a yearly quota."
+            }
+          ]
+        },
+        {
+          "id": "indian-chhattisgarh-assembly-siege-2026-12-15",
+          "headline": "Tribal protesters storm Chhattisgarh assembly over land and jobs",
+          "summary": "Members of the Sarva Adivasi Samaj besieged the Chhattisgarh legislature in Nava Raipur for about two hours on Tuesday, vandalising it while legislators were evacuated. They want 32% reservation for Scheduled Tribes, more jobs and stronger tribal land laws. Chief Minister Vishnu Deo Sai ordered an inquiry, and the BJP attacked Rahul Gandhi on Wednesday for what it called justifying the attack.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-16T00:00:00+05:30",
+          "tags": [
+            "Chhattisgarh",
+            "Tribal rights",
+            "Protest"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bjp-hit-out-at-rahul-gandhi-for-justifying-attack-in-chhattisgarh-assembly/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-stocks-open-chips-rebound-retail-flat-2026-12-16",
+          "headline": "Nasdaq rises as chip stocks rebound; Dow slips after flat retail sales",
+          "summary": "US retail sales were unchanged in November, as expected, with lower petrol prices hiding firmer spending elsewhere; sales excluding autos and gas rose 0.7%. In early trade the Nasdaq 100 was up about 1.5% and the S&P 500 about 0.5%, led by Micron (up about 7%) and Nvidia, while the Dow edged lower and stays down for 2026. The dollar index touched a 21-month high near 106.4 as traders price in more Fed hikes.",
+          "why_it_matters": "A tech rebound in the US could ease pressure on Indian IT shares on Thursday.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-16T10:11:00-05:00",
+          "tags": [
+            "Wall Street",
+            "Retail sales",
+            "Chips",
+            "Micron"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-5090131"
+            },
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "up",
+              "why": "Chipmakers led a rebound after December's heavy losses."
+            },
+            {
+              "on": "company",
+              "detail": "Micron",
+              "level": "medium",
+              "dir": "up",
+              "why": "Up about 7% ahead of its results on Thursday."
+            },
+            {
+              "on": "index",
+              "detail": "DOW JONES",
+              "level": "low",
+              "dir": "down",
+              "why": "The Dow edged lower and remains negative for the year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-close-92-11-2026-12-16",
+          "headline": "Rupee weakens 12 paise to 92.11 per dollar as crude and the dollar rise",
+          "summary": "The rupee settled at a provisional 92.11 against the US dollar on Wednesday, down 12 paise, after opening firmer near 91.90. Forex traders blamed higher crude prices, a stronger dollar and falling Indian stocks, while hopes from the India-US trade deal and foreign inflows limited the slide.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Close of 92.11 is provisional (PTI).",
+          "published_at": "2026-12-16T17:00:00+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Closing"
+          ],
+          "sources": [
+            {
+              "name": "PTI via Metro Vaartha",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "The rupee slipped as crude rose and the dollar hit a 21-month high."
+            }
+          ]
+        },
+        {
+          "id": "forex-dollar-21-month-high-pmi-2026-12-16",
+          "headline": "Dollar hits a 21-month high; euro and pound slip after weak business surveys",
+          "summary": "The dollar index rose about 0.5% to near 106.3, its highest in 21 months, as investors bet on more US rate hikes. December flash PMIs showed business activity slowing in the euro zone and Germany more than expected, and the euro fell about 0.6% to near $1.07 and the pound about 0.7% to near $1.276.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-16T09:18:00+00:00",
+          "tags": [
+            "Dollar",
+            "Euro",
+            "Pound",
+            "PMI"
+          ],
+          "sources": [
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/analysis/gold-slips-back-below-3-700-as-the-us-dollar-returns-to-a-21-month-record-high-202612161319"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "medium",
+              "dir": "up",
+              "why": "Bets on more Fed hikes lifted the dollar to a 21-month high."
+            },
+            {
+              "on": "index",
+              "detail": "EUR/USD",
+              "level": "medium",
+              "dir": "down",
+              "why": "Weaker-than-expected euro zone and German PMIs hit the euro."
+            },
+            {
+              "on": "index",
+              "detail": "GBP/USD",
+              "level": "low",
+              "dir": "down",
+              "why": "Pound fell with the euro after softer UK inflation data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-gold-silver-slide-2026-12-16",
+          "headline": "Gold drops about 2% below $3,700 and silver nearly 3% on the strong dollar",
+          "summary": "US gold futures fell about 2% to near $3,659 an ounce and silver about 3% to near $42, deepening the midday losses, as the dollar hit a 21-month high and traders priced in another Fed hike. On MCX, gold was down about 1% near Rs 1.26 lakh per 10 grams in late morning trade.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Update to the midday story: losses have roughly doubled.",
+          "published_at": "2026-12-16T13:19:00+00:00",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX",
+            "Update"
+          ],
+          "sources": [
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/analysis/gold-slips-back-below-3-700-as-the-us-dollar-returns-to-a-21-month-record-high-202612161319"
+            },
+            {
+              "name": "Deccan Chronicle",
+              "url": "https://www.deccanchronicle.com/business/economics/gold-prices-today-mcx-gold-falls-to-rs-126-lakh-2013740"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "high",
+              "dir": "down",
+              "why": "A 21-month-high dollar and Fed hike bets pushed gold down about 2%."
+            },
+            {
+              "on": "silver",
+              "level": "high",
+              "dir": "down",
+              "why": "Silver fell about 3% on the same dollar strength."
+            }
+          ]
+        },
+        {
+          "id": "commodities-oil-rebounds-gulf-tankers-2026-12-16",
+          "headline": "Oil rebounds over 2% after tankers are hit in the Gulf",
+          "summary": "WTI crude rose about 2.3% to near $77.8 a barrel, bouncing from Tuesday's four-month low, after reports of tankers struck off Saudi Arabia and in Iraqi waters and new Iranian threats around Hormuz. Higher crude also weighed on the rupee.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the price move: Yahoo Finance market data; tanker reports from Al Jazeera.",
+          "published_at": "2026-12-16T10:01:00-05:00",
+          "tags": [
+            "Oil",
+            "WTI",
+            "Hormuz"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/CL%3DF"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "WTI",
+              "level": "medium",
+              "dir": "up",
+              "why": "Attacks on Gulf shipping revived supply worries."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Dearer crude raises India's import bill and weighs on the rupee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-russia-ukraine-strikes-prisoner-swap-2026-12-16",
+          "headline": "Russian strikes kill at least 11 in Ukraine as the biggest prisoner swap ends",
+          "summary": "Russian overnight attacks killed at least seven people in Kyiv and four more in the Dnipropetrovsk, Zaporizhia and Kirovohrad regions, with at least 20 injured. The final stage of a US-brokered exchange of about 3,400 prisoners was due on Wednesday at Gomel airport in Belarus. President Zelenskyy said Russia was trying to make sure peace does not come closer.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AP and Reuters).",
+          "published_at": "2026-12-16T00:00:00+05:30",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Prisoner swap",
+            "Update"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b224e4fc73c-1797410383.jpg?resize=1200%2C630",
+            "credit": "State Emergency Service of Ukraine via AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+            "alt": "Firefighters put out a fire after a Russian strike on Kyiv"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-gulf-tankers-struck-iran-warning-2026-12-16",
+          "headline": "UKMTO says a tanker was hit off Saudi Arabia; Iraq says drones targeted two more",
+          "summary": "UK maritime monitor UKMTO received a report of a vessel struck about 96 nautical miles east of Ras al-Khafji, Saudi Arabia, causing an engine-room fire. Iraqi state media say drones targeted two foreign tankers in Iraqi waters. Separately, the head of Iran's army strategic studies centre threatened preemptive operations against US vessels in the Strait of Hormuz.",
+          "why_it_matters": "More attacks on Gulf shipping raise oil prices and India's import bill.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Reports from UKMTO and Iraqi state media via Al Jazeera; attackers not identified; not independently confirmed.",
+          "published_at": "2026-12-16T00:00:00+05:30",
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Shipping",
+            "Gulf"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strikes on tankers near Gulf export routes add supply risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-gaganyaan-parachute-airdrop-2026-12-16",
+          "headline": "IAF airdrops the Gaganyaan crew module parachute system in a key test",
+          "summary": "An Indian Air Force IL-76 carried out a high-precision airdrop of the Gaganyaan crew module recovery parachute system, working with ISRO and DRDO scientists. The Air Force called it a significant milestone for India's human spaceflight programme. The parachutes must slow the crew capsule safely before splashdown.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-16T18:11:00+05:30",
+          "tags": [
+            "Gaganyaan",
+            "ISRO",
+            "Space",
+            "IAF"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-air-forces-il-76-aircraft-successfully-conducts-high-precision-airdrop-of-gaganyaan-crew-module-recovery-parachute-system/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HZpd8piagAAF8j7.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/indian-air-forces-il-76-aircraft-successfully-conducts-high-precision-airdrop-of-gaganyaan-crew-module-recovery-parachute-system/",
+            "alt": "Gaganyaan parachute test load on a platform at the rear of an IAF IL-76"
+          },
+          "impact": []
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "GBP",
+      "title": "CPI y/y",
+      "date": "2026-12-16T02:00:00-05:00",
+      "impact": "High",
+      "actual": "3.6%",
+      "vs_forecast": "worse",
+      "why": "Inflation held at 3.6%, below the 3.7% forecast, cutting the case for a BoE hike; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Retail Sales m/m",
+      "date": "2026-12-16T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.0%",
+      "vs_forecast": "in_line",
+      "why": "Sales were flat as forecast; lower petrol prices hid firmer spending, so little change for the dollar.",
+      "source": {
+        "name": "Investing.com",
+        "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-5090131"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "German Flash Services PMI",
+      "date": "2026-12-16T03:30:00-05:00",
+      "impact": "Medium",
+      "actual": "52.3",
+      "vs_forecast": "worse",
+      "why": "German services growth slowed well below forecasts, which weighed on the euro.",
+      "source": {
+        "name": "FXStreet",
+        "url": "https://www.fxstreet.com/news/euro-declines-against-canadian-dollar-after-weaker-pmi-data-from-eurozone-germany-202612160918"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-17",
+      "events": [
+        {
+          "text": "Bank of England and ECB rate decisions",
+          "section": "forex"
+        },
+        {
+          "text": "New Zealand Q3 GDP and Australia jobs data",
+          "section": "forex"
+        },
+        {
+          "text": "Micron results",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "events": [
+        {
+          "text": "Bank of Japan rate decision",
+          "section": "forex"
+        },
+        {
+          "text": "UK retail sales",
+          "section": "forex"
+        },
+        {
+          "text": "India forex reserves data",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
