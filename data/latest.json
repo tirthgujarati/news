@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-16-morning",
+  "edition_id": "2026-12-16-midday",
   "date": "2026-12-16",
-  "slot": "morning",
-  "title": "Wednesday Morning Edition",
-  "generated_at": "2026-12-16T07:36:43+05:30",
+  "slot": "midday",
+  "title": "Wednesday Midday Edition",
+  "generated_at": "2026-12-16T13:41:55+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,900.60",
-      "change": "-0.12%",
+      "value": "25,718.40",
+      "change": "-0.70%",
       "dir": "down",
-      "as_of": "2026-12-15T15:41:05+05:30",
+      "as_of": "2026-12-16T13:39:30+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "84,459.91",
-      "change": "-0.17%",
+      "value": "83,769.84",
+      "change": "-0.82%",
       "dir": "down",
-      "as_of": "2026-12-15T15:30:00+05:30",
+      "as_of": "2026-12-16T13:24:30+05:30",
       "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/sensex-declines-143-points-nifty-settles-at-25901/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "64,081.75",
-      "change": "-0.48%",
+      "value": "63,350.90",
+      "change": "-1.14%",
       "dir": "down",
-      "as_of": "2026-12-15T15:41:05+05:30",
+      "as_of": "2026-12-16T13:39:30+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,859.90",
-      "change": "-0.41%",
+      "value": "28,621.95",
+      "change": "-0.82%",
       "dir": "down",
-      "as_of": "2026-12-15T15:41:05+05:30",
+      "as_of": "2026-12-16T13:39:31+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,353.20",
-      "change": "+0.01%",
-      "dir": "up",
-      "as_of": "2026-12-15T15:41:05+05:30",
+      "value": "62,011.30",
+      "change": "-0.55%",
+      "dir": "down",
+      "as_of": "2026-12-16T13:39:31+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -115,18 +115,6 @@
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "6,937.75",
-      "change": "-0.32%",
-      "dir": "down",
-      "as_of": "2026-12-15T20:55:38-05:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "4.84%",
@@ -139,12 +127,24 @@
       }
     },
     {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "6,998.00",
+      "change": "+0.55%",
+      "dir": "up",
+      "as_of": "2026-12-16T02:59:22-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "91.98",
-      "change": "+0.00%",
-      "dir": "flat",
-      "as_of": "2026-12-16T02:02:58+00:00",
+      "value": "92.02",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-16T08:09:27+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/INR%3DX"
@@ -153,10 +153,10 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "98.95",
-      "change": "-0.07%",
+      "value": "98.79",
+      "change": "-0.24%",
       "dir": "down",
-      "as_of": "2026-12-16T02:00:45+00:00",
+      "as_of": "2026-12-16T08:09:27+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0756",
-      "change": "-0.10%",
+      "value": "1.0739",
+      "change": "-0.26%",
       "dir": "down",
-      "as_of": "2026-12-16T02:04:45+00:00",
+      "as_of": "2026-12-16T08:08:43+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2830",
-      "change": "-0.15%",
+      "value": "1.2778",
+      "change": "-0.55%",
       "dir": "down",
-      "as_of": "2026-12-16T02:04:45+00:00",
+      "as_of": "2026-12-16T08:08:43+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.74",
-      "change": "-0.02%",
-      "dir": "down",
-      "as_of": "2026-12-16T02:05:38+00:00",
+      "value": "162.17",
+      "change": "+0.25%",
+      "dir": "up",
+      "as_of": "2026-12-16T08:09:30+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.83",
-      "change": "+0.11%",
+      "value": "106.09",
+      "change": "+0.35%",
       "dir": "up",
-      "as_of": "2026-12-15T20:55:37-05:00",
+      "as_of": "2026-12-16T02:59:26-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,706.0",
-      "change": "-0.86%",
+      "value": "$3,696.6",
+      "change": "-1.11%",
       "dir": "down",
-      "as_of": "2026-12-15T20:55:27-05:00",
+      "as_of": "2026-12-16T02:59:15-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$42.47",
-      "change": "-1.99%",
+      "value": "$42.55",
+      "change": "-1.81%",
       "dir": "down",
-      "as_of": "2026-12-15T20:55:36-05:00",
+      "as_of": "2026-12-16T02:58:36-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,10 +249,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$76.32",
-      "change": "+0.32%",
+      "value": "$76.51",
+      "change": "+0.57%",
       "dir": "up",
-      "as_of": "2026-12-15T20:55:36-05:00",
+      "as_of": "2026-12-16T02:59:28-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$44,621",
-      "change": "+0.86%",
+      "value": "$44,396",
+      "change": "+0.35%",
       "dir": "up",
-      "as_of": "2026-12-16T02:05:32+00:00",
+      "as_of": "2026-12-16T08:09:21+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,103 +277,225 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-weak-start-wall-street-rout-2026-12-16",
-          "headline": "Nifty set for a soft start as Wall Street's sell-off spreads to Asia",
-          "summary": "GIFT Nifty futures traded about 0.1-0.2% lower near 25,860 around 7 AM IST, pointing to a slightly weaker open after Nifty closed at 25,901 on Tuesday. Asian markets fell on Wednesday: Japan's Nikkei and Topix lost about 2%, South Korea's Kospi about 2% and Hong Kong's Hang Seng about 1.6%. Overnight, the Dow fell 1.6% on AI and rate-hike worries.",
-          "why_it_matters": "A second day of global selling led by AI stocks and US rate fears can weigh on IT and bank shares even after the India-US trade deal.",
-          "importance": 4,
-          "lead": false,
+          "why_it_matters": "A second straight fall puts Nifty further below 26,000 as AI-led selling abroad outweighs trade-deal cheer and foreign buying at home.",
+          "lead": true,
           "verified": true,
-          "note": "GIFT Nifty level from Upstox and other early-morning trackers; Asian moves from CNBC.",
-          "published_at": "2026-12-16T07:00:00+05:30",
-          "tags": [
-            "GIFT Nifty",
-            "Pre-open",
-            "Asia"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "Upstox",
-              "url": "https://upstox.com/news/market-news/stocks/weakness-ahead-for-indian-stocks-gift-nifty-futures-hint-at-subdued-opening-on-dec-16-key-things-to-track/article-205097/"
-            }
-          ],
+          "note": "Midday levels from Yahoo Finance (NSE/BSE data) and Trade Brains; laggards from PTI's early-trade report. FIIs bought Rs 1,068 crore of shares on Tuesday (exchange data via PTI).",
           "image": null,
           "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "high",
+              "dir": "down",
+              "why": "IT shares led the fall after a tech-led sell-off on Wall Street.",
+              "companies": [
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Among the biggest Sensex losers in Wednesday's trade (PTI).",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "INFY",
+                  "name": "Infosys",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Among the biggest Sensex losers in Wednesday's trade (PTI).",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "TECHM",
+                  "name": "Tech Mahindra",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Also among the main laggards in the Sensex pack (PTI).",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "medium",
+              "dir": "down",
+              "why": "Bank Nifty was down over 1% by midday in broad selling."
+            },
             {
               "on": "index",
               "detail": "NIFTY 50",
               "level": "medium",
               "dir": "down",
-              "why": "GIFT Nifty points lower after steep falls on Wall Street and in Asia."
+              "why": "Nifty fell 0.7% and stays below the 26,000 mark it keeps failing to hold."
+            }
+          ],
+          "id": "indian-markets-midday-it-drag-2026-12-16",
+          "headline": "Sensex sheds about 690 points by midday as IT stocks slide",
+          "summary": "Nifty was near 25,718 (down 0.7%) and Sensex near 83,770 (down 0.8%) around 1:30 PM IST, after Wall Street's Tuesday rout hit tech shares. Nifty IT fell nearly 3% and Bank Nifty over 1%. HCL Tech, Infosys, TCS and Tech Mahindra were among the biggest drags, while L&T and Tata Steel held up.",
+          "importance": 5,
+          "published_at": "2026-12-16T13:24:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "IT stocks",
+            "Midday"
+          ],
+          "sources": [
+            {
+              "name": "Trade Brains",
+              "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+            },
+            {
+              "name": "Daily Pioneer (PTI)",
+              "url": "https://dailypioneer.com/business/it-stocks-drag-sensex-down-689-points-in-early-trade-nifty-falls-below-25750"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Duty-free EU access could help textiles, leather, gems and pharma exporters, while India cuts duties on European cars, machinery and wine.",
+          "lead": false,
+          "verified": true,
+          "note": "The signing had not taken place at the time of writing; this is the scheduled plan.",
+          "image": {
+            "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/27/thumb/fitandfill/1200X628/1769499160-6936.jpg",
+            "credit": "PTI",
+            "source_url": "https://business-standard.com/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html",
+            "alt": "Costa, Modi and von der Leyen join hands in front of Indian and EU flags"
+          },
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Textiles",
+              "level": "medium",
+              "dir": "up",
+              "why": "Duty-free access to the EU helps labour-intensive exporters like textiles and apparel."
             },
             {
               "on": "index",
-              "detail": "NIFTY IT",
-              "level": "medium",
-              "dir": "down",
-              "why": "The global sell-off is led by worries about AI spending, which hits tech stocks."
+              "detail": "NIFTY AUTO",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Lower Indian duties on European cars add competition; auto-component exporters gain access."
+            }
+          ],
+          "id": "indian-india-eu-fta-signing-2026-12-16",
+          "headline": "India and EU set to sign their free trade deal in Brussels today",
+          "summary": "PM Modi reached Brussels for the last leg of his four-nation tour and is due to sign the India-EU free trade agreement with European Council President Costa and Commission President von der Leyen. The pact, concluded in January after talks began in 2007, cuts tariffs on most goods both ways. EU governments approved the signing on December 9; it still needs European Parliament consent.",
+          "importance": 4,
+          "published_at": "2026-12-16T13:16:00+05:30",
+          "tags": [
+            "India-EU",
+            "FTA",
+            "Trade",
+            "Modi"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://business-standard.com/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-departs-for-brussels-on-final-leg-of-four-nation-tour-after-concluding-g20-engagements-in-miami/"
             }
           ]
         },
         {
-          "id": "indian-modi-g20-nuclear-invite-2026-12-16",
-          "headline": "Modi invites G20 nations into India's nuclear power sector",
-          "summary": "At the G20 summit's energy session in Miami, PM Modi invited member countries to invest in India's nuclear power sector, now open to private firms, as India targets 100 GW of nuclear capacity by 2047. He proposed a G20 Clean Cooking Partnership, critical mineral recycling centres in the Global South and a grid equipment supply chain plan, saying India aims to double transformer making capacity by 2028-29.",
-          "why_it_matters": "Foreign money and technology are key to India's plan to scale nuclear power more than tenfold.",
-          "importance": 3,
+          "why_it_matters": "Strong demand supports growth, but faster price rises could keep the RBI cautious on rates.",
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-16T04:25:00+05:30",
-          "tags": [
-            "G20",
-            "Nuclear power",
-            "Energy"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-invites-g20-nations-to-participate-in-indias-nuclear-power-sector/"
-            }
-          ],
+          "verified": true,
+          "note": "Release time taken as the usual 10:30 AM IST.",
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "NIFTY ENERGY",
-              "level": "low",
+              "on": "india_economy",
+              "level": "medium",
               "dir": "up",
-              "why": "A push for foreign investment in nuclear and grid equipment supports power-sector spending."
+              "why": "Faster growth in orders, output and hiring across factories and services."
+            }
+          ],
+          "id": "indian-flash-pmi-december-2026-12-16",
+          "headline": "India's private sector grows at a 7-month high in December, flash PMI shows",
+          "summary": "The HSBC flash composite PMI rose to 58.2 from 56.6, its highest since May and above the 56.5 Reuters poll median. Manufacturing PMI hit a 10-month high of 56.5 and services rose to 57.6. New orders and export orders picked up, but output prices rose at a four-month high.",
+          "importance": 4,
+          "published_at": "2026-12-16T10:30:00+05:30",
+          "tags": [
+            "PMI",
+            "Economy",
+            "HSBC"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
             }
           ]
         },
         {
-          "id": "indian-sebi-demat-dormancy-2026-12-15",
-          "headline": "SEBI proposes letting demat accounts stay active for 24 months before going dormant",
-          "summary": "SEBI has proposed raising the inactivity period before a demat account is marked dormant from 12 to 24 months. Debits would be frozen only after five years of inactivity and a prior notice, and zero-balance accounts with no linked trading account would be closed after seven years. Public comments are open until January 4, 2027.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-15T21:57:00+05:30",
+          "verified": true,
+          "note": "Al Jazeera says eight bodies recovered and 10 being brought up; All India Radio says 17 recovered. Both give 18 dead.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T052050Z_752523834_RC2S8PAM6TOH_RTRMADP_3_INDIA-BLAST-MINE-1797401476.jpg?resize=1920%2C1440",
+            "credit": "Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+            "alt": "Relatives wait outside the Chinakuri coal mine in West Bengal"
+          },
+          "impact": [],
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Asansol mine blast death toll rises to 18; Army joins rescue",
+          "summary": "Update: 18 people are now confirmed dead after Sunday's explosion at Eastern Coalfields' Chinakuri No 3 mine, with 17 bodies recovered. Coal Minister G. Kishan Reddy said Army teams have been deployed and Australian experts are coming to help. Toxic gas inside the mine is slowing the search, and rescuers say hopes of finding survivors are slim.",
+          "importance": 3,
+          "published_at": "2026-12-16T10:47:00+05:30",
           "tags": [
-            "SEBI",
-            "Demat",
-            "Investors"
+            "Coal mine",
+            "West Bengal",
+            "Rescue"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/sebi-proposes-extending-demat-account-dormancy-period-from-12-to-24-months/"
+              "url": "https://newsonair.gov.in/death-toll-in-west-bengal-coal-mine-explosion-rises-to-eight-army-team-and-australian-experts-to-assist-rescue-operation/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "indian-lpg-10kg-composite-cylinder-2026-12-16",
+          "headline": "Oil companies launch cheaper 10-kg composite LPG cylinders for homes",
+          "summary": "State oil marketing companies now offer 10-kg composite LPG cylinders at market prices for household users. In Delhi a refill costs about Rs 1,096, around Rs 583 less than the 10-kg free-trade LPG option, with a one-time deposit of Rs 3,000 per cylinder.",
+          "importance": 2,
+          "published_at": "2026-12-16T12:59:00+05:30",
+          "tags": [
+            "LPG",
+            "Oil companies"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/omcs-introduce-10-kg-composite-lpg-cylinders-for-domestic-consumers-at-market-determined-prices/"
+            }
+          ]
         }
       ]
     },
@@ -382,68 +504,38 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-dow-erases-2026-gains-2026-12-15",
-          "headline": "Dow drops 786 points and wipes out its 2026 gain; Nvidia hits lowest since May 2025",
-          "summary": "The Dow fell 1.6% to 47,714, the S&P 500 lost 1.3% to 6,893 and the Nasdaq slid about 0.9%, after all three reversed early gains for a second day. All 11 S&P sectors fell, led by energy, materials and industrials. Nvidia dropped 3.6% to about $119, while Oracle rose almost 10% after strong results. Hot core producer prices and New York Fed chief John Williams saying more hikes may be needed in 2027 added to AI worries.",
-          "why_it_matters": "The Dow is now down 0.7% for the year and the S&P 500 up only 0.7%, so fear of Fed hikes and an AI bust is driving global risk-off moves.",
-          "importance": 5,
-          "lead": true,
+          "why_it_matters": "A rebound would ease pressure on Indian IT stocks, but a strong retail sales number could add to Fed rate-hike fears.",
+          "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-15T18:05:00-05:00",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "medium",
+              "dir": "up",
+              "why": "Futures rose before the open, led by tech."
+            }
+          ],
+          "id": "us-futures-rebound-2026-12-16",
+          "headline": "US stock futures bounce after Tuesday's sell-off; retail sales due",
+          "summary": "S&P 500 futures were up about 0.6% and Nasdaq-100 futures about 1% early on Wednesday, after the Dow lost 1.6% on Tuesday. Oracle closed almost 10% higher on Tuesday after its results. November retail sales are due at 8:30 AM New York time (7 PM IST).",
+          "importance": 3,
+          "published_at": "2026-12-16T02:17:00-05:00",
           "tags": [
-            "Dow",
-            "S&P 500",
-            "Nvidia",
-            "Fed"
+            "Futures",
+            "Wall Street",
+            "Retail sales"
           ],
           "sources": [
-            {
-              "name": "UPI",
-              "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
-            },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
-            }
-          ],
-          "image": {
-            "url": "https://s.yimg.com/lo/mysterio/api/4b2e483cc80975a59dc6051c2d60d57dc8b99390552500e17165e8d2ba29e796/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F53634d00-991d-4c04-8826-90a2259089c9",
-            "credit": "Yahoo Finance",
-            "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
-            "alt": "People walk past the New York Stock Exchange beside a Christmas tree on a wet day"
-          },
-          "impact": [
-            {
-              "on": "index",
-              "detail": "DOW JONES",
-              "level": "high",
-              "dir": "down",
-              "why": "Fell 786 points, its fifth straight loss, and turned negative for 2026."
-            },
-            {
-              "on": "index",
-              "detail": "S&P 500",
-              "level": "high",
-              "dir": "down",
-              "why": "Lost 1.3% with every sector lower on AI and rate-hike fears."
-            },
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "down",
-              "why": "Nvidia fell 3.6% to its lowest close since May 2025."
-            },
-            {
-              "on": "rates",
-              "level": "low",
-              "dir": "up",
-              "why": "Williams said more Fed hikes may be needed in 2027."
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
             }
           ]
         }
@@ -452,55 +544,128 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "PTI gives Tuesday's close as 91.99; Business Standard earlier reported 92.00.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "A firmer dollar and weak stocks nudged the rupee slightly lower."
+            }
+          ],
+          "id": "forex-rupee-midday-2026-12-16",
+          "headline": "Rupee holds near 92 per dollar as the dollar firms",
+          "summary": "The rupee opened at 91.90, slipped to 92.10 in early trade and was near 92.02 around 1:30 PM IST, a day after closing at a nine-month high. The dollar index rose about 0.35% to 106.1. Traders said foreign inflows and the India-US trade deal limited the rupee's fall.",
+          "importance": 3,
+          "published_at": "2026-12-16T10:23:00+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Dollar"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard (PTI)",
+              "url": "https://www.business-standard.com/finance/news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-during-early-trade-126121600231_1.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            },
+            {
+              "name": "Trade Brains",
+              "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Softer inflation weakens the case for a BoE hike tomorrow, which weighs on the pound.",
+          "lead": false,
+          "verified": true,
+          "note": "CNBC says markets still price a near 80% chance of a BoE hike on Thursday.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "GBP/USD",
+              "level": "medium",
+              "dir": "down",
+              "why": "Inflation came in below forecast a day before the BoE decision."
+            }
+          ],
+          "id": "forex-uk-cpi-november-2026-12-16",
+          "headline": "UK inflation stays at 3.6% in November, below forecasts; pound slips",
+          "summary": "UK consumer prices rose 3.6% in the year to November, the same as October and below the 3.7% forecast, the ONS said; motor fuels pulled the rate down. The pound fell about 0.5% to near $1.278. The Bank of England decides on rates on Thursday.",
+          "importance": 3,
+          "published_at": "2026-12-16T07:00:00+00:00",
+          "tags": [
+            "UK",
+            "Inflation",
+            "Pound",
+            "BoE"
+          ],
+          "sources": [
+            {
+              "name": "ONS",
+              "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-oil-four-month-low-2026-12-15",
-          "headline": "Oil settles at its lowest since early August as 2027 glut fears grow",
-          "summary": "WTI settled at $76.08 a barrel and Brent near $83, both down about 1.9% and at their lowest closes since early August. Traders focused on expected surplus supply in 2027 over fresh tanker incidents near Hormuz, and selling across global markets added pressure.",
-          "why_it_matters": "Cheaper crude eases India's import bill and inflation, which is above the RBI's 6% limit.",
-          "importance": 4,
+          "why_it_matters": null,
           "lead": false,
           "verified": true,
-          "note": "Brent settle of $83.17 from The Private Banker; Yahoo Finance shows a lower front-month level, so Brent is left out of the snapshot.",
-          "published_at": "2026-12-15T18:04:49-05:00",
-          "tags": [
-            "Oil",
-            "Brent",
-            "WTI"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "The Private Banker",
-              "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/CL%3DF"
-            }
-          ],
+          "note": "Prices from Yahoo Finance (COMEX futures) and Trade Brains (MCX).",
           "image": null,
           "impact": [
             {
-              "on": "oil",
-              "detail": "Brent",
+              "on": "gold",
               "level": "medium",
               "dir": "down",
-              "why": "Expected 2027 surplus outweighs Gulf shipping risks."
+              "why": "Gold lost about 1% as the dollar firmed."
             },
             {
-              "on": "india_economy",
-              "level": "low",
-              "dir": "up",
-              "why": "Lower crude helps India's import bill and inflation."
+              "on": "silver",
+              "level": "medium",
+              "dir": "down",
+              "why": "Silver fell nearly 2%, extending recent selling."
+            }
+          ],
+          "id": "commodities-gold-silver-slide-2026-12-16",
+          "headline": "Gold and silver fall over 1% as the dollar strengthens",
+          "summary": "US gold futures fell about 1.1% to $3,697 an ounce and silver about 1.8% to $42.55 by midday in India. On MCX, gold futures were down nearly 1% at Rs 1,25,948 per 10 grams. The dollar index was up about 0.35%.",
+          "importance": 3,
+          "published_at": "2026-12-16T13:24:00+05:30",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "Trade Brains",
+              "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-16-december-gift-nifty-signals-weak-opening-maruti-suzuki-nykaa-and-power-grid-in-focus-12913198"
             }
           ]
         }
@@ -511,94 +676,57 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-iran-break-us-blockade-2026-12-16",
-          "headline": "Iran says moves to break the US naval blockade are underway",
-          "summary": "Iran's security chief Mohsen Rezaei says steps to break and neutralise the US naval blockade have begun and that the armed forces have orders for next steps on a set timeline. The IRGC says Washington is pushing tanker owners to take risks it helped create. The US blockade answers Iran's closure of the Strait of Hormuz.",
-          "why_it_matters": "Any clash over the blockade would threaten oil and LNG flows through Hormuz, which India relies on.",
-          "importance": 4,
+          "why_it_matters": "It is Baghdad's biggest step yet against a powerful Iran-backed group while the US-Iran conflict continues.",
           "lead": false,
           "verified": false,
-          "note": "Claim by Iran's officials and IRGC; not independently confirmed. Single source: Al Jazeera.",
+          "note": "Single source: Al Jazeera (citing the Iraqi PM's military spokesperson).",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T060019Z_2095918883_RC2NROAMHO9O_RTRMADP_3_IRAQ-ZAIDI-MILITIA-1797375341.jpg?resize=1920%2C1440",
+            "credit": "Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+            "alt": "Armed Popular Mobilisation Forces fighters stand on a road in Iraq"
+          },
+          "impact": [],
+          "id": "world-iraq-disbands-kataib-hezbollah-brigades-2026-12-16",
+          "headline": "Iraq's PM orders three Kataib Hezbollah-linked brigades to disband",
+          "summary": "Iraqi Prime Minister Ali al-Zaidi ordered three Popular Mobilisation Forces brigades and a command linked to Iran-backed Kataib Hezbollah to disband and hand weapons, vehicles and buildings to the state. They have 72 hours to move to camps in Balad, al-Khalis and Karbala.",
+          "importance": 3,
           "published_at": "2026-12-16T00:00:00+03:00",
           "tags": [
-            "Iran",
-            "US",
-            "Hormuz",
-            "Blockade"
+            "Iraq",
+            "Kataib Hezbollah",
+            "Iran"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2KP3HA__v2__HighRes__TopshotIranUsIsraelWar-1797372511.jpg?resize=1920%2C1440",
-            "credit": "Razieh Poudat/ISNA/AFP",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
-            "alt": "A person walks on the beach at Bandar Abbas at sunset with ships in the Strait of Hormuz behind"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Threats against the blockade keep a risk premium on Gulf supply."
+              "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
             }
           ]
         },
         {
-          "id": "world-g20-doral-declaration-2026-12-15",
-          "headline": "G20 ends in Miami with the Doral Declaration; Brazil declines to sign",
-          "summary": "G20 leaders adopted the Doral Declaration on growth, lighter regulation and 'energy abundance', calling for safe shipping through Hormuz, Bab al-Mandab and the Black Sea. It also welcomed over $2.5 billion pledged against Ebola. Brazil did not sign. The UK hosts in 2027, then South Korea, Mexico and Saudi Arabia.",
           "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-16T04:25:00+05:30",
-          "tags": [
-            "G20",
-            "Trump",
-            "Energy"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/g20-leaders-adopt-doral-declaration-on-economic-growth-and-energy-abundance/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-russia-ukraine-prisoner-swap-2026-12-15",
-          "headline": "Russia and Ukraine swap 500 prisoners each, the largest exchange of the war",
-          "summary": "Russia's defence ministry said 500 servicemen from each side were exchanged in Belarus, and President Zelenskyy said 500 Ukrainians were coming home. The US and the UAE mediated. Trump says the full deal he agreed with Putin will free 3,404 prisoners in total.",
-          "why_it_matters": null,
-          "importance": 3,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (both governments confirmed the swap).",
-          "published_at": "2026-12-15T00:00:00+03:00",
+          "note": "Claim by Pakistan's military; reported by Al Jazeera, not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "id": "world-balochistan-highway-attack-2026-12-16",
+          "headline": "Pakistan's military says separatists killed 10 civilians in Balochistan",
+          "summary": "Pakistan's military says separatist fighters opened fire on vehicles on the coastal highway near Pasni, killing 10 civilians, after a failed attack in the town. The Balochistan Liberation Front said it attacked navy and coastguard offices. Pakistan's interior minister blamed groups it says India backs; India denies any role.",
+          "importance": 2,
+          "published_at": "2026-12-16T00:00:00+05:00",
           "tags": [
-            "Russia",
-            "Ukraine",
-            "Prisoners"
+            "Pakistan",
+            "Balochistan",
+            "India"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+              "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
@@ -607,38 +735,34 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-novartis-khondaya-sjogrens-2026-12-15",
-          "headline": "FDA approves Novartis's Khondaya, the first targeted drug for severe Sjögren's",
-          "summary": "The FDA approved Khondaya (ianalumab), an antibody that removes B cells and blocks a signal they need, for adults with severe Sjögren's disease, an autoimmune illness that dries the eyes and mouth. It is the first targeted US treatment for the disease, though the label covers only severe cases. Novartis has also filed in Europe, China and Japan.",
-          "why_it_matters": null,
-          "importance": 3,
+          "why_it_matters": "It is the first approved test to screen for many cancers with one blood draw, which could widen insurance coverage.",
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-15T00:00:00+01:00",
+          "image": null,
+          "impact": [],
+          "id": "built-grail-galleri-fda-2026-12-15",
+          "headline": "FDA approves Grail's Galleri, the first blood test to screen for many cancers",
+          "summary": "The US FDA approved Grail's Galleri, a prescription blood test that looks for DNA signals of dozens of cancers in adults aged 50 and over and points to where in the body the cancer may be. Approval was based on studies of more than 175,000 adults. It is meant to be used alongside, not instead of, regular screening.",
+          "importance": 4,
+          "published_at": "2026-12-15T00:00:00-05:00",
           "tags": [
-            "Novartis",
-            "FDA",
-            "Drug approval"
+            "Health",
+            "Diagnostics",
+            "FDA"
           ],
           "sources": [
             {
-              "name": "Novartis",
-              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease"
+              "name": "FDA",
+              "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
             },
             {
-              "name": "Fierce Pharma",
-              "url": "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch"
-            }
-          ],
-          "image": null,
-          "impact": [
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/united-states-fda-approves-first-blood-test-to-screen-for-signals-of-dozens-of-cancers-in-adults-aged-50-and-above/"
+            },
             {
-              "on": "company",
-              "detail": "Novartis",
-              "level": "low",
-              "dir": "up",
-              "why": "First US approval opens a new market for its Sjögren's drug."
+              "name": "AACR",
+              "url": "https://www.aacr.org/blog/2026/12/15/breaking-news-cancer-blood-test-galleri-is-approved-by-the-fda/"
             }
           ]
         }
@@ -647,32 +771,6 @@
   ],
   "weekend_special": null,
   "forex_results": [
-    {
-      "country": "GBP",
-      "title": "Unemployment Rate",
-      "date": "2026-12-15T02:00:00-05:00",
-      "impact": "High",
-      "actual": "4.7%",
-      "vs_forecast": "worse",
-      "why": "Joblessness rose above the 4.6% forecast, which weakens the case for more BoE hikes; negative for GBP.",
-      "source": {
-        "name": "ONS",
-        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
-      }
-    },
-    {
-      "country": "GBP",
-      "title": "Average Earnings Index 3m/y",
-      "date": "2026-12-15T02:00:00-05:00",
-      "impact": "Medium",
-      "actual": "3.3%",
-      "vs_forecast": "worse",
-      "why": "Total pay growth slowed to 3.3%, below the 3.4% forecast; softer wages are negative for GBP.",
-      "source": {
-        "name": "ONS",
-        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
-      }
-    },
     {
       "country": "USD",
       "title": "Core PPI m/m",
@@ -698,6 +796,19 @@
         "name": "CNBC",
         "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
       }
+    },
+    {
+      "country": "GBP",
+      "title": "CPI y/y",
+      "date": "2026-12-16T02:00:00-05:00",
+      "impact": "High",
+      "actual": "3.6%",
+      "vs_forecast": "worse",
+      "why": "Inflation held at 3.6%, below the 3.7% forecast, cutting the case for a BoE hike; negative for GBP.",
+      "source": {
+        "name": "ONS",
+        "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+      }
     }
   ],
   "week_ahead": [
@@ -709,15 +820,11 @@
           "section": "us"
         },
         {
-          "text": "UK CPI for November",
-          "section": "forex"
-        },
-        {
           "text": "Flash PMIs for the euro zone and UK",
           "section": "forex"
         },
         {
-          "text": "India-EU free trade agreement to be signed in Brussels",
+          "text": "India-EU free trade agreement signing in Brussels",
           "section": "indian"
         }
       ]
