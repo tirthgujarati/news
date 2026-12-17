@@ -1,78 +1,78 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-17-midday",
+  "edition_id": "2026-12-17-evening",
   "date": "2026-12-17",
-  "slot": "midday",
-  "title": "Thursday Midday Edition",
-  "generated_at": "2026-12-17T13:40:47+05:30",
+  "slot": "evening",
+  "title": "Thursday Evening Edition",
+  "generated_at": "2026-12-17T20:42:24+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,612.70",
-      "change": "-0.21%",
+      "value": "25,660.25",
+      "change": "-0.03%",
       "dir": "down",
-      "as_of": "2026-12-17T13:39:21+05:30",
+      "as_of": "2026-12-17T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "83,438.92",
-      "change": "-0.12%",
-      "dir": "down",
-      "as_of": "2026-12-17T13:24:21+05:30",
+      "value": "83,586.55",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-17T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "63,570.50",
-      "change": "+0.51%",
+      "value": "63,579.75",
+      "change": "+0.52%",
       "dir": "up",
-      "as_of": "2026-12-17T13:39:21+05:30",
+      "as_of": "2026-12-17T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
       }
     },
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,550.05",
-      "change": "-0.07%",
+      "value": "28,552.80",
+      "change": "-0.06%",
       "dir": "down",
-      "as_of": "2026-12-17T13:39:21+05:30",
+      "as_of": "2026-12-17T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
       }
     },
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,097.60",
-      "change": "+0.37%",
+      "value": "62,106.75",
+      "change": "+0.39%",
       "dir": "up",
-      "as_of": "2026-12-17T13:39:21+05:30",
+      "as_of": "2026-12-17T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+        "name": "DSIJ",
+        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
       }
     },
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "6,974.08",
-      "change": "+1.17%",
+      "value": "7,130.23",
+      "change": "+2.24%",
       "dir": "up",
-      "as_of": "2026-12-16T16:00:00-05:00",
+      "as_of": "2026-12-17T10:10:35-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "26,252.68",
-      "change": "+2.04%",
+      "value": "27,068.40",
+      "change": "+3.11%",
       "dir": "up",
-      "as_of": "2026-12-16T16:00:00-05:00",
+      "as_of": "2026-12-17T10:10:31-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "47,916.42",
-      "change": "+0.43%",
+      "value": "48,537.92",
+      "change": "+1.30%",
       "dir": "up",
-      "as_of": "2026-12-16T16:00:00-05:00",
+      "as_of": "2026-12-17T10:10:36-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,34 +105,22 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,606.77",
-      "change": "+0.82%",
+      "value": "2,642.69",
+      "change": "+1.38%",
       "dir": "up",
-      "as_of": "2026-12-16T16:00:00-05:00",
+      "as_of": "2026-12-17T09:55:35-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,080.50",
-      "change": "+0.68%",
-      "dir": "up",
-      "as_of": "2026-12-17T07:59:21+00:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "4.90%",
-      "change": "+1.14%",
+      "value": "4.98%",
+      "change": "+1.63%",
       "dir": "up",
-      "as_of": "2026-12-16T14:59:55-05:00",
+      "as_of": "2026-12-17T08:55:35-06:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -141,10 +129,10 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.29",
-      "change": "+0.23%",
+      "value": "92.28",
+      "change": "+0.30%",
       "dir": "up",
-      "as_of": "2026-12-17T08:09:22+00:00",
+      "as_of": "2026-12-17T14:21:08+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/INR%3DX"
@@ -153,10 +141,10 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "98.55",
-      "change": "+0.29%",
-      "dir": "up",
-      "as_of": "2026-12-17T08:09:23+00:00",
+      "value": "98.69",
+      "change": "-0.23%",
+      "dir": "down",
+      "as_of": "2026-12-17T14:50:46+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0681",
-      "change": "+0.06%",
-      "dir": "up",
-      "as_of": "2026-12-17T08:08:42+00:00",
+      "value": "1.0699",
+      "change": "-0.56%",
+      "dir": "down",
+      "as_of": "2026-12-17T15:09:41+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2760",
-      "change": "+0.02%",
-      "dir": "flat",
-      "as_of": "2026-12-17T08:08:42+00:00",
+      "value": "1.2726",
+      "change": "-0.89%",
+      "dir": "down",
+      "as_of": "2026-12-17T15:09:41+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.15",
-      "change": "+0.00%",
-      "dir": "flat",
-      "as_of": "2026-12-17T08:09:24+00:00",
+      "value": "161.49",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2026-12-17T15:10:38+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.49",
-      "change": "-0.12%",
+      "value": "106.37",
+      "change": "-0.23%",
       "dir": "down",
-      "as_of": "2026-12-17T07:59:24+00:00",
+      "as_of": "2026-12-17T10:00:37-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +213,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,699.9",
-      "change": "+1.68%",
+      "value": "$3,685.5",
+      "change": "+1.28%",
       "dir": "up",
-      "as_of": "2026-12-17T07:59:20+00:00",
+      "as_of": "2026-12-17T10:00:37-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,22 +225,34 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.34",
-      "change": "+3.75%",
+      "value": "$43.52",
+      "change": "+5.16%",
       "dir": "up",
-      "as_of": "2026-12-17T07:59:01+00:00",
+      "as_of": "2026-12-17T10:00:33-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
       }
     },
     {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "$86.85",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-17T10:00:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$79.82",
-      "change": "+1.89%",
+      "value": "$80.45",
+      "change": "+2.69%",
       "dir": "up",
-      "as_of": "2026-12-17T07:59:07+00:00",
+      "as_of": "2026-12-17T10:00:39-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$44,950",
-      "change": "+2.20%",
+      "value": "$45,683",
+      "change": "+3.85%",
       "dir": "up",
-      "as_of": "2026-12-17T08:09:15+00:00",
+      "as_of": "2026-12-17T15:10:38+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,80 +277,33 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-reliance-ongc-repsol-venezuela-2026-12-17",
-          "headline": "Reliance, ONGC Videsh and Repsol sign deal to develop a Venezuelan oil block",
-          "summary": "Reliance Industries, ONGC Videsh and Spain's Repsol will each hold a one-third stake in the Carabobo 1 Centro Norte block in Venezuela's Orinoco belt, under a contract signed with state oil firm PDVSA in Caracas. They aim to lift output from about 7,000 barrels a day to 210,000 in phases. Venezuela's interim President Delcy Rodríguez put the long-term investment at about $7.5 billion.",
-          "why_it_matters": "It is Reliance's return to producing oil abroad and gives India a direct stake in heavy crude that its refineries already buy.",
+          "id": "indian-close-flat-it-sixth-day-2026-12-17",
+          "headline": "Sensex and Nifty end flat after recovering from 3-week lows; IT falls again",
+          "summary": "The Nifty 50 closed 6 points lower at 25,660 and the Sensex 49 points higher at 83,587, after both bounced over 200 and 600 points from three-week lows hit in the morning. Nifty IT fell 2.1%, its sixth losing day, led by Infosys (-2.9%) and TCS (-2.6%). ICICI Bank, ITC and Bharti Airtel led the recovery, and Nifty Pharma rose 1.4%.",
+          "why_it_matters": "Banks and pharma held the market up while IT keeps sliding, even as Wall Street's tech shares rally.",
           "importance": 4,
           "lead": true,
           "verified": true,
-          "note": "The $7.5 billion figure is Venezuela's estimate, cited by Business Standard from Reuters.",
-          "published_at": "2026-12-17T10:22:12+05:30",
-          "tags": [
-            "Reliance",
-            "ONGC",
-            "Venezuela",
-            "Oil"
-          ],
-          "sources": [
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/companies/news/reliance-enters-venezuela-oil-production-with-ongc-repsol-in-new-pact-126121700232_1.html"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/reliance-ongc-videsh-repsol-target-210000-barrels-per-day-oil-production-at-venezuela-block20261217085650/"
-            }
-          ],
-          "image": {
-            "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/17/thumb/fitandfill/1200X628/1797482977-2879.jpg",
-            "credit": "Reliance Industries",
-            "source_url": "https://www.business-standard.com/companies/news/reliance-enters-venezuela-oil-production-with-ongc-repsol-in-new-pact-126121700232_1.html",
-            "alt": "Officials from Reliance, PDVSA and partners hold signed contract folders at the ceremony in Caracas"
-          },
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Reliance",
-              "symbol": "RELIANCE",
-              "level": "medium",
-              "dir": "up",
-              "why": "A one-third stake in a block targeted to grow from 7,000 to 210,000 barrels a day."
-            },
-            {
-              "on": "company",
-              "detail": "ONGC",
-              "symbol": "ONGC",
-              "level": "low",
-              "dir": "up",
-              "why": "Its overseas arm ONGC Videsh takes a one-third stake in the new block."
-            }
-          ]
-        },
-        {
-          "id": "indian-midday-it-drags-psu-banks-gain-2026-12-17",
-          "headline": "Sensex and Nifty swing near flat by midday as IT drags and PSU banks gain",
-          "summary": "Indian shares opened lower for a third straight day, with the Sensex down about 525 points at 10 AM, then recovered most losses. At about 1:40 PM the Nifty 50 was 0.2% lower at 25,613 and the Sensex 0.1% lower near 83,439. Nifty IT fell about 1.4% with Infosys among the top losers, while the PSU Bank index rose about 1.1% and the Nifty Midcap 100 about 0.4%.",
-          "why_it_matters": "IT shares keep falling even after Wednesday's tech rally on Wall Street, while banks and mid-sized firms hold the market up.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Index levels at 1:40 PM from Yahoo Finance; Business Standard's 1 PM update had the Sensex up 0.07%.",
-          "published_at": "2026-12-17T13:00:00+05:30",
+          "note": "Business Today listed TCS and Infosys among gainers; DSIJ's stock data and the Nifty IT fall show them as top losers, so we used DSIJ.",
+          "published_at": "2026-12-17T16:05:00+05:30",
           "tags": [
             "Sensex",
             "Nifty",
             "IT",
-            "PSU banks"
+            "Infosys"
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
+            },
+            {
+              "name": "PTI (via Metro Vaartha)",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-settles-15-paise-lower-at-9228-against-us-dollar"
             }
           ],
           "image": null,
@@ -360,92 +313,79 @@
               "detail": "NIFTY IT",
               "level": "medium",
               "dir": "down",
-              "why": "Nifty IT fell about 1.4% by midday, extending its losing run.",
+              "why": "Nifty IT fell 2.1% for a sixth straight losing session.",
               "companies": [
                 {
                   "symbol": "INFY",
                   "name": "Infosys",
                   "level": "medium",
                   "dir": "down",
-                  "why": "Among the top Nifty 50 losers at 1 PM, per Business Standard.",
+                  "why": "Fell 2.9%, the biggest drag on the Nifty 50.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell 2.6%, the second-biggest drag on the Nifty 50.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCLTech",
+                  "level": "low",
+                  "dir": "down",
+                  "why": "Fell about 2%.",
                   "basis": "direct"
                 }
               ]
             },
             {
               "on": "index",
-              "detail": "PSU BANK",
+              "detail": "BANK NIFTY",
               "level": "low",
               "dir": "up",
-              "why": "The PSU Bank index bounced about 1% after an 8% fall from its November high.",
+              "why": "Bank Nifty rose 0.5% after a 1.3% fall the day before.",
               "companies": [
                 {
-                  "symbol": "SBIN",
-                  "name": "SBI",
+                  "symbol": "ICICIBANK",
+                  "name": "ICICI Bank",
                   "level": "low",
                   "dir": "up",
-                  "why": "Among the top PSU bank movers on Thursday morning, per Business Standard.",
-                  "basis": "direct"
-                },
-                {
-                  "symbol": "BANKBARODA",
-                  "name": "Bank of Baroda",
-                  "level": "low",
-                  "dir": "up",
-                  "why": "Also among the top PSU bank movers, per Business Standard.",
+                  "why": "Rose 1.6%, the biggest support to the Nifty 50.",
                   "basis": "direct"
                 }
               ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY PHARMA",
+              "level": "low",
+              "dir": "up",
+              "why": "Nifty Pharma rose 1.4%, the best sector of the day."
             }
           ]
         },
         {
-          "id": "indian-chinakuri-mine-toll-33-2026-12-17",
-          "headline": "Chinakuri coal mine death toll rises to 33 as rescuers go deeper",
-          "summary": "The death toll at the Chinakuri No. 3 underground mine in Asansol, West Bengal, has risen to 33, All India Radio reports, and 15 more bodies have been located inside. Eastern Coalfields says fresh air and phone lines now reach deeper sections. Coal Minister G. Kishan Reddy reviewed the rescue in Kolkata.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "Update: the toll was 18 in our 16 December midday edition.",
-          "published_at": "2026-12-17T00:00:00+05:30",
-          "tags": [
-            "Mine accident",
-            "West Bengal",
-            "Coal"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rescue-and-recovery-operations-continue-at-chinakuri-mine-in-west-bengal-death-toll-rises-to-33/"
-            },
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/india-news/bengal-mine-rescue-advances-but-expert-warns-against-rushing-operation-126121700479_1.html"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "indian-sebi-demat-dormancy-2026-12-17",
-          "headline": "SEBI proposes letting demat accounts go 24 months before turning dormant",
-          "summary": "SEBI proposed extending the dormancy period for demat accounts from 12 to 24 months, freezing debits in accounts unused for five years after a notice, and closing zero-balance accounts with no linked trading account after seven years. Comments are open until 4 January 2027.",
+          "id": "indian-arun3-hydro-lender-pact-2026-12-17",
+          "headline": "India and Nepal sign a lenders' pact for the 900 MW Arun-3 hydropower project",
+          "summary": "Nepal's Investment Board, SJVN's Arun-3 Power Development Company and the project's lenders signed a three-way agreement for the 900 MW Arun-3 plant. Nepal says the pact protects lenders and should help raise money from global lenders to finish the project.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-17T00:00:00+05:30",
+          "published_at": "2026-12-17T17:51:00+05:30",
           "tags": [
-            "SEBI",
-            "Demat",
-            "Investors"
+            "Nepal",
+            "Hydropower",
+            "SJVN"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/sebi-proposes-extending-demat-account-dormancy-period-from-12-to-24-months/"
+              "url": "https://newsonair.gov.in/india-and-nepal-sign-landmark-agreement-for-900-mw-arun-3-hydropower-project/"
             }
           ],
           "image": null,
@@ -458,38 +398,89 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-futures-micron-results-2026-12-17",
-          "headline": "Nasdaq 100 futures up about 1% before Micron results and BoE, ECB decisions",
-          "summary": "US stock futures extended gains in Asian and European hours: S&P 500 futures were up about 0.7% and Nasdaq 100 futures about 1.1% by 8 AM GMT, against 0.4% earlier. Jobless claims and the Philadelphia Fed survey come at 7 PM IST, and Micron reports after the close.",
-          "why_it_matters": "Micron's results will test whether Wednesday's chip-led rally can last.",
-          "importance": 3,
+          "id": "us-open-chip-rally-nvidia-2026-12-17",
+          "headline": "Wall Street opens sharply higher; Nasdaq 100 up 3% as Nvidia jumps",
+          "summary": "By 10:10 AM New York time the S&P 500 was up 2.2%, the Nasdaq 100 3.1% and the Dow 1.3%, a second day of chip-led gains. Nvidia rose about 7% to 9%, with AMD and Intel also higher, ahead of Micron's results after the close. Weekly jobless claims fell to 181,000, well below the 195,000 expected, while the Philadelphia Fed factory index slipped to 2.3.",
+          "why_it_matters": "A strong US tech rebound has not yet helped Indian IT shares, which fell for a sixth day.",
+          "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Update: futures gains widened since the morning edition.",
-          "published_at": "2026-12-17T02:49:00-05:00",
+          "note": "Index levels from Yahoo Finance at about 10:10 AM ET; not closing levels.",
+          "published_at": "2026-12-17T09:30:00-05:00",
           "tags": [
-            "US futures",
-            "Micron",
-            "Nasdaq"
+            "S&P 500",
+            "Nasdaq",
+            "Nvidia",
+            "Jobless claims"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/NQ%3DF"
+              "name": "Benzinga",
+              "url": "https://benzinga.com/markets/market-summary/26/12/64245328/nasdaq-surges-2-us-initial-jobless-claims-decline"
             }
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "US FUTURES",
-              "level": "medium",
+              "detail": "NASDAQ 100",
+              "level": "high",
               "dir": "up",
-              "why": "Nasdaq 100 futures were up about 1.1% before the US open."
+              "why": "Chip stocks led a 3% jump in the first 40 minutes of trade."
+            },
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "high",
+              "dir": "up",
+              "why": "Shares rose about 7% to 9% at the open."
+            },
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "up",
+              "why": "Low jobless claims point to a tight job market; the 10-year yield rose to about 4.98%."
+            }
+          ]
+        },
+        {
+          "id": "us-lutnick-hearing-nvidia-smuggling-2026-12-17",
+          "headline": "Lutnick says Megaspeed executive Alice Huang will be indicted 'very soon'",
+          "summary": "Commerce Secretary Howard Lutnick faced the Senate Banking Committee over Nvidia chips smuggled to China through Singapore's Megaspeed. Senators asked why Commerce only blacklisted Megaspeed in November; Lutnick rejected claims of a delay and said he expects Huang and her spouse to be charged. Democratic Sen. Andy Kim said Lutnick should resign or be fired.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "The expected indictments are Lutnick's claim; no charges had been filed at the time of the hearing.",
+          "published_at": "2026-12-17T10:05:00-05:00",
+          "tags": [
+            "Lutnick",
+            "Nvidia",
+            "Export controls",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "low",
+              "dir": "mixed",
+              "why": "The probe keeps chip-export rules to China in the spotlight."
             }
           ]
         }
@@ -500,24 +491,82 @@
       "title": "Forex",
       "stories": [
         {
-          "id": "forex-rupee-slips-92-41-2026-12-17",
-          "headline": "Rupee slips 28 paise to 92.41 per dollar in early trade, then steadies near 92.29",
-          "summary": "The rupee opened at 92.30 and touched 92.41 per dollar, 28 paise weaker than Wednesday's 92.13 close, PTI reports, on higher oil prices, a firm dollar and weak Indian shares. By about 1:40 PM it was near 92.29 per dollar. A Mirae Asset Sharekhan analyst sees a 92.08 to 92.60 range for the day.",
-          "why_it_matters": "A weaker rupee raises India's import bill, especially for oil.",
-          "importance": 4,
+          "id": "forex-ecb-hikes-boe-holds-2026-12-17",
+          "headline": "ECB raises rates to 2.75%; Bank of England surprises by holding at 4%",
+          "summary": "The ECB raised all three key rates by a quarter point, taking the deposit rate to 2.75% from December 23, as energy-driven inflation stays high. The Bank of England kept its rate at 4% in a 5-4 vote when markets expected a hike, though it said a rise in February is possible. The pound fell about 0.9% to $1.273 and the euro about 0.6% to $1.070.",
+          "why_it_matters": "Weaker euro and pound keep the dollar strong, which adds pressure on the rupee.",
+          "importance": 5,
           "lead": false,
           "verified": true,
-          "note": "Early-trade figures are PTI's; the 1:40 PM rate is Yahoo Finance's.",
-          "published_at": "2026-12-17T10:36:34+05:30",
+          "note": null,
+          "published_at": "2026-12-17T14:15:00+01:00",
           "tags": [
-            "Rupee",
-            "USD/INR",
-            "Crude oil"
+            "ECB",
+            "Bank of England",
+            "Euro",
+            "Pound"
           ],
           "sources": [
             {
-              "name": "DT Next (PTI)",
-              "url": "https://www.dtnext.in/news/business/rupee-falls-28-paise-to-9241-against-us-dollar-in-early-trade"
+              "name": "ECB",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+            },
+            {
+              "name": "Bank of England",
+              "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+            },
+            {
+              "name": "AP (via Investment Executive)",
+              "url": "https://www.investmentexecutive.com/news/economy/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/"
+            },
+            {
+              "name": "Morningstar",
+              "url": "https://global.morningstar.com/en-gb/economy/bank-england-delivers-surprise-interest-rate-hold"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "GBP/USD",
+              "level": "high",
+              "dir": "down",
+              "why": "Markets expected a BoE hike to 4.25%; the hold sent the pound down about 0.9%."
+            },
+            {
+              "on": "index",
+              "detail": "EUR/USD",
+              "level": "medium",
+              "dir": "down",
+              "why": "The ECB hike was expected and gave no promise of more; the euro slipped to about $1.07."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "Euro-area borrowing costs rise again to fight 3.7% inflation."
+            }
+          ]
+        },
+        {
+          "id": "forex-rupee-closes-92-28-2026-12-17",
+          "headline": "Rupee closes 15 paise weaker at 92.28 per dollar as crude climbs",
+          "summary": "The rupee ended at 92.28 per dollar (provisional), after moving between 92.12 and 92.43 during the day. Higher crude prices and a firm dollar weighed on it, while foreign buying of Indian shares and the US and EU trade deals limited the fall. Dealers expect it to trade between 92 and 92.60.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Business Standard reported the close at 92.30; PTI's provisional figure 92.28 matches Yahoo Finance.",
+          "published_at": "2026-12-17T00:00:00+05:30",
+          "tags": [
+            "Rupee",
+            "Dollar",
+            "Crude"
+          ],
+          "sources": [
+            {
+              "name": "PTI (via Metro Vaartha)",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-settles-15-paise-lower-at-9228-against-us-dollar"
             },
             {
               "name": "Yahoo Finance",
@@ -531,7 +580,7 @@
               "detail": "USD/INR",
               "level": "medium",
               "dir": "up",
-              "why": "Higher crude and a firm dollar pushed the rupee weaker."
+              "why": "Costlier crude raises India's dollar demand for oil imports."
             }
           ]
         }
@@ -542,42 +591,49 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-gold-silver-rebound-2026-12-17",
-          "headline": "Gold rebounds about 1.7% to near $3,700; silver jumps almost 4%",
-          "summary": "Gold futures rose about 1.7% to near $3,700 an ounce by 1:30 PM IST, and silver about 3.7% to $43.3, after sharp falls on Wednesday took both close to two-week lows. A strong dollar and expected rate hikes still weigh on the metals.",
-          "why_it_matters": null,
+          "id": "commodities-brent-touches-88-2026-12-17",
+          "headline": "Brent touches $88 on Gulf tanker attacks, then eases near $87",
+          "summary": "Brent rose for a second day and reached about $88 a barrel during Indian trading hours, up nearly 6% in two days after drone attacks on tankers near Fujairah and Basra. By 10 AM New York time it was near $86.9, while US crude WTI was up 2.7% at about $80.5. A 2.1 million barrel fall in US crude stocks also helped.",
+          "why_it_matters": "Dearer oil raises India's import bill and was the main drag on the rupee and Indian shares in the morning.",
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": null,
-          "published_at": "2026-12-17T13:29:20+05:30",
+          "note": "Wednesday's 3% jump was in the last edition; new is the further rise to about $88 on Thursday.",
+          "published_at": "2026-12-17T16:05:00+05:30",
           "tags": [
-            "Gold",
-            "Silver"
+            "Oil",
+            "Brent",
+            "Tankers"
           ],
           "sources": [
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/GC%3DF"
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
             },
             {
-              "name": "Business Today",
-              "url": "https://businesstoday.in/markets/stocks/story/gold-silver-prices-today-precious-metals-rebound-after-sell-off-anuj-gupta-sees-short-term-recovery-573901-2026-12-17"
+              "name": "PTI (via Metro Vaartha)",
+              "url": "https://english.metrovaartha.com/economy/market/rupee-settles-15-paise-lower-at-9228-against-us-dollar"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-second-day-102702819.html"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "gold",
+              "on": "oil",
+              "detail": "Brent",
               "level": "medium",
               "dir": "up",
-              "why": "Gold bounced about 1.7% after Wednesday's sell-off."
+              "why": "More tanker attacks in the Gulf raise supply fears."
             },
             {
-              "on": "silver",
-              "level": "medium",
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
               "dir": "up",
-              "why": "Silver rose almost 4% in Asian trade."
+              "why": "Higher oil prices mean more dollars needed for imports."
             }
           ]
         }
@@ -588,61 +644,66 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-le-pen-court-challenge-rejected-2026-12-17",
-          "headline": "France's top court rejects Le Pen's constitutional challenge; appeal set for March 4",
-          "summary": "France's Court of Cassation refused to send Marine Le Pen's constitutional questions on her EU-funds embezzlement conviction to the Constitutional Council. That keeps her appeal on track for a hearing on March 4, with a ruling expected about a month later, before the presidential election's first round on April 18, 2027.",
-          "why_it_matters": "Le Pen leads some polls, so the ruling could decide who can run for France's presidency.",
+          "id": "world-modi-meets-zelensky-brussels-2026-12-17",
+          "headline": "Modi meets Zelensky in Brussels on the last day of his Europe tour",
+          "summary": "Prime Minister Modi held talks with Ukraine's President Zelensky in Brussels, a day after signing the India-EU trade deal, and also met Belgium's King Philippe. India repeated that the war should end through dialogue. Zelensky said Modi briefed him on the G20 summit and that their teams will prepare a visit by him to India.",
+          "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source for the ruling: Al Jazeera (AFP, AP, Reuters). Euronews reported on 10 December that the March 4 date depended on it.",
-          "published_at": "2026-12-17T02:30:51+00:00",
+          "verified": true,
+          "note": "Details of the planned visit are Zelensky's account, reported by Reuters.",
+          "published_at": "2026-12-17T20:18:00+05:30",
           "tags": [
-            "France",
-            "Le Pen",
-            "Election"
+            "Modi",
+            "Zelensky",
+            "Ukraine",
+            "Belgium"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-meets-ukrainian-president-zelensky-king-philippe-of-belgium-on-final-day-of-four-nation-tour/"
             },
             {
-              "name": "Euronews",
-              "url": "https://fr.euronews.com/2026/12/10/le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-prochain"
+              "name": "Reuters (via Yahoo)",
+              "url": "https://www.yahoo.com/news/articles/india-pm-modi-meets-ukraines-132550562.html"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/europe/pm-modi-holds-great-meeting-with-zelenskyy-in-brussels-reaffirms-commitment-to-peaceful-resolution-of-ukraine-conflict-through-dialogue-diplomacy20261217184331/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JD8WF__v1__HighRes__France2027PoliticsElection-1797467896.jpg?resize=1920%2C1440",
-            "credit": "Richard Bouhet/AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
-            "alt": "Close-up of Marine Le Pen at a market on Reunion island"
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/2-9.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-meets-ukrainian-president-zelensky-king-philippe-of-belgium-on-final-day-of-four-nation-tour/",
+            "alt": "Modi shakes hands with Zelensky; beside it, Modi seated with Belgium's King Philippe"
           },
           "impact": []
         },
         {
-          "id": "world-argentina-suspends-primaries-2026-12-17",
-          "headline": "Argentina's Congress suspends 2027 presidential primaries, a win for Milei",
-          "summary": "Argentina's Chamber of Deputies voted 139 to 113 on Wednesday to suspend presidential primaries for one year, after the Senate approved it 43 to 29 in November. Critics say it helps President Javier Milei's re-election campaign.",
+          "id": "world-trump-vetoes-epstein-files-bill-2026-12-17",
+          "headline": "Trump vetoes second Epstein files bill; House sets override vote",
+          "summary": "President Trump vetoed the Epstein Files Transparency Act II just before it would have become law at midnight. The bill would let Epstein survivors and prosecutors sue the attorney general over withheld records; Trump said it risks victims' privacy and oversteps on executive power. The House, which passed it 419-4, scheduled an override vote for Thursday morning; two-thirds of both chambers are needed.",
           "why_it_matters": null,
-          "importance": 2,
+          "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source for the Deputies vote: Al Jazeera (Reuters, AP). MercoPress confirms the Senate vote.",
-          "published_at": "2026-12-17T01:24:52+00:00",
+          "verified": true,
+          "note": "The override vote had not been reported when this edition was written.",
+          "published_at": "2026-12-17T02:29:00-05:00",
           "tags": [
-            "Argentina",
-            "Milei",
-            "Election"
+            "Trump",
+            "Congress",
+            "Epstein"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
             },
             {
-              "name": "MercoPress",
-              "url": "https://en.mercopress.com/2026/11/27/milei-wins-senate-approval-to-suspend-primaries-with-debates-mandatory-only-in-a-run-off"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next"
             }
           ],
           "image": null,
@@ -655,36 +716,31 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-south-korea-ai-for-all-2026-12-17",
-          "headline": "South Korea launches free AI agents for all citizens, built by SK Telecom, KT and Kakao",
-          "summary": "South Korea's government-backed AI for All service went live on December 15, offering three free AI agents: SK Telecom's works by phone call and text, Kakao's inside KakaoTalk, and KT's also on TV. They can make calls, book train tickets and help people find welfare benefits. Officials want less reliance on foreign AI such as ChatGPT.",
-          "why_it_matters": "It is one of the first countries to offer AI agents to its whole population as a public service.",
+          "id": "built-navy-amini-asw-craft-2026-12-17",
+          "headline": "Navy to commission home-built anti-submarine craft Amini and a diving support craft",
+          "summary": "The Indian Navy will commission Amini, a shallow-water anti-submarine craft built by GRSE with L&T Shipbuilding, and diving support craft DSC A22, built by Titagarh Rail Systems, at Visakhapatnam on Friday. The Defence Ministry says they boost the Navy's anti-submarine and underwater work.",
+          "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-17T04:29:46+00:00",
+          "verified": false,
+          "note": "Single source: All India Radio (citing the Defence Ministry).",
+          "published_at": "2026-12-17T19:55:00+05:30",
           "tags": [
-            "AI",
-            "South Korea",
-            "SK Telecom",
-            "Kakao"
+            "Indian Navy",
+            "Shipbuilding",
+            "Defence"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt"
-            },
-            {
-              "name": "Korea Times",
-              "url": "https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-navy-to-induct-two-indigenously-built-platforms-in-visakhapatnam/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T063709Z_1191508449_RC2H7PAH2M0H_RTRMADP_3_SOUTHKOREA-AI-1797478088.jpg?resize=1920%2C1440",
-            "credit": "Kim Hong-Ji/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
-            "alt": "South Korea's science minister speaks on stage at the AI for All launch in Seoul"
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HZvjq3LaAAAlxl9.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/indian-navy-to-induct-two-indigenously-built-platforms-in-visakhapatnam/",
+            "alt": "Grey navy craft with pennant number P75 sailing at sea"
           },
           "impact": []
         }
@@ -693,32 +749,6 @@
   ],
   "weekend_special": null,
   "forex_results": [
-    {
-      "country": "USD",
-      "title": "Retail Sales m/m",
-      "date": "2026-12-16T08:30:00-05:00",
-      "impact": "High",
-      "actual": "0.0%",
-      "vs_forecast": "in_line",
-      "why": "Sales were flat as forecast; lower petrol prices hid firmer spending, so little change for the dollar.",
-      "source": {
-        "name": "Investing.com",
-        "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-5090131"
-      }
-    },
-    {
-      "country": "EUR",
-      "title": "German Flash Services PMI",
-      "date": "2026-12-16T03:30:00-05:00",
-      "impact": "Medium",
-      "actual": "52.3",
-      "vs_forecast": "worse",
-      "why": "German services growth slowed well below forecasts, which weighed on the euro.",
-      "source": {
-        "name": "FXStreet",
-        "url": "https://www.fxstreet.com/news/euro-declines-against-canadian-dollar-after-weaker-pmi-data-from-eurozone-germany-202612160918"
-      }
-    },
     {
       "country": "NZD",
       "title": "GDP q/q",
@@ -757,6 +787,84 @@
         "name": "ABS",
         "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
       }
+    },
+    {
+      "country": "GBP",
+      "title": "Monetary Policy Summary",
+      "date": "2026-12-17T07:00:00-05:00",
+      "impact": "High",
+      "actual": "Dovish",
+      "vs_forecast": "worse",
+      "why": "The BoE held when a hike was expected, though it said February is possible; the pound fell about 0.9%.",
+      "source": {
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "MPC Official Bank Rate Votes",
+      "date": "2026-12-17T07:00:00-05:00",
+      "impact": "High",
+      "actual": "4-0-5",
+      "vs_forecast": "worse",
+      "why": "Only four of nine members voted to hike, one fewer than expected, so rates stayed on hold.",
+      "source": {
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Official Bank Rate",
+      "date": "2026-12-17T07:00:00-05:00",
+      "impact": "High",
+      "actual": "4.00%",
+      "vs_forecast": "worse",
+      "why": "Rate held at 4% against an expected rise to 4.25%, which weighed on the pound.",
+      "source": {
+        "name": "Bank of England",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "Main Refinancing Rate",
+      "date": "2026-12-17T08:15:00-05:00",
+      "impact": "High",
+      "actual": "2.90%",
+      "vs_forecast": "in_line",
+      "why": "The ECB raised rates by a quarter point as expected, so little surprise for the euro.",
+      "source": {
+        "name": "ECB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      }
+    },
+    {
+      "country": "EUR",
+      "title": "Monetary Policy Statement",
+      "date": "2026-12-17T08:15:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "The ECB stayed data-dependent and did not commit to more hikes; the euro eased toward $1.07.",
+      "source": {
+        "name": "ECB",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Philly Fed Manufacturing Index",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Medium",
+      "actual": "2.3",
+      "vs_forecast": "worse",
+      "why": "Philadelphia-area factory growth slowed far more than the 12.3 forecast, a mild negative for the dollar.",
+      "source": {
+        "name": "MLQ.ai",
+        "url": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/"
+      }
     }
   ],
   "week_ahead": [
@@ -764,16 +872,12 @@
       "date": "2026-12-17",
       "events": [
         {
-          "text": "Bank of England (5:30 pm IST) and ECB (6:45 pm IST) rate decisions",
-          "section": "forex"
-        },
-        {
-          "text": "US jobless claims and Philadelphia Fed survey",
-          "section": "us"
-        },
-        {
           "text": "Micron and Nike results after the US close",
           "section": "us"
+        },
+        {
+          "text": "US House vote on overriding Trump's Epstein files veto",
+          "section": "world"
         }
       ]
     },
@@ -795,6 +899,10 @@
         {
           "text": "US consumer sentiment (final, University of Michigan)",
           "section": "us"
+        },
+        {
+          "text": "Navy commissions anti-submarine craft Amini at Visakhapatnam",
+          "section": "built"
         }
       ]
     }
