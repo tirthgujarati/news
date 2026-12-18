@@ -1,69 +1,69 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-18-morning",
+  "edition_id": "2026-12-18-midday",
   "date": "2026-12-18",
-  "slot": "morning",
-  "title": "Friday Morning Edition",
-  "generated_at": "2026-12-18T07:42:19+05:30",
+  "slot": "midday",
+  "title": "Friday Midday Edition",
+  "generated_at": "2026-12-18T13:42:08+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,660.25",
-      "change": "-0.03%",
-      "dir": "down",
-      "as_of": "2026-12-17T15:30:00+05:30",
+      "value": "25,748.70",
+      "change": "+0.34%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:38:49+05:30",
       "source": {
-        "name": "Business Today",
-        "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "83,586.55",
-      "change": "+0.06%",
+      "value": "83,711.70",
+      "change": "+0.15%",
       "dir": "up",
-      "as_of": "2026-12-17T15:30:00+05:30",
+      "as_of": "2026-12-18T13:23:49+05:30",
       "source": {
-        "name": "Business Today",
-        "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "63,579.75",
-      "change": "+0.52%",
+      "value": "63,824.60",
+      "change": "+0.39%",
       "dir": "up",
-      "as_of": "2026-12-17T15:30:00+05:30",
+      "as_of": "2026-12-18T13:38:48+05:30",
       "source": {
-        "name": "DSIJ",
-        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
       }
     },
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,552.80",
-      "change": "-0.06%",
-      "dir": "down",
-      "as_of": "2026-12-17T15:30:00+05:30",
+      "value": "28,732.45",
+      "change": "+0.63%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:38:50+05:30",
       "source": {
-        "name": "DSIJ",
-        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
       }
     },
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "62,106.75",
-      "change": "+0.39%",
+      "value": "62,170.15",
+      "change": "+0.10%",
       "dir": "up",
-      "as_of": "2026-12-17T15:30:00+05:30",
+      "as_of": "2026-12-18T13:38:50+05:30",
       "source": {
-        "name": "DSIJ",
-        "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-recovers-over-600-points-from-days-low-nifty-50-ends-flat-at-25660-it-stocks-fall-210-61055"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
       }
     },
     {
@@ -117,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,228.50",
-      "change": "-0.44%",
+      "value": "7,231.00",
+      "change": "-0.41%",
       "dir": "down",
-      "as_of": "2026-12-18T02:02:15+00:00",
+      "as_of": "2026-12-18T13:28:55+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -141,22 +141,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.28",
-      "change": "+0.16%",
+      "value": "92.39",
+      "change": "+0.11%",
       "dir": "up",
-      "as_of": "2026-12-17T00:00:00+05:30",
+      "as_of": "2026-12-18T13:38:47+05:30",
       "source": {
-        "name": "PTI (via Metro Vaartha)",
-        "url": "https://english.metrovaartha.com/economy/market/rupee-settles-15-paise-lower-at-9228-against-us-dollar"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.08",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-18T02:10:44+00:00",
+      "value": "99.01",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-18T13:38:50+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0738",
-      "change": "+0.62%",
-      "dir": "up",
-      "as_of": "2026-12-18T02:11:44+00:00",
+      "value": "1.0719",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-18T13:38:42+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2799",
-      "change": "+0.30%",
-      "dir": "up",
-      "as_of": "2026-12-18T02:11:44+00:00",
+      "value": "1.2788",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-18T13:38:42+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.19",
-      "change": "-0.59%",
+      "value": "161.30",
+      "change": "-0.09%",
       "dir": "down",
-      "as_of": "2026-12-18T02:12:17+00:00",
+      "as_of": "2026-12-18T13:38:51+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,34 +201,22 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "105.92",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-18T02:02:17+00:00",
+      "value": "106.03",
+      "change": "-0.01%",
+      "dir": "down",
+      "as_of": "2026-12-18T13:28:50+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
       }
     },
     {
-      "id": "fx_reserves",
-      "label": "India forex reserves",
-      "value": "$698.6bn",
-      "change": "-0.11%",
-      "dir": "down",
-      "as_of": "2026-12-04T00:00:00+05:30",
-      "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/indias-foreign-exchange-reserves-decline-in-the-first-week-of-december/"
-      }
-    },
-    {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "$3,728.8",
-      "change": "-0.16%",
+      "value": "3,688.40",
+      "change": "-1.24%",
       "dir": "down",
-      "as_of": "2026-12-18T02:02:06+00:00",
+      "as_of": "2026-12-18T13:28:51+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +225,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "$43.53",
-      "change": "+0.49%",
-      "dir": "up",
-      "as_of": "2026-12-18T02:02:01+00:00",
+      "value": "42.85",
+      "change": "-1.99%",
+      "dir": "down",
+      "as_of": "2026-12-18T13:28:49+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,10 +237,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "$87.55",
-      "change": "-2.35%",
-      "dir": "down",
-      "as_of": "2026-12-18T02:01:35+00:00",
+      "value": "87.31",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T13:28:15+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BZ%3DF"
@@ -261,10 +249,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "$80.72",
-      "change": "-0.97%",
-      "dir": "down",
-      "as_of": "2026-12-18T02:02:13+00:00",
+      "value": "80.54",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T13:28:43+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "$44,940",
-      "change": "+0.52%",
+      "value": "44,850",
+      "change": "+0.18%",
       "dir": "up",
-      "as_of": "2026-12-18T02:12:17+00:00",
+      "as_of": "2026-12-18T13:38:50+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,77 +277,125 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-fpi-buy-asia-chip-rally-2026-12-18",
-          "headline": "FPIs buy ₹1,473 crore for a fourth day; Asian markets rise after Wall Street's surge",
-          "summary": "Foreign investors bought a net ₹1,473 crore of Indian shares on Thursday and domestic funds ₹1,351 crore, NSE's provisional data show. On Friday morning Japan's Nikkei rose about 1% and Hong Kong's Hang Seng 1.3% after the S&P 500 jumped 3.2% overnight, though US futures slipped after Micron's results. Brent eased to about $87.4 in Asian trade after a 4% jump on Thursday.",
-          "why_it_matters": "Steady foreign buying, strong global cues and softer crude set up a firmer start for Indian shares after three flat-to-weak sessions.",
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Chinakuri coal mine death toll rises to 42 as rescuers recover more bodies",
+          "summary": "Al Jazeera, citing the government, says six more bodies were found on Friday at the Chinakuri No 3 mine near Asansol, taking the toll to 42; All India Radio had reported 36 earlier in the day. Coal Minister G Kishan Reddy said 33 teams, including the Army, are on the rescue, which may take five to seven more days because of toxic gas. Lookout notices have been issued for the mine's owners.",
+          "why_it_matters": "It is set to be India's deadliest coal mine disaster in three decades and puts mine safety at Coal India's units under scrutiny.",
           "importance": 4,
-          "lead": false,
+          "lead": true,
           "verified": true,
-          "note": "NSE's capital-market-only table shows a smaller FPI net of ₹1,272 crore; the headline uses the combined NSE, BSE and MSEI figure.",
-          "published_at": "2026-12-17T00:00:00+05:30",
+          "note": "Toll differs by time of report: All India Radio said 36 at 12:10 PM; Al Jazeera, citing the government, said 42 later on Friday.",
+          "published_at": "2026-12-18T12:10:00+05:30",
           "tags": [
-            "FPI",
-            "Nifty",
-            "Asia",
-            "Wall Street"
+            "Coal mine",
+            "West Bengal",
+            "Rescue"
           ],
           "sources": [
             {
-              "name": "NSE",
-              "url": "https://www.nseindia.com/reports/fii-dii"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
             },
             {
-              "name": "QuantsApp",
-              "url": "https://www.quantsapp.com/fii-dii"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/asansol-mine-three-more-bodies-recovered-death-toll-rises-to-36/"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349162896730-1797319650.jpg?resize=1920%2C1440",
+            "credit": "AP (via Al Jazeera)",
+            "source_url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
+            "alt": "A woman in a green headscarf weeps with her hands pressed together"
+          },
+          "impact": []
+        },
+        {
+          "id": "indian-midday-bse-psu-banks-2026-12-18",
+          "headline": "Nifty holds above 25,700 by midday as PSU banks gain and BSE jumps up to 8%",
+          "summary": "At 1:10 PM the Sensex was up 203 points (0.24%) at 83,790 and the Nifty up 0.36% at 25,754, after a weak start. PSU banks, pharma and capital-market stocks led; BSE, Sun Pharma, Cipla and Hindalco were top gainers, while IndiGo, Bharti Airtel and Shriram Finance fell. BSE rose as much as 7.9% after saying it will raise Sensex and Bankex options fees and cut cash-segment charges from January 1.",
+          "why_it_matters": "Indian shares are holding gains even as US futures slip, helped by four days of foreign buying.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "BSE fee change detail is from Upstox only.",
+          "published_at": "2026-12-18T13:21:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "PSU banks",
+            "BSE"
+          ],
+          "sources": [
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/nifty-50-above-25-700-sensex-gains-over-200-pts-in-noon-deals-bse-paytm-among-buzzing-stocks/article-205282"
             },
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "BSE",
+              "symbol": "BSE",
+              "level": "high",
+              "dir": "up",
+              "why": "Higher fees on Sensex and Bankex options should lift its revenue."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "medium",
+              "dir": "up",
+              "why": "State-run banks led the midday gains."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Steady foreign buying keeps the index above 25,700."
+            }
+          ]
+        },
+        {
+          "id": "indian-winter-session-bills-2026-12-18",
+          "headline": "Government lists bank governance and GST bills for Winter Session from Dec 21",
+          "summary": "The Winter Session of Parliament runs from December 21 to 30. The government has listed a Banking Corporate Governance Reforms Bill that amends the SBI Act and bank laws, three GST amendment bills based on the GST Council's 57th meeting, a stricter anti-doping law and a Delhi laws extension.",
+          "why_it_matters": "The banking bill could change how state-run banks are run, a key point for PSU bank shares.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-18T08:59:00+05:30",
+          "tags": [
+            "Parliament",
+            "Banking",
+            "GST"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/"
             }
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "NIFTY 50",
-              "level": "medium",
-              "dir": "up",
-              "why": "Foreign buying and a strong lead from Wall Street and Asia support the open."
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Governance reforms for state-run banks are coming, but the details are not yet public."
             }
           ]
-        },
-        {
-          "id": "indian-sc-ganga-floodplain-ban-2026-12-17",
-          "headline": "Supreme Court bans all construction in the Ganga's floodplain zones",
-          "summary": "A bench of Justices JB Pardiwala and KV Viswanathan barred new construction in the Ganga's floodplain zones, up to the 100-year flood line, and said structures without valid permission must be removed at once. It ordered real-time satellite monitoring with ISRO bodies and told 11 basin states, including Uttar Pradesh, Bihar and West Bengal, to map and mark the floodplains.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "Bar and Bench dates the order December 16; it was reported on December 17.",
-          "published_at": "2026-12-17T21:08:00+05:30",
-          "tags": [
-            "Supreme Court",
-            "Ganga",
-            "Environment"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/supreme-court-bans-construction-work-in-entire-100-year-floodplain-zone-of-river-ganga/"
-            },
-            {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17"
-            },
-            {
-              "name": "Bar and Bench",
-              "url": "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
-            }
-          ],
-          "image": null,
-          "impact": []
         }
       ]
     },
@@ -368,137 +404,49 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-close-chip-rally-nasdaq-4pct-2026-12-17",
-          "headline": "S&P 500 closes up 3.2% and Nasdaq 100 4.4% as Nvidia and AMD jump 12%",
-          "summary": "The S&P 500 ended at 7,196.60, the Nasdaq 100 at 27,406.29 and the Dow 1,057 points higher at 48,973.79. Chip stocks led: Nvidia and AMD rose almost 12%, Intel 9% and Broadcom nearly 8%, and chip ETFs had their best day since November 23. Traders called it a rebound in an oversold AI trade rather than a reaction to any single piece of news.",
-          "why_it_matters": "It is the second straight chip-led rally and lifts Asian chip stocks, but Micron's after-hours fall shows nerves remain.",
-          "importance": 5,
-          "lead": false,
-          "verified": true,
-          "note": "Earlier in the day this rally was in the last edition at its open; these are the closing levels.",
-          "published_at": "2026-12-17T16:00:00-05:00",
-          "tags": [
-            "S&P 500",
-            "Nasdaq",
-            "Nvidia",
-            "Chips"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-            },
-            {
-              "name": "The Motley Fool",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
-            }
-          ],
-          "image": {
-            "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/4ec44a6a-a737-4b7b-97e7-59fcd299393d",
-            "credit": "Yahoo Finance",
-            "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-            "alt": "People walk past the Nasdaq MarketSite building in Times Square, New York"
-          },
-          "impact": [
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "high",
-              "dir": "up",
-              "why": "The Nasdaq 100 rose 4.4% as chip stocks surged."
-            },
-            {
-              "on": "us_stocks",
-              "detail": "Chips",
-              "level": "high",
-              "dir": "up",
-              "why": "Nvidia and AMD rose almost 12% and chip ETFs over 8%."
-            }
-          ]
-        },
-        {
-          "id": "us-micron-record-quarter-shares-fall-2026-12-17",
-          "headline": "Micron posts record $63.6 billion quarter but shares fall after hours",
-          "summary": "Micron's quarterly revenue reached a record $63.61 billion, above the roughly $62.1 billion expected, and adjusted profit was $39.93 a share. It forecast about $68 billion, plus or minus $1.5 billion, for this quarter, slightly above estimates. The shares still fell about 4% to 8% after hours as investors focused on rising costs, and Nasdaq 100 futures slipped.",
-          "why_it_matters": "Micron is a bellwether for AI memory demand; a weak reaction to strong numbers could cool Friday's chip trade.",
+          "id": "us-futures-micron-slide-2026-12-18",
+          "headline": "US futures slip as Micron sinks 7% after hours; Nasdaq 100 futures down 0.9%",
+          "summary": "Early on Friday, Nasdaq 100 futures were down about 0.9% and S&P 500 futures about 0.4%, after Thursday's chip-led surge. Micron fell more than 7% in extended trade: its results beat estimates but its forecast only narrowly topped them. Cleveland Fed President Beth Hammack said she expects more rate rises, and CME's FedWatch shows an 84% chance of a January hike.",
+          "why_it_matters": "A softer US open could cool the chip rally that lifted Asian markets on Friday.",
           "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Reports of the after-hours fall range from about 4% to 8%.",
-          "published_at": "2026-12-17T00:00:00-05:00",
+          "note": "Updates the morning story: Micron's after-hours drop has deepened.",
+          "published_at": "2026-12-18T03:06:00-05:00",
           "tags": [
+            "Futures",
             "Micron",
-            "Earnings",
-            "Memory chips"
+            "Fed"
           ],
           "sources": [
-            {
-              "name": "Micron",
-              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
-            },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
             },
             {
-              "name": "Stock Analysis",
-              "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
             }
           ],
           "image": null,
           "impact": [
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "medium",
+              "dir": "down",
+              "why": "Micron's weak guidance hits chip stocks before the open."
+            },
             {
               "on": "company",
               "detail": "Micron",
               "level": "high",
               "dir": "down",
-              "why": "Shares fell after hours despite record results and a higher forecast."
-            },
-            {
-              "on": "index",
-              "detail": "US FUTURES",
-              "level": "low",
-              "dir": "down",
-              "why": "S&P 500 futures were about 0.5% lower in Asian hours after Micron's report."
-            }
-          ]
-        },
-        {
-          "id": "us-nike-q2-miss-2026-12-17",
-          "headline": "Nike misses quarterly forecasts as sales fall 11%; keeps its full-year outlook",
-          "summary": "Nike earned 37 cents a share on revenue of about $11.02 billion, both below forecasts, as sales fell 11% from a year earlier. It blamed heavy discounting, cautious shoppers and shipping delays, but kept its outlook for the year. The shares slipped after hours after closing 1.3% higher at $34.01.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": true,
-          "note": "Reports of the after-hours move range from a small dip to about 3%.",
-          "published_at": "2026-12-17T00:00:00-05:00",
-          "tags": [
-            "Nike",
-            "Earnings"
-          ],
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html"
-            },
-            {
-              "name": "Benzinga",
-              "url": "https://www.benzinga.com/markets/earnings/26/12/64278283/nike-posts-q2-double-miss-affirms-fy27-outlook"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Nike",
-              "level": "medium",
-              "dir": "down",
-              "why": "Sales and profit missed forecasts and fell from a year earlier."
+              "why": "Its forecast disappointed after a big run-up."
             }
           ]
         }
@@ -510,27 +458,31 @@
       "stories": [
         {
           "id": "forex-boj-decision-yen-2026-12-18",
-          "headline": "Bank of Japan decides on rates today; a rise to 1.5% is expected",
-          "summary": "The Bank of Japan announces its decision at about 9:00 AM IST, and economists expect a quarter-point rise to 1.5%. Japan's core inflation was 2.6% in November, in line with forecasts. The yen firmed to about 161.2 per dollar before the decision.",
-          "why_it_matters": "A hike or a hint of more could lift the yen from near 161 per dollar and pull money out of riskier trades.",
+          "headline": "Bank of Japan raises rates to 1.5%, a 31-year high; yen gives back early gains",
+          "summary": "The Bank of Japan lifted its policy rate by a quarter point to 1.5% in a 7-2 vote, effective December 21, and said it will keep raising rates if the economy and prices develop as expected. The yen briefly firmed to about 160.75 per dollar, then slipped back above 161 as Governor Ueda gave no hint on the timing of the next move.",
+          "why_it_matters": "The hike was fully expected, so the yen stays weak while the US-Japan rate gap remains wide.",
           "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Preview: the decision was not out when this edition was written.",
-          "published_at": "2026-12-18T00:00:00+05:30",
+          "note": "Updates the morning preview: the decision is now out.",
+          "published_at": "2026-12-18T12:00:00+05:30",
           "tags": [
-            "Bank of Japan",
+            "BoJ",
             "Yen",
             "Rates"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+              "name": "Bank of Japan",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
             },
             {
-              "name": "Forex Factory",
-              "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+              "name": "Reuters (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/currencies/articles/yen-holds-ground-boj-delivers-034403392.html"
+            },
+            {
+              "name": "Babypips",
+              "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
             }
           ],
           "image": null,
@@ -538,57 +490,52 @@
             {
               "on": "index",
               "detail": "USD/JPY",
-              "level": "high",
+              "level": "low",
               "dir": "mixed",
-              "why": "A hike is expected; the yen's move depends on hints about further rises."
+              "why": "An expected hike with no signal on the next one leaves the yen near 161."
             }
           ]
         },
         {
-          "id": "forex-dollar-eases-euro-pound-2026-12-18",
-          "headline": "Dollar slips from 21-month high; euro back near $1.074, pound near $1.28",
-          "summary": "The dollar index eased to about 105.9 in Asian trade from about 106.6 on Wednesday, as risk appetite returned with the US stock rally. The euro recovered to about $1.074 and the pound to about $1.28, after falling on Thursday's ECB and Bank of England decisions. The rupee ended Thursday at 92.28 per dollar.",
+          "id": "forex-rupee-midday-2026-12-18",
+          "headline": "Rupee opens 10 paise firmer at 92.20, then drifts back toward 92.39",
+          "summary": "The rupee opened at 92.20 per dollar against Thursday's close of 92.30, helped by foreign inflows and trade-deal hopes. It slipped to about 92.27 by 11 AM and near 92.39 by 1:40 PM as crude stayed high and importers bought dollars.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Dollar index levels from Yahoo Finance; CoinDesk put it at 106.2 on Thursday afternoon.",
-          "published_at": "2026-12-18T07:30:00+05:30",
+          "note": "Prior close given as 92.30 by IANS and 92.29 by Reuters.",
+          "published_at": "2026-12-18T09:15:00+05:30",
           "tags": [
-            "Dollar",
-            "Euro",
-            "Pound",
-            "Rupee"
+            "Rupee",
+            "USD/INR"
           ],
           "sources": [
             {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html"
+            },
+            {
+              "name": "IANS (via Social News XYZ)",
+              "url": "https://www.socialnews.xyz/2026/12/17/rupee-opens-10-paise-higher-against-us-dollar"
+            },
+            {
+              "name": "Business Recorder",
+              "url": "https://brecorder.com/news/40454241/indian-rupees-recovery-stalls-as-oil-gains-year-end-caution-keep-traders-on-sidelines"
+            },
+            {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-            },
-            {
-              "name": "USAGold",
-              "url": "https://www.usagold.com/daily-precious-metals-market-report-december-17-2026/"
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
             }
           ],
           "image": null,
           "impact": [
             {
               "on": "index",
-              "detail": "DXY",
-              "level": "medium",
-              "dir": "down",
-              "why": "The dollar index fell about 0.6% from its 21-month high."
-            },
-            {
-              "on": "index",
-              "detail": "EUR/USD",
+              "detail": "USD/INR",
               "level": "low",
               "dir": "up",
-              "why": "The euro regained part of Thursday's post-ECB drop."
+              "why": "High crude and importer dollar demand cap the rupee's gains."
             }
           ]
         }
@@ -599,117 +546,47 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-brent-settles-89-66-2026-12-17",
-          "headline": "Brent settles up 4% at $89.66 after record tanker attacks; eases to $87 in Asia",
-          "summary": "Brent closed Thursday $3.48 higher at $89.66 a barrel and US crude WTI at $81.51, both up about 4%, after at least eight tankers were hit in 24 hours. Analysts said traders who had bet on lower prices rushed to buy back. In Asian trade on Friday Brent slipped about 2.5% to near $87.4.",
-          "why_it_matters": "Crude near $90 raises India's import bill and pressures the rupee and oil marketing companies.",
-          "importance": 5,
-          "lead": false,
-          "verified": true,
-          "note": "The last edition had Brent near $87 at 10 AM New York time; new is Thursday's settlement and Friday's dip.",
-          "published_at": "2026-12-17T14:30:00-05:00",
-          "tags": [
-            "Brent",
-            "Crude",
-            "Tankers",
-            "Gulf"
-          ],
-          "sources": [
-            {
-              "name": "Reuters (via AsiaOne)",
-              "url": "https://www.asiaone.com/money/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns"
-            },
-            {
-              "name": "investingLive",
-              "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF"
-            }
-          ],
-          "image": {
-            "url": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns%20%281%29.jpg?itok=wzbQMXjZ",
-            "credit": "Reuters (via AsiaOne)",
-            "source_url": "https://www.asiaone.com/money/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns",
-            "alt": "A lit oil tanker at sea at dusk, with a man silhouetted on rocks in the foreground"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "high",
-              "dir": "up",
-              "why": "Record tanker attacks lifted Brent 4% to $89.66, though it eased in Asia.",
-              "companies": [
-                {
-                  "symbol": "BPCL",
-                  "name": "BPCL",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Buys crude to refine, so costlier oil squeezes fuel margins.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "IOC",
-                  "name": "Indian Oil",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Same: refiner and fuel retailer.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "ONGC",
-                  "name": "ONGC",
-                  "level": "low",
-                  "dir": "up",
-                  "why": "Sells crude, so it earns more per barrel.",
-                  "basis": "exposure"
-                }
-              ]
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
-              "dir": "up",
-              "why": "Costlier crude raises India's dollar demand for imports."
-            }
-          ]
-        },
-        {
-          "id": "commodities-bitcoin-46000-ether-2026-12-17",
-          "headline": "Bitcoin climbs back above $46,000 with tech stocks, then eases near $45,000",
-          "summary": "Bitcoin rose about 6% on Thursday to above $46,000 as the dollar eased and US tech shares rallied, and ether jumped about 10% to near $1,480. Miner CleanSpark sold 7,442 bitcoin for $372 million. By Friday morning in Asia bitcoin had eased to about $44,900.",
+          "id": "commodities-gold-second-weekly-fall-2026-12-18",
+          "headline": "Gold heads for a second weekly loss as Fed hike bets grow; silver falls 1.5%",
+          "summary": "Spot gold fell about 0.3% to $3,683 an ounce early on Friday and later traded near $3,672, on course for a second weekly drop. Spot silver lost 1.5% to $42.75. Traders see an 84% chance of a US rate rise in January, which weighs on metals that pay no interest.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "The last edition had bitcoin near $45,700 in the afternoon; new is the move above $46,000 and the later dip.",
-          "published_at": "2026-12-17T16:17:00-05:00",
+          "note": null,
+          "published_at": "2026-12-17T22:26:00-05:00",
           "tags": [
-            "Bitcoin",
-            "Ether",
-            "Crypto"
+            "Gold",
+            "Silver",
+            "Fed"
           ],
           "sources": [
             {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
+            },
+            {
+              "name": "Business Recorder",
+              "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "crypto",
-              "detail": "Bitcoin",
+              "on": "gold",
               "level": "medium",
-              "dir": "up",
-              "why": "Rose about 6% on Thursday with the risk rally before easing."
+              "dir": "down",
+              "why": "Bets on more Fed hikes reduce the appeal of gold."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "down",
+              "why": "Silver is falling faster than gold on the same rate fears."
             }
           ]
         }
@@ -720,88 +597,32 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-record-eight-tankers-hit-2026-12-18",
-          "headline": "At least eight tankers hit in a day across Gulf waters, the most since the war began",
-          "summary": "At least eight tankers were hit within 24 hours, six of them carrying crude, the highest daily count since the US-Israel war with Iran began. Ships were struck near Basra, at and off Fujairah, off Saudi Arabia's Ras al-Khafji and in the Strait of Hormuz, where UKMTO said a tanker was hit by a projectile early Thursday with all crew safe. Iran has not commented; Iraq's army called the drones near Basra unidentified.",
-          "why_it_matters": "More attacks on Gulf oil shipping keep crude, freight and insurance costs high for India, a big oil importer.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": "Who carried out each attack is not independently confirmed; Iran made no comment. The tally is Reuters' count, reported by Al Jazeera.",
-          "published_at": "2026-12-17T00:00:00+03:00",
+          "id": "world-qatar-us-iran-mediation-2026-12-18",
+          "headline": "Qatar's prime minister says Doha is still mediating between the US and Iran",
+          "summary": "Sheikh Mohammed bin Abdulrahman Al Thani told the Qatar News Agency that Qatar, with Pakistan and other partners, is working for a full US-Iran deal that protects shipping and energy supplies, and urged maximum restraint. This follows Thursday's record of at least eight tankers hit in the Gulf. Iran's foreign minister said Tehran will not back down without a dignified agreement.",
+          "why_it_matters": "Any sign of talks matters for oil prices and for India's crude import bill.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, reporting Qatar's own statement.",
+          "published_at": "2026-12-18T00:00:00+03:00",
           "tags": [
-            "Iran war",
-            "Tankers",
-            "Hormuz",
-            "Oil"
+            "Iran",
+            "Qatar",
+            "Hormuz"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-            },
-            {
-              "name": "Seatrade Maritime",
-              "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+              "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440",
-            "credit": "Video obtained by Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-            "alt": "Dark smoke rises from an oil tanker at sea near Iraq's Basra port"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24deb635ac-1797578422.jpg?resize=1920%2C1440",
+            "credit": "Mandel Ngan/AFP (via Al Jazeera)",
+            "source_url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+            "alt": "Qatar's prime minister speaks at a G20 meeting table behind a Qatar name plate"
           },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "high",
-              "dir": "up",
-              "why": "Attacks on loaded crude tankers threaten Gulf supply."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "Higher oil and freight costs add to India's import bill."
-            }
-          ]
-        },
-        {
-          "id": "world-congress-overrides-epstein-veto-2026-12-17",
-          "headline": "Congress overrides Trump's veto of the second Epstein files bill",
-          "summary": "The House voted 415-5 and the Senate 98-1 to override President Trump's veto, so the Epstein Files Transparency Act II becomes law. It lets survivors and prosecutors sue the attorney general over withheld Epstein records. Deputy Attorney General Todd Blanche said the Justice Department plans a legal challenge.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "The last edition reported the veto; new is the override by both chambers.",
-          "published_at": "2026-12-17T00:00:00-05:00",
-          "tags": [
-            "Epstein",
-            "Congress",
-            "Trump"
-          ],
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-            }
-          ],
-          "image": null,
           "impact": []
         }
       ]
@@ -811,41 +632,33 @@
       "title": "Built This Week",
       "stories": [
         {
-          "id": "built-novo-glemway-fda-approval-2026-12-17",
-          "headline": "FDA approves Novo Nordisk's Glemway, the first GLP-1 and amylin combination shot",
-          "summary": "US regulators approved Glemway, a once-weekly injection that combines semaglutide with cagrilintide, for adults with obesity. In the main trial people lost 20.4% of body weight on average against 2.8% on placebo, or 22.7% among those who stayed on treatment. Novo expects it via telehealth in late December and in pharmacies in early January.",
-          "why_it_matters": "It is the first approved drug of its kind and matches the weight loss of Lilly's top-dose tirzepatide.",
-          "importance": 4,
+          "id": "built-navy-amini-asw-craft-2026-12-17",
+          "headline": "Navy commissions home-built submarine hunter INS Amini and diving craft DSC A22",
+          "summary": "The Navy commissioned INS Amini, a 77.6-metre, 900-tonne anti-submarine craft with waterjets for shallow water, sonar, torpedoes and rockets, at Visakhapatnam on Friday. It was built by GRSE at L&T's Kattupalli yard. The catamaran diving support craft DSC A22 was built by Titagarh Rail Systems.",
+          "why_it_matters": null,
+          "importance": 2,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-17T00:00:00-05:00",
+          "verified": false,
+          "note": "Single source: All India Radio. Updates Thursday's story: the ships are now commissioned.",
+          "published_at": "2026-12-18T13:28:00+05:30",
           "tags": [
-            "Novo Nordisk",
-            "Obesity",
-            "FDA",
-            "Drugs"
+            "Navy",
+            "Shipbuilding",
+            "Defence"
           ],
           "sources": [
             {
-              "name": "Novo Nordisk",
-              "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/health/health-news/fda-new-weight-loss-glp-1-novo-nordisk-segmaglutide-cagrilintide-rcna615209"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-navy-to-induct-two-indigenously-built-vessels-ins-amini-and-dsc-a22-in-visakhapatnam-today/"
             }
           ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Novo Nordisk",
-              "level": "medium",
-              "dir": "up",
-              "why": "Wins US approval for its next-generation obesity drug."
-            }
-          ]
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/in.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/indian-navy-to-induct-two-indigenously-built-vessels-ins-amini-and-dsc-a22-in-visakhapatnam-today/",
+            "alt": "A grey Indian Navy anti-submarine craft sailing at sea"
+          },
+          "impact": []
         }
       ]
     }
@@ -929,6 +742,58 @@
         "name": "MLQ.ai",
         "url": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/"
       }
+    },
+    {
+      "country": "JPY",
+      "title": "BOJ Policy Rate",
+      "date": "2026-12-17T21:53:00-05:00",
+      "impact": "High",
+      "actual": "<1.50%",
+      "vs_forecast": "in_line",
+      "why": "The BoJ raised rates to 1.5% as expected, so the yen barely moved.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      }
+    },
+    {
+      "country": "JPY",
+      "title": "Monetary Policy Statement",
+      "date": "2026-12-17T21:53:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "The BoJ said it will keep raising rates if its outlook holds, but two members wanted no hike.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      }
+    },
+    {
+      "country": "JPY",
+      "title": "BOJ Press Conference",
+      "date": "2026-12-18T01:30:00-05:00",
+      "impact": "High",
+      "actual": "Dovish",
+      "vs_forecast": "worse",
+      "why": "Ueda gave no hint on the next hike's timing, and the yen slipped back above 161 per dollar.",
+      "source": {
+        "name": "Babypips",
+        "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      }
+    },
+    {
+      "country": "GBP",
+      "title": "Retail Sales m/m",
+      "date": "2026-12-18T02:00:00-05:00",
+      "impact": "Medium",
+      "actual": "0.3%",
+      "vs_forecast": "better",
+      "why": "UK sales rose 0.3% in November against a forecast 0.3% fall, a small support for the pound.",
+      "source": {
+        "name": "TMGM",
+        "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-kingdom-retail-sales-surprisingly-rises-03-mom-in-november-202612180702"
+      }
     }
   ],
   "week_ahead": [
@@ -936,34 +801,26 @@
       "date": "2026-12-18",
       "events": [
         {
-          "text": "Bank of Japan rate decision (about 9:00 AM IST)",
-          "section": "forex"
-        },
-        {
-          "text": "UK retail sales",
-          "section": "forex"
-        },
-        {
           "text": "India forex reserves data",
           "section": "forex"
         },
         {
-          "text": "RBI central board meeting in Shillong",
-          "section": "indian"
-        },
-        {
           "text": "US consumer sentiment (final, University of Michigan)",
           "section": "us"
-        },
-        {
-          "text": "Navy commissions anti-submarine craft Amini at Visakhapatnam",
-          "section": "built"
         }
       ]
     },
     {
       "date": "2026-12-21",
       "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Bank of Japan's 1.5% policy rate takes effect",
+          "section": "forex"
+        },
         {
           "text": "Carlsberg India IPO closes",
           "section": "indian"
