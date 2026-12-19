@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-18-evening",
-  "date": "2026-12-18",
-  "slot": "evening",
-  "title": "Friday Evening Edition",
-  "generated_at": "2026-12-18T20:41:51+05:30",
+  "edition_id": "2026-12-19-morning",
+  "date": "2026-12-19",
+  "slot": "morning",
+  "title": "Saturday Morning Edition",
+  "generated_at": "2026-12-19T07:42:17+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -69,10 +69,10 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,220.68",
-      "change": "+0.33%",
+      "value": "7,301.33",
+      "change": "+1.46%",
       "dir": "up",
-      "as_of": "2026-12-18T10:10:39-05:00",
+      "as_of": "2026-12-18T16:40:32-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "27,333.86",
-      "change": "-0.26%",
-      "dir": "down",
-      "as_of": "2026-12-18T10:10:35-05:00",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "49,340.25",
-      "change": "+0.75%",
+      "value": "49,574.63",
+      "change": "+1.23%",
       "dir": "up",
-      "as_of": "2026-12-18T10:10:37-05:00",
+      "as_of": "2026-12-18T16:40:41-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,10 +105,10 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,680.09",
-      "change": "+0.46%",
+      "value": "2,687.17",
+      "change": "+0.72%",
       "dir": "up",
-      "as_of": "2026-12-18T09:55:35-05:00",
+      "as_of": "2026-12-18T16:32:01-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -118,9 +118,9 @@
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "4.98%",
-      "change": "+0.24%",
+      "change": "+0.16%",
       "dir": "up",
-      "as_of": "2026-12-18T08:55:34-06:00",
+      "as_of": "2026-12-18T13:59:54-06:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -141,34 +141,34 @@
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "98.55",
-      "change": "+0.35%",
-      "dir": "up",
-      "as_of": "2026-12-18T15:05:41+00:00",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       }
     },
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0677",
-      "change": "+0.05%",
-      "dir": "up",
-      "as_of": "2026-12-18T15:09:41+00:00",
+      "value": "1.0704",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       }
     },
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2773",
-      "change": "+0.10%",
-      "dir": "up",
-      "as_of": "2026-12-18T15:09:41+00:00",
+      "value": "1.2770",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T22:29:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.74",
-      "change": "-0.25%",
-      "dir": "down",
-      "as_of": "2026-12-18T15:10:41+00:00",
+      "value": "161.78",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T21:59:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.38",
-      "change": "+0.31%",
+      "value": "106.44",
+      "change": "+0.37%",
       "dir": "up",
-      "as_of": "2026-12-18T10:00:40-05:00",
+      "as_of": "2026-12-18T16:59:58-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +213,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,649.50",
-      "change": "-2.28%",
+      "value": "3,675.10",
+      "change": "-1.59%",
       "dir": "down",
-      "as_of": "2026-12-18T10:00:38-05:00",
+      "as_of": "2026-12-18T16:59:56-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "42.49",
-      "change": "-1.92%",
+      "value": "43.11",
+      "change": "-0.50%",
       "dir": "down",
-      "as_of": "2026-12-18T10:00:38-05:00",
+      "as_of": "2026-12-18T16:59:56-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,34 +249,34 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "88.13",
-      "change": "-1.71%",
-      "dir": "down",
-      "as_of": "2026-12-18T10:00:42-05:00",
+      "value": "90.02",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:06:00-05:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "81.01",
-      "change": "-0.61%",
+      "value": "81.25",
+      "change": "-0.32%",
       "dir": "down",
-      "as_of": "2026-12-18T10:00:42-05:00",
+      "as_of": "2026-12-18T15:06:00-05:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/CL%3DF"
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
       }
     },
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "44,773",
-      "change": "0.00%",
+      "value": "46,996",
+      "change": null,
       "dir": "flat",
-      "as_of": "2026-12-18T15:10:38+00:00",
+      "as_of": "2026-12-19T02:07:19+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,82 +289,76 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-close-pharma-psu-banks-2026-12-18",
-          "headline": "Sensex and Nifty end higher as pharma and PSU banks rally; Sun Pharma, Cipla up 4.5%",
-          "summary": "After a choppy session the Sensex closed up 67.85 points at 83,654.40 and the Nifty up 68.30 at 25,728.55. The PSU Bank index jumped 3.1% and pharma led sectors after the interim India-US trade pact kept Indian generics duty-free; Sun Pharma rose 4.6% and Cipla 4.5%. IndiGo, Bharti Airtel, Axis Bank and ICICI Bank were the biggest Nifty losers, and India VIX fell 5.3% to 13.4.",
-          "why_it_matters": "Indian shares held gains for a second day despite high crude, helped by foreign buying and relief for exporters to the US.",
-          "importance": 5,
-          "lead": true,
+          "id": "indian-rbi-mpc-minutes-2026-12-18",
+          "headline": "RBI minutes: 5-1 vote for the 50 bps hike; Governor says no preset rate path",
+          "summary": "Minutes of the December 2-4 meeting, released on Friday evening, show five members backed the hike to 6% while Nagesh Kumar wanted only 25 bps. Governor Malhotra said inflation will ease slowly but stay above the 4% target, and that the RBI has no fixed path for rates. Members differed on whether more hikes are needed; the next meeting is February 3-5.",
+          "why_it_matters": "The minutes rule out rate cuts soon, so loan rates are likely to stay high into 2027.",
+          "importance": 4,
+          "lead": false,
           "verified": true,
-          "note": "Pharma rally reason as given by Trendlyne and Kotak Neo.",
-          "published_at": "2026-12-18T16:03:00+05:30",
+          "note": null,
+          "published_at": "2026-12-18T17:00:00+05:30",
           "tags": [
-            "Sensex",
-            "Nifty",
-            "Pharma",
-            "PSU banks"
+            "RBI",
+            "MPC",
+            "Repo rate",
+            "Inflation"
           ],
           "sources": [
             {
-              "name": "Trendlyne",
-              "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+              "name": "RBI",
+              "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
             },
             {
-              "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
-            },
-            {
-              "name": "PTI (via Daily Excelsior)",
-              "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/"
             }
           ],
           "image": {
-            "url": "https://trendlyne-media-mumbai-new.s3.amazonaws.com/post-files/2026-12-18/5988007-5f1277a7f2c2489a9bd70728453fe662.jpg",
-            "credit": "Trendlyne",
-            "source_url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain",
-            "alt": "The Bombay Stock Exchange tower in Mumbai"
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/03/rbi.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/",
+            "alt": "Reserve Bank of India name on the wall of its building"
           },
           "impact": [
             {
-              "on": "index",
-              "detail": "NIFTY PHARMA",
+              "on": "rates",
               "level": "medium",
               "dir": "up",
-              "why": "Duty-free US access for generics under the interim pact eases tariff worries.",
-              "companies": [
-                {
-                  "symbol": "SUNPHARMA",
-                  "name": "Sun Pharma",
-                  "level": "high",
-                  "dir": "up",
-                  "why": "Rose 4.6%; also completed its Organon purchase.",
-                  "basis": "direct"
-                },
-                {
-                  "symbol": "CIPLA",
-                  "name": "Cipla",
-                  "level": "high",
-                  "dir": "up",
-                  "why": "Rose 4.5% in the pharma rally.",
-                  "basis": "direct"
-                }
-              ]
+              "why": "Minutes keep a tightening bias and rule out near-term cuts."
             },
             {
               "on": "index",
-              "detail": "PSU BANK",
-              "level": "medium",
-              "dir": "up",
-              "why": "State-run banks jumped 3.1%, the best sector of the day."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY 50",
+              "detail": "BANK NIFTY",
               "level": "low",
-              "dir": "up",
-              "why": "Modest close higher with a lower VIX."
+              "dir": "mixed",
+              "why": "Higher-for-longer rates lift loan yields but raise funding costs."
             }
           ]
+        },
+        {
+          "id": "indian-fabless-chip-target-2026-12-18",
+          "headline": "Vaishnaw sets goal of an Indian chip design firm in the world's top five within 10 years",
+          "summary": "Launching the design pillar of Semicon 2.0 in New Delhi, IT Minister Ashwini Vaishnaw said India should aim for one fabless chip company among the global top five in a decade. He said chip-design training has passed 1 lakh students, beating an 85,000 target, and two big Japanese materials makers have committed to set up in India.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-18T18:26:00+05:30",
+          "tags": [
+            "Semiconductors",
+            "Semicon 2.0",
+            "Vaishnaw"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-sets-ten-year-target-for-indian-fabless-semiconductor-industry/"
+            }
+          ],
+          "image": null,
+          "impact": []
         }
       ]
     },
@@ -373,62 +367,63 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-open-micron-quad-witching-2026-12-18",
-          "headline": "Wall Street opens mixed: Dow up, Nasdaq slips as Micron falls 8% on quad-witching day",
-          "summary": "The Dow rose about 0.4% and the S&P 500 was little changed in early trade, while the Nasdaq dipped as Micron fell more than 8% on a forecast that only narrowly beat estimates. Intel, AMD and Nvidia also slipped after Thursday's chip surge, and Nike fell after weak China sales. Options and futures expiry ('quadruple witching') may add swings; final December consumer sentiment came in at 56.4, above forecasts.",
-          "why_it_matters": "The chip rally that lifted Asian markets today is pausing, which could weigh on Indian IT on Monday.",
-          "importance": 4,
-          "lead": false,
+          "id": "us-close-third-day-rally-2026-12-18",
+          "headline": "Wall Street rallies a third day: S&P 500 up 1.5%, Nasdaq 1.9% despite Micron drop",
+          "summary": "The S&P 500 closed up 1.46% at 7,301.33, the Dow up 1.23% at 49,574.63 and the Nasdaq up 1.92% at 24,888.18, with all 11 S&P sectors higher. Over three days the S&P gained 5.9% and the Nasdaq 7.7%, their best run since April 2025, as investors bought beaten-down stocks. Micron fell 6.2% on its outlook and Nike 6.7% on weak China sales, while the VIX fell to 17.39.",
+          "why_it_matters": "A strong US finish to the week sets a calmer tone for Asian and Indian markets on Monday.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
-          "note": "Sentiment figure of 56.4 from StockAnalysis only; CNBC says it beat expectations.",
-          "published_at": "2026-12-18T09:33:00-05:00",
+          "note": null,
+          "published_at": "2026-12-18T16:00:00-05:00",
           "tags": [
-            "Wall Street",
+            "S&P 500",
+            "Nasdaq",
+            "Dow",
             "Micron",
-            "Chips",
             "Nike"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+              "name": "Reuters (via WTAQ)",
+              "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
             },
             {
-              "name": "Reuters (via WHBL)",
-              "url": "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+              "name": "AP (via La Nacion)",
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
             },
             {
-              "name": "StockAnalysis",
-              "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
             }
           ],
           "image": {
-            "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T105339Z_1_LYNXNPEMBH10J_RTROPTP_3_USA-STOCKS.JPG",
+            "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T200040Z_1_LYNXNPEMBH1X2_RTROPTP_3_USA-STOCKS.JPG",
             "credit": "Reuters",
-            "source_url": "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/",
+            "source_url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
             "alt": "Traders on the floor of the New York Stock Exchange"
           },
           "impact": [
             {
               "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "down",
-              "why": "Chip stocks give back part of Thursday's surge after Micron's forecast."
-            },
-            {
-              "on": "company",
-              "detail": "Micron",
+              "detail": "S&P 500",
               "level": "high",
-              "dir": "down",
-              "why": "Its forecast only narrowly beat estimates after a huge run-up."
+              "dir": "up",
+              "why": "Best three-day gain since April 2025, with every sector higher."
             },
             {
               "on": "index",
-              "detail": "DOW JONES",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "up",
+              "why": "Big tech led, though Micron's 6% fall held back chip stocks."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
               "level": "low",
               "dir": "up",
-              "why": "Non-tech stocks extend gains for a third day."
+              "why": "A firmer US tech mood often helps Indian IT exporters' shares."
             }
           ]
         }
@@ -439,76 +434,46 @@
       "title": "Forex",
       "stories": [
         {
-          "id": "forex-rupee-closes-92-35-2026-12-18",
-          "headline": "Rupee closes 8 paise weaker at 92.35, a third day of losses, but gains on the week",
-          "summary": "The rupee opened at 92.23, touched 92.15, then slipped to close provisionally at 92.35 per dollar as crude stayed high, the dollar firmed and US yields neared 5%. Stock gains and foreign inflows limited the fall; the rupee still ended the week 16 paise stronger.",
+          "id": "forex-dollar-week-high-2026-12-18",
+          "headline": "Dollar ends the week near its highest since early 2025 as Fed hike bets hold",
+          "summary": "The dollar index rose about 0.4% on Friday to 106.44, near its highest level since early 2025, as markets kept pricing more Fed rate hikes next year. The ECB's reference rate put the euro at $1.0704, slightly weaker on the day, and the yen stayed above 161 per dollar after the Bank of Japan's hike.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": "Close is provisional (PTI); Yahoo Finance showed about 92.30 at 8:12 PM IST.",
-          "published_at": "2026-12-18T17:04:19+05:30",
+          "verified": false,
+          "note": "Dollar-index level and context from Yahoo Finance; euro rate from the ECB.",
+          "published_at": "2026-12-18T17:00:00-05:00",
           "tags": [
-            "Rupee",
-            "USD/INR"
+            "Dollar",
+            "DXY",
+            "Euro",
+            "Yen"
           ],
           "sources": [
             {
-              "name": "PTI (via Daily Excelsior)",
-              "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/INR%3DX"
+              "name": "European Central Bank",
+              "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
             }
           ],
           "image": null,
           "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "Fed hike expectations keep demand for the dollar strong."
+            },
             {
               "on": "index",
               "detail": "USD/INR",
               "level": "low",
               "dir": "up",
-              "why": "High crude and a firm dollar keep the rupee under mild pressure."
-            }
-          ]
-        },
-        {
-          "id": "forex-reserves-702bn-2026-12-18",
-          "headline": "India's forex reserves rise $3.45 billion to $702 billion, ending a four-week fall",
-          "summary": "RBI data released on Friday show reserves rose $3.454 billion to $702.042 billion in the week to December 11. Foreign currency assets rose $4.12 billion, while gold holdings fell $555 million to $95.38 billion. Reserves are still about $83.7 billion below September's record of $785.7 billion.",
-          "why_it_matters": "A bigger buffer gives the RBI more room to steady the rupee if oil keeps rising.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-18T17:40:25+05:30",
-          "tags": [
-            "Forex reserves",
-            "RBI"
-          ],
-          "sources": [
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
-            },
-            {
-              "name": "DD India",
-              "url": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/indias-forex-reserves-rise-by-usd-345-billion-to-usd-70204-billion-in-week-ended-december-1120261218183252/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "Larger reserves strengthen the RBI's hand to defend the rupee."
+              "why": "A firm dollar adds pressure on the rupee at Monday's open."
             }
           ]
         }
@@ -519,15 +484,15 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-oil-weekly-gain-irgc-2026-12-18",
-          "headline": "Brent eases near $88 but heads for a 5% weekly gain; Iran warns oil transfer ships",
-          "summary": "Brent slipped about 1.7% to around $88 a barrel on Friday after Thursday's 4% jump on the record day of tanker attacks, but is still set for a weekly gain of about 5%. Iran's IRGC Navy says ships doing unauthorised ship-to-ship crude transfers will face closer surveillance and monitoring.",
-          "why_it_matters": "Oil near $90 keeps pressure on India's import bill, the rupee and fuel retailers.",
+          "id": "commodities-brent-settles-90-2026-12-18",
+          "headline": "Brent settles back above $90 after Iran's tanker attacks; oil up 5% on the week",
+          "summary": "New since Friday evening: Brent recovered from an intraday dip near $88 to settle up 36 cents at $90.02, while WTI ended 26 cents lower at $81.25. Oil gained more than 5% over the week after at least eight tankers were hit in 24 hours, the most in one day since the war began; Reuters, citing maritime security sources, attributed the strikes to Iran, and more than half of December's attacks were outside the Strait of Hormuz.",
+          "why_it_matters": "Oil near $90 raises India's import bill and keeps pressure on inflation, the rupee and the RBI.",
           "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Surveillance warning is a claim by Iran's IRGC Navy.",
-          "published_at": "2026-12-18T08:07:15-05:00",
+          "note": "Attribution of the attacks to Iran is from maritime security sources cited by Reuters; settlement prices from CNBC.",
+          "published_at": "2026-12-18T15:06:00-05:00",
           "tags": [
             "Oil",
             "Brent",
@@ -536,114 +501,40 @@
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+              "name": "CNBC",
+              "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
             },
             {
-              "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF"
-            },
-            {
-              "name": "IBTimes",
-              "url": "https://www.ibtimes.com/oil-prices-weekly-gain-iran-vessel-attacks-3811042"
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20260504__A9RN2PU__v3__HighRes__IranUsIsraelWarTransportHormuz-1793267430.jpg?resize=1920%2C1440",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-            "alt": "Oil tankers at sea near the Strait of Hormuz"
+            "url": "https://www.thenationalnews.com/resizer/v2/R5UMJK7HALWKFC2L35GKGDGXTA.jpg?auth=be2cb09923d28b4e83af7ccc05ed9ba84c7c5692407b1ca206d780167e51939a&smart=true&width=1200&height=630",
+            "credit": "The National",
+            "source_url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+            "alt": "Boats anchored off a rocky Gulf coastline"
           },
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
-              "level": "medium",
+              "level": "high",
               "dir": "up",
-              "why": "Shipping risk in the Gulf keeps a premium in crude despite Friday's dip.",
-              "companies": [
-                {
-                  "symbol": "BPCL",
-                  "name": "BPCL",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Buys crude to refine and sell fuel, so dearer oil squeezes margins.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "IOC",
-                  "name": "Indian Oil",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Same: refiner and fuel retailer.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "ONGC",
-                  "name": "ONGC",
-                  "level": "low",
-                  "dir": "up",
-                  "why": "Sells crude, so it earns more per barrel.",
-                  "basis": "exposure"
-                }
-              ]
+              "why": "Attacks on tankers across the Gulf keep a war premium in crude."
             },
             {
               "on": "index",
               "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "A higher oil bill raises India's demand for dollars."
-            }
-          ]
-        },
-        {
-          "id": "commodities-gold-second-weekly-fall-2026-12-18",
-          "headline": "Gold drops below $3,650 as Fed hike bets reach 85%; MCX gold down 1.4%",
-          "summary": "Gold's slide deepened through Friday: spot gold fell about 1.2% to below $3,650 an ounce, set for a second weekly loss, as traders priced an 85% chance of a January Fed rate rise. On MCX, February gold fell 1.4% to ₹1,25,350 per 10 grams and silver 1.8% to ₹1,49,965 a kilo.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "Update to the midday story: the fall widened from 0.3% to over 1%.",
-          "published_at": "2026-12-18T07:29:00-05:00",
-          "tags": [
-            "Gold",
-            "Silver",
-            "MCX",
-            "Fed"
-          ],
-          "sources": [
-            {
-              "name": "Kotak Neo",
-              "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
-            },
-            {
-              "name": "MLQ.ai (Investing.com)",
-              "url": "https://mlq.ai/news/gold-falls-1-toward-a-second-weekly-loss-as-fed-hike-bets-reach-85/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/GC%3DF"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "gold",
               "level": "medium",
-              "dir": "down",
-              "why": "Rising odds of a January Fed hike make non-yielding gold less attractive."
+              "dir": "up",
+              "why": "Costlier oil means India needs more dollars for imports."
             },
             {
-              "on": "silver",
+              "on": "india_economy",
               "level": "low",
               "dir": "down",
-              "why": "Silver follows gold lower."
+              "why": "High crude feeds fuel and transport inflation."
             }
           ]
         }
@@ -654,65 +545,80 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-sara-duterte-convicted-2026-12-17",
-          "headline": "Philippine Senate convicts Vice President Sara Duterte, removing her from office",
-          "summary": "The Senate, sitting as an impeachment court, voted 15-4 with one abstention to convict Sara Duterte over about 817 million pesos in unexplained wealth. She is removed from office and barred from public office, ending her 2028 presidential bid. Her lawyers dispute the vote count used to reach the two-thirds threshold.",
-          "why_it_matters": "It is the first conviction of an elected official by the Philippine Senate and reshapes the 2028 race.",
+          "id": "world-trump-korea-troops-2026-12-18",
+          "headline": "Trump tells South Korea's Lee US troops could leave unless the trade gap shrinks",
+          "summary": "Meeting President Lee Jae Myung at Mar-a-Lago on Friday, Donald Trump said the US would pull its troops out of South Korea unless Seoul cut its trade surplus with the US. About 30,000 American troops are based there to deter North Korea.",
+          "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-17T00:00:00+08:00",
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-19T00:52:41+00:00",
           "tags": [
-            "Philippines",
-            "Impeachment"
-          ],
-          "sources": [
-            {
-              "name": "GMA News",
-              "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
-            },
-            {
-              "name": "Inquirer",
-              "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
-            },
-            {
-              "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
-            }
-          ],
-          "image": {
-            "url": "https://images.gmanews.tv/webpics/2026/12/sara_duterte_2026_12_15_23_48_36.jpg",
-            "credit": "GMA News",
-            "source_url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/",
-            "alt": "Sara Duterte raising her right hand to take an oath"
-          },
-          "impact": []
-        },
-        {
-          "id": "world-un-peacekeepers-killed-syria-2026-12-16",
-          "headline": "UN opens probe into Israeli shell that killed Nepali peacekeepers; mandate extended",
-          "summary": "New since Thursday: UN investigators are at the site on Mount Hermon where an Israeli artillery shell killed four Nepalese peacekeepers, and the Security Council extended the UNDOF mission to June 30, 2027. Envoys at the meeting called for Israeli troops to leave southern Syria; Israel says the hit was accidental and it is investigating.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": true,
-          "note": "Israel's account that the shell hit by accident is its own claim.",
-          "published_at": "2026-12-17T00:00:00+03:00",
-          "tags": [
-            "Syria",
-            "Israel",
-            "UN",
-            "Nepal"
+            "US",
+            "South Korea",
+            "Trade",
+            "Troops"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed"
-            },
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?resize=1621%2C1080&quality=80",
+            "credit": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader",
+            "alt": "Donald Trump and Lee Jae Myung seated in front of US and South Korean flags"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-drones-hit-ships-romania-2026-12-18",
+          "headline": "Drones hit three merchant ships off Romania's coast; one captain missing",
+          "summary": "Drones struck three cargo ships near Sulina on Romania's Black Sea coast on Friday, setting the empty tanker Oris Sofi on fire; 13 of its 14 crew were rescued but the captain is missing. Romania sent F-16s and rescue boats; officials did not say where the drones came from. More than a dozen ships have been hit off Romania and Bulgaria since October.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing Romania's emergency services chief.",
+          "published_at": "2026-12-18T23:24:58+00:00",
+          "tags": [
+            "Black Sea",
+            "Romania",
+            "Shipping",
+            "Drones"
+          ],
+          "sources": [
             {
-              "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-unifil-withdrawal-resolution-2026-12-18",
+          "headline": "UN Security Council sets rules for UNIFIL's 2027 exit from southern Lebanon",
+          "summary": "The Council voted 13-0, with Russia and China abstaining, for a French text that lets UN peacekeepers keep limited tasks such as mine clearing and Israel-Lebanon liaison while they withdraw in 2027. Lebanon's PM welcomed it but said it falls short of a permanent ceasefire; Hezbollah said it does not demand an Israeli pullout.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-18T20:06:01+00:00",
+          "tags": [
+            "Lebanon",
+            "UN",
+            "UNIFIL",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
             }
           ],
           "image": null,
@@ -723,7 +629,71 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "id": "built-air-india-indigenous-saf-flight-2026-12-18",
+          "headline": "Air India flies Delhi to London on Indian-made sustainable jet fuel blend",
+          "summary": "Air India flew India's first international commercial flight using home-made sustainable aviation fuel, refuelled in New Delhi for London. The fuel was made by Indian Oil at its Panipat refinery from used cooking oil. India's mandate starts at 1% SAF on international flights in 2027, rising to 5% by 2030.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-18T20:52:30+05:30",
+          "tags": [
+            "Air India",
+            "Indian Oil",
+            "SAF",
+            "Aviation"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-launches-first-international-commercial-flight-powered-with-indigenous-sustainable-aviation-fuel-blend/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Aviation-1.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/india-launches-first-international-commercial-flight-powered-with-indigenous-sustainable-aviation-fuel-blend/",
+            "alt": "Ministers holding a jar of sustainable aviation fuel beside an Indian Oil fuel truck"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Indian Oil",
+              "symbol": "IOC",
+              "level": "low",
+              "dir": "up",
+              "why": "Its Panipat refinery supplied the first commercial SAF batch."
+            }
+          ]
+        },
+        {
+          "id": "built-rocket-lab-space-force-mission-2026-12-18",
+          "headline": "Rocket Lab flies first mission under its record $266 million Space Force contract",
+          "summary": "Rocket Lab says it completed the first launch under a $266 million multi-launch deal with the US Space Force, its largest launch contract so far. The mission lifted off on December 16 from its Launch Complex 2 at Wallops Island, Virginia.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Rocket Lab press release.",
+          "published_at": "2026-12-18T00:00:00-05:00",
+          "tags": [
+            "Rocket Lab",
+            "Space Force",
+            "Launch"
+          ],
+          "sources": [
+            {
+              "name": "Rocket Lab (GlobeNewswire)",
+              "url": "https://globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -821,6 +791,10 @@
         },
         {
           "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "RBI 28-day variable rate repo auction",
           "section": "indian"
         }
       ]
