@@ -1,0 +1,646 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-19-midday",
+  "date": "2026-12-19",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-19T13:40:49+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,707.20",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.35",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:04:19+05:30",
+      "source": {
+        "name": "PTI (via Daily Excelsior)",
+        "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0704",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2770",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T22:29:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.78",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.44",
+      "change": "+0.37%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,675.10",
+      "change": "-1.59%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,350",
+      "change": "-1.36%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:34:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "43.11",
+      "change": "-0.50%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.02",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.25",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "47,278",
+      "change": "+5.87%",
+      "dir": "up",
+      "as_of": "2026-12-19T08:08:47+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-india-us-submarine-rescue-pact-2026-12-19",
+          "headline": "India and US navies sign pact to help rescue each other's submarines",
+          "summary": "The Indian Navy and the US Navy have signed an arrangement on mutual submarine rescue support, setting a framework to help a submarine in distress. India's embassy in Washington announced it, and Ambassador Vinay Mohan Kwatra called it another step in the strategic partnership.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing the Embassy of India in Washington.",
+          "published_at": "2026-12-19T08:48:00+05:30",
+          "tags": [
+            "Defence",
+            "India-US",
+            "Navy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/good-22.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/",
+            "alt": "A US Navy officer and an Indian Navy officer sign documents at a table with both flags"
+          },
+          "impact": []
+        },
+        {
+          "id": "indian-india-sri-lanka-etca-talks-2026-12-19",
+          "headline": "India and Sri Lanka restart talks on a wider trade pact and an investment treaty",
+          "summary": "Officials met in New Delhi on December 17 and 18 to restart negotiations on an Economic and Technology Cooperation Agreement and a Bilateral Investment Treaty. Both sides repeated a goal of $100 billion in two-way trade by 2030; the two countries already have a free trade deal in force since 2000.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-19T12:12:00+05:30",
+          "tags": [
+            "Trade",
+            "Sri Lanka",
+            "ETCA"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-sri-lanka-resume-negotiations-on-proposed-etca-bilateral-investment-treaty/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-bitcoin-above-47k-2026-12-19",
+          "headline": "Bitcoin climbs back above $47,000 as ether jumps about 10%",
+          "summary": "Bitcoin traded near $47,300 on Saturday morning, up about 6% in 24 hours, extending this week's rebound from near $44,000. Ether rose about 10% to around $1,570. Bitcoin is still down about 45% this quarter, CoinDesk notes.",
+          "why_it_matters": "Crypto is the only big market open on the weekend, so its bounce is an early read on risk mood before Monday.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-19T13:38:47+05:30",
+          "tags": [
+            "Bitcoin",
+            "Ether",
+            "Crypto"
+          ],
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Investing.com (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "medium",
+              "dir": "up",
+              "why": "Bitcoin is up about 6% in 24 hours, its highest in over a week."
+            },
+            {
+              "on": "crypto",
+              "detail": "Ether",
+              "level": "medium",
+              "dir": "up",
+              "why": "Ether gained about 10% in 24 hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-irgc-two-more-tankers-mines-2026-12-19",
+          "headline": "Iran's IRGC says two more tankers hit mines and are burning in Hormuz",
+          "summary": "Iran's Revolutionary Guards navy says two oil tankers struck naval mines early on Saturday after using routes it had not approved, one north of Oman's Ghanam Island and one in the east of the strait. It says both were abandoned and are still on fire, but named no ships and gave no crew details. The US military has said the main shipping lanes are free of mines.",
+          "why_it_matters": "Fresh tanker losses would add to this week's oil jump when markets reopen on Monday, a risk for India's import bill and the rupee.",
+          "importance": 4,
+          "lead": true,
+          "verified": false,
+          "note": "Claim by Iran's IRGC; not independently confirmed. No ship names given.",
+          "published_at": "2026-12-19T07:53:00+00:00",
+          "tags": [
+            "Iran",
+            "Strait of Hormuz",
+            "Tankers",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+            },
+            {
+              "name": "Press TV (Iranian state media)",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440",
+            "credit": "AP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+            "alt": "Black smoke rises from a burning LPG tanker at sea (file photo)"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "More tanker hits in Hormuz raise supply risk; oil trading resumes Monday.",
+              "companies": [
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Sells crude, so it earns more per barrel when prices rise.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Buys crude to refine, so costlier oil squeezes fuel margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Same: refiner and fuel retailer that buys crude.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher oil raises India's import bill, a weight on the rupee."
+            }
+          ]
+        },
+        {
+          "id": "world-houthis-saudi-energy-strikes-2026-12-18",
+          "headline": "Houthis say they hit Saudi refineries; Riyadh confirms a Jazan power station strike",
+          "summary": "Saudi Arabia's energy ministry says a projectile hit a power distribution station in Al-Madaya, Jazan, on Friday, starting a transformer fire and cutting power to some customers. The Houthis say they also struck the Riyadh refinery, a Riyadh power station, a Jazan refinery and the Hawiyah gas plant; Saudi Arabia has confirmed none of those. It is the second confirmed hit on Jazan's power grid in three days.",
+          "why_it_matters": "Attacks on Saudi energy sites widen the Gulf war beyond shipping and could add to oil risk.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Saudi confirms only the Jazan station hit; the Houthis' claims about Riyadh, the Jazan refinery and Hawiyah are not independently confirmed.",
+          "published_at": "2026-12-18T00:00:00+03:00",
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Yemen",
+            "Energy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/power-station-attacked-in-saudi-arabia-houthis-claim-wider-strikes-on-saudi-energy-infrastructure/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Strikes on Saudi energy sites add to Gulf supply worries."
+            }
+          ]
+        },
+        {
+          "id": "world-un-caretaker-secretary-general-2026-12-19",
+          "headline": "UN to name a caretaker chief after Security Council fails to pick Guterres' successor",
+          "summary": "After 11 failed votes since July, the 15 Council members will consult their capitals and meet again on Monday to name an interim leader, who would start with a two-month term; the General Assembly then decides. Antonio Guterres' term ends on December 31. It is the first time since 1961 the Council has failed to choose a secretary-general.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "United Nations",
+            "Security Council"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/unsc-members-fail-to-reach-consensus-on-new-secretary-general-catherine-pollard-proposed-for-caretake-role/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-us-israel-arms-sale-congress-2026-12-19",
+          "headline": "Democrats say Trump team bypassed Congress on about $6bn of arms for Israel",
+          "summary": "Senior Democrats Jeanne Shaheen and Gregory Meeks condemned the sale, which the New York Times says includes 40,000 2,000-pound bombs and interceptor missiles. The State Department says it notified Congress on Saturday of 13 arms sales to four countries worth $7.7bn, fully consulted with lawmakers. Congress is on holiday until January, leaving little time to object.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing the New York Times and the State Department.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "US",
+            "Israel",
+            "Arms sales",
+            "Congress"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "Revised UoM Consumer Sentiment",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "56.4",
+      "vs_forecast": "better",
+      "why": "US consumer mood beat the 55.8 forecast, a 10-month high, mildly supporting the dollar.",
+      "source": {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Revised UoM Inflation Expectations",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.5%",
+      "vs_forecast": "no_forecast",
+      "why": "Year-ahead inflation expectations held at 3.5%, down from 3.7% in November.",
+      "source": {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Bank of Japan's 1.5% policy rate takes effect",
+          "section": "forex"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "RBI 28-day variable rate repo auction",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}

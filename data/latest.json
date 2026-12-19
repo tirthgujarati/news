@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-19-morning",
+  "edition_id": "2026-12-19-midday",
   "date": "2026-12-19",
-  "slot": "morning",
-  "title": "Saturday Morning Edition",
-  "generated_at": "2026-12-19T07:42:17+05:30",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-19T13:40:49+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "46,996",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-19T02:07:19+00:00",
+      "value": "47,278",
+      "change": "+5.87%",
+      "dir": "up",
+      "as_of": "2026-12-19T08:08:47+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,72 +289,53 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-rbi-mpc-minutes-2026-12-18",
-          "headline": "RBI minutes: 5-1 vote for the 50 bps hike; Governor says no preset rate path",
-          "summary": "Minutes of the December 2-4 meeting, released on Friday evening, show five members backed the hike to 6% while Nagesh Kumar wanted only 25 bps. Governor Malhotra said inflation will ease slowly but stay above the 4% target, and that the RBI has no fixed path for rates. Members differed on whether more hikes are needed; the next meeting is February 3-5.",
-          "why_it_matters": "The minutes rule out rate cuts soon, so loan rates are likely to stay high into 2027.",
-          "importance": 4,
+          "id": "indian-india-us-submarine-rescue-pact-2026-12-19",
+          "headline": "India and US navies sign pact to help rescue each other's submarines",
+          "summary": "The Indian Navy and the US Navy have signed an arrangement on mutual submarine rescue support, setting a framework to help a submarine in distress. India's embassy in Washington announced it, and Ambassador Vinay Mohan Kwatra called it another step in the strategic partnership.",
+          "why_it_matters": null,
+          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-18T17:00:00+05:30",
+          "verified": false,
+          "note": "Single source: All India Radio, citing the Embassy of India in Washington.",
+          "published_at": "2026-12-19T08:48:00+05:30",
           "tags": [
-            "RBI",
-            "MPC",
-            "Repo rate",
-            "Inflation"
+            "Defence",
+            "India-US",
+            "Navy"
           ],
           "sources": [
             {
-              "name": "RBI",
-              "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
-            },
-            {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/"
+              "url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/"
             }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/03/rbi.png",
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/good-22.png",
             "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/",
-            "alt": "Reserve Bank of India name on the wall of its building"
+            "source_url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/",
+            "alt": "A US Navy officer and an Indian Navy officer sign documents at a table with both flags"
           },
-          "impact": [
-            {
-              "on": "rates",
-              "level": "medium",
-              "dir": "up",
-              "why": "Minutes keep a tightening bias and rule out near-term cuts."
-            },
-            {
-              "on": "index",
-              "detail": "BANK NIFTY",
-              "level": "low",
-              "dir": "mixed",
-              "why": "Higher-for-longer rates lift loan yields but raise funding costs."
-            }
-          ]
+          "impact": []
         },
         {
-          "id": "indian-fabless-chip-target-2026-12-18",
-          "headline": "Vaishnaw sets goal of an Indian chip design firm in the world's top five within 10 years",
-          "summary": "Launching the design pillar of Semicon 2.0 in New Delhi, IT Minister Ashwini Vaishnaw said India should aim for one fabless chip company among the global top five in a decade. He said chip-design training has passed 1 lakh students, beating an 85,000 target, and two big Japanese materials makers have committed to set up in India.",
+          "id": "indian-india-sri-lanka-etca-talks-2026-12-19",
+          "headline": "India and Sri Lanka restart talks on a wider trade pact and an investment treaty",
+          "summary": "Officials met in New Delhi on December 17 and 18 to restart negotiations on an Economic and Technology Cooperation Agreement and a Bilateral Investment Treaty. Both sides repeated a goal of $100 billion in two-way trade by 2030; the two countries already have a free trade deal in force since 2000.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-18T18:26:00+05:30",
+          "published_at": "2026-12-19T12:12:00+05:30",
           "tags": [
-            "Semiconductors",
-            "Semicon 2.0",
-            "Vaishnaw"
+            "Trade",
+            "Sri Lanka",
+            "ETCA"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-sets-ten-year-target-for-indian-fabless-semiconductor-industry/"
+              "url": "https://newsonair.gov.in/india-sri-lanka-resume-negotiations-on-proposed-etca-bilateral-investment-treaty/"
             }
           ],
           "image": null,
@@ -365,176 +346,61 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "id": "us-close-third-day-rally-2026-12-18",
-          "headline": "Wall Street rallies a third day: S&P 500 up 1.5%, Nasdaq 1.9% despite Micron drop",
-          "summary": "The S&P 500 closed up 1.46% at 7,301.33, the Dow up 1.23% at 49,574.63 and the Nasdaq up 1.92% at 24,888.18, with all 11 S&P sectors higher. Over three days the S&P gained 5.9% and the Nasdaq 7.7%, their best run since April 2025, as investors bought beaten-down stocks. Micron fell 6.2% on its outlook and Nike 6.7% on weak China sales, while the VIX fell to 17.39.",
-          "why_it_matters": "A strong US finish to the week sets a calmer tone for Asian and Indian markets on Monday.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-18T16:00:00-05:00",
-          "tags": [
-            "S&P 500",
-            "Nasdaq",
-            "Dow",
-            "Micron",
-            "Nike"
-          ],
-          "sources": [
-            {
-              "name": "Reuters (via WTAQ)",
-              "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
-            },
-            {
-              "name": "AP (via La Nacion)",
-              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-            }
-          ],
-          "image": {
-            "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T200040Z_1_LYNXNPEMBH1X2_RTROPTP_3_USA-STOCKS.JPG",
-            "credit": "Reuters",
-            "source_url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
-            "alt": "Traders on the floor of the New York Stock Exchange"
-          },
-          "impact": [
-            {
-              "on": "index",
-              "detail": "S&P 500",
-              "level": "high",
-              "dir": "up",
-              "why": "Best three-day gain since April 2025, with every sector higher."
-            },
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "up",
-              "why": "Big tech led, though Micron's 6% fall held back chip stocks."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY IT",
-              "level": "low",
-              "dir": "up",
-              "why": "A firmer US tech mood often helps Indian IT exporters' shares."
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
       "title": "Forex",
-      "stories": [
-        {
-          "id": "forex-dollar-week-high-2026-12-18",
-          "headline": "Dollar ends the week near its highest since early 2025 as Fed hike bets hold",
-          "summary": "The dollar index rose about 0.4% on Friday to 106.44, near its highest level since early 2025, as markets kept pricing more Fed rate hikes next year. The ECB's reference rate put the euro at $1.0704, slightly weaker on the day, and the yen stayed above 161 per dollar after the Bank of Japan's hike.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Dollar-index level and context from Yahoo Finance; euro rate from the ECB.",
-          "published_at": "2026-12-18T17:00:00-05:00",
-          "tags": [
-            "Dollar",
-            "DXY",
-            "Euro",
-            "Yen"
-          ],
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
-            },
-            {
-              "name": "European Central Bank",
-              "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "DXY",
-              "level": "low",
-              "dir": "up",
-              "why": "Fed hike expectations keep demand for the dollar strong."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "A firm dollar adds pressure on the rupee at Monday's open."
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-brent-settles-90-2026-12-18",
-          "headline": "Brent settles back above $90 after Iran's tanker attacks; oil up 5% on the week",
-          "summary": "New since Friday evening: Brent recovered from an intraday dip near $88 to settle up 36 cents at $90.02, while WTI ended 26 cents lower at $81.25. Oil gained more than 5% over the week after at least eight tankers were hit in 24 hours, the most in one day since the war began; Reuters, citing maritime security sources, attributed the strikes to Iran, and more than half of December's attacks were outside the Strait of Hormuz.",
-          "why_it_matters": "Oil near $90 raises India's import bill and keeps pressure on inflation, the rupee and the RBI.",
-          "importance": 4,
+          "id": "commodities-bitcoin-above-47k-2026-12-19",
+          "headline": "Bitcoin climbs back above $47,000 as ether jumps about 10%",
+          "summary": "Bitcoin traded near $47,300 on Saturday morning, up about 6% in 24 hours, extending this week's rebound from near $44,000. Ether rose about 10% to around $1,570. Bitcoin is still down about 45% this quarter, CoinDesk notes.",
+          "why_it_matters": "Crypto is the only big market open on the weekend, so its bounce is an early read on risk mood before Monday.",
+          "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Attribution of the attacks to Iran is from maritime security sources cited by Reuters; settlement prices from CNBC.",
-          "published_at": "2026-12-18T15:06:00-05:00",
+          "note": null,
+          "published_at": "2026-12-19T13:38:47+05:30",
           "tags": [
-            "Oil",
-            "Brent",
-            "Iran",
-            "Hormuz"
+            "Bitcoin",
+            "Ether",
+            "Crypto"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets"
             },
             {
-              "name": "The National",
-              "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Investing.com (via Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
             }
           ],
-          "image": {
-            "url": "https://www.thenationalnews.com/resizer/v2/R5UMJK7HALWKFC2L35GKGDGXTA.jpg?auth=be2cb09923d28b4e83af7ccc05ed9ba84c7c5692407b1ca206d780167e51939a&smart=true&width=1200&height=630",
-            "credit": "The National",
-            "source_url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-            "alt": "Boats anchored off a rocky Gulf coastline"
-          },
+          "image": null,
           "impact": [
             {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "high",
-              "dir": "up",
-              "why": "Attacks on tankers across the Gulf keep a war premium in crude."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
+              "on": "crypto",
+              "detail": "Bitcoin",
               "level": "medium",
               "dir": "up",
-              "why": "Costlier oil means India needs more dollars for imports."
+              "why": "Bitcoin is up about 6% in 24 hours, its highest in over a week."
             },
             {
-              "on": "india_economy",
-              "level": "low",
-              "dir": "down",
-              "why": "High crude feeds fuel and transport inflation."
+              "on": "crypto",
+              "detail": "Ether",
+              "level": "medium",
+              "dir": "up",
+              "why": "Ether gained about 10% in 24 hours."
             }
           ]
         }
@@ -545,80 +411,164 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-trump-korea-troops-2026-12-18",
-          "headline": "Trump tells South Korea's Lee US troops could leave unless the trade gap shrinks",
-          "summary": "Meeting President Lee Jae Myung at Mar-a-Lago on Friday, Donald Trump said the US would pull its troops out of South Korea unless Seoul cut its trade surplus with the US. About 30,000 American troops are based there to deter North Korea.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
+          "id": "world-irgc-two-more-tankers-mines-2026-12-19",
+          "headline": "Iran's IRGC says two more tankers hit mines and are burning in Hormuz",
+          "summary": "Iran's Revolutionary Guards navy says two oil tankers struck naval mines early on Saturday after using routes it had not approved, one north of Oman's Ghanam Island and one in the east of the strait. It says both were abandoned and are still on fire, but named no ships and gave no crew details. The US military has said the main shipping lanes are free of mines.",
+          "why_it_matters": "Fresh tanker losses would add to this week's oil jump when markets reopen on Monday, a risk for India's import bill and the rupee.",
+          "importance": 4,
+          "lead": true,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-19T00:52:41+00:00",
+          "note": "Claim by Iran's IRGC; not independently confirmed. No ship names given.",
+          "published_at": "2026-12-19T07:53:00+00:00",
           "tags": [
-            "US",
-            "South Korea",
-            "Trade",
-            "Troops"
+            "Iran",
+            "Strait of Hormuz",
+            "Tankers",
+            "Oil"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+            },
+            {
+              "name": "Press TV (Iranian state media)",
+              "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797641457.jpg?resize=1621%2C1080&quality=80",
-            "credit": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader",
-            "alt": "Donald Trump and Lee Jae Myung seated in front of US and South Korean flags"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440",
+            "credit": "AP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+            "alt": "Black smoke rises from a burning LPG tanker at sea (file photo)"
           },
-          "impact": []
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "More tanker hits in Hormuz raise supply risk; oil trading resumes Monday.",
+              "companies": [
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Sells crude, so it earns more per barrel when prices rise.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Buys crude to refine, so costlier oil squeezes fuel margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Same: refiner and fuel retailer that buys crude.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher oil raises India's import bill, a weight on the rupee."
+            }
+          ]
         },
         {
-          "id": "world-drones-hit-ships-romania-2026-12-18",
-          "headline": "Drones hit three merchant ships off Romania's coast; one captain missing",
-          "summary": "Drones struck three cargo ships near Sulina on Romania's Black Sea coast on Friday, setting the empty tanker Oris Sofi on fire; 13 of its 14 crew were rescued but the captain is missing. Romania sent F-16s and rescue boats; officials did not say where the drones came from. More than a dozen ships have been hit off Romania and Bulgaria since October.",
+          "id": "world-houthis-saudi-energy-strikes-2026-12-18",
+          "headline": "Houthis say they hit Saudi refineries; Riyadh confirms a Jazan power station strike",
+          "summary": "Saudi Arabia's energy ministry says a projectile hit a power distribution station in Al-Madaya, Jazan, on Friday, starting a transformer fire and cutting power to some customers. The Houthis say they also struck the Riyadh refinery, a Riyadh power station, a Jazan refinery and the Hawiyah gas plant; Saudi Arabia has confirmed none of those. It is the second confirmed hit on Jazan's power grid in three days.",
+          "why_it_matters": "Attacks on Saudi energy sites widen the Gulf war beyond shipping and could add to oil risk.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Saudi confirms only the Jazan station hit; the Houthis' claims about Riyadh, the Jazan refinery and Hawiyah are not independently confirmed.",
+          "published_at": "2026-12-18T00:00:00+03:00",
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Yemen",
+            "Energy"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/power-station-attacked-in-saudi-arabia-houthis-claim-wider-strikes-on-saudi-energy-infrastructure/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Strikes on Saudi energy sites add to Gulf supply worries."
+            }
+          ]
+        },
+        {
+          "id": "world-un-caretaker-secretary-general-2026-12-19",
+          "headline": "UN to name a caretaker chief after Security Council fails to pick Guterres' successor",
+          "summary": "After 11 failed votes since July, the 15 Council members will consult their capitals and meet again on Monday to name an interim leader, who would start with a two-month term; the General Assembly then decides. Antonio Guterres' term ends on December 31. It is the first time since 1961 the Council has failed to choose a secretary-general.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera, citing Romania's emergency services chief.",
-          "published_at": "2026-12-18T23:24:58+00:00",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-19T00:00:00+00:00",
           "tags": [
-            "Black Sea",
-            "Romania",
-            "Shipping",
-            "Drones"
+            "United Nations",
+            "Security Council"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+              "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/unsc-members-fail-to-reach-consensus-on-new-secretary-general-catherine-pollard-proposed-for-caretake-role/"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-unifil-withdrawal-resolution-2026-12-18",
-          "headline": "UN Security Council sets rules for UNIFIL's 2027 exit from southern Lebanon",
-          "summary": "The Council voted 13-0, with Russia and China abstaining, for a French text that lets UN peacekeepers keep limited tasks such as mine clearing and Israel-Lebanon liaison while they withdraw in 2027. Lebanon's PM welcomed it but said it falls short of a permanent ceasefire; Hezbollah said it does not demand an Israeli pullout.",
+          "id": "world-us-israel-arms-sale-congress-2026-12-19",
+          "headline": "Democrats say Trump team bypassed Congress on about $6bn of arms for Israel",
+          "summary": "Senior Democrats Jeanne Shaheen and Gregory Meeks condemned the sale, which the New York Times says includes 40,000 2,000-pound bombs and interceptor missiles. The State Department says it notified Congress on Saturday of 13 arms sales to four countries worth $7.7bn, fully consulted with lawmakers. Congress is on holiday until January, leaving little time to object.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-18T20:06:01+00:00",
+          "note": "Single source: Al Jazeera, citing the New York Times and the State Department.",
+          "published_at": "2026-12-19T00:00:00+00:00",
           "tags": [
-            "Lebanon",
-            "UN",
-            "UNIFIL",
-            "Israel"
+            "US",
+            "Israel",
+            "Arms sales",
+            "Congress"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal"
+              "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
             }
           ],
           "image": null,
@@ -629,127 +579,11 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "id": "built-air-india-indigenous-saf-flight-2026-12-18",
-          "headline": "Air India flies Delhi to London on Indian-made sustainable jet fuel blend",
-          "summary": "Air India flew India's first international commercial flight using home-made sustainable aviation fuel, refuelled in New Delhi for London. The fuel was made by Indian Oil at its Panipat refinery from used cooking oil. India's mandate starts at 1% SAF on international flights in 2027, rising to 5% by 2030.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-18T20:52:30+05:30",
-          "tags": [
-            "Air India",
-            "Indian Oil",
-            "SAF",
-            "Aviation"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-launches-first-international-commercial-flight-powered-with-indigenous-sustainable-aviation-fuel-blend/"
-            }
-          ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Aviation-1.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-launches-first-international-commercial-flight-powered-with-indigenous-sustainable-aviation-fuel-blend/",
-            "alt": "Ministers holding a jar of sustainable aviation fuel beside an Indian Oil fuel truck"
-          },
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Indian Oil",
-              "symbol": "IOC",
-              "level": "low",
-              "dir": "up",
-              "why": "Its Panipat refinery supplied the first commercial SAF batch."
-            }
-          ]
-        },
-        {
-          "id": "built-rocket-lab-space-force-mission-2026-12-18",
-          "headline": "Rocket Lab flies first mission under its record $266 million Space Force contract",
-          "summary": "Rocket Lab says it completed the first launch under a $266 million multi-launch deal with the US Space Force, its largest launch contract so far. The mission lifted off on December 16 from its Launch Complex 2 at Wallops Island, Virginia.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Rocket Lab press release.",
-          "published_at": "2026-12-18T00:00:00-05:00",
-          "tags": [
-            "Rocket Lab",
-            "Space Force",
-            "Launch"
-          ],
-          "sources": [
-            {
-              "name": "Rocket Lab (GlobeNewswire)",
-              "url": "https://globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html"
-            }
-          ],
-          "image": null,
-          "impact": []
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
   "forex_results": [
-    {
-      "country": "JPY",
-      "title": "BOJ Policy Rate",
-      "date": "2026-12-17T21:53:00-05:00",
-      "impact": "High",
-      "actual": "<1.50%",
-      "vs_forecast": "in_line",
-      "why": "The BoJ raised rates to 1.5% as expected, so the yen barely moved.",
-      "source": {
-        "name": "Bank of Japan",
-        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-      }
-    },
-    {
-      "country": "JPY",
-      "title": "Monetary Policy Statement",
-      "date": "2026-12-17T21:53:00-05:00",
-      "impact": "High",
-      "actual": "Neutral",
-      "vs_forecast": "in_line",
-      "why": "The BoJ said it will keep raising rates if its outlook holds, but two members wanted no hike.",
-      "source": {
-        "name": "Bank of Japan",
-        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-      }
-    },
-    {
-      "country": "JPY",
-      "title": "BOJ Press Conference",
-      "date": "2026-12-18T01:30:00-05:00",
-      "impact": "High",
-      "actual": "Dovish",
-      "vs_forecast": "worse",
-      "why": "Ueda gave no hint on the next hike's timing, and the yen slipped back above 161 per dollar.",
-      "source": {
-        "name": "Babypips",
-        "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-      }
-    },
-    {
-      "country": "GBP",
-      "title": "Retail Sales m/m",
-      "date": "2026-12-18T02:00:00-05:00",
-      "impact": "Medium",
-      "actual": "0.3%",
-      "vs_forecast": "better",
-      "why": "UK sales rose 0.3% in November against a forecast 0.3% fall, a small support for the pound.",
-      "source": {
-        "name": "TMGM",
-        "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-kingdom-retail-sales-surprisingly-rises-03-mom-in-november-202612180702"
-      }
-    },
     {
       "country": "USD",
       "title": "Revised UoM Consumer Sentiment",
