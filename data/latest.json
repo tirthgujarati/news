@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-19-midday",
+  "edition_id": "2026-12-19-evening",
   "date": "2026-12-19",
-  "slot": "midday",
-  "title": "Saturday Midday Edition",
-  "generated_at": "2026-12-19T13:40:49+05:30",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-19T20:45:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "47,278",
-      "change": "+5.87%",
+      "value": "47,314",
+      "change": "+3.53%",
       "dir": "up",
-      "as_of": "2026-12-19T08:08:47+00:00",
+      "as_of": "2026-12-19T15:07:40+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,53 +289,123 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-india-us-submarine-rescue-pact-2026-12-19",
-          "headline": "India and US navies sign pact to help rescue each other's submarines",
-          "summary": "The Indian Navy and the US Navy have signed an arrangement on mutual submarine rescue support, setting a framework to help a submarine in distress. India's embassy in Washington announced it, and Ambassador Vinay Mohan Kwatra called it another step in the strategic partnership.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
+          "id": "indian-chinakuri-mine-toll-33-2026-12-17",
+          "headline": "Chinakuri mine: 46 bodies traced, 34 recovered; three accused surrender",
+          "summary": "Rescuers have now traced 46 bodies in the blast-hit Chinakuri No. 3 colliery in West Bengal and brought out 34, up from a toll of 42 on Friday. Water and gas inside the mine are slowing the search, and foreign experts have joined. Two officers and a company director surrendered in an Asansol court and were remanded to judicial custody till January 2; six people have been arrested so far.",
+          "why_it_matters": "It is one of India's worst mine disasters in decades and is putting coal mine safety and contractor oversight under scrutiny.",
+          "importance": 4,
+          "lead": true,
           "verified": false,
-          "note": "Single source: All India Radio, citing the Embassy of India in Washington.",
-          "published_at": "2026-12-19T08:48:00+05:30",
+          "note": "Single source for today's figures: All India Radio. Earlier tolls were reported by several outlets.",
+          "published_at": "2026-12-19T19:14:00+05:30",
           "tags": [
-            "Defence",
-            "India-US",
-            "Navy"
+            "Chinakuri",
+            "Coal mine",
+            "West Bengal"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/"
+              "url": "https://newsonair.gov.in/46-bodies-traced-in-chinakuri-coal-mine-blast-34-recovered/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/three-accused-including-company-director-surrender-in-chinakuri-mine-accident-case/"
             }
           ],
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/good-22.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-us-sign-pact-on-submarine-rescue-support-and-cooperation/",
-            "alt": "A US Navy officer and an Indian Navy officer sign documents at a table with both flags"
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/20261216384f-scaled.jpg",
+            "credit": "IANS",
+            "source_url": "https://newsonair.gov.in/46-bodies-traced-in-chinakuri-coal-mine-blast-34-recovered/",
+            "alt": "Rescue workers in helmets walk through a dark tunnel at the Chinakuri No. 3 colliery"
           },
           "impact": []
         },
         {
-          "id": "indian-india-sri-lanka-etca-talks-2026-12-19",
-          "headline": "India and Sri Lanka restart talks on a wider trade pact and an investment treaty",
-          "summary": "Officials met in New Delhi on December 17 and 18 to restart negotiations on an Economic and Technology Cooperation Agreement and a Bilateral Investment Treaty. Both sides repeated a goal of $100 billion in two-way trade by 2030; the two countries already have a free trade deal in force since 2000.",
+          "id": "indian-exports-568bn-apr-oct-2026-12-19",
+          "headline": "Finance Ministry says exports rose over 16% to $568 billion in April-October",
+          "summary": "India's exports are estimated at $568 billion for April to October this year, up more than 16% from a year earlier, the Finance Ministry said. Outstanding export credit is up nearly 8% at ₹2.33 lakh crore, and public sector banks have been asked to grow export lending by at least 20% by March.",
+          "why_it_matters": "Strong export growth and more export credit help offset pressure on the rupee from a costly oil import bill.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing the Finance Ministry.",
+          "published_at": "2026-12-19T17:53:00+05:30",
+          "tags": [
+            "Exports",
+            "Trade",
+            "Export credit"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-exports-grow-over-16-to-568-billion-during-april-october/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "up",
+              "why": "Faster export growth supports GDP and India's trade balance."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "up",
+              "why": "State banks are told to grow export lending by at least 20% by March."
+            }
+          ]
+        },
+        {
+          "id": "indian-us-court-tariff-refunds-2026-12-19",
+          "headline": "US trade court widens tariff refunds to cover the 2025 duties on Indian goods",
+          "summary": "Judge Richard Eaton of the US Court of International Trade ordered customs to open its refund process to eligible importers, so they can recover IEEPA tariffs without suing one by one. The order covers Trump's August 6, 2025 order on Indian goods. Only the importer of record can claim, so Indian exporters get refunds only if they were the importer.",
+          "why_it_matters": "Some Indian firms that shipped to the US as importer of record could recover duties paid during the 2025 tariff fight.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the new order: All India Radio. The court certified the importer class in October (Davis Wright Tremaine).",
+          "published_at": "2026-12-19T16:02:00+05:30",
+          "tags": [
+            "Tariffs",
+            "India-US",
+            "Refunds"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-court-widens-refund-relief-on-indian-goods/"
+            },
+            {
+              "name": "Davis Wright Tremaine",
+              "url": "https://www.dwt.com/insights/2026/10/cit-certifies-ieepa-duty-refund-importer-class"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-all-party-meeting-winter-session-2026-12-19",
+          "headline": "Government calls all-party meeting on Sunday before the Winter Session",
+          "summary": "The government has called an all-party meeting on Sunday to seek cooperation before Parliament's Winter Session, which opens Monday and runs seven sittings to December 30. New since Friday: the list has six new bills, including three GST amendment bills that carry out the 57th GST Council's October decisions, besides the banking governance bill.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-19T12:12:00+05:30",
+          "published_at": "2026-12-19T17:37:00+05:30",
           "tags": [
-            "Trade",
-            "Sri Lanka",
-            "ETCA"
+            "Parliament",
+            "GST",
+            "Winter Session"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-sri-lanka-resume-negotiations-on-proposed-etca-bilateral-investment-treaty/"
+              "url": "https://newsonair.gov.in/government-calls-all-party-meeting-ahead-of-winter-session-of-parliament/"
             }
           ],
           "image": null,
@@ -356,219 +426,109 @@
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": [
-        {
-          "id": "commodities-bitcoin-above-47k-2026-12-19",
-          "headline": "Bitcoin climbs back above $47,000 as ether jumps about 10%",
-          "summary": "Bitcoin traded near $47,300 on Saturday morning, up about 6% in 24 hours, extending this week's rebound from near $44,000. Ether rose about 10% to around $1,570. Bitcoin is still down about 45% this quarter, CoinDesk notes.",
-          "why_it_matters": "Crypto is the only big market open on the weekend, so its bounce is an early read on risk mood before Monday.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-19T13:38:47+05:30",
-          "tags": [
-            "Bitcoin",
-            "Ether",
-            "Crypto"
-          ],
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            },
-            {
-              "name": "Investing.com (via Yahoo Finance)",
-              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-trades-above-47k-custody-062606052.html"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "crypto",
-              "detail": "Bitcoin",
-              "level": "medium",
-              "dir": "up",
-              "why": "Bitcoin is up about 6% in 24 hours, its highest in over a week."
-            },
-            {
-              "on": "crypto",
-              "detail": "Ether",
-              "level": "medium",
-              "dir": "up",
-              "why": "Ether gained about 10% in 24 hours."
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "id": "world-irgc-two-more-tankers-mines-2026-12-19",
-          "headline": "Iran's IRGC says two more tankers hit mines and are burning in Hormuz",
-          "summary": "Iran's Revolutionary Guards navy says two oil tankers struck naval mines early on Saturday after using routes it had not approved, one north of Oman's Ghanam Island and one in the east of the strait. It says both were abandoned and are still on fire, but named no ships and gave no crew details. The US military has said the main shipping lanes are free of mines.",
-          "why_it_matters": "Fresh tanker losses would add to this week's oil jump when markets reopen on Monday, a risk for India's import bill and the rupee.",
-          "importance": 4,
-          "lead": true,
+          "id": "world-nepal-syria-peacekeepers-accountability-2026-12-19",
+          "headline": "Nepal and Syria demand accountability for peacekeeper deaths; Israel pauses shelling",
+          "summary": "Nepal's foreign minister met Syria's in Damascus and both called for those behind the Israeli shell that killed four Nepali UN peacekeepers to face justice, with Nepal asking for a UN-led probe. Israel's army says the shell strayed from its target by mistake and has paused artillery fire on all fronts while it investigates.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
           "verified": false,
-          "note": "Claim by Iran's IRGC; not independently confirmed. No ship names given.",
-          "published_at": "2026-12-19T07:53:00+00:00",
+          "note": "Single source: Al Jazeera. Israel's account is its own and not independently confirmed.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "Nepal",
+            "Syria",
+            "Israel",
+            "UN"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2670a6-1797681318.jpg?resize=770%2C513&quality=80",
+            "credit": "Mahmoud Hassano/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+            "alt": "Syria's and Nepal's foreign ministers shake hands on a red carpet in Damascus"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-pezeshkian-economic-pressure-2026-12-19",
+          "headline": "Iran's Pezeshkian says the US wants Iran's surrender through economic pressure",
+          "summary": "Iran's President Masoud Pezeshkian says that after military means failed, the US is now trying to force Iran to give in through economic pressure. Washington has kept up a naval blockade of Iranian ports and new sanctions on oil shipping, while Iran's IRGC says more tankers hit mines in the Strait of Hormuz.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iran's president; single source: Al Jazeera.",
+          "published_at": "2026-12-19T00:00:00+00:00",
           "tags": [
             "Iran",
-            "Strait of Hormuz",
-            "Tankers",
-            "Oil"
+            "US",
+            "Sanctions"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-            },
-            {
-              "name": "Press TV (Iranian state media)",
-              "url": "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440",
-            "credit": "AP",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
-            "alt": "Black smoke rises from a burning LPG tanker at sea (file photo)"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "up",
-              "why": "More tanker hits in Hormuz raise supply risk; oil trading resumes Monday.",
-              "companies": [
-                {
-                  "symbol": "ONGC",
-                  "name": "ONGC",
-                  "level": "medium",
-                  "dir": "up",
-                  "why": "Sells crude, so it earns more per barrel when prices rise.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "BPCL",
-                  "name": "BPCL",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Buys crude to refine, so costlier oil squeezes fuel margins.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "IOC",
-                  "name": "Indian Oil",
-                  "level": "medium",
-                  "dir": "down",
-                  "why": "Same: refiner and fuel retailer that buys crude.",
-                  "basis": "exposure"
-                }
-              ]
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "Higher oil raises India's import bill, a weight on the rupee."
-            }
-          ]
-        },
-        {
-          "id": "world-houthis-saudi-energy-strikes-2026-12-18",
-          "headline": "Houthis say they hit Saudi refineries; Riyadh confirms a Jazan power station strike",
-          "summary": "Saudi Arabia's energy ministry says a projectile hit a power distribution station in Al-Madaya, Jazan, on Friday, starting a transformer fire and cutting power to some customers. The Houthis say they also struck the Riyadh refinery, a Riyadh power station, a Jazan refinery and the Hawiyah gas plant; Saudi Arabia has confirmed none of those. It is the second confirmed hit on Jazan's power grid in three days.",
-          "why_it_matters": "Attacks on Saudi energy sites widen the Gulf war beyond shipping and could add to oil risk.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Saudi confirms only the Jazan station hit; the Houthis' claims about Riyadh, the Jazan refinery and Hawiyah are not independently confirmed.",
-          "published_at": "2026-12-18T00:00:00+03:00",
-          "tags": [
-            "Houthis",
-            "Saudi Arabia",
-            "Yemen",
-            "Energy"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/power-station-attacked-in-saudi-arabia-houthis-claim-wider-strikes-on-saudi-energy-infrastructure/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Strikes on Saudi energy sites add to Gulf supply worries."
-            }
-          ]
-        },
-        {
-          "id": "world-un-caretaker-secretary-general-2026-12-19",
-          "headline": "UN to name a caretaker chief after Security Council fails to pick Guterres' successor",
-          "summary": "After 11 failed votes since July, the 15 Council members will consult their capitals and meet again on Monday to name an interim leader, who would start with a two-month term; the General Assembly then decides. Antonio Guterres' term ends on December 31. It is the first time since 1961 the Council has failed to choose a secretary-general.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-19T00:00:00+00:00",
-          "tags": [
-            "United Nations",
-            "Security Council"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/unsc-members-fail-to-reach-consensus-on-new-secretary-general-catherine-pollard-proposed-for-caretake-role/"
             }
           ],
           "image": null,
           "impact": []
         },
         {
-          "id": "world-us-israel-arms-sale-congress-2026-12-19",
-          "headline": "Democrats say Trump team bypassed Congress on about $6bn of arms for Israel",
-          "summary": "Senior Democrats Jeanne Shaheen and Gregory Meeks condemned the sale, which the New York Times says includes 40,000 2,000-pound bombs and interceptor missiles. The State Department says it notified Congress on Saturday of 13 arms sales to four countries worth $7.7bn, fully consulted with lawmakers. Congress is on holiday until January, leaving little time to object.",
+          "id": "world-us-judge-guantanamo-immigrants-2026-12-19",
+          "headline": "US judge rules Guantanamo cannot be used to hold immigrants facing deportation",
+          "summary": "Federal judge Sparkle Sooknanan in Washington ruled that the law does not let Homeland Security use overseas sites as immigration jails, and set aside the policy of holding deportees at Guantanamo Bay. About 227 people were sent there in 2025-26. It is not yet clear if the government will appeal.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera, citing the New York Times and the State Department.",
+          "note": "Single source: Al Jazeera, with reporting from AP.",
           "published_at": "2026-12-19T00:00:00+00:00",
           "tags": [
             "US",
-            "Israel",
-            "Arms sales",
-            "Congress"
+            "Immigration",
+            "Courts"
           ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-ecuador-floods-2026-12-19",
+          "headline": "El Nino floods kill at least 11 in western Ecuador; 12 missing",
+          "summary": "Floods hit the town of San Vicente and the port city of Manta, killing at least 11 people, with 12 more missing, emergency services said. This year's El Nino is the strongest on record, and Ecuador has counted 74 deaths linked to it since late August.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "Ecuador",
+            "Floods",
+            "El Nino"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
             }
           ],
           "image": null,
@@ -612,6 +572,15 @@
     }
   ],
   "week_ahead": [
+    {
+      "date": "2026-12-20",
+      "events": [
+        {
+          "text": "All-party meeting before Parliament's Winter Session",
+          "section": "indian"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "events": [

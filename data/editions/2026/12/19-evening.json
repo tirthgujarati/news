@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-19-evening",
+  "date": "2026-12-19",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-19T20:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,707.20",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.35",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:04:19+05:30",
+      "source": {
+        "name": "PTI (via Daily Excelsior)",
+        "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0704",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2770",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T22:29:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.78",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.44",
+      "change": "+0.37%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,675.10",
+      "change": "-1.59%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,350",
+      "change": "-1.36%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:34:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "43.11",
+      "change": "-0.50%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.02",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.25",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "47,314",
+      "change": "+3.53%",
+      "dir": "up",
+      "as_of": "2026-12-19T15:07:40+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-chinakuri-mine-toll-33-2026-12-17",
+          "headline": "Chinakuri mine: 46 bodies traced, 34 recovered; three accused surrender",
+          "summary": "Rescuers have now traced 46 bodies in the blast-hit Chinakuri No. 3 colliery in West Bengal and brought out 34, up from a toll of 42 on Friday. Water and gas inside the mine are slowing the search, and foreign experts have joined. Two officers and a company director surrendered in an Asansol court and were remanded to judicial custody till January 2; six people have been arrested so far.",
+          "why_it_matters": "It is one of India's worst mine disasters in decades and is putting coal mine safety and contractor oversight under scrutiny.",
+          "importance": 4,
+          "lead": true,
+          "verified": false,
+          "note": "Single source for today's figures: All India Radio. Earlier tolls were reported by several outlets.",
+          "published_at": "2026-12-19T19:14:00+05:30",
+          "tags": [
+            "Chinakuri",
+            "Coal mine",
+            "West Bengal"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/46-bodies-traced-in-chinakuri-coal-mine-blast-34-recovered/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/three-accused-including-company-director-surrender-in-chinakuri-mine-accident-case/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/20261216384f-scaled.jpg",
+            "credit": "IANS",
+            "source_url": "https://newsonair.gov.in/46-bodies-traced-in-chinakuri-coal-mine-blast-34-recovered/",
+            "alt": "Rescue workers in helmets walk through a dark tunnel at the Chinakuri No. 3 colliery"
+          },
+          "impact": []
+        },
+        {
+          "id": "indian-exports-568bn-apr-oct-2026-12-19",
+          "headline": "Finance Ministry says exports rose over 16% to $568 billion in April-October",
+          "summary": "India's exports are estimated at $568 billion for April to October this year, up more than 16% from a year earlier, the Finance Ministry said. Outstanding export credit is up nearly 8% at ₹2.33 lakh crore, and public sector banks have been asked to grow export lending by at least 20% by March.",
+          "why_it_matters": "Strong export growth and more export credit help offset pressure on the rupee from a costly oil import bill.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing the Finance Ministry.",
+          "published_at": "2026-12-19T17:53:00+05:30",
+          "tags": [
+            "Exports",
+            "Trade",
+            "Export credit"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-exports-grow-over-16-to-568-billion-during-april-october/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "up",
+              "why": "Faster export growth supports GDP and India's trade balance."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "up",
+              "why": "State banks are told to grow export lending by at least 20% by March."
+            }
+          ]
+        },
+        {
+          "id": "indian-us-court-tariff-refunds-2026-12-19",
+          "headline": "US trade court widens tariff refunds to cover the 2025 duties on Indian goods",
+          "summary": "Judge Richard Eaton of the US Court of International Trade ordered customs to open its refund process to eligible importers, so they can recover IEEPA tariffs without suing one by one. The order covers Trump's August 6, 2025 order on Indian goods. Only the importer of record can claim, so Indian exporters get refunds only if they were the importer.",
+          "why_it_matters": "Some Indian firms that shipped to the US as importer of record could recover duties paid during the 2025 tariff fight.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the new order: All India Radio. The court certified the importer class in October (Davis Wright Tremaine).",
+          "published_at": "2026-12-19T16:02:00+05:30",
+          "tags": [
+            "Tariffs",
+            "India-US",
+            "Refunds"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-court-widens-refund-relief-on-indian-goods/"
+            },
+            {
+              "name": "Davis Wright Tremaine",
+              "url": "https://www.dwt.com/insights/2026/10/cit-certifies-ieepa-duty-refund-importer-class"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-all-party-meeting-winter-session-2026-12-19",
+          "headline": "Government calls all-party meeting on Sunday before the Winter Session",
+          "summary": "The government has called an all-party meeting on Sunday to seek cooperation before Parliament's Winter Session, which opens Monday and runs seven sittings to December 30. New since Friday: the list has six new bills, including three GST amendment bills that carry out the 57th GST Council's October decisions, besides the banking governance bill.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-19T17:37:00+05:30",
+          "tags": [
+            "Parliament",
+            "GST",
+            "Winter Session"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/government-calls-all-party-meeting-ahead-of-winter-session-of-parliament/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-nepal-syria-peacekeepers-accountability-2026-12-19",
+          "headline": "Nepal and Syria demand accountability for peacekeeper deaths; Israel pauses shelling",
+          "summary": "Nepal's foreign minister met Syria's in Damascus and both called for those behind the Israeli shell that killed four Nepali UN peacekeepers to face justice, with Nepal asking for a UN-led probe. Israel's army says the shell strayed from its target by mistake and has paused artillery fire on all fronts while it investigates.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Israel's account is its own and not independently confirmed.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "Nepal",
+            "Syria",
+            "Israel",
+            "UN"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2670a6-1797681318.jpg?resize=770%2C513&quality=80",
+            "credit": "Mahmoud Hassano/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers",
+            "alt": "Syria's and Nepal's foreign ministers shake hands on a red carpet in Damascus"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-pezeshkian-economic-pressure-2026-12-19",
+          "headline": "Iran's Pezeshkian says the US wants Iran's surrender through economic pressure",
+          "summary": "Iran's President Masoud Pezeshkian says that after military means failed, the US is now trying to force Iran to give in through economic pressure. Washington has kept up a naval blockade of Iranian ports and new sanctions on oil shipping, while Iran's IRGC says more tankers hit mines in the Strait of Hormuz.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iran's president; single source: Al Jazeera.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "Iran",
+            "US",
+            "Sanctions"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-us-judge-guantanamo-immigrants-2026-12-19",
+          "headline": "US judge rules Guantanamo cannot be used to hold immigrants facing deportation",
+          "summary": "Federal judge Sparkle Sooknanan in Washington ruled that the law does not let Homeland Security use overseas sites as immigration jails, and set aside the policy of holding deportees at Guantanamo Bay. About 227 people were sent there in 2025-26. It is not yet clear if the government will appeal.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, with reporting from AP.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "US",
+            "Immigration",
+            "Courts"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-ecuador-floods-2026-12-19",
+          "headline": "El Nino floods kill at least 11 in western Ecuador; 12 missing",
+          "summary": "Floods hit the town of San Vicente and the port city of Manta, killing at least 11 people, with 12 more missing, emergency services said. This year's El Nino is the strongest on record, and Ecuador has counted 74 deaths linked to it since late August.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-19T00:00:00+00:00",
+          "tags": [
+            "Ecuador",
+            "Floods",
+            "El Nino"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "Revised UoM Consumer Sentiment",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "56.4",
+      "vs_forecast": "better",
+      "why": "US consumer mood beat the 55.8 forecast, a 10-month high, mildly supporting the dollar.",
+      "source": {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Revised UoM Inflation Expectations",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "3.5%",
+      "vs_forecast": "no_forecast",
+      "why": "Year-ahead inflation expectations held at 3.5%, down from 3.7% in November.",
+      "source": {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-20",
+      "events": [
+        {
+          "text": "All-party meeting before Parliament's Winter Session",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Bank of Japan's 1.5% policy rate takes effect",
+          "section": "forex"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "RBI 28-day variable rate repo auction",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
