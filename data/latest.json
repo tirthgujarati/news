@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-20-midday",
+  "edition_id": "2026-12-20-evening",
   "date": "2026-12-20",
-  "slot": "midday",
-  "title": "Sunday Midday Edition",
-  "generated_at": "2026-12-20T13:55:00+05:30",
+  "slot": "evening",
+  "title": "Sunday Evening Edition",
+  "generated_at": "2026-12-20T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "46,512",
-      "change": "-1.58%",
+      "value": "46,219",
+      "change": "-2.33%",
       "dir": "down",
-      "as_of": "2026-12-20T13:37:29+05:30",
+      "as_of": "2026-12-20T20:39:58+05:30",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,56 +289,115 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "The short 8-day session sets how much of the government's reform and trade agenda can move before year-end.",
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
+          "why_it_matters": "Moving the border row to formal diplomatic protests raises India-Pakistan tension, which markets watch closely.",
+          "lead": true,
+          "verified": true,
+          "note": "Both summons confirmed by two outlets; what happened at the border is each side's claim and is disputed.",
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Party-Meet.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/",
-            "alt": "Rajnath Singh, JP Nadda, Kiren Rijiju and Arjun Ram Meghwal face party leaders at the all-party meeting"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
+            "credit": "Mohsin Raza/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+            "alt": "Pakistan Rangers and BSF soldiers lower their flags at the Wagah border post (file photo)"
           },
-          "impact": [],
-          "id": "indian-all-party-meeting-winter-session-2026-12-20",
-          "headline": "Government holds all-party meeting as Parliament's Winter Session opens Monday",
-          "summary": "Defence Minister Rajnath Singh chaired an all-party meeting at the Parliament Annexe in New Delhi on Sunday. Parliamentary Affairs Minister Kiren Rijiju said 51 members from 31 parties attended, the opposition raised several issues, and the government is ready to discuss any topic. The session runs from December 21 to 30.",
-          "importance": 3,
-          "published_at": "2026-12-20T13:13:00+05:30",
-          "tags": [
-            "Parliament",
-            "Winter Session",
-            "Politics"
-          ],
-          "sources": [
+          "impact": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/"
+              "on": "indian_stocks",
+              "detail": "Defence",
+              "level": "low",
+              "dir": "up",
+              "why": "Border tension tends to put defence stocks in focus."
             }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Claim by BSF; not independently confirmed. Single source: All India Radio.",
-          "image": null,
-          "impact": [],
-          "id": "indian-bsf-pakistan-punjab-firing-2026-12-20",
-          "headline": "BSF says intruder it shot in Punjab carried heroin and a pistol, rejects Pakistan's claims",
-          "summary": "The Border Security Force says an armed intruder crossed into India in fog around 4 AM on December 17, fired at a patrol and was killed when troops fired back. BSF says Pakistan Rangers refused to identify him despite being shown his Pakistani ID card; officials say 4 kg of heroin and a pistol were found.",
-          "importance": 2,
-          "published_at": "2026-12-20T08:36:00+05:30",
+          ],
           "tags": [
+            "India-Pakistan",
+            "MEA",
             "BSF",
-            "Pakistan",
-            "Punjab",
-            "Border"
+            "Diplomacy"
           ],
+          "id": "indian-pakistan-demarche-border-2026-12-20",
+          "headline": "India and Pakistan summon each other's diplomats over Punjab border killing",
+          "summary": "India's External Affairs Ministry summoned a senior Pakistani diplomat on Sunday and lodged a strong protest over what it called a cross-border infiltration on December 17. Pakistan says Indian border guards fired on an unarmed civilian near Kasur and summoned India's deputy high commissioner. The BSF says the man it shot carried drugs and a pistol.",
+          "importance": 4,
+          "published_at": "2026-12-20T16:08:22+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/india/india-summons-pakistan-diplomat-lodges-strong-protest-over-dec-17-infiltration-bid/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Steady foreign buying supports Nifty and the rupee going into the last weeks of the year.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (depository data).",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Net foreign buying of about ₹30,700 crore this month supports large caps."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Equity inflows bring in dollars, which helps the rupee."
+            }
+          ],
+          "tags": [
+            "FPI",
+            "Flows",
+            "Equities"
+          ],
+          "id": "indian-fpi-december-inflows-2026-12-20",
+          "headline": "Foreign investors have put ₹30,684 crore into Indian shares so far in December",
+          "summary": "Depository data show foreign portfolio investors bought a net ₹30,684 crore of Indian equities this month: ₹20,457 crore on the exchanges and ₹10,227 crore through IPOs and other primary deals. That cuts their 2026 net selling to about ₹1.08 lakh crore, from nearly ₹3 lakh crore a month ago. They pulled ₹6,934 crore out of Indian debt in December.",
+          "importance": 4,
+          "published_at": "2026-12-20T00:00:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/bsf-rejects-pakistans-claims-over-border-firing-in-punjab/"
+              "url": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A breach of a public sector bank's OTP system raises questions on bank cyber security.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (police account).",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "down",
+              "why": "A large cyber theft at a state-run bank may weigh on PSU bank sentiment."
+            }
+          ],
+          "tags": [
+            "Cyber fraud",
+            "Banking",
+            "Maharashtra"
+          ],
+          "id": "indian-bank-of-maharashtra-cyber-fraud-2026-12-20",
+          "headline": "Police say cyber criminals took over ₹92.5 crore from Bank of Maharashtra accounts",
+          "summary": "Police say fraudsters tampered with Bank of Maharashtra's security and OTP systems and moved more than ₹92.5 crore out of corporate accounts in over 1,000 transactions across 57 banks. About ₹88 crore came from an account linked to a state rural roads scheme; a BCCI account was also hit, and the BCCI says about ₹4 crore has been recovered. An FIR has been filed and Maharashtra's minister of state for home promised strict action.",
+          "importance": 3,
+          "published_at": "2026-12-20T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
             }
           ]
         },
@@ -346,23 +405,27 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio.",
+          "note": "Single source: All India Radio (minister's statement).",
           "image": null,
           "impact": [],
-          "id": "indian-surat-warehouse-fire-2026-12-20",
-          "headline": "Nine die of suffocation in Surat furniture warehouse fire",
-          "summary": "Nine people died from smoke and two were burned in a fire at a multi-storey furniture warehouse in RJD Textile Park, Ichhapor, Surat, reported around 8 AM on Sunday. Eight fire engines were sent; the cause is not yet known.",
-          "importance": 2,
-          "published_at": "2026-12-20T11:45:00+05:30",
           "tags": [
-            "Surat",
-            "Gujarat",
-            "Fire"
+            "Trade",
+            "FTA",
+            "BJP"
           ],
+          "id": "indian-goyal-trade-deals-2026-12-20",
+          "headline": "Goyal says India's new trade deals open markets worth nearly half the world economy",
+          "summary": "Commerce Minister Piyush Goyal said on Sunday, at the BJP national executive in New Delhi, that the recent deals with Canada, the US and the EU give Indian exporters access to markets making up about 45 to 50% of the global economy. He said India has signed 10 trade deals and that genetically modified products were kept out to protect farmers. PM Modi closed the meeting saying political stability has boosted global confidence in India.",
+          "importance": 2,
+          "published_at": "2026-12-20T00:00:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/9-people-died-of-suffocation-in-massive-fire-incident-in-surat-gujarat/"
+              "url": "https://newsonair.gov.in/piyush-goyal-says-indias-10-trade-deals-open-access-to-markets-covering-nearly-50-of-global-economy/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-says-political-stability-and-policy-predictability-boost-global-confidence-in-india/"
             }
           ]
         }
@@ -373,39 +436,26 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "Tighter chip-export policing adds risk for Nvidia and other US chipmakers' Asian sales.",
+          "why_it_matters": "It shows deep splits in Washington over the Iran war, a key driver of oil prices.",
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: All India Radio.",
           "image": null,
-          "impact": [
-            {
-              "on": "us_stocks",
-              "detail": "Chips",
-              "level": "low",
-              "dir": "down",
-              "why": "Stricter export licences can limit chipmakers' sales to listed Asian buyers."
-            }
-          ],
-          "id": "us-entity-list-ai-chips-2026-12-18",
-          "headline": "US blacklists 47 more firms over AI chip diversion, including a Megaspeed unit",
-          "summary": "The Commerce Department's Bureau of Industry and Security added 47 entities to its Entity List and changed three entries, mostly over diverting advanced AI chips. They span 12 countries including China, Singapore, Malaysia, Taiwan, Japan, Pakistan and the UAE; no Indian firms are named. It came a day after Commerce Secretary Howard Lutnick was grilled by senators over the Megaspeed case.",
-          "importance": 3,
-          "published_at": "2026-12-18T00:00:00-05:00",
+          "impact": [],
           "tags": [
-            "Export controls",
-            "AI chips",
-            "Nvidia",
-            "Commerce Department"
+            "Congress",
+            "Defence",
+            "Iran"
           ],
+          "id": "us-senate-ndaa-fails-2026-12-20",
+          "headline": "US Senate fails to advance $1 trillion defence bill, ending a 65-year run",
+          "summary": "The Senate voted 56-42 on the annual defence policy bill, short of the 60 votes needed, so the bill that sets troop pay and Pentagon policy did not move forward. Democrats led the opposition as they tried to limit further US military action against Iran. Congress had passed the bill every year for 65 years.",
+          "importance": 2,
+          "published_at": "2026-12-20T00:00:00+05:30",
           "sources": [
             {
-              "name": "Axios",
-              "url": "https://axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
-            },
-            {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/us-blacklists-51-companies-and-individuals-over-national-security-and-foreign-policy-interests/"
+              "url": "https://newsonair.gov.in/us-senate-fails-to-advance-1-trillion-defence-policy-bill-breaking-65-year-record-of-annual-approval/"
             }
           ]
         }
@@ -426,36 +476,38 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "Attacks on Saudi energy sites and Red Sea ports add to oil supply risk for India, already hit by the Hormuz crisis.",
-          "lead": true,
+          "why_it_matters": "Another killing of an Iranian specialist could raise US-Iran tension and push oil higher.",
+          "lead": false,
           "verified": false,
-          "note": "Claims by Saudi authorities, the coalition and Houthi media; not independently confirmed. Single source: All India Radio.",
+          "note": "Blast and deaths reported by two outlets; 'assassination' is a claim by Iranian media, not officially confirmed.",
           "image": null,
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
-              "level": "medium",
+              "level": "low",
               "dir": "up",
-              "why": "Strikes on Saudi energy sites and Red Sea port threats raise supply risk."
+              "why": "Fresh violence in Iran adds to supply risk in the Gulf."
             }
           ],
-          "id": "world-houthis-saudi-ports-evacuation-2026-12-19",
-          "headline": "Saudi Arabia reports drone attack on Jeddah gas firm; coalition strikes hit Sanaa",
-          "summary": "New since this morning: Saudi authorities say a drone hit the Khazeen gas company in Jeddah on Sunday morning, and the Saudi-led coalition says it shot down a Houthi drone and cruise missile aimed at the Riyadh area overnight. Houthi media say coalition strikes on Sanaa killed at least seven people. The Houthis had told workers to leave Saudi Red Sea ports after coalition strikes on Ras Isa.",
-          "importance": 4,
-          "published_at": "2026-12-20T13:23:00+05:30",
           "tags": [
-            "Houthis",
-            "Saudi Arabia",
-            "Yemen",
-            "Red Sea",
-            "Oil"
+            "Iran",
+            "Middle East",
+            "Security"
           ],
+          "id": "world-iran-car-blast-tehran-2026-12-20",
+          "headline": "Iranian media say car blast near Tehran that killed two was a targeted killing",
+          "summary": "A vehicle exploded on Sunday morning in Safadasht, about 65 km west of Tehran, killing a senior expert at a technology firm and his driver. Tasnim and Fars say it was a deliberate assassination; officials have not confirmed that and named no one. Iran's judiciary has ordered an investigation.",
+          "importance": 4,
+          "published_at": "2026-12-20T20:28:40+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/houthis-threaten-to-target-saudi-ports-after-coalition-strikes-on-yemens-ras-isa-port/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
             }
           ]
         },
@@ -463,52 +515,71 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (citing AFP and police).",
+          "note": "Single source: Al Jazeera.",
           "image": null,
           "impact": [],
-          "id": "world-israel-protest-eisenkot-2026-12-20",
-          "headline": "Thousands rally in Tel Aviv against Eisenkot government; dozens hurt, 45 arrested",
-          "summary": "AFP estimated 7,000 to 8,000 people at Israel's biggest protest yet against Prime Minister Gadi Eisenkot's new government, called by opposition leader Benjamin Netanyahu. Police say 43 officers were hurt and 45 people arrested; at least 34 people went to hospital. Police used water cannon and stun grenades.",
-          "importance": 3,
-          "published_at": "2026-12-20T00:00:00+03:00",
           "tags": [
-            "Israel",
-            "Protest",
-            "Eisenkot",
-            "Netanyahu"
+            "Lebanon",
+            "Hezbollah",
+            "Middle East"
           ],
+          "id": "world-hezbollah-beirut-rally-2026-12-20",
+          "headline": "Hezbollah floods central Beirut with supporters as feud with government grows",
+          "summary": "Thousands of Hezbollah supporters packed Riad al-Solh Square near Lebanon's government headquarters on Sunday to hear leader Naim Qassem. The group opposes the government's plan to disarm it under a US-mediated framework with Israel and its referral of an explosives case to the top security court. An AFP security source put the crowd at about 75,000.",
+          "importance": 3,
+          "published_at": "2026-12-20T16:52:57+05:30",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+              "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
             }
           ]
         },
         {
-          "why_it_matters": "Hasina's planned return from India could strain Delhi-Dhaka ties further.",
+          "why_it_matters": null,
           "lead": false,
-          "verified": true,
-          "note": "Injury counts differ: All India Radio says about 50 (over 80 in its headline), Al Jazeera more than 60.",
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing AFP and Reuters); figures are each side's claims.",
           "image": null,
           "impact": [],
-          "id": "world-bangladesh-awami-clashes-2026-12-19",
-          "headline": "Bangladesh clash toll rises to seven as Hasina vows to return by Dec 31",
-          "summary": "Update: the toll from Friday's clashes between Awami League supporters and security forces in Gopalganj and Madaripur is now seven, up from at least five reported this morning; more than 60 were hurt. Home Minister Salahuddin Ahmed says forces will act against road blockades. Sheikh Hasina says in an audio clip she will return from India by December 31.",
-          "importance": 3,
-          "published_at": "2026-12-20T11:29:00+05:30",
           "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "Awami League"
+            "Ukraine",
+            "Russia",
+            "War"
           ],
+          "id": "world-zaporizhzhia-crimea-bridge-2026-12-20",
+          "headline": "Zelenskyy says Russian strikes kill four in Zaporizhzhia; Crimea bridge hit again",
+          "summary": "President Zelenskyy said Russian attacks on Zaporizhzhia killed four people and wounded 65, with strikes in seven regions overnight. Russia's Crimea official Sergei Aksyonov said Ukraine fired more than 200 drones and missiles at the Kerch Bridge on Sunday and traffic was halted, two days after an earlier strike.",
+          "importance": 3,
+          "published_at": "2026-12-20T18:35:44+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/7-people-killed-and-over-80-injured-in-clashes-between-awami-league-supporters-and-police-in-bangladesh/"
-            },
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera; claim by Emergency Lawyers, not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Sudan",
+            "Africa",
+            "War"
+          ],
+          "id": "world-sudan-nyala-drone-2026-12-20",
+          "headline": "Rights group says army drone killed 13 civilians at a Sudan displacement camp",
+          "summary": "Sudanese rights group Emergency Lawyers says an army drone hit a football pitch in a displacement camp in Nyala, South Darfur, on Saturday, killing 13 civilians including four children. The UN aid office says drone attacks on Nyala that day reportedly killed dozens. The army has not commented.",
+          "importance": 2,
+          "published_at": "2026-12-20T18:03:11+05:30",
+          "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+              "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
             }
           ]
         }
@@ -517,70 +588,18 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "why_it_matters": "It moves the IAF's basic pilot training onto an Indian-made aircraft.",
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio (citing the Defence Ministry).",
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "HAL",
-              "symbol": "HAL",
-              "level": "low",
-              "dir": "up",
-              "why": "Formal induction marks delivery progress on its trainer order."
-            }
-          ],
-          "id": "built-htt40-ankur-induction-2026-12-20",
-          "headline": "IAF to induct HAL's home-built HTT-40 'Ankur' basic trainer on December 22",
-          "summary": "The Indian Air Force will formally induct the HTT-40 basic trainer, named Ankur and built by Hindustan Aeronautics, at Air Force Station Tambaram in Chennai on Tuesday. Air Chief Marshal Ashutosh Dixit will fly it. The Defence Ministry says it has a glass cockpit and modern avionics to ease pilots' move to jet trainers.",
-          "importance": 3,
-          "published_at": "2026-12-20T13:03:00+05:30",
-          "tags": [
-            "HAL",
-            "IAF",
-            "HTT-40",
-            "Defence"
-          ],
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
   "forex_results": [],
   "week_ahead": [
     {
-      "date": "2026-12-20",
-      "events": [
-        {
-          "text": "All-party meeting before Parliament's Winter Session",
-          "section": "indian"
-        },
-        {
-          "text": "Modi addresses closing session of BJP national executive",
-          "section": "indian"
-        }
-      ]
-    },
-    {
       "date": "2026-12-21",
       "events": [
         {
           "text": "Winter Session of Parliament begins (to Dec 30)",
           "section": "indian"
-        },
-        {
-          "text": "Bank of Japan's 1.5% policy rate takes effect",
-          "section": "forex"
         },
         {
           "text": "Carlsberg India IPO closes",
@@ -624,14 +643,18 @@
         {
           "text": "Carlsberg India shares list on NSE and BSE",
           "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
         }
       ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "events": [
         {
-          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "text": "Tokyo core CPI y/y",
           "section": "forex"
         }
       ]

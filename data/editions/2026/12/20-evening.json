@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-20-evening",
+  "date": "2026-12-20",
+  "slot": "evening",
+  "title": "Sunday Evening Edition",
+  "generated_at": "2026-12-20T20:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,707.20",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.35",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:04:19+05:30",
+      "source": {
+        "name": "PTI (via Daily Excelsior)",
+        "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0704",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2770",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T22:29:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.78",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.44",
+      "change": "+0.37%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,675.10",
+      "change": "-1.59%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,350",
+      "change": "-1.36%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:34:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "43.11",
+      "change": "-0.50%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.02",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.25",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "46,219",
+      "change": "-2.33%",
+      "dir": "down",
+      "as_of": "2026-12-20T20:39:58+05:30",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Moving the border row to formal diplomatic protests raises India-Pakistan tension, which markets watch closely.",
+          "lead": true,
+          "verified": true,
+          "note": "Both summons confirmed by two outlets; what happened at the border is each side's claim and is disputed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
+            "credit": "Mohsin Raza/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+            "alt": "Pakistan Rangers and BSF soldiers lower their flags at the Wagah border post (file photo)"
+          },
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Defence",
+              "level": "low",
+              "dir": "up",
+              "why": "Border tension tends to put defence stocks in focus."
+            }
+          ],
+          "tags": [
+            "India-Pakistan",
+            "MEA",
+            "BSF",
+            "Diplomacy"
+          ],
+          "id": "indian-pakistan-demarche-border-2026-12-20",
+          "headline": "India and Pakistan summon each other's diplomats over Punjab border killing",
+          "summary": "India's External Affairs Ministry summoned a senior Pakistani diplomat on Sunday and lodged a strong protest over what it called a cross-border infiltration on December 17. Pakistan says Indian border guards fired on an unarmed civilian near Kasur and summoned India's deputy high commissioner. The BSF says the man it shot carried drugs and a pistol.",
+          "importance": 4,
+          "published_at": "2026-12-20T16:08:22+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+            },
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/india/india-summons-pakistan-diplomat-lodges-strong-protest-over-dec-17-infiltration-bid/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Steady foreign buying supports Nifty and the rupee going into the last weeks of the year.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (depository data).",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Net foreign buying of about ₹30,700 crore this month supports large caps."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Equity inflows bring in dollars, which helps the rupee."
+            }
+          ],
+          "tags": [
+            "FPI",
+            "Flows",
+            "Equities"
+          ],
+          "id": "indian-fpi-december-inflows-2026-12-20",
+          "headline": "Foreign investors have put ₹30,684 crore into Indian shares so far in December",
+          "summary": "Depository data show foreign portfolio investors bought a net ₹30,684 crore of Indian equities this month: ₹20,457 crore on the exchanges and ₹10,227 crore through IPOs and other primary deals. That cuts their 2026 net selling to about ₹1.08 lakh crore, from nearly ₹3 lakh crore a month ago. They pulled ₹6,934 crore out of Indian debt in December.",
+          "importance": 4,
+          "published_at": "2026-12-20T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A breach of a public sector bank's OTP system raises questions on bank cyber security.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (police account).",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "low",
+              "dir": "down",
+              "why": "A large cyber theft at a state-run bank may weigh on PSU bank sentiment."
+            }
+          ],
+          "tags": [
+            "Cyber fraud",
+            "Banking",
+            "Maharashtra"
+          ],
+          "id": "indian-bank-of-maharashtra-cyber-fraud-2026-12-20",
+          "headline": "Police say cyber criminals took over ₹92.5 crore from Bank of Maharashtra accounts",
+          "summary": "Police say fraudsters tampered with Bank of Maharashtra's security and OTP systems and moved more than ₹92.5 crore out of corporate accounts in over 1,000 transactions across 57 banks. About ₹88 crore came from an account linked to a state rural roads scheme; a BCCI account was also hit, and the BCCI says about ₹4 crore has been recovered. An FIR has been filed and Maharashtra's minister of state for home promised strict action.",
+          "importance": 3,
+          "published_at": "2026-12-20T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (minister's statement).",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Trade",
+            "FTA",
+            "BJP"
+          ],
+          "id": "indian-goyal-trade-deals-2026-12-20",
+          "headline": "Goyal says India's new trade deals open markets worth nearly half the world economy",
+          "summary": "Commerce Minister Piyush Goyal said on Sunday, at the BJP national executive in New Delhi, that the recent deals with Canada, the US and the EU give Indian exporters access to markets making up about 45 to 50% of the global economy. He said India has signed 10 trade deals and that genetically modified products were kept out to protect farmers. PM Modi closed the meeting saying political stability has boosted global confidence in India.",
+          "importance": 2,
+          "published_at": "2026-12-20T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/piyush-goyal-says-indias-10-trade-deals-open-access-to-markets-covering-nearly-50-of-global-economy/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-says-political-stability-and-policy-predictability-boost-global-confidence-in-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "It shows deep splits in Washington over the Iran war, a key driver of oil prices.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Congress",
+            "Defence",
+            "Iran"
+          ],
+          "id": "us-senate-ndaa-fails-2026-12-20",
+          "headline": "US Senate fails to advance $1 trillion defence bill, ending a 65-year run",
+          "summary": "The Senate voted 56-42 on the annual defence policy bill, short of the 60 votes needed, so the bill that sets troop pay and Pentagon policy did not move forward. Democrats led the opposition as they tried to limit further US military action against Iran. Congress had passed the bill every year for 65 years.",
+          "importance": 2,
+          "published_at": "2026-12-20T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-senate-fails-to-advance-1-trillion-defence-policy-bill-breaking-65-year-record-of-annual-approval/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Another killing of an Iranian specialist could raise US-Iran tension and push oil higher.",
+          "lead": false,
+          "verified": false,
+          "note": "Blast and deaths reported by two outlets; 'assassination' is a claim by Iranian media, not officially confirmed.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Fresh violence in Iran adds to supply risk in the Gulf."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "Middle East",
+            "Security"
+          ],
+          "id": "world-iran-car-blast-tehran-2026-12-20",
+          "headline": "Iranian media say car blast near Tehran that killed two was a targeted killing",
+          "summary": "A vehicle exploded on Sunday morning in Safadasht, about 65 km west of Tehran, killing a senior expert at a technology firm and his driver. Tasnim and Fars say it was a deliberate assassination; officials have not confirmed that and named no one. Iran's judiciary has ordered an investigation.",
+          "importance": 4,
+          "published_at": "2026-12-20T20:28:40+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Middle East"
+          ],
+          "id": "world-hezbollah-beirut-rally-2026-12-20",
+          "headline": "Hezbollah floods central Beirut with supporters as feud with government grows",
+          "summary": "Thousands of Hezbollah supporters packed Riad al-Solh Square near Lebanon's government headquarters on Sunday to hear leader Naim Qassem. The group opposes the government's plan to disarm it under a US-mediated framework with Israel and its referral of an explosives case to the top security court. An AFP security source put the crowd at about 75,000.",
+          "importance": 3,
+          "published_at": "2026-12-20T16:52:57+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing AFP and Reuters); figures are each side's claims.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "War"
+          ],
+          "id": "world-zaporizhzhia-crimea-bridge-2026-12-20",
+          "headline": "Zelenskyy says Russian strikes kill four in Zaporizhzhia; Crimea bridge hit again",
+          "summary": "President Zelenskyy said Russian attacks on Zaporizhzhia killed four people and wounded 65, with strikes in seven regions overnight. Russia's Crimea official Sergei Aksyonov said Ukraine fired more than 200 drones and missiles at the Kerch Bridge on Sunday and traffic was halted, two days after an earlier strike.",
+          "importance": 3,
+          "published_at": "2026-12-20T18:35:44+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera; claim by Emergency Lawyers, not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Sudan",
+            "Africa",
+            "War"
+          ],
+          "id": "world-sudan-nyala-drone-2026-12-20",
+          "headline": "Rights group says army drone killed 13 civilians at a Sudan displacement camp",
+          "summary": "Sudanese rights group Emergency Lawyers says an army drone hit a football pitch in a displacement camp in Nyala, South Darfur, on Saturday, killing 13 civilians including four children. The UN aid office says drone attacks on Nyala that day reportedly killed dozens. The army has not commented.",
+          "importance": 2,
+          "published_at": "2026-12-20T18:03:11+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "RBI 28-day variable rate repo auction",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US core PCE prices and final Q3 GDP",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
