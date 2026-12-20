@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-20-midday",
+  "date": "2026-12-20",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-20T13:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Trendlyne",
+        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,707.20",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.35",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:04:19+05:30",
+      "source": {
+        "name": "PTI (via Daily Excelsior)",
+        "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0704",
+      "change": "-0.07%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2770",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T22:29:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.78",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-18T21:59:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.44",
+      "change": "+0.37%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,675.10",
+      "change": "-1.59%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX",
+      "value": "₹1,25,350",
+      "change": "-1.36%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:34:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "43.11",
+      "change": "-0.50%",
+      "dir": "down",
+      "as_of": "2026-12-18T16:59:56-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.02",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.25",
+      "change": "-0.32%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:06:00-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "46,512",
+      "change": "-1.58%",
+      "dir": "down",
+      "as_of": "2026-12-20T13:37:29+05:30",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "The short 8-day session sets how much of the government's reform and trade agenda can move before year-end.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Party-Meet.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/",
+            "alt": "Rajnath Singh, JP Nadda, Kiren Rijiju and Arjun Ram Meghwal face party leaders at the all-party meeting"
+          },
+          "impact": [],
+          "id": "indian-all-party-meeting-winter-session-2026-12-20",
+          "headline": "Government holds all-party meeting as Parliament's Winter Session opens Monday",
+          "summary": "Defence Minister Rajnath Singh chaired an all-party meeting at the Parliament Annexe in New Delhi on Sunday. Parliamentary Affairs Minister Kiren Rijiju said 51 members from 31 parties attended, the opposition raised several issues, and the government is ready to discuss any topic. The session runs from December 21 to 30.",
+          "importance": 3,
+          "published_at": "2026-12-20T13:13:00+05:30",
+          "tags": [
+            "Parliament",
+            "Winter Session",
+            "Politics"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by BSF; not independently confirmed. Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "id": "indian-bsf-pakistan-punjab-firing-2026-12-20",
+          "headline": "BSF says intruder it shot in Punjab carried heroin and a pistol, rejects Pakistan's claims",
+          "summary": "The Border Security Force says an armed intruder crossed into India in fog around 4 AM on December 17, fired at a patrol and was killed when troops fired back. BSF says Pakistan Rangers refused to identify him despite being shown his Pakistani ID card; officials say 4 kg of heroin and a pistol were found.",
+          "importance": 2,
+          "published_at": "2026-12-20T08:36:00+05:30",
+          "tags": [
+            "BSF",
+            "Pakistan",
+            "Punjab",
+            "Border"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bsf-rejects-pakistans-claims-over-border-firing-in-punjab/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "id": "indian-surat-warehouse-fire-2026-12-20",
+          "headline": "Nine die of suffocation in Surat furniture warehouse fire",
+          "summary": "Nine people died from smoke and two were burned in a fire at a multi-storey furniture warehouse in RJD Textile Park, Ichhapor, Surat, reported around 8 AM on Sunday. Eight fire engines were sent; the cause is not yet known.",
+          "importance": 2,
+          "published_at": "2026-12-20T11:45:00+05:30",
+          "tags": [
+            "Surat",
+            "Gujarat",
+            "Fire"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/9-people-died-of-suffocation-in-massive-fire-incident-in-surat-gujarat/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "Tighter chip-export policing adds risk for Nvidia and other US chipmakers' Asian sales.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "low",
+              "dir": "down",
+              "why": "Stricter export licences can limit chipmakers' sales to listed Asian buyers."
+            }
+          ],
+          "id": "us-entity-list-ai-chips-2026-12-18",
+          "headline": "US blacklists 47 more firms over AI chip diversion, including a Megaspeed unit",
+          "summary": "The Commerce Department's Bureau of Industry and Security added 47 entities to its Entity List and changed three entries, mostly over diverting advanced AI chips. They span 12 countries including China, Singapore, Malaysia, Taiwan, Japan, Pakistan and the UAE; no Indian firms are named. It came a day after Commerce Secretary Howard Lutnick was grilled by senators over the Megaspeed case.",
+          "importance": 3,
+          "published_at": "2026-12-18T00:00:00-05:00",
+          "tags": [
+            "Export controls",
+            "AI chips",
+            "Nvidia",
+            "Commerce Department"
+          ],
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-blacklists-51-companies-and-individuals-over-national-security-and-foreign-policy-interests/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Attacks on Saudi energy sites and Red Sea ports add to oil supply risk for India, already hit by the Hormuz crisis.",
+          "lead": true,
+          "verified": false,
+          "note": "Claims by Saudi authorities, the coalition and Houthi media; not independently confirmed. Single source: All India Radio.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strikes on Saudi energy sites and Red Sea port threats raise supply risk."
+            }
+          ],
+          "id": "world-houthis-saudi-ports-evacuation-2026-12-19",
+          "headline": "Saudi Arabia reports drone attack on Jeddah gas firm; coalition strikes hit Sanaa",
+          "summary": "New since this morning: Saudi authorities say a drone hit the Khazeen gas company in Jeddah on Sunday morning, and the Saudi-led coalition says it shot down a Houthi drone and cruise missile aimed at the Riyadh area overnight. Houthi media say coalition strikes on Sanaa killed at least seven people. The Houthis had told workers to leave Saudi Red Sea ports after coalition strikes on Ras Isa.",
+          "importance": 4,
+          "published_at": "2026-12-20T13:23:00+05:30",
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Yemen",
+            "Red Sea",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/houthis-threaten-to-target-saudi-ports-after-coalition-strikes-on-yemens-ras-isa-port/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing AFP and police).",
+          "image": null,
+          "impact": [],
+          "id": "world-israel-protest-eisenkot-2026-12-20",
+          "headline": "Thousands rally in Tel Aviv against Eisenkot government; dozens hurt, 45 arrested",
+          "summary": "AFP estimated 7,000 to 8,000 people at Israel's biggest protest yet against Prime Minister Gadi Eisenkot's new government, called by opposition leader Benjamin Netanyahu. Police say 43 officers were hurt and 45 people arrested; at least 34 people went to hospital. Police used water cannon and stun grenades.",
+          "importance": 3,
+          "published_at": "2026-12-20T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Protest",
+            "Eisenkot",
+            "Netanyahu"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Hasina's planned return from India could strain Delhi-Dhaka ties further.",
+          "lead": false,
+          "verified": true,
+          "note": "Injury counts differ: All India Radio says about 50 (over 80 in its headline), Al Jazeera more than 60.",
+          "image": null,
+          "impact": [],
+          "id": "world-bangladesh-awami-clashes-2026-12-19",
+          "headline": "Bangladesh clash toll rises to seven as Hasina vows to return by Dec 31",
+          "summary": "Update: the toll from Friday's clashes between Awami League supporters and security forces in Gopalganj and Madaripur is now seven, up from at least five reported this morning; more than 60 were hurt. Home Minister Salahuddin Ahmed says forces will act against road blockades. Sheikh Hasina says in an audio clip she will return from India by December 31.",
+          "importance": 3,
+          "published_at": "2026-12-20T11:29:00+05:30",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Awami League"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/7-people-killed-and-over-80-injured-in-clashes-between-awami-league-supporters-and-police-in-bangladesh/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": "It moves the IAF's basic pilot training onto an Indian-made aircraft.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (citing the Defence Ministry).",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "HAL",
+              "symbol": "HAL",
+              "level": "low",
+              "dir": "up",
+              "why": "Formal induction marks delivery progress on its trainer order."
+            }
+          ],
+          "id": "built-htt40-ankur-induction-2026-12-20",
+          "headline": "IAF to induct HAL's home-built HTT-40 'Ankur' basic trainer on December 22",
+          "summary": "The Indian Air Force will formally induct the HTT-40 basic trainer, named Ankur and built by Hindustan Aeronautics, at Air Force Station Tambaram in Chennai on Tuesday. Air Chief Marshal Ashutosh Dixit will fly it. The Defence Ministry says it has a glass cockpit and modern avionics to ease pilots' move to jet trainers.",
+          "importance": 3,
+          "published_at": "2026-12-20T13:03:00+05:30",
+          "tags": [
+            "HAL",
+            "IAF",
+            "HTT-40",
+            "Defence"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-20",
+      "events": [
+        {
+          "text": "All-party meeting before Parliament's Winter Session",
+          "section": "indian"
+        },
+        {
+          "text": "Modi addresses closing session of BJP national executive",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Bank of Japan's 1.5% policy rate takes effect",
+          "section": "forex"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "RBI 28-day variable rate repo auction",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US core PCE prices and final Q3 GDP",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-20-morning",
+  "edition_id": "2026-12-20-midday",
   "date": "2026-12-20",
-  "slot": "morning",
-  "title": "Sunday Morning Edition",
-  "generated_at": "2026-12-20T07:50:00+05:30",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-20T13:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "46,815",
-      "change": "-0.39%",
+      "value": "46,512",
+      "change": "-1.58%",
       "dir": "down",
-      "as_of": "2026-12-20T07:36:38+05:30",
+      "as_of": "2026-12-20T13:37:29+05:30",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,64 +289,127 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-bjp-national-executive-2026-12-19",
-          "headline": "BJP's national executive meets in Delhi; Modi to speak at the close on Sunday",
-          "summary": "The BJP began a two-day national executive meeting in New Delhi on Saturday, the first under party president Nitin Nabin, with 361 delegates. Resolutions cover the women's reservation law, economic reforms and the trade deals signed on Modi's recent trips, plus plans for next year's polls in UP, Uttarakhand, Punjab, Manipur and Goa. Modi addresses the closing session on Sunday evening.",
-          "why_it_matters": "It sets the ruling party's message on trade pacts and reforms just before Parliament's Winter Session opens on Monday.",
-          "importance": 3,
+          "why_it_matters": "The short 8-day session sets how much of the government's reform and trade agenda can move before year-end.",
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-19T21:35:00+05:30",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/Party-Meet.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/",
+            "alt": "Rajnath Singh, JP Nadda, Kiren Rijiju and Arjun Ram Meghwal face party leaders at the all-party meeting"
+          },
+          "impact": [],
+          "id": "indian-all-party-meeting-winter-session-2026-12-20",
+          "headline": "Government holds all-party meeting as Parliament's Winter Session opens Monday",
+          "summary": "Defence Minister Rajnath Singh chaired an all-party meeting at the Parliament Annexe in New Delhi on Sunday. Parliamentary Affairs Minister Kiren Rijiju said 51 members from 31 parties attended, the opposition raised several issues, and the government is ready to discuss any topic. The session runs from December 21 to 30.",
+          "importance": 3,
+          "published_at": "2026-12-20T13:13:00+05:30",
           "tags": [
-            "BJP",
-            "Politics",
-            "Elections"
+            "Parliament",
+            "Winter Session",
+            "Politics"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-attends-bjps-national-executive-meeting-womens-quota-trade-pacts-for-upcoming-assembly-polls-on-agenda/"
+              "url": "https://newsonair.gov.in/govt-convenes-all-party-meeting-today-ahead-of-winter-session-of-parliament-beginning-tomorrow/"
             }
-          ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/pm-8.jpg",
-            "credit": "IANS (video grab)",
-            "source_url": "https://newsonair.gov.in/pm-modi-attends-bjps-national-executive-meeting-womens-quota-trade-pacts-for-upcoming-assembly-polls-on-agenda/",
-            "alt": "Modi stands with Amit Shah, Rajnath Singh, Nitin Gadkari and other BJP leaders at the national executive meeting"
-          },
-          "impact": []
+          ]
         },
         {
-          "id": "indian-seafarers-black-sea-tanker-2026-12-19",
-          "headline": "Two Indian sailors safe after drone attack on tanker in the Black Sea",
-          "summary": "Shipping Minister Sarbananda Sonowal says two Indian crew members of the Panama-flagged tanker MT Oris Sofi are unhurt and have been taken to Romania after a drone attack forced the crew to abandon the ship. The ministry is in touch with the ship's managers.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-19T22:20:00+05:30",
+          "note": "Claim by BSF; not independently confirmed. Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "id": "indian-bsf-pakistan-punjab-firing-2026-12-20",
+          "headline": "BSF says intruder it shot in Punjab carried heroin and a pistol, rejects Pakistan's claims",
+          "summary": "The Border Security Force says an armed intruder crossed into India in fog around 4 AM on December 17, fired at a patrol and was killed when troops fired back. BSF says Pakistan Rangers refused to identify him despite being shown his Pakistani ID card; officials say 4 kg of heroin and a pistol were found.",
+          "importance": 2,
+          "published_at": "2026-12-20T08:36:00+05:30",
           "tags": [
-            "Shipping",
-            "Black Sea",
-            "Seafarers"
+            "BSF",
+            "Pakistan",
+            "Punjab",
+            "Border"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/1-two-indian-seafarers-safe-after-drone-attack-on-tanker-in-black-sea-sarbananda-sonowal/"
+              "url": "https://newsonair.gov.in/bsf-rejects-pakistans-claims-over-border-firing-in-punjab/"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "indian-surat-warehouse-fire-2026-12-20",
+          "headline": "Nine die of suffocation in Surat furniture warehouse fire",
+          "summary": "Nine people died from smoke and two were burned in a fire at a multi-storey furniture warehouse in RJD Textile Park, Ichhapor, Surat, reported around 8 AM on Sunday. Eight fire engines were sent; the cause is not yet known.",
+          "importance": 2,
+          "published_at": "2026-12-20T11:45:00+05:30",
+          "tags": [
+            "Surat",
+            "Gujarat",
+            "Fire"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/9-people-died-of-suffocation-in-massive-fire-incident-in-surat-gujarat/"
+            }
+          ]
         }
       ]
     },
     {
       "id": "us",
       "title": "US Market",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": "Tighter chip-export policing adds risk for Nvidia and other US chipmakers' Asian sales.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "low",
+              "dir": "down",
+              "why": "Stricter export licences can limit chipmakers' sales to listed Asian buyers."
+            }
+          ],
+          "id": "us-entity-list-ai-chips-2026-12-18",
+          "headline": "US blacklists 47 more firms over AI chip diversion, including a Megaspeed unit",
+          "summary": "The Commerce Department's Bureau of Industry and Security added 47 entities to its Entity List and changed three entries, mostly over diverting advanced AI chips. They span 12 countries including China, Singapore, Malaysia, Taiwan, Japan, Pakistan and the UAE; no Indian firms are named. It came a day after Commerce Secretary Howard Lutnick was grilled by senators over the Megaspeed case.",
+          "importance": 3,
+          "published_at": "2026-12-18T00:00:00-05:00",
+          "tags": [
+            "Export controls",
+            "AI chips",
+            "Nvidia",
+            "Commerce Department"
+          ],
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-blacklists-51-companies-and-individuals-over-national-security-and-foreign-policy-interests/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "forex",
@@ -363,160 +426,133 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-houthis-saudi-ports-evacuation-2026-12-19",
-          "headline": "Houthis say they hit three more Saudi power stations, tell Red Sea ports to evacuate",
-          "summary": "Houthi spokesman Yahya Saree says the group struck three power stations in Saudi Arabia's Jazan region, including al-Madaya for a second time, and urged all Saudi ports on the Red Sea to evacuate. The Saudi-led coalition says it acted against three ships it accuses of smuggling supplies into Ras Isa port, while Houthi media say Saudi strikes on Sanaa killed seven.",
-          "why_it_matters": "A threat to Saudi Arabia's Red Sea ports adds a new supply risk for oil at a time when Hormuz traffic is already under attack.",
-          "importance": 4,
+          "why_it_matters": "Attacks on Saudi energy sites and Red Sea ports add to oil supply risk for India, already hit by the Hormuz crisis.",
           "lead": true,
           "verified": false,
-          "note": "Claims by the Houthis and the Saudi-led coalition; not independently confirmed. Single source: Al Jazeera.",
-          "published_at": "2026-12-19T20:02:06Z",
-          "tags": [
-            "Yemen",
-            "Saudi Arabia",
-            "Houthis",
-            "Red Sea"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-            "credit": "Khaled Abdullah/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
-            "alt": "Smoke rises over Sanaa after Saudi-led air strikes"
-          },
+          "note": "Claims by Saudi authorities, the coalition and Houthi media; not independently confirmed. Single source: All India Radio.",
+          "image": null,
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
               "level": "medium",
               "dir": "up",
-              "why": "Houthi threats to Saudi Red Sea ports add risk to Gulf oil supply."
+              "why": "Strikes on Saudi energy sites and Red Sea port threats raise supply risk."
             }
-          ]
-        },
-        {
-          "id": "world-iran-abdollahi-tankers-2026-12-20",
-          "headline": "Iran's army chief warns US of 'greater risk' if war resumes; Iran says 4 tankers on fire",
-          "summary": "Iran's top military commander Ali Abdollahi warned that US troops would face greater danger if fighting restarts. Iranian security forces say four oil tankers hit mines and caught fire in the Strait of Hormuz; no ship names or times were given.",
-          "why_it_matters": "More tanker losses in Hormuz would keep oil and shipping costs high for importers like India.",
+          ],
+          "id": "world-houthis-saudi-ports-evacuation-2026-12-19",
+          "headline": "Saudi Arabia reports drone attack on Jeddah gas firm; coalition strikes hit Sanaa",
+          "summary": "New since this morning: Saudi authorities say a drone hit the Khazeen gas company in Jeddah on Sunday morning, and the Saudi-led coalition says it shot down a Houthi drone and cruise missile aimed at the Riyadh area overnight. Houthi media say coalition strikes on Sanaa killed at least seven people. The Houthis had told workers to leave Saudi Red Sea ports after coalition strikes on Ras Isa.",
           "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Claims by Iran; not independently confirmed. Unclear whether the four tankers include ships reported hit earlier. Single source: Al Jazeera.",
-          "published_at": "2026-12-20T00:00:26Z",
+          "published_at": "2026-12-20T13:23:00+05:30",
           "tags": [
-            "Iran",
-            "Hormuz",
-            "US",
+            "Houthis",
+            "Saudi Arabia",
+            "Yemen",
+            "Red Sea",
             "Oil"
           ],
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Further tanker attacks in Hormuz keep a risk premium on crude."
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/houthis-threaten-to-target-saudi-ports-after-coalition-strikes-on-yemens-ras-isa-port/"
             }
           ]
         },
         {
-          "id": "world-bangladesh-awami-clashes-2026-12-19",
-          "headline": "Clashes between Hasina supporters and Bangladeshi forces kill at least five",
-          "summary": "Supporters of the banned Awami League blocked highways in Gopalganj and Madaripur on Saturday and security forces opened fire to disperse them. All India Radio puts the toll at five with over 50 hurt; Al Jazeera, citing Prothom Alo, reports seven dead and more than 60 injured. Hasina, in exile in India, says she will return by December 31.",
-          "why_it_matters": "Unrest tied to Hasina's planned return from India could strain India-Bangladesh ties.",
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing AFP and police).",
+          "image": null,
+          "impact": [],
+          "id": "world-israel-protest-eisenkot-2026-12-20",
+          "headline": "Thousands rally in Tel Aviv against Eisenkot government; dozens hurt, 45 arrested",
+          "summary": "AFP estimated 7,000 to 8,000 people at Israel's biggest protest yet against Prime Minister Gadi Eisenkot's new government, called by opposition leader Benjamin Netanyahu. Police say 43 officers were hurt and 45 people arrested; at least 34 people went to hospital. Police used water cannon and stun grenades.",
           "importance": 3,
+          "published_at": "2026-12-20T00:00:00+03:00",
+          "tags": [
+            "Israel",
+            "Protest",
+            "Eisenkot",
+            "Netanyahu"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Hasina's planned return from India could strain Delhi-Dhaka ties further.",
           "lead": false,
           "verified": true,
-          "note": "Death toll differs: All India Radio says five, Al Jazeera (citing Prothom Alo) says seven.",
-          "published_at": "2026-12-19T22:30:00+05:30",
+          "note": "Injury counts differ: All India Radio says about 50 (over 80 in its headline), Al Jazeera more than 60.",
+          "image": null,
+          "impact": [],
+          "id": "world-bangladesh-awami-clashes-2026-12-19",
+          "headline": "Bangladesh clash toll rises to seven as Hasina vows to return by Dec 31",
+          "summary": "Update: the toll from Friday's clashes between Awami League supporters and security forces in Gopalganj and Madaripur is now seven, up from at least five reported this morning; more than 60 were hurt. Home Minister Salahuddin Ahmed says forces will act against road blockades. Sheikh Hasina says in an audio clip she will return from India by December 31.",
+          "importance": 3,
+          "published_at": "2026-12-20T11:29:00+05:30",
           "tags": [
             "Bangladesh",
-            "Hasina",
-            "Protests"
+            "Sheikh Hasina",
+            "Awami League"
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/bangladesh-tensions-escalate-in-gopalganj-as-clashes-claim-five-lives/"
+              "url": "https://newsonair.gov.in/7-people-killed-and-over-80-injured-in-clashes-between-awami-league-supporters-and-police-in-bangladesh/"
             },
             {
               "name": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
             }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-cuba-diaz-canel-warning-2026-12-19",
-          "headline": "Cuba's Diaz-Canel says an attack would bring 'hell on earth', but offers talks",
-          "summary": "Cuban President Miguel Diaz-Canel told parliament on Saturday that Havana does not want war but would defend itself, and is open to dialogue with Washington on some issues. It follows Trump saying something 'very dramatic' would happen in Cuba, as a US oil blockade squeezes the island.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "published_at": "2026-12-19T20:56:48Z",
-          "tags": [
-            "Cuba",
-            "US"
-          ],
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
-            }
-          ],
-          "image": null,
-          "impact": []
-        },
-        {
-          "id": "world-kim-plenary-speech-2026-12-19",
-          "headline": "Kim Jong Un gives 'important speech' on 2027 plans at party meeting; details withheld",
-          "summary": "North Korean state media say Kim spoke on the party's direction for 2027 on the second day of the ruling party's year-end plenary meeting. KCNA gave no details on nuclear or foreign policy, though Pyongyang had said nuclear build-up would be high on the agenda.",
-          "why_it_matters": null,
-          "importance": 2,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-20T00:00:00+09:00",
-          "tags": [
-            "North Korea",
-            "Kim Jong Un"
-          ],
-          "sources": [
-            {
-              "name": "SBS News",
-              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901356"
-            },
-            {
-              "name": "Korea Herald (Yonhap)",
-              "url": "https://www.koreaherald.com/article/10974931"
-            }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": "It moves the IAF's basic pilot training onto an Indian-made aircraft.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (citing the Defence Ministry).",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "HAL",
+              "symbol": "HAL",
+              "level": "low",
+              "dir": "up",
+              "why": "Formal induction marks delivery progress on its trainer order."
+            }
+          ],
+          "id": "built-htt40-ankur-induction-2026-12-20",
+          "headline": "IAF to induct HAL's home-built HTT-40 'Ankur' basic trainer on December 22",
+          "summary": "The Indian Air Force will formally induct the HTT-40 basic trainer, named Ankur and built by Hindustan Aeronautics, at Air Force Station Tambaram in Chennai on Tuesday. Air Chief Marshal Ashutosh Dixit will fly it. The Defence Ministry says it has a glass cockpit and modern avionics to ease pilots' move to jet trainers.",
+          "importance": 3,
+          "published_at": "2026-12-20T13:03:00+05:30",
+          "tags": [
+            "HAL",
+            "IAF",
+            "HTT-40",
+            "Defence"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -557,11 +593,46 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US core PCE prices and final Q3 GDP",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "events": [
         {
           "text": "Carlsberg India shares list on NSE and BSE",
           "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
         }
       ]
     }
