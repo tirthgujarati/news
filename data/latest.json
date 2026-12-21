@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-20-evening",
-  "date": "2026-12-20",
-  "slot": "evening",
-  "title": "Sunday Evening Edition",
-  "generated_at": "2026-12-20T20:55:00+05:30",
+  "edition_id": "2026-12-21-weekend",
+  "date": "2026-12-21",
+  "slot": "weekend",
+  "title": "Monday Weekend Edition",
+  "generated_at": "2026-12-21T05:47:43+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -14,8 +14,8 @@
       "dir": "up",
       "as_of": "2026-12-18T15:30:00+05:30",
       "source": {
-        "name": "Trendlyne",
-        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
       }
     },
     {
@@ -26,8 +26,8 @@
       "dir": "up",
       "as_of": "2026-12-18T15:30:00+05:30",
       "source": {
-        "name": "Trendlyne",
-        "url": "https://trendlyne.com/posts/5988007/market-closes-higher-as-banking-and-it-stocks-gain"
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
       }
     },
     {
@@ -36,10 +36,10 @@
       "value": "63,909.60",
       "change": "+0.52%",
       "dir": "up",
-      "as_of": "2026-12-18T15:41:20+05:30",
+      "as_of": "2026-12-18T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+        "name": "Univest",
+        "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
       }
     },
     {
@@ -63,7 +63,7 @@
       "as_of": "2026-12-18T15:30:00+05:30",
       "source": {
         "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
       }
     },
     {
@@ -115,12 +115,24 @@
       }
     },
     {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,376.75",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-21T00:02:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "4.98%",
       "change": "+0.16%",
       "dir": "up",
-      "as_of": "2026-12-18T13:59:54-06:00",
+      "as_of": "2026-12-18T14:59:54-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -153,22 +165,22 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0704",
-      "change": "-0.07%",
+      "value": "1.0683",
+      "change": "-0.45%",
       "dir": "down",
-      "as_of": "2026-12-18T14:15:00+01:00",
+      "as_of": "2026-12-21T00:12:10+00:00",
       "source": {
-        "name": "European Central Bank",
-        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
       }
     },
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2770",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-18T22:29:45+00:00",
+      "value": "1.2782",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2026-12-21T00:12:10+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.78",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-18T21:59:45+00:00",
+      "value": "161.70",
+      "change": "+0.13%",
+      "dir": "up",
+      "as_of": "2026-12-21T00:12:13+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.44",
-      "change": "+0.37%",
+      "value": "106.34",
+      "change": "+0.05%",
       "dir": "up",
-      "as_of": "2026-12-18T16:59:58-05:00",
+      "as_of": "2026-12-21T00:02:06+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,675.10",
-      "change": "-1.59%",
-      "dir": "down",
-      "as_of": "2026-12-18T16:59:56-05:00",
+      "value": "3,686.30",
+      "change": "+0.23%",
+      "dir": "up",
+      "as_of": "2026-12-21T00:02:11+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -224,23 +236,23 @@
     },
     {
       "id": "gold_mcx",
-      "label": "Gold MCX",
+      "label": "Gold MCX (10g)",
       "value": "₹1,25,350",
       "change": "-1.36%",
       "dir": "down",
       "as_of": "2026-12-18T15:34:00+05:30",
       "source": {
         "name": "Kotak Neo",
-        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session/"
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
       }
     },
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "43.11",
-      "change": "-0.50%",
-      "dir": "down",
-      "as_of": "2026-12-18T16:59:56-05:00",
+      "value": "43.39",
+      "change": "+1.51%",
+      "dir": "up",
+      "as_of": "2026-12-21T00:02:09+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,34 +261,34 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "90.02",
-      "change": "+0.40%",
+      "value": "90.73",
+      "change": "+0.78%",
       "dir": "up",
-      "as_of": "2026-12-18T15:06:00-05:00",
+      "as_of": "2026-12-21T00:00:00+00:00",
       "source": {
-        "name": "CNBC",
-        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "81.25",
-      "change": "-0.32%",
+      "value": "81.10",
+      "change": "-0.18%",
       "dir": "down",
-      "as_of": "2026-12-18T15:06:00-05:00",
+      "as_of": "2026-12-21T00:02:03+00:00",
       "source": {
-        "name": "CNBC",
-        "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
       }
     },
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "46,219",
-      "change": "-2.33%",
+      "value": "46,323",
+      "change": "-1.16%",
       "dir": "down",
-      "as_of": "2026-12-20T20:39:58+05:30",
+      "as_of": "2026-12-21T00:13:01+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,145 +301,61 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "Moving the border row to formal diplomatic protests raises India-Pakistan tension, which markets watch closely.",
-          "lead": true,
-          "verified": true,
-          "note": "Both summons confirmed by two outlets; what happened at the border is each side's claim and is disputed.",
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
-            "credit": "Mohsin Raza/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
-            "alt": "Pakistan Rangers and BSF soldiers lower their flags at the Wagah border post (file photo)"
-          },
-          "impact": [
-            {
-              "on": "indian_stocks",
-              "detail": "Defence",
-              "level": "low",
-              "dir": "up",
-              "why": "Border tension tends to put defence stocks in focus."
-            }
-          ],
-          "tags": [
-            "India-Pakistan",
-            "MEA",
-            "BSF",
-            "Diplomacy"
-          ],
-          "id": "indian-pakistan-demarche-border-2026-12-20",
-          "headline": "India and Pakistan summon each other's diplomats over Punjab border killing",
-          "summary": "India's External Affairs Ministry summoned a senior Pakistani diplomat on Sunday and lodged a strong protest over what it called a cross-border infiltration on December 17. Pakistan says Indian border guards fired on an unarmed civilian near Kasur and summoned India's deputy high commissioner. The BSF says the man it shot carried drugs and a pistol.",
-          "importance": 4,
-          "published_at": "2026-12-20T16:08:22+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
-            },
-            {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/india/india-summons-pakistan-diplomat-lodges-strong-protest-over-dec-17-infiltration-bid/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "Steady foreign buying supports Nifty and the rupee going into the last weeks of the year.",
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio (depository data).",
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "NIFTY 50",
-              "level": "medium",
-              "dir": "up",
-              "why": "Net foreign buying of about ₹30,700 crore this month supports large caps."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "Equity inflows bring in dollars, which helps the rupee."
-            }
-          ],
-          "tags": [
-            "FPI",
-            "Flows",
-            "Equities"
-          ],
-          "id": "indian-fpi-december-inflows-2026-12-20",
-          "headline": "Foreign investors have put ₹30,684 crore into Indian shares so far in December",
-          "summary": "Depository data show foreign portfolio investors bought a net ₹30,684 crore of Indian equities this month: ₹20,457 crore on the exchanges and ₹10,227 crore through IPOs and other primary deals. That cuts their 2026 net selling to about ₹1.08 lakh crore, from nearly ₹3 lakh crore a month ago. They pulled ₹6,934 crore out of Indian debt in December.",
-          "importance": 4,
-          "published_at": "2026-12-20T00:00:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "A breach of a public sector bank's OTP system raises questions on bank cyber security.",
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio (police account).",
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "PSU BANK",
-              "level": "low",
-              "dir": "down",
-              "why": "A large cyber theft at a state-run bank may weigh on PSU bank sentiment."
-            }
-          ],
-          "tags": [
-            "Cyber fraud",
-            "Banking",
-            "Maharashtra"
-          ],
-          "id": "indian-bank-of-maharashtra-cyber-fraud-2026-12-20",
-          "headline": "Police say cyber criminals took over ₹92.5 crore from Bank of Maharashtra accounts",
-          "summary": "Police say fraudsters tampered with Bank of Maharashtra's security and OTP systems and moved more than ₹92.5 crore out of corporate accounts in over 1,000 transactions across 57 banks. About ₹88 crore came from an account linked to a state rural roads scheme; a BCCI account was also hit, and the BCCI says about ₹4 crore has been recovered. An FIR has been filed and Maharashtra's minister of state for home promised strict action.",
+          "id": "indian-modi-bjp-stability-trade-deals-2026-12-20",
+          "headline": "Modi says political stability raised global trust in India; touts new trade deals",
+          "summary": "Closing the BJP's national executive in Delhi on Sunday evening, Prime Minister Modi said political stability and predictable policy have strengthened global confidence in India. He said trade deals concluded in the last ten days cover economies making up 45% of the world economy and open markets worth nearly ₹150 lakh crore. The India-EU trade agreement was signed in Brussels on December 16.",
+          "why_it_matters": "Signals that the government will keep pushing trade deals and reforms, which supports exporters and foreign investor sentiment.",
           "importance": 3,
-          "published_at": "2026-12-20T00:00:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio (minister's statement).",
-          "image": null,
-          "impact": [],
+          "note": "Speech figures from a single source: All India Radio. EU deal signing date from EY India.",
+          "published_at": "2026-12-20T21:08:00+05:30",
           "tags": [
-            "Trade",
-            "FTA",
-            "BJP"
+            "Modi",
+            "Trade deals",
+            "BJP",
+            "EU FTA"
           ],
-          "id": "indian-goyal-trade-deals-2026-12-20",
-          "headline": "Goyal says India's new trade deals open markets worth nearly half the world economy",
-          "summary": "Commerce Minister Piyush Goyal said on Sunday, at the BJP national executive in New Delhi, that the recent deals with Canada, the US and the EU give Indian exporters access to markets making up about 45 to 50% of the global economy. He said India has signed 10 trade deals and that genetically modified products were kept out to protect farmers. PM Modi closed the meeting saying political stability has boosted global confidence in India.",
-          "importance": 2,
-          "published_at": "2026-12-20T00:00:00+05:30",
           "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/piyush-goyal-says-indias-10-trade-deals-open-access-to-markets-covering-nearly-50-of-global-economy/"
-            },
             {
               "name": "All India Radio",
               "url": "https://newsonair.gov.in/pm-modi-says-political-stability-and-policy-predictability-boost-global-confidence-in-india/"
+            },
+            {
+              "name": "EY India",
+              "url": "https://www.ey.com/en_in/technical/alerts-hub/2026/12/india-and-eu-signed-landmark-free-trade-agreement"
             }
-          ]
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/cats-33.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-says-political-stability-and-policy-predictability-boost-global-confidence-in-india/",
+            "alt": "Prime Minister Narendra Modi speaking at a podium at the BJP national executive meeting"
+          },
+          "impact": []
+        },
+        {
+          "id": "indian-winter-session-begins-2026-12-20",
+          "headline": "Parliament's Winter Session opens today and runs till December 30",
+          "summary": "Parliament's Winter Session begins on Monday and runs until December 30. At Sunday's all-party meeting, attended by 51 members from 31 parties, Parliamentary Affairs Minister Kiren Rijiju said the government is open to discussing all issues and asked the opposition to help the Houses run smoothly.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-20T21:10:00+05:30",
+          "tags": [
+            "Parliament",
+            "Winter Session"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/winter-session-of-parliament-begins-tomorrow-government-assures-discussion-on-all-issues/"
+            }
+          ],
+          "image": null,
+          "impact": []
         }
       ]
     },
@@ -436,26 +364,43 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "It shows deep splits in Washington over the Iran war, a key driver of oil prices.",
+          "id": "us-futures-edge-up-after-weekly-gain-2026-12-20",
+          "headline": "US stock futures edge up after the S&P 500's 3.3% weekly gain",
+          "summary": "S&P 500 and Dow futures rose about 0.1% on Sunday evening, while Nasdaq-100 futures were near flat, after a tech-led week in which the Nasdaq Composite gained 5.5%. The holiday-short week brings November PCE inflation data on Wednesday, an early 1 pm close on Thursday and no trading on Christmas Day. Fed funds futures price about an 83% chance of a January rate hike.",
+          "why_it_matters": "PCE is the last big data point before the Fed's January meeting, and a hot reading could end the rebound.",
+          "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "image": null,
-          "impact": [],
+          "verified": true,
+          "note": "Futures from CNBC and Yahoo Finance (March contracts); schedule also from Investing.com.",
+          "published_at": "2026-12-20T18:38:00-05:00",
           "tags": [
-            "Congress",
-            "Defence",
-            "Iran"
+            "Futures",
+            "S&P 500",
+            "PCE",
+            "Fed"
           ],
-          "id": "us-senate-ndaa-fails-2026-12-20",
-          "headline": "US Senate fails to advance $1 trillion defence bill, ending a 65-year run",
-          "summary": "The Senate voted 56-42 on the annual defence policy bill, short of the 60 votes needed, so the bill that sets troop pay and Pentagon policy did not move forward. Democrats led the opposition as they tried to limit further US military action against Iran. Congress had passed the bill every year for 65 years.",
-          "importance": 2,
-          "published_at": "2026-12-20T00:00:00+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/us-senate-fails-to-advance-1-trillion-defence-policy-bill-breaking-65-year-record-of-annual-approval/"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://in.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5767074"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "low",
+              "dir": "up",
+              "why": "Futures edged higher after a strong week."
             }
           ]
         }
@@ -464,122 +409,224 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": []
+      "stories": [
+        {
+          "id": "forex-euro-slips-dollar-firm-asia-2026-12-21",
+          "headline": "Dollar firm in early Asian trade; euro slips to about $1.068",
+          "summary": "The dollar index was near 106.34 early Monday, slightly above Friday's close, as Fed hike bets held. The euro eased to about $1.0683 from $1.0731 late Friday, the pound was little changed near $1.278 and the yen traded around 161.7 per dollar.",
+          "why_it_matters": "A firm dollar into PCE week keeps pressure on the rupee and other Asian currencies.",
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Yahoo Finance quotes at about 00:12 UTC Monday.",
+          "published_at": "2026-12-21T00:12:10+00:00",
+          "tags": [
+            "Dollar",
+            "Euro",
+            "Yen"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "EUR/USD",
+              "level": "low",
+              "dir": "down",
+              "why": "The euro slipped as the dollar stayed firm on Fed hike bets."
+            },
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "Dollar index holding near its highest since early 2025."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": []
+      "stories": [
+        {
+          "id": "commodities-brent-above-90-monday-2026-12-21",
+          "headline": "Brent edges up to about $90.7 in early Monday trade on Iran tanker attacks",
+          "summary": "Brent rose about 0.8% to near $90.7 a barrel early Monday, its fourth straight gain, after Iran's attacks on tankers spread to ship-to-ship crude transfers and a drone hit a tanker at Iraq's Basra on Sunday. WTI was little changed near $81.1. Brent gained more than 5% last week.",
+          "why_it_matters": "Oil above $90 raises India's import bill and adds pressure on the rupee and inflation.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Brent from Trading Economics (February contract); WTI from Yahoo Finance; attack details from The National and Euronews.",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "tags": [
+            "Oil",
+            "Brent",
+            "WTI",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "Trading Economics",
+              "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/CL%3DF"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+            }
+          ],
+          "image": {
+            "url": "https://www.thenationalnews.com/resizer/v2/DAFPGNMMZTV7NUQH25VSNYHTVI.jpg?auth=f8a774cabc46a357484133784cf8a187f85f93aebb0c8a914da899d4e0c08dab&smart=true&width=1200&height=630",
+            "credit": "Reuters",
+            "source_url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/",
+            "alt": "An India-flagged oil tanker at an offloading terminal as a ferry passes"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "Brent rose for a fourth day as tanker attacks spread.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Refines imported crude and sells fuel, so dearer oil squeezes its margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Same: India's largest refiner and fuel retailer.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Produces and sells crude, so it earns more per barrel.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Higher oil bills raise dollar demand from Indian refiners."
+            }
+          ]
+        },
+        {
+          "id": "commodities-gold-silver-steady-monday-2026-12-21",
+          "headline": "Gold steadies near $3,686 after a two-week low; silver up 1.5%",
+          "summary": "Gold futures rose about 0.2% to near $3,686 an ounce early Monday after falling to a two-week low on Friday on Fed hike bets and a strong dollar. Silver futures rose about 1.5% to near $43.4.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": true,
+          "note": "Futures prices from Yahoo Finance; Friday's two-week low and spot gain from Trading Economics.",
+          "published_at": "2026-12-21T00:02:11+00:00",
+          "tags": [
+            "Gold",
+            "Silver"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/SI%3DF"
+            },
+            {
+              "name": "Trading Economics",
+              "url": "https://tradingeconomics.com/commodity/gold"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Small rebound after Friday's two-week low."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "up",
+              "why": "Silver futures up about 1.5% in early trade."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "Another killing of an Iranian specialist could raise US-Iran tension and push oil higher.",
+          "id": "world-basra-tanker-drone-2026-12-20",
+          "headline": "Drone hits tanker at Iraq's Basra; crude pumping briefly halted",
+          "summary": "A drone hit the Marshall Islands-flagged tanker SHT2 in Iraqi waters on Sunday, in the area of Basra's ports used for ship-to-ship oil transfers, and debris fell on a nearby tanker. A Basra Oil Company source said crude pumping was halted for a time as a precaution. Iraqi officials said no crew were hurt and did not say who was responsible.",
+          "why_it_matters": "Basra is Iraq's main oil export hub and a big supplier to India, so attacks there add a new risk to supply.",
+          "importance": 4,
           "lead": false,
           "verified": false,
-          "note": "Blast and deaths reported by two outlets; 'assassination' is a claim by Iranian media, not officially confirmed.",
-          "image": null,
+          "note": "Single source: Euronews, citing Iraqi officials, AP and Reuters.",
+          "published_at": "2026-12-20T19:04:00+01:00",
+          "tags": [
+            "Iraq",
+            "Basra",
+            "Tankers",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+            }
+          ],
+          "image": {
+            "url": "https://images.euronews.com/articles/stories/10/04/25/90/1200x675_cmsv2_f2785728-f854-5b44-b832-46b476d1bb35-10042590.jpg",
+            "credit": "AP Photo",
+            "source_url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+            "alt": "An Iraqi soldier stands guard at a Basra oil terminal with a tanker moored behind (archive photo)"
+          },
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
-              "level": "low",
+              "level": "medium",
               "dir": "up",
-              "why": "Fresh violence in Iran adds to supply risk in the Gulf."
-            }
-          ],
-          "tags": [
-            "Iran",
-            "Middle East",
-            "Security"
-          ],
-          "id": "world-iran-car-blast-tehran-2026-12-20",
-          "headline": "Iranian media say car blast near Tehran that killed two was a targeted killing",
-          "summary": "A vehicle exploded on Sunday morning in Safadasht, about 65 km west of Tehran, killing a senior expert at a technology firm and his driver. Tasnim and Fars say it was a deliberate assassination; officials have not confirmed that and named no one. Iran's judiciary has ordered an investigation.",
-          "importance": 4,
-          "published_at": "2026-12-20T20:28:40+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
-            },
-            {
-              "name": "Times of Israel",
-              "url": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Lebanon",
-            "Hezbollah",
-            "Middle East"
-          ],
-          "id": "world-hezbollah-beirut-rally-2026-12-20",
-          "headline": "Hezbollah floods central Beirut with supporters as feud with government grows",
-          "summary": "Thousands of Hezbollah supporters packed Riad al-Solh Square near Lebanon's government headquarters on Sunday to hear leader Naim Qassem. The group opposes the government's plan to disarm it under a US-mediated framework with Israel and its referral of an explosives case to the top security court. An AFP security source put the crowd at about 75,000.",
-          "importance": 3,
-          "published_at": "2026-12-20T16:52:57+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera (citing AFP and Reuters); figures are each side's claims.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "War"
-          ],
-          "id": "world-zaporizhzhia-crimea-bridge-2026-12-20",
-          "headline": "Zelenskyy says Russian strikes kill four in Zaporizhzhia; Crimea bridge hit again",
-          "summary": "President Zelenskyy said Russian attacks on Zaporizhzhia killed four people and wounded 65, with strikes in seven regions overnight. Russia's Crimea official Sergei Aksyonov said Ukraine fired more than 200 drones and missiles at the Kerch Bridge on Sunday and traffic was halted, two days after an earlier strike.",
-          "importance": 3,
-          "published_at": "2026-12-20T18:35:44+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera; claim by Emergency Lawyers, not independently confirmed.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Sudan",
-            "Africa",
-            "War"
-          ],
-          "id": "world-sudan-nyala-drone-2026-12-20",
-          "headline": "Rights group says army drone killed 13 civilians at a Sudan displacement camp",
-          "summary": "Sudanese rights group Emergency Lawyers says an army drone hit a football pitch in a displacement camp in Nyala, South Darfur, on Saturday, killing 13 civilians including four children. The UN aid office says drone attacks on Nyala that day reportedly killed dozens. The army has not commented.",
-          "importance": 2,
-          "published_at": "2026-12-20T18:03:11+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+              "why": "Attacks near Iraq's main export hub add supply risk."
             }
           ]
         }
@@ -591,7 +638,365 @@
       "stories": []
     }
   ],
-  "weekend_special": null,
+  "weekend_special": {
+    "title": "Weekend: Fri to Sun",
+    "stories": [
+      {
+        "rank": 1,
+        "id": "commodities-iran-sts-tanker-attacks-2026-12-19",
+        "headline": "Iran widens tanker attacks to oil transfer ships; Brent back above $90",
+        "summary": "Iran's Revolutionary Guards said on Saturday that two more tankers doing ship-to-ship crude transfers exploded and caught fire, after warning such ships would be watched closely. On Sunday a drone hit a tanker in the ship-to-ship transfer area at Iraq's Basra, and pumping was briefly halted, Euronews reported citing Iraqi officials. Brent gained more than 5% last week, settled at $90.02 on Friday and was near $90.7 early Monday.",
+        "why_it_matters": "Ship-to-ship transfers are the main workaround keeping Gulf crude flowing since Hormuz traffic collapsed, so attacks on them threaten supply. India imports most of its oil, so higher crude hurts the rupee, fuel marketers and inflation.",
+        "importance": 5,
+        "lead": false,
+        "verified": true,
+        "note": "Attacks on transfer ships reported by Al Jazeera, The National and Euronews; the IRGC's mine claim is its own and experts say drones are more likely. Basra halt from Euronews only. Monday Brent from Trading Economics.",
+        "published_at": "2026-12-20T19:04:00+01:00",
+        "tags": [
+          "Oil",
+          "Brent",
+          "Hormuz",
+          "Iran",
+          "Iraq"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+          },
+          {
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "oil",
+            "detail": "Brent",
+            "level": "high",
+            "dir": "up",
+            "why": "Attacks on transfer tankers put Gulf supply at risk again; Brent is back above $90.",
+            "companies": [
+              {
+                "symbol": "BPCL",
+                "name": "BPCL",
+                "level": "high",
+                "dir": "down",
+                "why": "Refines imported crude and sells fuel, so dearer oil squeezes its margins.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "IOC",
+                "name": "Indian Oil",
+                "level": "high",
+                "dir": "down",
+                "why": "Same: India's largest refiner and fuel retailer.",
+                "basis": "exposure"
+              },
+              {
+                "symbol": "ONGC",
+                "name": "ONGC",
+                "level": "medium",
+                "dir": "up",
+                "why": "Produces and sells crude, so it earns more per barrel.",
+                "basis": "exposure"
+              }
+            ]
+          },
+          {
+            "on": "index",
+            "detail": "USD/INR",
+            "level": "medium",
+            "dir": "up",
+            "why": "Dearer oil raises India's import bill and refiners' dollar demand."
+          },
+          {
+            "on": "index",
+            "detail": "NIFTY ENERGY",
+            "level": "medium",
+            "dir": "down",
+            "why": "Higher crude squeezes fuel marketers' margins."
+          },
+          {
+            "on": "india_economy",
+            "level": "low",
+            "dir": "down",
+            "why": "Costlier fuel adds to inflation already above the RBI's 6% limit."
+          }
+        ],
+        "monday_effect": "Oil marketers BPCL and Indian Oil could open weak and ONGC firm as Brent holds above $90. The rupee is likely under mild pressure from Friday's 92.35 per dollar. NIFTY 50 may still open steady on global cues, but energy and oil-sensitive stocks could lag. Moderately confident: one big Gulf headline could move oil either way.",
+        "watch_next": "More tanker hits or a halt to Gulf ship-to-ship transfers; Brent above $92 would confirm, a slide back toward $85 would undo it."
+      },
+      {
+        "rank": 2,
+        "id": "forex-fed-hike-bets-pce-2026-12-20",
+        "headline": "Traders see 83% chance of a January Fed hike before Wednesday's PCE data",
+        "summary": "Fed funds futures price nearly an 83% chance of a quarter-point Fed hike in January, CNBC reported on Sunday, citing CME FedWatch. The US 10-year yield ended Friday at 4.98% and the dollar index was near 106.3 early Monday, close to its highest since early 2025. November PCE inflation is due on Wednesday, with headline seen around 3.7% a year.",
+        "why_it_matters": "A strong dollar and US yields near 5% pull money away from emerging markets like India and weigh on the rupee. A hot PCE reading would lock in the hike; a soft one could ease pressure on the rupee and gold.",
+        "importance": 5,
+        "lead": false,
+        "verified": true,
+        "note": "Hike odds from CNBC (CME FedWatch) and Trading Economics (85% on Friday); yield and dollar index from Yahoo Finance.",
+        "published_at": "2026-12-20T18:38:00-05:00",
+        "tags": [
+          "Fed",
+          "Dollar",
+          "PCE",
+          "Yields"
+        ],
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+          },
+          {
+            "name": "Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/gold"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5ETNX"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "index",
+            "detail": "DXY",
+            "level": "medium",
+            "dir": "up",
+            "why": "Fed hike bets keep the dollar near its highest since early 2025."
+          },
+          {
+            "on": "index",
+            "detail": "USD/INR",
+            "level": "medium",
+            "dir": "up",
+            "why": "A firm dollar and high US yields weigh on the rupee."
+          },
+          {
+            "on": "rates",
+            "level": "medium",
+            "dir": "up",
+            "why": "US 10-year yield is close to 5% as markets price another Fed hike."
+          },
+          {
+            "on": "gold",
+            "level": "medium",
+            "dir": "down",
+            "why": "Higher US rates and a strong dollar make gold less attractive."
+          }
+        ],
+        "monday_effect": "The rupee is likely to stay weak near Friday's 92.35 per dollar while US yields sit near 5%. High US yields could keep foreign buyers cautious on BANK NIFTY and rate-sensitive stocks. NIFTY IT exporters such as TCS and Infosys earn in dollars, so a weak rupee helps them a little. Fairly confident the dollar stays firm until Wednesday's PCE.",
+        "watch_next": "US PCE on Wednesday: core above 0.2% m/m would cement a January hike; the dollar index back below 105 would undo the pressure."
+      },
+      {
+        "rank": 3,
+        "id": "us-wall-street-weekly-gain-futures-2026-12-20",
+        "headline": "Wall Street ends week up 3.3%; US futures and Nikkei futures point higher",
+        "summary": "The S&P 500 rose 1.46% on Friday to 7,301.33 and gained 3.3% over the week, while the Nasdaq Composite jumped 5.5% and the Dow 1.2%, led by chipmakers and cybersecurity stocks. S&P 500 futures were up about 0.1% on Sunday evening. Nikkei futures traded at 61,650 in Chicago against Friday's close of 60,482, and Australia's ASX 200 opened 0.8% higher.",
+        "why_it_matters": "A strong tech-led rebound in the US usually lifts Asian markets and Indian IT stocks at the open. It also helps risk appetite after the Nasdaq fell nearly 10% from its high earlier this month.",
+        "importance": 4,
+        "lead": false,
+        "verified": true,
+        "note": "Weekly gains, futures and Asia cues from CNBC; Friday close from AP (via La Nacion); futures cross-checked on Yahoo Finance.",
+        "published_at": "2026-12-20T18:38:00-05:00",
+        "tags": [
+          "Wall Street",
+          "S&P 500",
+          "Nasdaq",
+          "Futures",
+          "Asia"
+        ],
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+          },
+          {
+            "name": "AP (via La Nacion)",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/ES%3DF"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "index",
+            "detail": "NIFTY IT",
+            "level": "medium",
+            "dir": "up",
+            "why": "Tech-led gains on Wall Street usually lift Indian IT exporters."
+          },
+          {
+            "on": "index",
+            "detail": "US FUTURES",
+            "level": "low",
+            "dir": "up",
+            "why": "US futures edged up on Sunday evening after the weekly gain."
+          },
+          {
+            "on": "index",
+            "detail": "NIFTY 50",
+            "level": "low",
+            "dir": "up",
+            "why": "Positive US and Asian cues support a steady open."
+          }
+        ],
+        "monday_effect": "NIFTY IT names such as Infosys and TCS could open firm on the US tech rebound, and positive Asian cues support a steady to higher NIFTY 50 open. Gains may be capped by oil above $90 and a weak rupee. Moderately confident.",
+        "watch_next": "Whether Nikkei and Asian markets hold early gains; Nasdaq futures turning lower before PCE would undo the lift."
+      },
+      {
+        "rank": 4,
+        "id": "world-houthi-jeddah-gas-red-sea-2026-12-20",
+        "headline": "Saudi-led coalition says Houthi drone hit a gas facility in Jeddah",
+        "summary": "The Saudi-led coalition says a Houthi drone struck the Khazeen liquefied gas company in Jeddah on Sunday, hours after the Houthis told Saudi Red Sea ports to evacuate in response to coalition strikes on Ras Isa port. Saudi Arabia also said a Houthi attack on a Jazan power station on Friday caused a fire and a brief outage. No damage figures were given.",
+        "why_it_matters": "Jeddah and Saudi Arabia's other Red Sea ports are a key route for oil that avoids Hormuz, so threats to them add another risk to supply. It adds to the war-risk premium in oil.",
+        "importance": 4,
+        "lead": false,
+        "verified": false,
+        "note": "Claim by the Saudi-led coalition; no independent confirmation of damage.",
+        "published_at": "2026-12-20T00:00:00+05:30",
+        "tags": [
+          "Saudi Arabia",
+          "Houthis",
+          "Red Sea",
+          "Oil"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+          },
+          {
+            "name": "All India Radio",
+            "url": "https://newsonair.gov.in/houthis-threaten-to-target-saudi-ports-after-coalition-strikes-on-yemens-ras-isa-port/"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "oil",
+            "detail": "Brent",
+            "level": "medium",
+            "dir": "up",
+            "why": "Attacks near Saudi Red Sea ports threaten the main route that bypasses Hormuz."
+          },
+          {
+            "on": "indian_stocks",
+            "detail": "Shipping",
+            "level": "low",
+            "dir": "down",
+            "why": "Red Sea risk can raise freight and insurance costs for Indian shippers."
+          }
+        ],
+        "monday_effect": "Adds to oil's risk premium rather than moving Indian stocks alone; together with the Iran attacks it could keep BPCL and Indian Oil under pressure. Low confidence on any separate effect unless Saudi oil exports are hit.",
+        "watch_next": "Any attack on Yanbu or Saudi oil export terminals; Houthi strikes on Red Sea shipping."
+      },
+      {
+        "rank": 5,
+        "id": "indian-fpi-inflows-december-2026-12-20",
+        "headline": "Foreign investors have bought ₹30,684 crore of Indian shares in December",
+        "summary": "Foreign portfolio investors have put ₹30,684 crore into Indian equities so far in December, ₹20,457 crore on the exchanges and ₹10,227 crore through IPOs and other primary deals, depository data show. Their net selling for 2026 has narrowed to about ₹1.08 lakh crore from nearly ₹3 lakh crore a month ago. They pulled ₹6,934 crore out of Indian debt this month.",
+        "why_it_matters": "Steady foreign buying has helped the Nifty and the rupee despite high US yields. Whether it continues decides how well Indian stocks hold up if the dollar keeps rising.",
+        "importance": 4,
+        "lead": false,
+        "verified": false,
+        "note": "Single source: All India Radio (depository data). Daily flows for Thursday and Friday were not yet published.",
+        "published_at": "2026-12-20T15:19:00+05:30",
+        "tags": [
+          "FPI",
+          "Flows",
+          "Nifty",
+          "Rupee"
+        ],
+        "sources": [
+          {
+            "name": "All India Radio",
+            "url": "https://newsonair.gov.in/fpis-invest-%e2%82%b930684-crore-in-indian-equities-in-december/"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "index",
+            "detail": "NIFTY 50",
+            "level": "medium",
+            "dir": "up",
+            "why": "Steady foreign buying supports large caps."
+          },
+          {
+            "on": "index",
+            "detail": "USD/INR",
+            "level": "low",
+            "dir": "down",
+            "why": "Equity inflows bring dollars in and support the rupee."
+          }
+        ],
+        "monday_effect": "Continued foreign buying could support large caps such as HDFC Bank and Reliance on the NIFTY 50, but the debt outflows and US yields near 5% may slow it. Low to moderate confidence; the week is short and holiday-thin.",
+        "watch_next": "Monday's provisional FII/DII data; a switch to foreign selling would undo the support."
+      },
+      {
+        "rank": 6,
+        "id": "commodities-bitcoin-weekend-46000-2026-12-20",
+        "headline": "Bitcoin slips back to about $46,300 after topping $47,000 on Saturday",
+        "summary": "Bitcoin rose to about $47,050 at Saturday's close, then gave back gains to trade near $46,300 early Monday, down about 1.2% in 24 hours. Ether fell 1.3% to around $1,537. The firm dollar and Fed hike bets continue to weigh on crypto.",
+        "why_it_matters": "Crypto is trading as a risk asset tied to the dollar and US rates, so Monday's move is a read on global risk appetite. It has little direct effect on Indian stocks.",
+        "importance": 2,
+        "lead": false,
+        "verified": true,
+        "note": "Prices from Yahoo Finance and CoinGecko.",
+        "published_at": "2026-12-21T00:13:01+00:00",
+        "tags": [
+          "Bitcoin",
+          "Crypto",
+          "Ether"
+        ],
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BTC-USD"
+          },
+          {
+            "name": "CoinGecko",
+            "url": "https://www.coingecko.com/en/coins/bitcoin"
+          }
+        ],
+        "image": null,
+        "impact": [
+          {
+            "on": "crypto",
+            "detail": "Bitcoin",
+            "level": "medium",
+            "dir": "down",
+            "why": "Bitcoin gave back weekend gains as the dollar stayed firm."
+          }
+        ],
+        "monday_effect": "Little direct effect on Indian indices. It is mainly a sign of global risk mood: a further crypto slide would point to caution ahead of US PCE data. Low confidence of any India impact.",
+        "watch_next": "Bitcoin holding $45,000; a move back above $48,000 would signal returning risk appetite."
+      }
+    ]
+  },
   "forex_results": [],
   "week_ahead": [
     {
@@ -606,8 +1011,8 @@
           "section": "indian"
         },
         {
-          "text": "RBI 28-day variable rate repo auction",
-          "section": "indian"
+          "text": "Anthropic joins the Nasdaq-100",
+          "section": "us"
         }
       ]
     },
@@ -615,11 +1020,15 @@
       "date": "2026-12-22",
       "events": [
         {
+          "text": "Nifty weekly options expiry",
+          "section": "indian"
+        },
+        {
           "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
           "section": "built"
         },
         {
-          "text": "US CB consumer confidence",
+          "text": "US CB consumer confidence; Paychex results",
           "section": "us"
         }
       ]
@@ -628,7 +1037,7 @@
       "date": "2026-12-23",
       "events": [
         {
-          "text": "US core PCE prices and final Q3 GDP",
+          "text": "US November core PCE prices and final Q3 GDP",
           "section": "us"
         },
         {
@@ -645,14 +1054,26 @@
           "section": "indian"
         },
         {
+          "text": "Sensex weekly series ends",
+          "section": "indian"
+        },
+        {
           "text": "BoJ Governor Ueda speaks (Asia morning)",
           "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
         }
       ]
     },
     {
       "date": "2026-12-25",
       "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
         {
           "text": "Tokyo core CPI y/y",
           "section": "forex"
