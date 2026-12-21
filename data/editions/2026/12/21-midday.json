@@ -1,0 +1,754 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-21-midday",
+  "date": "2026-12-21",
+  "slot": "midday",
+  "title": "Monday Midday Edition",
+  "generated_at": "2026-12-21T13:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,572.90",
+      "change": "-0.60%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,261.84",
+      "change": "-0.47%",
+      "dir": "down",
+      "as_of": "2026-12-21T07:55:21+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,096.45",
+      "change": "-1.27%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,497.30",
+      "change": "-0.73%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,614.55",
+      "change": "-1.35%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T14:59:54-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.38",
+      "change": "0.00%",
+      "dir": "flat",
+      "as_of": "2026-12-21T08:10:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.58",
+      "change": "-0.38%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0675",
+      "change": "-0.52%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2760",
+      "change": "-0.25%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.70",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-21T08:10:23+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.39",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-21T08:00:22+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,666.60",
+      "change": "-0.31%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:00:22+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.89",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-21T08:00:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "89.80",
+      "change": "-0.24%",
+      "dir": "down",
+      "as_of": "2026-12-21T00:00:00+00:00",
+      "source": {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.56",
+      "change": "-0.85%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:00:22+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "45,862",
+      "change": "-1.17%",
+      "dir": "down",
+      "as_of": "2026-12-21T08:10:20+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-nifty-midday-slide-banks-2026-12-21",
+          "headline": "Nifty slips about 0.6% below 25,600 by midday as banks lead Monday's fall",
+          "summary": "The Nifty 50 was near 25,573 and the Sensex near 83,262 around 1:30 pm, down about 0.6% and 0.5% from Friday. Bank Nifty fell about 1.3% and PSU banks about 2% earlier in the day, with pharma and cement also weak. Traders pointed to Brent near $90, a firm dollar and US 10-year yields near 5%.",
+          "why_it_matters": "It undoes Friday's small gain and puts the 25,500 support zone, defended several times last week, back in play.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Midday levels from Yahoo Finance quotes at about 13:40 IST; CNBC-TV18 and PTI (via IBTimes) confirm the fall and the bank-led selling.",
+          "published_at": "2026-12-21T13:40:20+05:30",
+          "tags": [
+            "Nifty",
+            "Sensex",
+            "Bank Nifty",
+            "PSU banks"
+          ],
+          "sources": [
+            {
+              "name": "CNBC-TV18 (via TradingView)",
+              "url": "https://www.tradingview.com/news/cnbctv:da40f63eb094b:0/"
+            },
+            {
+              "name": "PTI (via IBTimes India)",
+              "url": "https://www.ibtimes.co.in/stock-market-today-sensex-falls-over-300-points-early-deals-nifty-below-25600-909324"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "high",
+              "dir": "down",
+              "why": "Banks were the biggest drag, with Bank Nifty down about 1.3% by midday."
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "medium",
+              "dir": "down",
+              "why": "State-run lenders fell about 2% in early trade."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "The index broke below 25,600 as oil, the dollar and US yields weighed."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY PHARMA",
+              "level": "low",
+              "dir": "down",
+              "why": "Pharma and healthcare stocks slipped up to 1% in early deals."
+            }
+          ]
+        },
+        {
+          "id": "indian-seafarers-safe-tanker-attacks-2026-12-21",
+          "headline": "Sonowal says 40 Indian seafarers safe after attacks on two tankers in Yemen and Iraq",
+          "summary": "Shipping Minister Sarbananda Sonowal says all 19 Indians on the LPG tanker MT Ruha Gas are safe after it was hit by a projectile at Yemen's Ras Isa terminal on December 19. He says the 21 Indians on MT SHT2, hit by a drone near Iraq's Khor Al Zubair port, are also safe. The ministry is in touch with the ship managers.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. The report does not say who carried out either attack.",
+          "published_at": "2026-12-21T08:46:00+05:30",
+          "tags": [
+            "Shipping",
+            "Seafarers",
+            "Red Sea",
+            "Iraq"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/19-indian-nationals-abroad-mt-ruha-gas-are-safe-sarbananda-sonowal/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-parliament-adjourned-chhattisgarh-2026-12-21",
+          "headline": "Chhattisgarh protests stall Parliament on Winter Session day one",
+          "summary": "Both Houses were adjourned until 2 pm after Congress-led opposition members protested over tribal protests in Chhattisgarh and entered the well of the Lok Sabha. Before the sitting, PM Modi asked MPs for meaningful debate and said India is growing at nearly 8%. The session runs until December 30.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-21T13:00:00+05:30",
+          "tags": [
+            "Parliament",
+            "Winter Session",
+            "Chhattisgarh"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/winter-session-of-parliament-to-begin-today/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-consistently-moving-ahead-at-rapid-pace-with-growth-rate-of-nearly-8-pm-modi/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-senate-chip-export-bills-2026-12-21",
+          "headline": "US Senate passes AI chip export curbs aimed at Nvidia; House may vote Monday",
+          "summary": "The Senate passed three bills without objection: the AI Overwatch Act tightens exports of advanced AI chips to China, the Chip Security Act requires location tracking on exported chips, and the MATCH Act pushes allies to curb chipmaking-tool sales. Senate Democratic leader Chuck Schumer said the package targets Nvidia. The House is expected to vote as soon as Monday.",
+          "why_it_matters": "If it becomes law, Nvidia and other US chipmakers face tighter limits on sales to China, after the Megaspeed smuggling scandal.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Al Jazeera (Reuters) and The Hill agree on the passage; The Hill counts five bills, others three.",
+          "published_at": "2026-12-21T01:46:28+00:00",
+          "tags": [
+            "Nvidia",
+            "Export controls",
+            "China",
+            "Congress"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-passes-legislation-to-tighten-restrictions-on-chinas-access-to-advanced-american-ai-chips/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "down",
+              "why": "Tighter rules could cut what Nvidia can sell to China."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "low",
+              "dir": "down",
+              "why": "Chipmaking-tool and chip export limits could spread to other suppliers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-flat-midday-2026-12-21",
+          "headline": "Rupee gives up early gain and is back near 92.38 per dollar at midday",
+          "summary": "The rupee opened at 92.32 and firmed to 92.24 in early trade on foreign fund inflows, PTI reported, against Friday's close of 92.38. By about 1:40 pm it was back near 92.38 as the dollar index rose to about 106.4 and stocks fell. Foreign investors bought a net ₹4,126 crore of shares on Friday.",
+          "why_it_matters": "Steady foreign buying is cushioning the rupee against $90 oil and bets on a January Fed hike.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Early-trade rates from PTI; midday rate from Yahoo Finance. Yahoo shows Friday's close as 92.30, so the day's move is small either way.",
+          "published_at": "2026-12-21T11:09:22+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "FPI",
+            "Dollar index"
+          ],
+          "sources": [
+            {
+              "name": "PTI (via Daijiworld)",
+              "url": "https://daijiworld.com/news/newsDisplay?newsID=1338535"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Foreign inflows support the rupee while oil and a firm dollar push the other way."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-brent-steady-gold-eases-2026-12-21",
+          "headline": "Brent holds near $90 despite new Iran mine claims; gold eases to about $3,667",
+          "summary": "Brent was near $89.80 a barrel, little changed, after last week's 6% jump, and WTI was down about 0.9% near $80.56. Gold futures slipped about 0.3% to around $3,667 an ounce, while silver edged up to about $42.89. Bitcoin was near $45,860.",
+          "why_it_matters": "Oil near $90 keeps pressure on India's import bill and the rupee.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Brent from Trading Economics; Yahoo's Brent futures quote (about $87.5) differs, likely a different contract. Other prices from Yahoo Finance.",
+          "published_at": "2026-12-21T13:30:22+05:30",
+          "tags": [
+            "Brent",
+            "Gold",
+            "Silver",
+            "Bitcoin"
+          ],
+          "sources": [
+            {
+              "name": "Trading Economics",
+              "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Supply fears from Gulf attacks are balanced by steady flows so far."
+            },
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "down",
+              "why": "A firmer dollar and Fed-hike bets weigh on gold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-malaysia-bn-quits-anwar-govt-2026-12-21",
+          "headline": "Malaysia's Barisan Nasional quits Anwar's government, leaving him a slim majority",
+          "summary": "Barisan Nasional chairman Ahmad Zahid Hamidi said the coalition, which includes UMNO, will pull all its ministers and no longer backs PM Anwar Ibrahim. Anwar keeps a thin majority with support from 13 opposition and independent MPs but loses the two-thirds needed to change the constitution. The ringgit fell to its weakest in over a year.",
+          "why_it_matters": "It raises the chance of an early election in Malaysia; the next one is due by February 2028.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-21T04:34:18+00:00",
+          "tags": [
+            "Malaysia",
+            "Anwar",
+            "UMNO",
+            "Ringgit"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
+            "credit": "Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+            "alt": "Barisan Nasional chairman Ahmad Zahid Hamidi speaks to reporters"
+          },
+          "impact": []
+        },
+        {
+          "id": "world-iran-says-tankers-hit-mines-2026-12-21",
+          "headline": "Iran says two more tankers hit mines in Hormuz; Araghchi vows not to yield to sanctions",
+          "summary": "Iranian forces say two more tankers struck mines and caught fire in the Strait of Hormuz on Sunday; the ships were not named. Foreign Minister Abbas Araghchi called US sanctions harsh but said Iranians will not give in.",
+          "why_it_matters": "More attacks near Hormuz keep oil supply risk, and India's fuel costs, high.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iranian forces; not independently confirmed.",
+          "published_at": "2026-12-21T00:00:00+00:00",
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Tankers",
+            "Sanctions"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "Mine claims near Hormuz add to shipping risk for Gulf crude."
+            }
+          ]
+        },
+        {
+          "id": "world-us-congress-imec-act-2026-12-21",
+          "headline": "US Congress passes bill backing India-Middle East-Europe corridor; awaits Trump",
+          "summary": "The Senate passed the Eastern Mediterranean Gateway Act by voice vote after the House approved it. It seeks closer energy, transport and defence ties among Greece, Cyprus, Israel and Egypt, and regular talks among partners in the IMEC corridor launched at the 2023 Delhi G20.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-21T13:20:00+05:30",
+          "tags": [
+            "IMEC",
+            "US Congress",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-congress-passes-bipartisan-legislation-supporting-india-middle-east-europe-economic-corridor/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-brics-chair-to-china-2026-12-21",
+          "headline": "India hands BRICS chair to China for 2027 at Jaipur sherpas' meeting",
+          "summary": "India's BRICS sherpa Rudrendra Tandon passed the chairship gavel to China's delegation at the end of the fourth sherpas' meeting in Jaipur. China set out its priorities for 2027.",
+          "why_it_matters": null,
+          "importance": 1,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-21T08:26:00+05:30",
+          "tags": [
+            "BRICS",
+            "China",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-formally-hands-over-brics-chairship-to-china-after-concluding-2026-tenure/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "Anthropic joins the Nasdaq-100",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "Nifty weekly options expiry",
+          "section": "indian"
+        },
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence; Paychex results",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US November core PCE prices and final Q3 GDP",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "Sensex weekly series ends",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
