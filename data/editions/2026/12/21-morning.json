@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-21-morning",
+  "date": "2026-12-21",
+  "slot": "morning",
+  "title": "Monday Morning Edition",
+  "generated_at": "2026-12-21T07:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,728.55",
+      "change": "+0.27%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,654.40",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,909.60",
+      "change": "+0.52%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Univest",
+        "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,707.20",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:41:20+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "62,459.70",
+      "change": "+0.57%",
+      "dir": "up",
+      "as_of": "2026-12-18T15:30:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:32-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,826.76",
+      "change": "+1.53%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:40:41-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "as_of": "2026-12-18T16:32:01-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,363.00",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2026-12-21T01:57:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-18T14:59:54-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.35",
+      "change": "+0.09%",
+      "dir": "up",
+      "as_of": "2026-12-18T17:04:19+05:30",
+      "source": {
+        "name": "PTI (via Daily Excelsior)",
+        "url": "https://www.dailyexcelsior.com/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.81",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-18T14:15:00+01:00",
+      "source": {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0689",
+      "change": "+0.17%",
+      "dir": "up",
+      "as_of": "2026-12-21T02:07:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2786",
+      "change": "+0.13%",
+      "dir": "up",
+      "as_of": "2026-12-21T02:07:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.69",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-21T02:07:19+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.24",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2026-12-21T01:57:14+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,691.10",
+      "change": "+0.36%",
+      "dir": "up",
+      "as_of": "2026-12-21T01:57:15+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "gold_mcx",
+      "label": "Gold MCX (10g)",
+      "value": "₹1,25,350",
+      "change": "-1.36%",
+      "dir": "down",
+      "as_of": "2026-12-18T15:34:00+05:30",
+      "source": {
+        "name": "Kotak Neo",
+        "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "43.46",
+      "change": "+0.74%",
+      "dir": "up",
+      "as_of": "2026-12-21T01:57:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.61",
+      "change": "+0.65%",
+      "dir": "up",
+      "as_of": "2026-12-21T00:00:00+00:00",
+      "source": {
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.29",
+      "change": "+0.74%",
+      "dir": "up",
+      "as_of": "2026-12-21T01:57:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "45,958",
+      "change": "-1.81%",
+      "dir": "down",
+      "as_of": "2026-12-21T02:07:37+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-asia-shares-rise-gift-nifty-2026-12-21",
+          "headline": "Asian shares rise about 1% on Monday; GIFT Nifty points to a flat-to-firm open",
+          "summary": "Japan's Nikkei 225 was up about 1% near 61,066 and South Korea's Kospi rose 0.9% in early Monday trade, with Hong Kong's Hang Seng and Australia's ASX 200 up about 0.8%. GIFT Nifty was near 25,847 before dawn, hinting at a slightly higher start for the Nifty 50 from Friday's 25,728.55 close. US stock futures were slightly lower.",
+          "why_it_matters": "Firm Asian cues help Indian stocks start the week steady even as Brent stays above $90.",
+          "importance": 4,
+          "lead": true,
+          "verified": false,
+          "note": "Asian index levels from Yahoo Finance quotes at about 01:50 UTC; GIFT Nifty from Equitypandit (05:41 IST), not a trusted outlet, so treat as a pre-market hint only.",
+          "published_at": "2026-12-21T01:52:10+00:00",
+          "tags": [
+            "Nifty",
+            "Nikkei",
+            "Asia",
+            "GIFT Nifty"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EN225"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EKS11"
+            },
+            {
+              "name": "Equitypandit",
+              "url": "https://www.equitypandit.com/giftnifty/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Gains across Asia and a firm GIFT Nifty point to a steady to slightly higher open."
+            }
+          ]
+        },
+        {
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Chinakuri coal mine blast death toll rises to 50 as rescue enters final phase",
+          "summary": "The toll from the December 13 methane blast at the Chinakuri No. 3 mine near Asansol, West Bengal, has risen to 50, up from 46 bodies traced on Saturday. Families have been told to assume the missing may be dead and to give DNA samples, as many bodies are badly disfigured. Authorities have announced ₹1 crore compensation for each miner's family.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Mine is run by Coal India unit Eastern Coalfields with a private partner.",
+          "published_at": "2026-12-20T22:28:58+00:00",
+          "tags": [
+            "Coal India",
+            "Mine safety",
+            "West Bengal"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-senate-confirms-103-nominees-2026-12-21",
+          "headline": "US Senate confirms 103 Trump nominees, including two SEC members and a CFPB head",
+          "summary": "The Republican-led Senate approved 103 executive nominees in one package by 50-47, before Democrats take a 56-44 majority on January 3. The list includes a new Consumer Financial Protection Bureau director, two Securities and Exchange Commission members, five US attorneys and about two dozen ambassadors.",
+          "why_it_matters": "New SEC and CFPB picks shape how Wall Street and consumer lenders are regulated in 2027.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-21T01:19:57+00:00",
+          "tags": [
+            "US Senate",
+            "SEC",
+            "CFPB"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b287605-1797813765.jpg?resize=1920%2C1440",
+            "source_url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
+            "credit": "Kylie Cooper/Reuters",
+            "alt": "Senate Majority Leader John Thune speaking at a news conference in Washington"
+          },
+          "impact": []
+        },
+        {
+          "id": "us-futures-slip-asia-monday-2026-12-21",
+          "headline": "US stock futures turn slightly lower in Asian hours ahead of PCE week",
+          "summary": "S&P 500 futures were down about 0.1% near 7,363 and Nasdaq 100 futures fell 0.2% in early Asian trade on Monday, after edging up on Sunday evening. Traders are waiting for Wednesday's November PCE inflation data, with markets pricing a likely Fed hike in January.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Yahoo Finance futures quotes at about 01:57 UTC.",
+          "published_at": "2026-12-21T01:57:12+00:00",
+          "tags": [
+            "US futures",
+            "S&P 500",
+            "PCE"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/ES%3DF"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/NQ%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "US FUTURES",
+              "level": "low",
+              "dir": "down",
+              "why": "Futures gave up Sunday's small gain before key inflation data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-bitcoin-below-46000-2026-12-21",
+          "headline": "Bitcoin dips below $46,000 in Asian trade; gold edges up to about $3,691",
+          "summary": "Bitcoin fell to about $45,958, down 1.8% in 24 hours, slipping further from Saturday's move above $47,000. Gold futures rose 0.4% to about $3,691 an ounce and silver gained 0.7% to $43.46.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": true,
+          "note": "Bitcoin from CoinGecko and Yahoo Finance (about $45,883); metals from Yahoo Finance only.",
+          "published_at": "2026-12-21T02:07:37+00:00",
+          "tags": [
+            "Bitcoin",
+            "Gold",
+            "Silver"
+          ],
+          "sources": [
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "low",
+              "dir": "down",
+              "why": "Weekend gains faded as a firm dollar and Fed hike bets weigh on risk."
+            },
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Small bounce after last week's two-week low."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-libya-cyberattack-2026-12-21",
+          "headline": "Libya says cyberattack on state telecom servers disrupted government websites",
+          "summary": "Libyan authorities said a cyberattack on Saturday hit servers of the state-owned Libya Telecommunications and Technology Company, partly cutting access to several government websites. Teams are still restoring services; who was behind it is not known.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing a joint statement by Libyan authorities. No effect on oil operations reported.",
+          "published_at": "2026-12-21T00:37:47+00:00",
+          "tags": [
+            "Libya",
+            "Cyberattack"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "text": "Winter Session of Parliament begins (to Dec 30)",
+          "section": "indian"
+        },
+        {
+          "text": "Carlsberg India IPO closes",
+          "section": "indian"
+        },
+        {
+          "text": "Anthropic joins the Nasdaq-100",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "Nifty weekly options expiry",
+          "section": "indian"
+        },
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence; Paychex results",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US November core PCE prices and final Q3 GDP",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "Sensex weekly series ends",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
