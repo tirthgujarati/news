@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-22-midday",
+  "date": "2026-12-22",
+  "slot": "midday",
+  "title": "Tuesday Midday Edition",
+  "generated_at": "2026-12-22T13:42:43+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,323.40",
+      "change": "-0.94%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,385.76",
+      "change": "-1.07%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:22:25+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,243.35",
+      "change": "-1.05%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,150.15",
+      "change": "-1.02%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,876.05",
+      "change": "-1.26%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,349.16",
+      "change": "+0.66%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:43:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,897.92",
+      "change": "+0.26%",
+      "dir": "up",
+      "as_of": "2026-12-21T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,799.83",
+      "change": "+0.45%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:43:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,695.66",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:32:00+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.01%",
+      "change": "+0.62%",
+      "dir": "up",
+      "as_of": "2026-12-21T19:59:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.63",
+      "change": "+0.35%",
+      "dir": "up",
+      "as_of": "2026-12-22T13:37:21+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.06",
+      "change": "+0.69%",
+      "dir": "up",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0697",
+      "change": "+0.15%",
+      "dir": "up",
+      "as_of": "2026-12-22T13:37:09+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2765",
+      "change": "-0.14%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:09+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.51",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.28",
+      "change": "+0.12%",
+      "dir": "up",
+      "as_of": "2026-12-22T13:27:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,611.80",
+      "change": "-0.66%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:27:25+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "41.43",
+      "change": "-1.18%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:27:19+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.72",
+      "change": "-0.27%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:27:26+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "44,793",
+      "change": "-0.43%",
+      "dir": "down",
+      "as_of": "2026-12-22T13:37:27+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-sensex-nifty-slide-midday-2026-12-22",
+          "headline": "Sensex sheds over 1,000 points and Nifty slips below 25,300 by midday",
+          "summary": "The Sensex fell as much as 1.35% to 82,153 and the Nifty touched 25,248 by early afternoon, with banks and financials leading the drop and midcaps falling harder. Foreign investors sold a net ₹9,430 crore on Monday, ending a five-day buying streak, while domestic funds bought ₹7,655 crore. US 10-year yields above 5%, Brent near $90 and a firm dollar added pressure.",
+          "why_it_matters": "Foreign selling and high US yields are hitting rate-sensitive banks and lenders, and the Nifty is now down about 1.6% in two sessions.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Business Standard says Monday's FII outflow came mostly from bulk deals in a few stocks, so it may not signal a broad exit. Levels at 12:54 pm from Upstox; 1:37 pm levels in the snapshot from Yahoo Finance.",
+          "published_at": "2026-12-22T12:54:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "FII",
+            "Banks"
+          ],
+          "sources": [
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/sensex-drops-1-000-pts-nifty-50-below-25-300-in-noon-deals-syrma-sgs-welspun-corp-ptc-ind-among-buzzing-stocks/article-205444/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/market-crash-sensex-tanks-1125-pts-intraday-nifty-below-25-300-4-factors-126122200425_1.html"
+            },
+            {
+              "name": "DSIJ",
+              "url": "https://insights.dsij.in/dsijarticledetail/why-market-is-down-today-sensex-falls-over-870-points-61125"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "high",
+              "dir": "down",
+              "why": "Broad selling on FII outflows, US yields above 5% and crude near $90."
+            },
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "high",
+              "dir": "down",
+              "why": "Banks and financials led the fall as yields rose."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY MIDCAP",
+              "level": "medium",
+              "dir": "down",
+              "why": "Midcaps fell more than the Nifty as risk appetite faded."
+            }
+          ]
+        },
+        {
+          "id": "indian-foreigners-barred-protests-2026-12-22",
+          "headline": "Centre bars foreign nationals from joining protests and strikes in India",
+          "summary": "A new gazette order under immigration rules bars foreigners from taking part in protests, marches, picketing, strikes or unlawful assemblies against the state or its development works. It also bans them from activity seen as harming the state's interests or stirring communal hatred. The order took effect on publication.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-22T08:21:00+05:30",
+          "tags": [
+            "Government",
+            "Immigration",
+            "Law"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/centre-bars-foreign-nationals-from-protests-strikes-and-unlawful-assemblies-in-india/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-chip-curbs-hit-asian-chip-stocks-2026-12-22",
+          "headline": "Samsung, SK Hynix slide as US chip curbs head to Trump; ASML warns",
+          "summary": "South Korea's Kospi fell about 2.2% as Samsung dropped 3.3% and SK Hynix 5.2% after Congress sent export-control bills, including the MATCH Act, to President Trump. ASML said the Act could disrupt chip supply chains and its servicing work in China. Nasdaq 100 futures were down 0.57% in Asian hours.",
+          "why_it_matters": "The MATCH Act would push allies to match US limits on chip-making tools sold to China, which could hurt chip and equipment makers' sales.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-22T02:39:00-05:00",
+          "tags": [
+            "Chips",
+            "Export controls",
+            "Nasdaq",
+            "Korea"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Business Recorder",
+              "url": "https://brecorder.com/news/40454779/south-korean-shares-edge-down-after-us-approves-chip-control-bill"
+            },
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/market/2026/12/22/kospi-opens-lower-as-us-chip-curbs-chill-wall-street-rally"
+            }
+          ],
+          "image": {
+            "url": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.96a1532ac95742c7933f686d3a30af6d_P1.png",
+            "credit": "Seoul Economic Daily",
+            "source_url": "https://en.sedaily.com/market/2026/12/22/kospi-opens-lower-as-us-chip-curbs-chill-wall-street-rally",
+            "alt": "Currency dealers in Seoul walk past screens showing the KOSPI index and the won rate"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "down",
+              "why": "Tighter China curbs threaten chipmakers' sales; Nasdaq futures fell in Asia."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "medium",
+              "dir": "down",
+              "why": "Chip and equipment makers face stricter limits on China business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-slips-92-6-2026-12-22",
+          "headline": "Rupee slips to about 92.6 per dollar as stocks fall and the dollar firms",
+          "summary": "The rupee opened at 92.42 and weakened to 92.54 in early trade against Monday's close of 92.40, PTI reported, and was near 92.63 by 1:37 pm. A sharp fall in Indian shares, foreign fund outflows and a dollar index near 106.3 weighed, with Brent close to $90 adding to import demand for dollars.",
+          "why_it_matters": "A weaker rupee raises the cost of oil and other imports and adds to pressure from foreign investors selling Indian stocks.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Monday's close is 92.40 per PTI; Yahoo Finance shows 92.30, so the snapshot change is measured from Yahoo's own close.",
+          "published_at": "2026-12-22T09:30:00+05:30",
+          "tags": [
+            "Rupee",
+            "Dollar",
+            "FII"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/finance/news/rupee-falls-14-paise-to-92-54-against-us-dollar-during-early-trade-126122200167_1.html"
+            },
+            {
+              "name": "DT Next",
+              "url": "https://www.dtnext.in/news/business/rupee-falls-14-paise-to-9254-against-us-dollar-in-early-trade"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Equity outflows and a firm dollar push the rupee weaker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-gold-silver-extend-fall-2026-12-22",
+          "headline": "Gold slips to about $3,612 and MCX gold to ₹1.24 lakh; silver drops 1%",
+          "summary": "Gold futures fell about 0.7% to near $3,612 an ounce by early afternoon in India, extending the slide to a three-week low reported this morning, as US 10-year yields held above 5%. MCX gold touched an intraday low of ₹1,23,532 per 10 grams, and silver futures lost about 1.2% to $41.4.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "MCX levels from Upstox only; COMEX prices from Yahoo Finance.",
+          "published_at": "2026-12-22T13:27:00+05:30",
+          "tags": [
+            "Gold",
+            "Silver",
+            "MCX"
+          ],
+          "sources": [
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-22-mcx-gold-drops-to-1-23-lakh-10-gms-silver-declines-0-9-check-details/article-205438/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "down",
+              "why": "High US yields make non-yielding gold less attractive."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "down",
+              "why": "Silver is following gold lower."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-iraq-strike-kills-iranians-2026-12-21",
+          "headline": "Drone strike in Iraq kills three Iranians; Iran's Rezaei vows 'painful revenge'",
+          "summary": "A drone strike on a vehicle on the Basra-Baghdad highway in Dhi Qar province killed four people, including three Iranian nationals, Iraqi and Iranian officials say. Iraq's government called it a flagrant violation of its sovereignty and ordered an inquiry; no one has claimed it and the US military has not commented. Iran's security chief Mohsen Rezaei vowed revenge, a day after Iran says it fired missiles at a base in Kuwait.",
+          "why_it_matters": "Any Iranian retaliation could widen the Gulf conflict and keep a risk premium in oil, which India imports heavily.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-22T00:00:00+03:00",
+          "tags": [
+            "Iraq",
+            "Iran",
+            "US",
+            "Middle East"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+            },
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=1920%2C1440",
+            "credit": "Reuters (via Al Jazeera)",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+            "alt": "Mourners in Iraq carry coffins draped in Iranian flags"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Threat of Iranian revenge keeps a war risk premium in crude."
+            }
+          ]
+        },
+        {
+          "id": "world-un-pollard-interim-chief-2026-12-21",
+          "headline": "UN Security Council picks Catherine Pollard as interim UN chief",
+          "summary": "The Security Council agreed without a vote to recommend Guyanese diplomat Catherine Pollard to lead the UN from January 1 to February 28, 2027, after failing 11 times to agree on a permanent successor to Antonio Guterres. The General Assembly must still confirm her; she would be the first woman to head the UN.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-21T00:00:00-05:00",
+          "tags": [
+            "UN",
+            "Diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/catherine-pollard-to-assume-charge-as-caretaker-head-of-united-nations/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-spacex-starship-flight16-booster-catch-2026-12-21",
+          "headline": "SpaceX catches Super Heavy booster on Starship Flight 16, eyes a double catch",
+          "summary": "On Monday's Starship Flight 16 from Starbase, Texas, the Super Heavy booster flew back and was caught by the launch tower's arms. The ship reached orbit and released 24 next-generation Starlink satellites, and SpaceX plans to try catching the ship too on Tuesday, which would recover both stages from one flight for the first time.",
+          "why_it_matters": "Catching both stages is the key step to a fully reusable rocket, which could cut launch costs sharply.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-21T22:11:34+00:00",
+          "tags": [
+            "SpaceX",
+            "Starship",
+            "Space",
+            "Reusable rockets"
+          ],
+          "sources": [
+            {
+              "name": "Via Satellite",
+              "url": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/spacexs-starship-successfully-catches-super-heavy-rocket-in-mechanical-arms-of-launch-tower-mechazilla/"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/americas/spacex-catches-giant-rocket-booster-now-attempts-historic-double-recovery-1.500792029"
+            }
+          ],
+          "image": {
+            "url": "https://media.assettype.com/gulfnews%2F2026-12-21%2Fx8iwtpyp%2Fnewsml_afp_com_20261221T221428Z_doc_e37j8kq.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+            "credit": "AFP (via Gulf News)",
+            "source_url": "https://gulfnews.com/world/americas/spacex-catches-giant-rocket-booster-now-attempts-historic-double-recovery-1.500792029",
+            "alt": "SpaceX's launch tower at Starbase, Texas, wrapped in steam as boats watch from the water"
+          },
+          "impact": []
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "Nifty weekly options expiry",
+          "section": "indian"
+        },
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence (Dec)",
+          "section": "us"
+        },
+        {
+          "text": "Israel PM Eisenkot meets Trump in Florida",
+          "section": "world"
+        },
+        {
+          "text": "SpaceX attempts to catch the Starship upper stage (Texas afternoon)",
+          "section": "built"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US November core PCE prices, final Q3 GDP, durable goods",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "Groundbreaking of Gwalior telecom manufacturing zone",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
