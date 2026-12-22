@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-22-evening",
+  "date": "2026-12-22",
+  "slot": "evening",
+  "title": "Tuesday Evening Edition",
+  "generated_at": "2026-12-22T20:41:19+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,465.20",
+      "change": "-0.38%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:30:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/domestic-markets-end-lower-for-second-consecutive-day/"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,831.56",
+      "change": "-0.54%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:30:00+05:30",
+      "source": {
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com/business/markets/stock-markets-fall-for-2nd-day-amid-rising-crude-oil-prices-sensex-drops-446-points-4263651"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,739.00",
+      "change": "-0.27%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:41:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,250.80",
+      "change": "-0.66%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:41:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,264.15",
+      "change": "-0.63%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:41:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,291.08",
+      "change": "-0.79%",
+      "dir": "down",
+      "as_of": "2026-12-22T10:08:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,397.24",
+      "change": "-1.79%",
+      "dir": "down",
+      "as_of": "2026-12-22T10:08:33-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,705.34",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2026-12-22T10:08:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,680.72",
+      "change": "-0.55%",
+      "dir": "down",
+      "as_of": "2026-12-22T09:53:35-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.01%",
+      "change": "-0.06%",
+      "dir": "down",
+      "as_of": "2026-12-22T08:53:34-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.79",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-22T16:43:56+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-41-paise-against-us-dollar-2/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.37",
+      "change": "+1.01%",
+      "dir": "up",
+      "as_of": "2026-12-22T15:03:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0711",
+      "change": "+0.29%",
+      "dir": "up",
+      "as_of": "2026-12-22T15:06:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2798",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-22T15:06:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.57",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2026-12-22T15:06:47+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2026-12-22T09:58:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,625.10",
+      "change": "-0.30%",
+      "dir": "down",
+      "as_of": "2026-12-22T09:58:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "41.68",
+      "change": "-0.58%",
+      "dir": "down",
+      "as_of": "2026-12-22T09:58:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "84.02",
+      "change": "+2.54%",
+      "dir": "up",
+      "as_of": "2026-12-22T09:58:38-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "45,452",
+      "change": "+1.04%",
+      "dir": "up",
+      "as_of": "2026-12-22T15:08:37+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Brent near $90, US yields above 5% and a US chip-export bill kept pressure on Indian stocks, and the Nifty closed below the 25,500 level traders watch.",
+          "lead": true,
+          "verified": true,
+          "note": "Sensex close per All India Radio and Deccan Herald (82,831.56); one data feed showed 82,756, so the official-media figure is used.",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Close"
+          ],
+          "image": {
+            "url": "https://media.assettype.com/deccanherald%2F2026-12-22%2Fe6i1a8yx%2Ffile7bfg4vs2izpls47m2bc.jpg?rect=0%2C0%2C771%2C405&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+            "credit": "Deccan Herald",
+            "source_url": "https://www.deccanherald.com/business/markets/stock-markets-fall-for-2nd-day-amid-rising-crude-oil-prices-sensex-drops-446-points-4263651",
+            "alt": "The Bombay Stock Exchange tower in Mumbai seen from below"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Second day of losses as crude and US yields weigh; Nifty closed below 25,500."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY MIDCAP",
+              "level": "medium",
+              "dir": "down",
+              "why": "Smallcaps and midcaps fell harder than the main indices."
+            },
+            {
+              "on": "index",
+              "detail": "FIN NIFTY",
+              "level": "medium",
+              "dir": "down",
+              "why": "Lenders and insurers were among the biggest losers.",
+              "companies": [
+                {
+                  "symbol": "SHRIRAMFIN",
+                  "name": "Shriram Finance",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2.5%, among the top Sensex losers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "BAJAJFINSV",
+                  "name": "Bajaj Finserv",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 1.8% in the Sensex pack.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "SBILIFE",
+                  "name": "SBI Life",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 2%, a top Nifty drag.",
+                  "basis": "direct"
+                }
+              ]
+            }
+          ],
+          "id": "indian-sensex-nifty-close-lower-2026-12-22",
+          "headline": "Sensex ends 446 points lower at 82,832; Nifty closes at 25,465 as oil climbs",
+          "summary": "Indian shares fell for a second day. The Sensex lost 446 points (0.54%) to 82,832 and the Nifty 50 slipped 97 points (0.38%) to 25,465, recovering from a midday low near 25,248. Smallcaps fell 1.1% and losers beat gainers about two to one on the BSE; Asian Paints, Shriram Finance and Bajaj Finserv fell most, while Titan and TCS gained.",
+          "importance": 5,
+          "published_at": "2026-12-22T16:46:14+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/domestic-markets-end-lower-for-second-consecutive-day/"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/markets/stock-markets-fall-for-2nd-day-amid-rising-crude-oil-prices-sensex-drops-446-points-4263651"
+            },
+            {
+              "name": "UNI",
+              "url": "https://www.uniindia.com/business-economy/stock-markets-nifty/286067"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Dropping the extra FPI disclosures removes a hurdle for some foreign funds at a time when they are selling Indian shares.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the decisions: All India Radio. The agenda was reported in advance by Business Today.",
+          "tags": [
+            "SEBI",
+            "IPO",
+            "FPI",
+            "Regulation"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "SME stocks",
+              "level": "low",
+              "dir": "up",
+              "why": "Easier SME listing and fewer FPI disclosures could help market access over time."
+            }
+          ],
+          "id": "indian-sebi-sme-ipo-fpi-reforms-2026-12-22",
+          "headline": "SEBI overhauls SME IPO rules and drops extra disclosure demands on some FPIs",
+          "summary": "At its board meeting in Mumbai, SEBI cut the minimum SME IPO application to ₹1 lakh from ₹2 lakh and raised the minimum number of allottees to 500 from 200. Firms valued up to ₹1,000 crore after the issue must list on the SME platform, those up to ₹4,000 crore may choose, and bigger ones must use the mainboard. It also scrapped the 2023 extra disclosure rules for certain foreign portfolio investors and tightened tenure limits for senior staff at exchanges and depositories.",
+          "importance": 4,
+          "published_at": "2026-12-22T19:50:20+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Defence",
+            "BEL",
+            "Navy"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "BEL",
+              "level": "low",
+              "dir": "up",
+              "why": "A new Navy order, small next to BEL's order book.",
+              "symbol": "BEL"
+            }
+          ],
+          "id": "indian-bel-shakti-ew-navy-contract-2026-12-22",
+          "headline": "Defence Ministry signs ₹440 crore deal with BEL for two Shakti warfare systems",
+          "summary": "The Defence Ministry signed a contract worth about ₹440 crore with Bharat Electronics, Hyderabad, for two Shakti electronic warfare systems for Navy ships. The systems are designed and made in India, and about 75 small firms are expected to take part.",
+          "importance": 3,
+          "published_at": "2026-12-22T20:15:53+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-navy-to-get-two-indigenously-developed-shakti-electronic-warfare-systems/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "Tighter export curbs could shrink China sales for US chip and chip-tool makers, the stocks that drove this year's rally.",
+          "lead": false,
+          "verified": true,
+          "note": "Nasdaq 100 down about 1.8% at 10:08 am ET per Yahoo Finance data in the snapshot. Stock moves from CNBC at 9:50 am ET; other reports differ slightly.",
+          "tags": [
+            "Nasdaq",
+            "Chips",
+            "China",
+            "Export curbs"
+          ],
+          "image": {
+            "url": "https://jbiznews.com/wp-content/uploads/2026/11/6-APPROVED-open-flag-nyse-940x425-34aab2b7.jpg",
+            "credit": "JBizNews",
+            "source_url": "https://jbiznews.com/nasdaq-slides-at-the-open-as-chip-stocks-fall/",
+            "alt": "A large US flag hangs on the front of the New York Stock Exchange"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "high",
+              "dir": "down",
+              "why": "Chipmakers, the biggest Nasdaq weights, fell 4-7% on the export curbs."
+            },
+            {
+              "on": "index",
+              "detail": "S&P 500",
+              "level": "medium",
+              "dir": "down",
+              "why": "Tech losses pulled the broad index down about 0.5%."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "high",
+              "dir": "down",
+              "why": "New limits on sales of advanced chips and tools to China."
+            }
+          ],
+          "id": "us-nasdaq-opens-lower-chip-curbs-2026-12-22",
+          "headline": "Nasdaq drops about 1% at the open as chip stocks slide on China export curbs",
+          "summary": "US stocks opened lower, ending a four-day rally. The Nasdaq Composite fell about 1.1% and the S&P 500 about 0.5%, while the Dow was near flat. Chipmakers led the fall after Congress passed bills tightening US limits on advanced chips and tools for China, which now go to President Trump: AMD fell about 7%, Micron about 5%, and Nvidia and Intel about 4%.",
+          "importance": 5,
+          "published_at": "2026-12-22T09:50:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "JBizNews",
+              "url": "https://jbiznews.com/nasdaq-slides-at-the-open-as-chip-stocks-fall/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENDX"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Weaker consumer mood could cool bets on more Fed rate hikes.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: The Conference Board (official release). Forecast from the Forex Factory calendar.",
+          "tags": [
+            "US data",
+            "Consumers"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "down",
+              "why": "A much weaker reading than expected is mildly bad for the dollar."
+            }
+          ],
+          "id": "us-consumer-confidence-falls-2026-12-22",
+          "headline": "US consumer confidence falls to 92.2 in December, far below forecasts",
+          "summary": "The Conference Board's index fell 10.2 points to 92.2 in December from 102.4 in November, well below the forecast of about 101.6. The expectations index dropped to 73.8 and plans to buy cars and homes fell.",
+          "importance": 3,
+          "published_at": "2026-12-22T10:00:00-05:00",
+          "sources": [
+            {
+              "name": "The Conference Board",
+              "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "A weaker rupee makes oil and other imports dearer for India.",
+          "lead": false,
+          "verified": true,
+          "note": "All India Radio puts the fall at 41 paise; PTI (via Upstox) at 39 paise from a 92.40 close. Both give 92.79.",
+          "tags": [
+            "Rupee",
+            "USD/INR"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Dollar rose to 92.79 rupees on outflows and higher oil.",
+              "companies": [
+                {
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "low",
+                  "dir": "up",
+                  "why": "Earns mostly in dollars, so a weaker rupee lifts rupee revenue.",
+                  "basis": "exposure"
+                }
+              ]
+            }
+          ],
+          "id": "forex-rupee-ends-92-79-2026-12-22",
+          "headline": "Rupee closes at 92.79 per dollar, its fifth straight daily loss",
+          "summary": "The rupee fell about 40 paise to end at 92.79 per dollar, after opening at 92.42 and touching 92.80. Falling Indian shares, higher crude and a firm dollar weighed; it has lost about 80 paise in five sessions. The dollar index was near 106.1.",
+          "importance": 4,
+          "published_at": "2026-12-22T16:43:56+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rupee-depreciates-by-41-paise-against-us-dollar-2/"
+            },
+            {
+              "name": "Upstox (PTI)",
+              "url": "https://upstox.com/news/market-news/latest-updates/rupee-vs-dollar-dec-22-domestic-currency-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79/article-205466/"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/rupee-sinks-39-paise-to-9279-against-us-dollar-crude-oil-rally-fuels-fifth-straight-day-of-losses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": "Higher crude raises India's import bill and pushes on the rupee and fuel retailers.",
+          "lead": false,
+          "verified": false,
+          "note": "Attack claims are by the Houthis and Iran's IRGC; not independently confirmed. Brent levels differ by source (about $91 to $94), so Brent is left out of the snapshot.",
+          "tags": [
+            "Oil",
+            "Houthis",
+            "Saudi",
+            "Hormuz"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "WTI",
+              "level": "high",
+              "dir": "up",
+              "why": "Claimed attacks on Saudi energy sites and tanker fires add a supply-risk premium.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Buys crude to refine and sell fuel, so dearer oil squeezes margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Same: refiner and fuel retailer.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Sells crude, so it earns more per barrel.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Costlier oil adds to India's dollar demand."
+            }
+          ],
+          "id": "commodities-oil-jumps-houthi-saudi-claims-2026-12-22",
+          "headline": "Oil jumps about 3% as Houthis say they hit Saudi Aramco sites",
+          "summary": "WTI crude rose about 2.5% to around $84 a barrel by mid-morning in New York, and some reports put Brent near $94. Yemen's Houthis say they struck an Aramco site in Riyadh, the Uthmaniyah gas plant and Jizan port; Saudi Arabia has not commented. Iran's IRGC also says several tankers caught fire near the Strait of Hormuz.",
+          "importance": 4,
+          "published_at": "2026-12-22T13:23:00+00:00",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/oil-prices-up-9/"
+            },
+            {
+              "name": "investingLive",
+              "url": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks"
+            },
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/CL%3DF"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "Indian prices from the IBJA close via All India Radio; global price from Yahoo Finance futures data.",
+          "tags": [
+            "Gold",
+            "Silver"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "down",
+              "why": "High US yields make non-yielding gold less attractive."
+            },
+            {
+              "on": "silver",
+              "level": "low",
+              "dir": "down",
+              "why": "Silver fell harder than gold on the day."
+            }
+          ],
+          "id": "commodities-gold-silver-india-fall-2026-12-22",
+          "headline": "Gold falls 1% to ₹1.24 lakh per 10 grams in India; silver drops 2.9%",
+          "summary": "In the Indian bullion market, 24-carat gold fell 1% to ₹1,23,641 per 10 grams and silver dropped 2.9% to ₹1,43,680 per kg at the IBJA close. Global gold was near $3,625 an ounce, about 0.3% lower, as US yields stay above 5%.",
+          "importance": 3,
+          "published_at": "2026-12-22T18:00:23+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/gold-and-silver-prices-down-3/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "It shows how badly the war and the blockade have hit Iran's energy system, which keeps Gulf supply risk high.",
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "tags": [
+            "Iran",
+            "Energy",
+            "Sanctions"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-iran-gas-shortage-shutdown-2026-12-22",
+          "headline": "Iran shuts government offices nationwide for a third time this month to save gas",
+          "summary": "Iran closed government offices and state bodies across the country on Tuesday to save natural gas, with some banks open and schools teaching online. It is the third such shutdown in December, after the 9th and 12th. Winter demand, war damage to energy sites, sanctions and a US naval blockade of its exports have left Iran short of gas.",
+          "importance": 4,
+          "published_at": "2026-12-22T13:57:03+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iran-orders-nationwide-closure-of-government-offices-amid-worsening-natural-gas-shortages/"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "Death tolls differ: police say 8, Sheikh Hasina's camp says at least 12.",
+          "tags": [
+            "Bangladesh",
+            "India",
+            "MEA"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-india-urges-calm-bangladesh-2026-12-22",
+          "headline": "India urges all sides in Bangladesh to avoid violence after deadly clashes",
+          "summary": "India's foreign ministry said it had noted the firing and deaths during Awami League protests in Gopalganj and Madaripur, and urged everyone to shun violence and keep democratic space. Police say eight people died in Saturday's clashes; Bangladesh's home minister says some may have been shot by people in the clash. The Awami League has called a lockdown until December 24.",
+          "importance": 3,
+          "published_at": "2026-12-22T20:20:22+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/as-well-wisher-india-urges-all-concerned-in-bangladesh-to-shun-violence-mea/"
+            },
+            {
+              "name": "The Daily Star",
+              "url": "https://www.thedailystar.net/news/bangladesh/news/some-may-have-been-shot-dead-clash-participants-4365761"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": "A home-built trainer cuts reliance on imported aircraft for basic pilot training.",
+          "lead": false,
+          "verified": false,
+          "note": "Update: the morning edition reported the planned induction; it has now happened. Single source for today's event: All India Radio.",
+          "tags": [
+            "HAL",
+            "Aircraft",
+            "Defence"
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/HTT40.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/",
+            "alt": "A red and white HTT-40 trainer aircraft parked on a runway"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "HAL",
+              "level": "low",
+              "dir": "up",
+              "why": "Its home-built trainer has entered service.",
+              "symbol": "HAL"
+            }
+          ],
+          "id": "built-htt40-ankur-inducted-2026-12-22",
+          "headline": "IAF formally inducts HAL's HTT-40 Ankur trainer; Air Chief flies it",
+          "summary": "The Indian Air Force inducted HAL's HTT-40 basic trainer, named Ankur, at Tambaram. Air Chief Marshal Ashutosh Dixit flew it before handing over its papers. He said the plane, with a fully digital cockpit and digitally controlled engine, is built to train pilots for the next three to four decades.",
+          "importance": 3,
+          "published_at": "2026-12-22T13:59:28+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "CB Consumer Confidence",
+      "date": "2026-12-22T10:00:00-05:00",
+      "impact": "Medium",
+      "actual": "92.2",
+      "vs_forecast": "worse",
+      "why": "Confidence fell far below the 101.6 forecast, a sign of weaker spending that is mildly bad for the dollar.",
+      "source": {
+        "name": "The Conference Board",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US November core PCE prices, final Q3 GDP, durable goods",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "Groundbreaking of Gwalior telecom manufacturing zone",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
