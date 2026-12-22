@@ -1,0 +1,811 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-22-morning",
+  "date": "2026-12-22",
+  "slot": "morning",
+  "title": "Tuesday Morning Edition",
+  "generated_at": "2026-12-22T07:41:51+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,562.55",
+      "change": "-0.65%",
+      "dir": "down",
+      "as_of": "2026-12-21T15:30:00+05:30",
+      "source": {
+        "name": "PTI (via Nation Press)",
+        "url": "https://www.nationpress.com/business/sensex-sinks-377-as-psu-banks-pharma-drag"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "83,277.82",
+      "change": "-0.45%",
+      "dir": "down",
+      "as_of": "2026-12-21T15:30:00+05:30",
+      "source": {
+        "name": "PTI (via Nation Press)",
+        "url": "https://www.nationpress.com/business/sensex-sinks-377-as-psu-banks-pharma-drag"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,906.95",
+      "change": "-1.57%",
+      "dir": "down",
+      "as_of": "2026-12-21T10:11:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,439.70",
+      "change": "-0.93%",
+      "dir": "down",
+      "as_of": "2026-12-21T10:11:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,653.45",
+      "change": "-1.29%",
+      "dir": "down",
+      "as_of": "2026-12-21T10:11:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,349.16",
+      "change": "+0.66%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:43:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,897.92",
+      "change": "+0.26%",
+      "dir": "up",
+      "as_of": "2026-12-21T22:15:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,799.83",
+      "change": "+0.45%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:43:59+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,695.66",
+      "change": "+0.32%",
+      "dir": "up",
+      "as_of": "2026-12-21T21:32:00+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,423.25",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2026-12-22T01:56:28+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.01%",
+      "change": "+0.62%",
+      "dir": "up",
+      "as_of": "2026-12-21T19:59:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.36",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-21T22:07:53+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.88",
+      "change": "+0.51%",
+      "dir": "up",
+      "as_of": "2026-12-21T22:33:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0693",
+      "change": "-0.15%",
+      "dir": "down",
+      "as_of": "2026-12-22T02:06:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2759",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2026-12-22T02:06:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.72",
+      "change": "+0.04%",
+      "dir": "up",
+      "as_of": "2026-12-22T02:06:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.26",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-22T01:56:28+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,631.80",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-22T01:56:26+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.33",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2026-12-22T01:56:25+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "81.31",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-22T01:56:27+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "45,005",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-22T02:06:22+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-goyal-trade-deals-statement-2026-12-21",
+          "headline": "Goyal tells Parliament US, EU and Canada deals open a $60 trillion market",
+          "summary": "Commerce Minister Piyush Goyal told the Rajya Sabha on Monday that the three trade deals concluded in five days connect Indian firms to economies worth over $60 trillion, nearly half of world GDP. He said dairy, wheat, rice and other farm interests are fully protected. He makes the same statement in the Lok Sabha today.",
+          "why_it_matters": "The deals cover more than $1 trillion of markets in labour-intensive goods like textiles, leather, gems and marine products, a boost for exporters once they take effect.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-21T16:00:00+05:30",
+          "tags": [
+            "Trade",
+            "FTA",
+            "Exports",
+            "Parliament"
+          ],
+          "sources": [
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/business/three-trade-deals-to-open-access-to-60-trillion-market-says-piyush-goyal-4262241"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/trade-deals-with-us-canada-eu-open-access-to-60-trn-market-piyush-goyal-126122100906_1.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/union-minister-piyush-goyal-to-make-statement-in-lok-sabha-regarding-recent-trade-agreements/"
+            }
+          ],
+          "image": {
+            "url": "https://media.assettype.com/deccanherald%2F2026-12-21%2Flo6kqtdv%2Ffile88zumgki5x135bxie6l.jpg?rect=0%2C28%2C754%2C396&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+            "credit": "Deccan Herald",
+            "source_url": "https://www.deccanherald.com/business/three-trade-deals-to-open-access-to-60-trillion-market-says-piyush-goyal-4262241",
+            "alt": "Piyush Goyal speaking in the Rajya Sabha holding papers"
+          },
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Textiles",
+              "level": "low",
+              "dir": "up",
+              "why": "Goyal says the deals open large markets for labour-intensive exports such as textiles and apparel."
+            }
+          ]
+        },
+        {
+          "id": "indian-rbi-gsec-secondary-market-directions-2026-12-21",
+          "headline": "RBI issues final rules for secondary-market trading in government bonds",
+          "summary": "The RBI released its final directions for secondary-market transactions in government securities, pulling existing instructions into one rulebook after a June draft. It also updated repo rules to add market timings and allow a repo on a security sold outright.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-21T00:00:00+05:30",
+          "tags": [
+            "RBI",
+            "Bonds",
+            "G-sec"
+          ],
+          "sources": [
+            {
+              "name": "RBI",
+              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64230"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rbi-issues-final-directions-on-secondary-market-transactions-in-government-securities/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-supreme-court-full-strength-2026-12-22",
+          "headline": "Supreme Court reaches its full strength of 38 judges today",
+          "summary": "Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and senior advocate K M Nataraj are sworn in as Supreme Court judges today. That fills the last two seats; the sanctioned strength rose from 34 to 38 in May.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-22T07:22:00+05:30",
+          "tags": [
+            "Supreme Court",
+            "Judiciary"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/supreme-court-will-reach-its-full-sanctioned-strength-of-38-judges/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-sebi-fractional-real-estate-warning-2026-12-21",
+          "headline": "SEBI warns investors about unregulated fractional real estate platforms",
+          "summary": "SEBI cautioned the public against tech platforms that sell shares, units or digital tokens in property while promising income and gains. It said these schemes fall outside its rules, including the REIT regulations, so investors have no regulatory protection.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-21T21:45:00+05:30",
+          "tags": [
+            "SEBI",
+            "Real estate",
+            "Investors"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/sebi-issues-cautionary-notice-to-public-regarding-unregulated-technology-platforms/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-house-passes-chip-export-curbs-2026-12-21",
+          "headline": "House passes AI chip export curbs 331-0, sending them to Trump",
+          "summary": "The House approved the Export Controls Modernization Act a day after the Senate. It writes curbs on top AI chip sales to China into law, lets Congress review licences, blocks chipmaking tools to rival nations and requires tracking of chips. Momentum grew after the Nvidia chip-diversion scandal.",
+          "why_it_matters": "It would give Congress a veto-like check on Nvidia's China sales; whether Trump signs it is not yet clear.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Update: the Senate passed it on Sunday; the House vote on Monday sends it to the President.",
+          "published_at": "2026-12-21T14:15:00-05:00",
+          "tags": [
+            "Nvidia",
+            "Chips",
+            "China",
+            "Congress"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "down",
+              "why": "Licences for advanced chip sales to China would face Congress review."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "low",
+              "dir": "down",
+              "why": "Limits on chip and chipmaking tool sales to China could cut chipmakers' sales."
+            }
+          ]
+        },
+        {
+          "id": "us-wall-street-closes-higher-tech-2026-12-21",
+          "headline": "S&P 500 gains 0.7% to 7,349 as tech rally runs to a fourth day",
+          "summary": "The S&P 500 closed up 0.66% at 7,349, the Dow rose 225 points to 49,800 and the Nasdaq 100 added 0.26%. Apple and Microsoft rose about 1% and Broadcom 2%. Futures were flat to slightly higher in Asia ahead of consumer confidence data today.",
+          "why_it_matters": "Traders see an 83% chance of a Fed rate hike in January, so Wednesday's PCE inflation data is the key test for this rally.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Closing levels from Yahoo Finance; moves match CNBC.",
+          "published_at": "2026-12-21T16:00:00-05:00",
+          "tags": [
+            "S&P 500",
+            "Dow",
+            "Tech",
+            "Fed"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "S&P 500",
+              "level": "low",
+              "dir": "up",
+              "why": "Big tech gains lifted the index for a fourth straight session."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-dollar-firms-fed-hike-bets-2026-12-22",
+          "headline": "Dollar edges up in Asia as Fed hike bets push yields above 5%",
+          "summary": "The dollar index rose 0.1% to about 106.3 and the euro slipped to $1.069 early Tuesday. The 10-year Treasury yield is back above 5% as markets price about an 83% chance of a Fed hike in January. The rupee ended Monday near 92.36 per dollar.",
+          "why_it_matters": "A firmer dollar and higher US yields keep pressure on the rupee and on foreign flows into India.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Currency levels from Yahoo Finance; rate-hike odds from CME FedWatch as cited by FXStreet, in line with CNBC.",
+          "published_at": "2026-12-22T02:06:07+00:00",
+          "tags": [
+            "Dollar",
+            "Euro",
+            "Fed",
+            "Rupee"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "FXStreet (via Mitrade)",
+              "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612220928"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "Bets on a January Fed hike keep the dollar supported."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "A firmer dollar and 5% US yields weigh on the rupee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-gold-three-week-low-2026-12-22",
+          "headline": "Gold slips to near $3,620, a three-week low, as US yields top 5%",
+          "summary": "Gold fell to near $3,620 an ounce in early Asian trade on Tuesday, a near three-week low, as Fed hike bets lifted Treasury yields. Australia's central bank said it has sold 36 tonnes of gold since September, close to half its holdings. Silver was steady near $42.3.",
+          "why_it_matters": "Higher US yields make gold less attractive; Wednesday's PCE inflation data could set the next move.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Price from FXStreet and Yahoo Finance; RBA sale reported by FXStreet only.",
+          "published_at": "2026-12-22T01:56:26+00:00",
+          "tags": [
+            "Gold",
+            "Silver",
+            "Fed",
+            "Yields"
+          ],
+          "sources": [
+            {
+              "name": "FXStreet (via Mitrade)",
+              "url": "https://www.mitrade.com/insights/commodity-analysis/gold/fxstreet-XAUUSDXAGUSD-202612220928"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "down",
+              "why": "Rising US yields and Fed hike bets raise the cost of holding gold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-iran-says-hit-kuwait-air-base-2026-12-22",
+          "headline": "Iran says it hit a US-used air base in Kuwait; Kuwait confirms a drone attack",
+          "summary": "Iran's Revolutionary Guards say they struck Ali Al Salem Air Base, used by US forces, targeting a drone control centre and Patriot defences. Kuwait's military confirmed it responded to a hostile drone attack and its foreign ministry condemned it. Separately, a drone strike in southern Iraq killed four, including three Iranians; Iraq ordered a probe.",
+          "why_it_matters": "New strikes on Gulf bases keep a risk premium in oil, which matters for India's import bill and the rupee.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "The attack is confirmed by Kuwait; Iran's claims about the targets are not independently confirmed.",
+          "published_at": "2026-12-22T07:10:00+05:30",
+          "tags": [
+            "Iran",
+            "Kuwait",
+            "Iraq",
+            "Gulf"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iran-claims-responsibility-for-drone-attack-on-ali-al-salem-air-base-in-kuwait/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+            "alt": "Armed Iraqi security personnel on an armoured vehicle beside an Iraqi flag"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strikes on Gulf military bases add supply risk in the region."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher oil risk raises India's import bill and weighs on the rupee."
+            }
+          ]
+        },
+        {
+          "id": "world-north-korea-nuclear-measures-2026-12-21",
+          "headline": "Kim says North Korea has taken new steps to boost its nuclear forces",
+          "summary": "Kim Jong Un told a year-end party meeting that the North has adopted further decisive measures to strengthen its nuclear posture, without giving details, state media said. He called the country's nuclear status irreversible and rejected US and South Korean calls to give up its weapons.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by North Korea's state media (KCNA); details not independently confirmed.",
+          "published_at": "2026-12-21T23:43:42+00:00",
+          "tags": [
+            "North Korea",
+            "Nuclear"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-poland-arrests-russia-arson-plot-2026-12-21",
+          "headline": "Poland says it arrested four over Russia-linked arson plots",
+          "summary": "Poland's internal security agency says it detained four Polish men on espionage charges, accused of arson for Russian military intelligence. Two are linked to a July fire at a Ukrainian refugee centre in Riga; two allegedly planned to burn a Gdansk warehouse of tyres for Ukraine's army.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Polish security services; single source: Al Jazeera (with AFP).",
+          "published_at": "2026-12-22T01:12:23+00:00",
+          "tags": [
+            "Poland",
+            "Russia",
+            "Ukraine"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots"
+            }
+          ],
+          "image": null,
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "id": "built-iaf-inducts-htt40-ankur-2026-12-22",
+          "headline": "IAF inducts HAL's homegrown HTT-40 Ankur basic trainer today",
+          "summary": "The Air Force formally inducts the HTT-40 Ankur at Tambaram, Chennai, today, with Air Chief Marshal Ashutosh Dixit set to fly it. Built by Hindustan Aeronautics, the trainer has a glass cockpit and modern avionics to prepare cadets for jet trainers.",
+          "why_it_matters": "It is India's own basic trainer, under a 70-aircraft order with HAL.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (Defence Ministry). The 70-aircraft order is from earlier reports.",
+          "published_at": "2026-12-22T07:04:00+05:30",
+          "tags": [
+            "HAL",
+            "IAF",
+            "Defence",
+            "Aircraft"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-at-air-force-station-tambaram-today/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "HAL",
+              "symbol": "HAL",
+              "level": "low",
+              "dir": "up",
+              "why": "Formal service entry of HAL's own trainer under an existing IAF order."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "text": "Goyal's Lok Sabha statement on US, EU and Canada trade deals",
+          "section": "indian"
+        },
+        {
+          "text": "Nifty weekly options expiry",
+          "section": "indian"
+        },
+        {
+          "text": "IAF inducts HAL HTT-40 Ankur trainer at Tambaram",
+          "section": "built"
+        },
+        {
+          "text": "US CB consumer confidence (Dec)",
+          "section": "us"
+        },
+        {
+          "text": "Israel PM Eisenkot meets Trump in Florida",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "text": "US November core PCE prices, final Q3 GDP, durable goods",
+          "section": "us"
+        },
+        {
+          "text": "Canada GDP m/m",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "Carlsberg India shares list on NSE and BSE",
+          "section": "indian"
+        },
+        {
+          "text": "Groundbreaking of Gwalior telecom manufacturing zone",
+          "section": "indian"
+        },
+        {
+          "text": "BoJ Governor Ueda speaks (Asia morning)",
+          "section": "forex"
+        },
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    }
+  ]
+}
