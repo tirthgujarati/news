@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-23-midday",
+  "edition_id": "2026-12-23-evening",
   "date": "2026-12-23",
-  "slot": "midday",
-  "title": "Wednesday Midday Edition",
-  "generated_at": "2026-12-23T13:45:00+05:30",
+  "slot": "evening",
+  "title": "Wednesday Evening Edition",
+  "generated_at": "2026-12-23T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,415.65",
-      "change": "-0.19%",
-      "dir": "down",
-      "as_of": "2026-12-23T13:39:56+05:30",
+      "value": "25,526.00",
+      "change": "+0.24%",
+      "dir": "up",
+      "as_of": "2026-12-23T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/domestic-markets-end-in-green-snapping-two-sessions-of-losses/"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "82,862.30",
-      "change": "+0.04%",
+      "value": "82,965.33",
+      "change": "+0.16%",
       "dir": "up",
-      "as_of": "2026-12-23T13:24:57+05:30",
+      "as_of": "2026-12-23T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+        "name": "The Indian Wire",
+        "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "62,653.00",
-      "change": "-0.14%",
-      "dir": "down",
-      "as_of": "2026-12-23T13:39:57+05:30",
+      "value": "62,990.50",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-23T15:41:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,262.25",
-      "change": "+0.04%",
+      "value": "28,378.75",
+      "change": "+0.45%",
       "dir": "up",
-      "as_of": "2026-12-23T13:39:57+05:30",
+      "as_of": "2026-12-23T15:41:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "61,184.30",
-      "change": "-0.13%",
-      "dir": "down",
-      "as_of": "2026-12-23T13:39:57+05:30",
+      "value": "61,446.25",
+      "change": "+0.30%",
+      "dir": "up",
+      "as_of": "2026-12-23T15:41:13+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -69,10 +69,10 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,318.07",
-      "change": "-0.42%",
-      "dir": "down",
-      "as_of": "2026-12-22T16:36:55-05:00",
+      "value": "7,318.95",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2026-12-23T10:22:15-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -81,10 +81,10 @@
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "27,528.26",
-      "change": "-1.33%",
-      "dir": "down",
-      "as_of": "2026-12-22T17:15:59-05:00",
+      "value": "27,586.60",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-23T10:22:15-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,10 +93,10 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "49,781.23",
-      "change": "-0.04%",
-      "dir": "down",
-      "as_of": "2026-12-22T16:37:04-05:00",
+      "value": "49,829.61",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-23T10:22:16-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5EDJI"
@@ -105,10 +105,10 @@
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,676.87",
-      "change": "-0.70%",
-      "dir": "down",
-      "as_of": "2026-12-22T16:30:08-05:00",
+      "value": "2,677.53",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-23T10:07:15-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ERUT"
@@ -117,46 +117,34 @@
     {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "5.01%",
+      "value": "5.03%",
       "change": "+0.02%",
       "dir": "up",
-      "as_of": "2026-12-22T13:59:54-06:00",
+      "as_of": "2026-12-23T09:07:06-06:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
       }
     },
     {
-      "id": "us_fut",
-      "label": "S&P 500 futures",
-      "value": "7,393.25",
-      "change": "+0.13%",
-      "dir": "up",
-      "as_of": "2026-12-23T02:59:59-05:00",
-      "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/ES%3DF"
-      }
-    },
-    {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "92.83",
+      "value": "92.85",
       "change": "+0.06%",
       "dir": "up",
-      "as_of": "2026-12-23T08:09:56+00:00",
+      "as_of": "2026-12-23T15:30:00+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/INR%3DX"
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.12",
-      "change": "-0.19%",
+      "value": "99.07",
+      "change": "-0.24%",
       "dir": "down",
-      "as_of": "2026-12-23T08:09:57+00:00",
+      "as_of": "2026-12-23T15:13:08+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +153,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0681",
-      "change": "-0.22%",
+      "value": "1.0669",
+      "change": "-0.34%",
       "dir": "down",
-      "as_of": "2026-12-23T08:09:09+00:00",
+      "as_of": "2026-12-23T15:22:08+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2758",
-      "change": "-0.25%",
+      "value": "1.2732",
+      "change": "-0.45%",
       "dir": "down",
-      "as_of": "2026-12-23T08:09:09+00:00",
+      "as_of": "2026-12-23T15:22:08+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +177,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.75",
-      "change": "+0.10%",
+      "value": "161.86",
+      "change": "+0.17%",
       "dir": "up",
-      "as_of": "2026-12-23T08:09:59+00:00",
+      "as_of": "2026-12-23T15:22:21+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +189,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.30",
-      "change": "+0.18%",
+      "value": "106.42",
+      "change": "+0.29%",
       "dir": "up",
-      "as_of": "2026-12-23T02:59:58-05:00",
+      "as_of": "2026-12-23T10:12:20-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,34 +213,22 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,624.50",
-      "change": "+0.48%",
-      "dir": "up",
-      "as_of": "2026-12-23T02:59:57-05:00",
+      "value": "3,594.00",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-23T10:12:16-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
       }
     },
     {
-      "id": "gold_mcx",
-      "label": "Gold MCX",
-      "value": "₹1,24,147",
-      "change": "+0.17%",
-      "dir": "up",
-      "as_of": "2026-12-23T10:29:00+05:30",
-      "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/domestic-equity-benchmark-indices-open-on-weak-note/"
-      }
-    },
-    {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "41.57",
-      "change": "+0.54%",
-      "dir": "up",
-      "as_of": "2026-12-23T02:59:57-05:00",
+      "value": "41.22",
+      "change": "-0.31%",
+      "dir": "down",
+      "as_of": "2026-12-23T10:12:19-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -261,22 +237,22 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "91.91",
-      "change": "-2.12%",
+      "value": "88.06",
+      "change": "-3.59%",
       "dir": "down",
-      "as_of": "2026-12-23T02:59:51-05:00",
+      "as_of": "2026-12-23T10:12:16-05:00",
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "82.78",
-      "change": "-1.85%",
+      "value": "80.95",
+      "change": "-4.02%",
       "dir": "down",
-      "as_of": "2026-12-23T02:59:55-05:00",
+      "as_of": "2026-12-23T10:12:16-05:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -285,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "47,315",
-      "change": "-1.37%",
+      "value": "46,172",
+      "change": "-3.76%",
       "dir": "down",
-      "as_of": "2026-12-23T08:09:55+00:00",
+      "as_of": "2026-12-23T15:22:17+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -301,174 +277,176 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-midday-flat-it-auto-drag-2026-12-23",
-          "headline": "Sensex and Nifty claw back early losses to trade flat by midday",
-          "summary": "The Nifty 50 was at 25,447, down 0.07%, and the Sensex was flat near 82,830 at 12:52 pm, after both fell about 0.6% in early trade. IT and auto shares such as Tech Mahindra, HCL Tech and Maruti Suzuki weighed, while Cipla, Dr. Reddy's and Bajaj Finance gained.",
-          "why_it_matters": "Buyers stepped in after two days of losses, but foreign selling and costly oil still cap the rebound.",
+          "id": "indian-sensex-nifty-snap-losing-streak-2026-12-23",
+          "headline": "Sensex rises 134 points to 82,965 and Nifty ends at 25,526 as crude slides",
+          "summary": "The Sensex gained 0.16% and the Nifty 0.24%, ending a two-day losing streak after a weak start. Banks, FMCG, autos and realty drew late buying as Brent fell more than 3%, while IT lost over 1% with Tech Mahindra and TCS among the biggest drags. Small caps outperformed, with the Nifty Smallcap 100 up 1.2%.",
+          "why_it_matters": "Cheaper oil gave Indian shares relief, but foreign selling and a weak rupee still cap the rebound.",
           "importance": 5,
           "lead": true,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-23T12:52:00+05:30",
+          "published_at": "2026-12-23T16:23:00+05:30",
           "tags": [
             "Sensex",
             "Nifty",
-            "Midday"
+            "Closing"
           ],
-          "image": null,
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/NSE-and-BSE-announce-one-hour-special-trading-session-on-Diwali.jpg",
+            "credit": "News On AIR (file photo)",
+            "source_url": "https://newsonair.gov.in/domestic-markets-end-in-green-snapping-two-sessions-of-losses/",
+            "alt": "The Bombay Stock Exchange tower in Mumbai with its ticker screen, seen through trees"
+          },
           "impact": [
             {
               "on": "index",
               "detail": "NIFTY IT",
               "level": "medium",
               "dir": "down",
-              "why": "IT shares led the losses after US chip stocks fell overnight.",
+              "why": "IT was the weakest sector, down over 1.2%.",
               "companies": [
                 {
                   "symbol": "TECHM",
                   "name": "Tech Mahindra",
                   "level": "medium",
                   "dir": "down",
-                  "why": "Among the top Nifty losers at midday.",
+                  "why": "Top Nifty loser, down about 2.8%.",
                   "basis": "direct"
                 },
                 {
-                  "symbol": "HCLTECH",
-                  "name": "HCL Tech",
-                  "level": "medium",
+                  "symbol": "TCS",
+                  "name": "TCS",
+                  "level": "low",
                   "dir": "down",
-                  "why": "Among the top Nifty losers at midday.",
+                  "why": "Among the Sensex laggards.",
                   "basis": "direct"
                 }
               ]
             },
             {
               "on": "index",
-              "detail": "NIFTY PHARMA",
+              "detail": "NIFTY FMCG",
               "level": "low",
               "dir": "up",
-              "why": "Cipla and Dr. Reddy's were among the top gainers."
-            }
-          ],
-          "sources": [
-            {
-              "name": "Upstox",
-              "url": "https://upstox.com/news/market-news/stocks/sensex-nifty-50-trade-flat-in-noon-deals-network18-lloyd-metals-maruti-suzuki-among-buzzing-stocks/article-205529/"
+              "why": "Cheaper crude eases input costs; HUL and ITC led gains.",
+              "companies": [
+                {
+                  "symbol": "HINDUNILVR",
+                  "name": "HUL",
+                  "level": "low",
+                  "dir": "up",
+                  "why": "Among the top Sensex gainers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "ITC",
+                  "name": "ITC",
+                  "level": "low",
+                  "dir": "up",
+                  "why": "Among the top Sensex gainers.",
+                  "basis": "direct"
+                }
+              ]
             },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/domestic-equity-benchmark-indices-open-on-weak-note/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5ENSEI"
-            }
-          ]
-        },
-        {
-          "id": "indian-sebi-fpi-sme-reforms-2026-12-22",
-          "headline": "SEBI scraps extra disclosure rules for foreign investors and overhauls SME IPOs",
-          "summary": "SEBI's board removed the extra ownership disclosures some foreign portfolio investors had to make, calling them an entry barrier. Firms worth up to ₹1,000 crore after an IPO must list on the SME platform and those above ₹4,000 crore on the main board; the minimum SME application falls to ₹1 lakh from ₹2 lakh.",
-          "why_it_matters": "Easier entry for foreign funds could help slow the steady FPI selling that has weighed on stocks and the rupee.",
-          "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio. The proposals were reported before the meeting by Business Today.",
-          "published_at": "2026-12-22T19:50:00+05:30",
-          "tags": [
-            "SEBI",
-            "FPI",
-            "IPO"
-          ],
-          "image": null,
-          "impact": [
             {
               "on": "index",
-              "detail": "NIFTY 50",
+              "detail": "BANK NIFTY",
               "level": "low",
               "dir": "up",
-              "why": "Lower compliance load may make India easier for foreign funds to invest in."
+              "why": "Softer oil cooled bond yields, helping rate-sensitive banks."
             }
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/"
+              "url": "https://newsonair.gov.in/domestic-markets-end-in-green-snapping-two-sessions-of-losses/"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/sebi-eases-additional-disclosure-norms-for-foreign-portfolio-investors/"
+              "name": "The Indian Wire",
+              "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
+            },
+            {
+              "name": "The Pioneer",
+              "url": "https://dailypioneer.com/business/sensex-nifty-snap-two-day-losing-streak-as-crude-oil-prices-slide"
             }
           ]
         },
         {
-          "id": "indian-maruti-35000-units-fire-2026-12-22",
-          "headline": "Maruti says supplier fire may cost up to 35,000 cars of output this year",
-          "summary": "Maruti Suzuki says a December 12 fire at a parts supplier in Manesar could cut its FY27 production by at most about 35,000 units, and it is working to limit the loss. Its Gujarat plant is not affected. The shares fell as much as 2.3% to ₹13,310 on Wednesday.",
-          "why_it_matters": null,
+          "id": "indian-modi-fertiliser-supply-gulf-2026-12-23",
+          "headline": "Modi says fertiliser and fuel supplies will not be disrupted despite the Gulf conflict",
+          "summary": "Speaking to farmers in Hapur, UP, on Farmers' Day, PM Modi says the government is keeping fertilisers and other essentials flowing and prices in check while absorbing higher global costs and shipping disruptions. He accused the Congress and SP of spreading rumours of fertiliser and diesel shortages, and said ₹16 lakh crore has been spent on fertiliser subsidies.",
+          "why_it_matters": "It signals the Centre will keep absorbing costlier imported fertiliser, which weighs on the subsidy bill.",
           "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-22T00:00:00+05:30",
+          "verified": false,
+          "note": "Single source: All India Radio. Figures are the Prime Minister's own claims.",
+          "published_at": "2026-12-23T20:48:00+05:30",
           "tags": [
-            "Maruti",
-            "Autos"
+            "Modi",
+            "Fertiliser",
+            "Farmers"
           ],
           "image": null,
           "impact": [
             {
-              "on": "company",
-              "detail": "Maruti",
-              "symbol": "MARUTI",
-              "level": "medium",
-              "dir": "down",
-              "why": "Lost output means fewer cars to sell in the final months of the year."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY AUTO",
+              "on": "india_economy",
               "level": "low",
-              "dir": "down",
-              "why": "Maruti is a heavyweight in the auto index."
+              "dir": "mixed",
+              "why": "Steady farm inputs support rural demand, but subsidies strain the budget."
             }
           ],
           "sources": [
             {
-              "name": "Upstox",
-              "url": "https://upstox.com/news/market-news/stocks/sensex-nifty-50-trade-flat-in-noon-deals-network18-lloyd-metals-maruti-suzuki-among-buzzing-stocks/article-205529/"
-            },
-            {
-              "name": "NationPress",
-              "url": "https://www.nationpress.com/business/maruti-to-lose-35000-units-after-supplier-fire"
-            },
-            {
-              "name": "Top Car News",
-              "url": "https://topcarnews.net/en/suzuki/maruti-suzuki-estimates-35-000-unit-fy27-production-impact-after-supplier-fire-s105390.html"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
             }
           ]
         },
         {
-          "id": "indian-meta-summoned-posts-blocked-2026-12-23",
-          "headline": "IT ministry summons Meta over 5.4 million blocked Facebook and Instagram posts",
-          "summary": "The IT ministry has asked Meta officials to explain why about 5.4 million posts were restricted in India in the first half of 2026, a figure from Meta's own transparency report. It is the latest clash after Meta was summoned in July over a briefly restricted post by PM Modi.",
+          "id": "indian-surya-ghar-75-lakh-rooftops-2026-12-23",
+          "headline": "Minister says 75 lakh homes now have rooftop solar under PM Surya Ghar",
+          "summary": "Renewable energy minister Pralhad Joshi told the Lok Sabha that 75 lakh rooftop solar systems have been installed in about two and a half years, with around ₹40,000 crore in central aid. He said the target is one crore homes by March and the subsidy will not be withdrawn.",
           "why_it_matters": null,
           "importance": 2,
           "lead": false,
           "verified": false,
-          "note": "Single source: All India Radio.",
-          "published_at": "2026-12-23T09:01:00+05:30",
+          "note": "Single source: All India Radio. Figures are the minister's own.",
+          "published_at": "2026-12-23T13:48:00+05:30",
           "tags": [
-            "Meta",
-            "MeitY",
-            "Tech policy"
+            "Solar",
+            "Renewables",
+            "Parliament"
           ],
           "image": null,
           "impact": [],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/centre-summons-meta-officials-after-5-44-million-posts-blocked-in-6-months/"
+              "url": "https://newsonair.gov.in/75-lakh-rooftop-solar-installations-completed-in-just-2-5-years-pralhad-joshi/"
+            }
+          ]
+        },
+        {
+          "id": "indian-delhi-slums-bill-parliament-2026-12-23",
+          "headline": "Parliament extends protection for Delhi slums and unauthorised colonies to 2030",
+          "summary": "The Lok Sabha passed a bill, already cleared by the Rajya Sabha, that shields slum clusters, unauthorised colonies and some other structures in Delhi from punitive action for four more years, until December 31, 2030. The opposition backed the aim but objected to repeated extensions without permanent ownership rights.",
+          "why_it_matters": null,
+          "importance": 2,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-23T20:43:00+05:30",
+          "tags": [
+            "Parliament",
+            "Delhi",
+            "Housing"
+          ],
+          "image": null,
+          "impact": [],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/key-bills-listed-for-consideration-and-passage-today-in-both-houses-of-parliament/"
             }
           ]
         }
@@ -479,42 +457,60 @@
       "title": "US Market",
       "stories": [
         {
-          "id": "us-trump-chip-bill-unsure-2026-12-23",
-          "headline": "Trump won't commit to AI chip export bill; Taiwan stocks slide 3.6%",
-          "summary": "Asked if he would sign the bill banning advanced AI chip sales to China, Trump said \"We'll see\" and told the Wall Street Journal it could hurt US chipmakers. Taiwan's index fell about 3.6% and the Nikkei over 1%, while Korea's Kospi rose 1%. Nasdaq futures slipped 0.4%; US PCE inflation data is due at 7 pm IST.",
-          "why_it_matters": "A veto would ease pressure on Nvidia and other chip stocks that fell sharply on Tuesday.",
+          "id": "us-core-pce-three-year-high-open-2026-12-23",
+          "headline": "Wall Street opens flat as core inflation hits a three-year high of 3.4%",
+          "summary": "Core PCE prices rose 0.2% in November and 3.4% from a year earlier, up from 3.3% and the highest in about three years; headline PCE held at 3.8%. Q3 GDP growth was left at 4.3% in the final estimate. The S&P 500 opened about flat and was near 7,319 by 10:22 am ET, with the Nasdaq 100 up 0.2% as chip stocks bounced, and the 10-year yield above 5%.",
+          "why_it_matters": "Sticky inflation keeps a January Fed hike on the table, which supports the dollar and pressures the rupee.",
           "importance": 4,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-23T01:36:00+00:00",
+          "published_at": "2026-12-23T08:30:00-05:00",
           "tags": [
-            "Chips",
-            "Trump",
-            "Nasdaq"
+            "PCE",
+            "Inflation",
+            "Wall Street"
           ],
           "image": null,
           "impact": [
             {
+              "on": "rates",
+              "detail": "US Treasuries",
+              "level": "medium",
+              "dir": "up",
+              "why": "Hotter core inflation keeps Fed rate-hike bets alive."
+            },
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher expected US rates support the dollar."
+            },
+            {
               "on": "index",
               "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "mixed",
-              "why": "Chip stocks swing on whether the export ban becomes law."
+              "level": "low",
+              "dir": "up",
+              "why": "Chip stocks rebounded after Tuesday's sell-off."
             }
           ],
           "sources": [
             {
-              "name": "Reuters (via Investing.com)",
-              "url": "https://investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875"
+              "name": "BEA",
+              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
             },
             {
-              "name": "AP (via US News)",
-              "url": "https://www.usnews.com/news/business/articles/2026-12-23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street"
+              "name": "BEA",
+              "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
             },
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html"
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
             }
           ]
         }
@@ -525,18 +521,19 @@
       "title": "Forex",
       "stories": [
         {
-          "id": "forex-rupee-92-95-fifth-loss-2026-12-23",
-          "headline": "Rupee slips 13 paise to 92.95 per dollar in early trade",
-          "summary": "The rupee opened at 92.97 and was at 92.95 in early deals, 13 paise weaker than Tuesday's close of 92.82, its fifth straight loss. Dealers blamed foreign selling of Indian shares, a firm dollar and jumpy oil prices.",
-          "why_it_matters": "A weaker rupee makes imported oil and electronics costlier for India.",
+          "id": "forex-rupee-92-85-sixth-loss-2026-12-23",
+          "headline": "Rupee ends 6 paise weaker at 92.85 per dollar, its sixth straight loss",
+          "summary": "The rupee closed at 92.85 against the dollar, down from 92.79, as importers bought dollars and oil worries lingered. Bank dollar offers near 93 limited the fall. The dollar index was around 106.3 during Indian hours and rose to about 106.4 after hot US inflation data.",
+          "why_it_matters": "A rupee near 93 makes imports such as oil and electronics costlier.",
           "importance": 4,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-23T00:00:00+05:30",
+          "published_at": "2026-12-23T16:50:00+05:30",
           "tags": [
             "Rupee",
-            "USD/INR"
+            "USD/INR",
+            "Dollar"
           ],
           "image": null,
           "impact": [
@@ -545,21 +542,21 @@
               "detail": "USD/INR",
               "level": "medium",
               "dir": "up",
-              "why": "Foreign outflows and a firm dollar keep pressure on the rupee."
+              "why": "Dollar demand from importers and a firm dollar index weighed on the rupee."
             }
           ],
           "sources": [
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/finance/news/rupee-falls-13-paise-to-92-95-against-us-dollar-during-early-trade-126122300139_1.html"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
             },
             {
-              "name": "Daily Pioneer",
-              "url": "https://dailypioneer.com/business/rupee-slips-13-paise-to-9295-against-us-dollar-in-early-trade"
+              "name": "The Indian Wire",
+              "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
             },
             {
-              "name": "DT Next",
-              "url": "https://www.dtnext.in/news/business/rupee-falls-13-paise-to-9295-against-us-dollar-in-early-trade"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
             }
           ]
         }
@@ -571,14 +568,14 @@
       "stories": [
         {
           "id": "commodities-oil-eases-trump-iran-2026-12-23",
-          "headline": "Oil's slide deepens to about 2% as Trump plays down Iran strike",
-          "summary": "Update: February Brent was near $91.9 a barrel and WTI near $82.8 by early afternoon in India, both down about 2% from Tuesday's settle, versus a 0.5% dip in early Asian trade. Trump's remark that there is no immediate plan to attack Iran is still cooling the risk premium.",
-          "why_it_matters": "Cheaper crude eases India's import bill and helps the rupee.",
+          "headline": "Oil's slide deepens to over 3%; Brent near $88 after US stockpiles rise",
+          "summary": "Update: Brent was near $88 a barrel and WTI near $81 by mid-morning in New York, both down more than 3.5% from Tuesday's settle, after about 2% at midday in India. Trump's comment that there is no immediate plan to strike Iran is still cooling the war premium, and API data showed US crude stocks rose about 2.5 million barrels when a fall was expected. Official EIA data is due later today.",
+          "why_it_matters": "Cheaper crude eases India's import bill and inflation, and helped Indian shares close higher.",
           "importance": 4,
           "lead": false,
-          "verified": false,
-          "note": "Update: the deeper midday fall is from Yahoo Finance quotes only; Tuesday's $93.90 settle is confirmed by Rigzone.",
-          "published_at": "2026-12-23T08:00:00+00:00",
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-23T10:12:00-05:00",
           "tags": [
             "Oil",
             "Brent",
@@ -589,58 +586,95 @@
             {
               "on": "oil",
               "detail": "Brent",
-              "level": "medium",
+              "level": "high",
               "dir": "down",
-              "why": "Fear of a new US strike on Iran has eased."
+              "why": "The Iran war premium is fading and US stockpiles rose.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Buys crude to refine and sell fuel, so cheaper oil widens margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Same: a refiner and fuel retailer that buys crude.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Sells the crude it produces, so it earns less per barrel.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "A smaller oil bill eases dollar demand from Indian importers."
             }
           ],
           "sources": [
             {
               "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
             },
             {
-              "name": "Reuters (via Investing.com)",
-              "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+              "name": "The Pioneer",
+              "url": "https://dailypioneer.com/business/sensex-nifty-snap-two-day-losing-streak-as-crude-oil-prices-slide"
             },
             {
-              "name": "Rigzone",
-              "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+              "name": "EnergyNow",
+              "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/"
+            },
+            {
+              "name": "Reuters (via NewsBreak)",
+              "url": "https://www.newsbreak.com/reuters-555486/5086306749470-oil-prices-fall-after-trump-says-no-immediate-plan-on-iran"
             }
           ]
         },
         {
-          "id": "commodities-gold-silver-mcx-2026-12-23",
-          "headline": "MCX gold edges up to about ₹1.24 lakh; silver firms",
-          "summary": "MCX February gold rose about 0.2% to near ₹1,24,150 per 10 grams in the morning and silver gained about 0.2% to roughly ₹1,46,600 per kg. COMEX gold was near $3,625 an ounce, up about 0.5%.",
+          "id": "commodities-gold-below-3600-pce-2026-12-23",
+          "headline": "Gold stays under $3,600 after US inflation data; Indian rates edge up",
+          "summary": "Gold futures were near $3,594 an ounce, down about 0.4%, as hot US core inflation and a 10-year yield above 5% kept pressure on the metal near three-week lows. In India, IBJA closing rates showed 24-carat gold up 0.3% at ₹1,23,641 per 10 grams and silver up 0.8% at ₹1,44,900 per kg.",
           "why_it_matters": null,
           "importance": 3,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-23T10:29:00+05:30",
+          "published_at": "2026-12-23T17:33:00+05:30",
           "tags": [
             "Gold",
             "Silver",
-            "MCX"
+            "IBJA"
           ],
           "image": null,
           "impact": [
             {
               "on": "gold",
               "level": "low",
-              "dir": "up",
-              "why": "A small safe-haven bid continues while Gulf tensions linger."
+              "dir": "down",
+              "why": "Rate-hike bets and high yields make gold less attractive."
             }
           ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/domestic-equity-benchmark-indices-open-on-weak-note/"
+              "url": "https://newsonair.gov.in/gold-and-silver-prices-up-2/"
             },
             {
-              "name": "Angel One",
-              "url": "https://www.angelone.in/news/commodities/check-mcx-gold-and-silver-prices-today-across-new-delhi-mumbai-and-chennai-on-december-23-2026"
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039"
             },
             {
               "name": "Yahoo Finance",
@@ -655,58 +689,87 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-wmo-el-nino-peak-january-2026-12-23",
-          "headline": "UN weather agency says record El Nino will peak in January",
-          "summary": "The World Meteorological Organization says the strongest El Nino since records began in 1950 will peak in January and stay very strong for about three months, keeping the risk of floods, storms and heat high into 2027. WMO chief Celeste Saulo called it \"an exceptional El Nino.\"",
-          "why_it_matters": "A strong El Nino often brings heat and weaker rains to India, which can push up food prices.",
-          "importance": 3,
+          "id": "world-russia-strikes-before-christmas-truce-2026-12-23",
+          "headline": "Russian strikes kill at least 14 in Ukraine as Christmas truce nears",
+          "summary": "Update: the toll rose to at least 14, from seven this morning, with nine killed in Zaporizhzhia, two in Kyiv and three in Dnipropetrovsk. Zelenskyy says Russia fired about 30 ballistic missiles overnight and more cruise missiles on Wednesday; Moscow says it hit military and energy sites. The first three-day truce starts at 21:01 GMT tonight.",
+          "why_it_matters": null,
+          "importance": 4,
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing Ukrainian officials and Russia's Defence Ministry).",
           "published_at": "2026-12-23T00:00:00+00:00",
           "tags": [
-            "El Nino",
-            "Climate",
-            "WMO"
+            "Ukraine",
+            "Russia",
+            "Ceasefire"
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2b293e0edc-1797990718.jpg?resize=1920%2C1440",
-            "credit": "Stringer/EPA",
-            "source_url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
-            "alt": "Aerial view of flooded homes and streets beside the Paraguay River in Asuncion"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T015622Z_2080568462_RC2BDPAO3UX8_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798018201.jpg?resize=1920%2C1440",
+            "credit": "Gleb Garanich/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+            "alt": "A rescuer at night beside a damaged apartment building in Kyiv after a missile strike"
           },
           "impact": [],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
-            },
-            {
-              "name": "WMO",
-              "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+              "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
             }
           ]
         },
         {
-          "id": "world-beirut-blast-indictment-2026-12-22",
-          "headline": "Lebanon judge charges ex-PM Diab and 50 others over 2020 Beirut port blast",
-          "summary": "Judge Tarek Bitar's 1,600-page indictment accuses more than 50 former officials, including ex-PM Hassan Diab and ex-army chief Jean Kahwaji, over the explosion that killed more than 220 people. Cases against officials with immunity, including ex-President Michel Aoun, go to parliament. All have denied blame.",
-          "why_it_matters": null,
-          "importance": 2,
+          "id": "world-iran-says-four-tankers-hormuz-2026-12-23",
+          "headline": "Iran says four tankers hit mines in Hormuz and it downed a US drone",
+          "summary": "Iran's IRGC navy says four oil tankers hit sea mines and caught fire trying to cross the Strait of Hormuz on Wednesday, two of them while escorted by US aircraft, up from its single-tanker claim on Tuesday. It also says it shot down and seized a US MQM-170 drone south of Qeshm Island. The US has not commented.",
+          "why_it_matters": "Any confirmed hit on Hormuz shipping would quickly push oil back up.",
+          "importance": 4,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (with AFP and Reuters).",
-          "published_at": "2026-12-22T00:00:00+00:00",
+          "note": "Claim by Iran's IRGC; not independently confirmed.",
+          "published_at": "2026-12-23T00:00:00+00:00",
           "tags": [
-            "Lebanon",
-            "Justice"
+            "Iran",
+            "Hormuz",
+            "Tankers"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Unconfirmed tanker attacks keep some risk premium in crude."
+            }
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+            }
+          ]
+        },
+        {
+          "id": "world-pakistan-airstrikes-afghanistan-2026-12-23",
+          "headline": "Pakistan air strikes hit Afghanistan's Paktika; UN says 8 civilians killed",
+          "summary": "Pakistani jets struck Barmal district in Paktika overnight. The Taliban say 12 people died, mostly women and children, while Pakistan says it killed 19 fighters at two hideouts. The UN mission says at least eight civilians were killed and urged both sides to agree a lasting ceasefire.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Casualty claims differ; the UN count is the independent one.",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "tags": [
+            "Pakistan",
+            "Afghanistan",
+            "Air strikes"
           ],
           "image": null,
           "impact": [],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+              "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
             }
           ]
         }
@@ -715,51 +778,81 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "id": "built-rocket-lab-loxsat-2026-12-23",
+          "headline": "Rocket Lab launches NASA-backed LOXSAT to test storing liquid oxygen in orbit",
+          "summary": "An Electron rocket lifted off from New Zealand at 6:16 pm local time and placed Eta Space's LOXSAT, on Rocket Lab's own Photon spacecraft, in a 450 km orbit. Over nine months it will test 11 technologies for keeping super-cold liquid oxygen and moving it between tanks in weightlessness, a key step toward refuelling depots in space.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Rocket Lab press release.",
+          "published_at": "2026-12-23T18:16:00+13:00",
+          "tags": [
+            "Rocket Lab",
+            "NASA",
+            "Space"
+          ],
+          "image": null,
+          "impact": [],
+          "sources": [
+            {
+              "name": "Rocket Lab (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
+            },
+            {
+              "name": "Rocket Lab",
+              "url": "https://rocketlabcorp.com/missions/launches/loxsat/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
   "forex_results": [
     {
-      "country": "USD",
-      "title": "CB Consumer Confidence",
-      "date": "2026-12-22T10:00:00-05:00",
-      "impact": "Medium",
-      "actual": "92.2",
-      "vs_forecast": "worse",
-      "why": "Confidence fell far below the 101.6 forecast, a sign of weaker spending that is mildly bad for the dollar.",
+      "country": "CAD",
+      "title": "GDP m/m",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "in_line",
+      "why": "Canada's economy grew 0.2% in October as forecast, but November is flagged at -0.1%, a mixed signal for the loonie.",
       "source": {
-        "name": "The Conference Board",
-        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Core PCE Price Index m/m",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "in_line",
+      "why": "Monthly core inflation matched forecasts, but the yearly rate rose to 3.4%, keeping Fed hike bets and the dollar firm.",
+      "source": {
+        "name": "BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Final GDP q/q",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "4.3%",
+      "vs_forecast": "in_line",
+      "why": "Q3 growth was confirmed at a strong 4.3%, as expected, which supports the dollar.",
+      "source": {
+        "name": "BEA",
+        "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
       }
     }
   ],
   "week_ahead": [
-    {
-      "date": "2026-12-23",
-      "events": [
-        {
-          "text": "US November core PCE prices, final Q3 GDP, durable goods",
-          "section": "us"
-        },
-        {
-          "text": "Canada GDP m/m",
-          "section": "forex"
-        },
-        {
-          "text": "GST amendment bills listed for passage in Lok Sabha",
-          "section": "indian"
-        },
-        {
-          "text": "RBI 14-day ₹50,000 crore repo auction",
-          "section": "indian"
-        },
-        {
-          "text": "Russia-Ukraine Christmas truce begins (21:01 GMT)",
-          "section": "world"
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "events": [
