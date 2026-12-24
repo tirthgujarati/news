@@ -1,0 +1,778 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-24-midday",
+  "date": "2026-12-24",
+  "slot": "midday",
+  "title": "Thursday Midday Edition",
+  "generated_at": "2026-12-24T13:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,275.30",
+      "change": "-0.98%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:33+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,340.29",
+      "change": "-0.75%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:28:34+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,050.80",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:43:34+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,277.10",
+      "change": "-0.36%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:33+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,870.40",
+      "change": "-0.94%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:35+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,378.44",
+      "change": "+0.82%",
+      "dir": "up",
+      "as_of": "2026-12-23T16:31:24-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,865.04",
+      "change": "+1.22%",
+      "dir": "up",
+      "as_of": "2026-12-23T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,106.46",
+      "change": "+0.65%",
+      "dir": "up",
+      "as_of": "2026-12-23T16:35:03-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,688.78",
+      "change": "+0.45%",
+      "dir": "up",
+      "as_of": "2026-12-23T16:30:08-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,453.00",
+      "change": "+0.15%",
+      "dir": "up",
+      "as_of": "2026-12-24T03:03:21-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": "+0.34%",
+      "dir": "up",
+      "as_of": "2026-12-23T13:59:56-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.93",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-24T08:13:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.27",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-24T08:13:32+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0686",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-24T08:13:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2768",
+      "change": "-0.23%",
+      "dir": "down",
+      "as_of": "2026-12-24T08:13:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.95",
+      "change": "+0.21%",
+      "dir": "up",
+      "as_of": "2026-12-24T08:13:35+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.25",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-24T03:03:36-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,669.40",
+      "change": "+1.40%",
+      "dir": "up",
+      "as_of": "2026-12-24T03:03:30-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.77",
+      "change": "+2.29%",
+      "dir": "up",
+      "as_of": "2026-12-24T03:03:08-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "87.83",
+      "change": "-0.70%",
+      "dir": "down",
+      "as_of": "2026-12-24T03:03:14-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.89",
+      "change": "-0.49%",
+      "dir": "down",
+      "as_of": "2026-12-24T03:03:29-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "47,889",
+      "change": "+1.27%",
+      "dir": "up",
+      "as_of": "2026-12-24T08:12:51+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "The market gave back Wednesday's gain ahead of the Christmas holiday, with IT, the sector most exposed to US rates and demand, hit hardest.",
+          "lead": true,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "high",
+              "dir": "down",
+              "why": "Nifty IT was down 3.6%, the worst sector at midday.",
+              "companies": [
+                {
+                  "symbol": "TECHM",
+                  "name": "Tech Mahindra",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Down about 3.5%, among the top IT losers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "HCLTECH",
+                  "name": "HCL Tech",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Down about 2.7% at midday.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "WIPRO",
+                  "name": "Wipro",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Named among the top Nifty IT losers.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY FMCG",
+              "level": "medium",
+              "dir": "down",
+              "why": "Nifty FMCG fell about 2% as HUL and liquor stocks dropped.",
+              "companies": [
+                {
+                  "symbol": "HINDUNILVR",
+                  "name": "HUL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Down over 3%, among the biggest index drags.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "GODREJCP",
+                  "name": "Godrej Consumer",
+                  "level": "low",
+                  "dir": "down",
+                  "why": "Named among the top Nifty FMCG losers.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "The broad index was down about 1% at midday."
+            }
+          ],
+          "id": "indian-midday-it-fmcg-selloff-2026-12-24",
+          "headline": "Nifty falls about 1% to near 25,280 by midday as IT and FMCG shares slide",
+          "summary": "The Nifty 50 was at 25,275, down 0.98%, and the Sensex near 82,340, down 0.75%, at about 1:40 pm. Nifty IT fell 3.6%, with Tech Mahindra down 3.5% and HCL Tech 2.7%, while Hindustan Unilever lost over 3% and United Spirits slumped 8%. Business Standard ties the fall to firm US bond yields, a stronger dollar and bets on a Fed rate hike in January.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-24T13:41:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "IT",
+            "FMCG",
+            "Midday"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Carlsberg India",
+              "level": "medium",
+              "dir": "up",
+              "why": "Listed about 20% above its ₹425 issue price."
+            }
+          ],
+          "id": "indian-carlsberg-india-listing-2026-12-24",
+          "headline": "Carlsberg India lists at about 20% above its IPO price",
+          "summary": "Carlsberg India opened at ₹509 on the NSE and ₹510 on the BSE, about 20% above the ₹425 issue price. The ₹3,673 crore IPO was an offer for sale by parent Carlsberg A/S and was bid about 65 times. The brewer sells Carlsberg, Tuborg and 1664 Blanc beer in India.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-24T11:49:00+05:30",
+          "tags": [
+            "IPO",
+            "Listing",
+            "Beer"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
+            },
+            {
+              "name": "Kotak Neo",
+              "url": "https://www.kotakneo.com/news/ipos/carlsberg-india-shares-list-at-a-premium-on-stock-exchanges-after-strong-demand-during-bidding-period/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Business Standard.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "United Spirits",
+              "level": "medium",
+              "dir": "down",
+              "why": "Down up to 8% on Thursday and about 12% in three days."
+            }
+          ],
+          "id": "indian-united-spirits-slump-2026-12-24",
+          "headline": "United Spirits sinks 8% to near a 52-week low after RCB sale closes",
+          "summary": "United Spirits fell as much as 8% to ₹1,267 on the BSE on heavy volume, taking its three-day loss to about 12%. The fall follows the completion of its ₹16,660 crore sale of Royal Challengers Sports, owner of the RCB cricket teams, on December 17.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-24T00:00:00+05:30",
+          "tags": [
+            "United Spirits",
+            "RCB",
+            "Liquor"
+          ],
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/liquor-stock-united-spirits-tanks-8-trades-near-52-week-low-here-s-why-126122400212_1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "A weaker rupee raises India's import bill for oil and other goods.",
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "Importer dollar demand and equity outflows pushed the rupee weaker."
+            }
+          ],
+          "id": "forex-rupee-midday-2026-12-24",
+          "headline": "Rupee gives up early gain and slips to about 92.93 per dollar",
+          "summary": "The rupee opened 4 paise firmer at 92.81 per dollar and touched 92.71 as oil eased. It later turned weaker to about 92.93 by 1:40 pm, as importers bought dollars and foreign investors sold Indian shares. It closed at 92.85 on Wednesday after six straight losses.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-24T00:00:00+05:30",
+          "tags": [
+            "Rupee",
+            "USD/INR"
+          ],
+          "sources": [
+            {
+              "name": "Deccan Herald (PTI)",
+              "url": "https://www.deccanherald.com/business/markets/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade-4266010"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Bank of Japan (speech text).",
+          "image": null,
+          "impact": [],
+          "id": "forex-boj-ueda-ai-speech-2026-12-24",
+          "headline": "BoJ's Ueda repeats that rates will keep rising; AI now a factor in timing",
+          "summary": "In a speech in Tokyo, Bank of Japan Governor Kazuo Ueda said the bank will keep raising its policy rate as the economy and prices allow. He added that AI-driven demand, which has lifted chip prices, is now one of the things the bank watches when deciding the timing and pace of hikes. He gave no date for the next move; the yen was near 162 per dollar.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-24T00:00:00+09:00",
+          "tags": [
+            "BoJ",
+            "Yen",
+            "Japan"
+          ],
+          "sources": [
+            {
+              "name": "Bank of Japan",
+              "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Prices from a single source: Yahoo Finance; Houthi claims from Al Jazeera.",
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "up",
+              "why": "Gold futures gained about 1.4% on the day."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "up",
+              "why": "Silver rose more than 2%."
+            },
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "down",
+              "why": "Brent slipped 0.7% as traders shrugged off unconfirmed refinery claims."
+            }
+          ],
+          "id": "commodities-gold-up-oil-eases-2026-12-24",
+          "headline": "Gold futures climb 1.4% to about $3,669; Brent eases to near $87.8",
+          "summary": "Gold futures rose about 1.4% to $3,669 an ounce and silver gained about 2.3% to $42.77 in Asian trade. Brent crude slipped 0.7% to $87.83 a barrel, barely reacting to new Houthi claims of strikes on Saudi refineries, after Trump said on Tuesday he had no immediate plan to act against Iran.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-24T03:03:00-05:00",
+          "tags": [
+            "Gold",
+            "Silver",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/GC%3DF"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Confirmed damage at Saudi refineries would add to oil supply worries already raised by attacks near Hormuz.",
+          "lead": false,
+          "note": "Claims by the Houthis and the Saudi-led coalition; Al Jazeera could not verify the Houthi claims.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1200%2C800",
+            "credit": "Osamah Abdulrahman/AP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+            "alt": "Firefighters spray water amid rubble after an airstrike on a market in Sanaa, Yemen"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Any confirmed hit on Saudi refineries could lift crude prices."
+            }
+          ],
+          "id": "world-houthi-saudi-refineries-2026-12-24",
+          "headline": "Houthis say they hit Saudi refineries; Saudi says it downed a missile and drones",
+          "summary": "Yemen's Houthis say they struck three Saudi energy sites, a Riyadh power station, the Riyadh refinery and the Yanbu refinery on the Red Sea, starting a fire at Yanbu. The Saudi-led coalition says it shot down a ballistic missile, with debris causing no injuries, and drones. Saudi Arabia has not confirmed any damage.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Oil",
+            "Yemen"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/middle-east/houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries20261224111253/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "India's statement: single source, All India Radio. Afghan retaliation is a claim by Kabul, not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "id": "world-india-condemns-pak-strikes-afghanistan-2026-12-24",
+          "headline": "India condemns Pakistan's air strikes in Afghanistan; Kabul says it hit back",
+          "summary": "India's External Affairs Ministry said Pakistan's strikes on Afghanistan's Paktika province broke international law and killed civilians, and backed Afghan sovereignty. The UN says at least 8 civilians died. Afghan forces say they struck a Pakistani intelligence site in North Waziristan in return; Pakistan has not commented on that.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-24T09:32:00+05:30",
+          "tags": [
+            "India",
+            "Pakistan",
+            "Afghanistan"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-condemns-pakistans-airstrikes-on-afghan-territory-saying-airstrikes-violate-international-law/"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera (citing AP); tolls vary between reports.",
+          "image": null,
+          "impact": [],
+          "id": "world-pakistan-funeral-bomb-2026-12-24",
+          "headline": "Bomb at a funeral in northwest Pakistan kills at least 12",
+          "summary": "A bomb went off at a funeral in Qambar Khel village in Khyber Pakhtunkhwa on Thursday. Al Jazeera's sources say at least 12 people were killed and 30 wounded; an emergency services spokesman told AP several of the wounded are critical. No group has claimed the attack.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "tags": [
+            "Pakistan",
+            "Attack"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "CAD",
+      "title": "GDP m/m",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "in_line",
+      "why": "Canada's economy grew 0.2% in October as forecast, but November is flagged at -0.1%, a mixed signal for the loonie.",
+      "source": {
+        "name": "Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Core PCE Price Index m/m",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "0.2%",
+      "vs_forecast": "in_line",
+      "why": "Monthly core inflation matched forecasts, but the yearly rate rose to 3.4%, keeping Fed hike bets and the dollar firm.",
+      "source": {
+        "name": "BEA",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      }
+    },
+    {
+      "country": "USD",
+      "title": "Final GDP q/q",
+      "date": "2026-12-23T08:30:00-05:00",
+      "impact": "High",
+      "actual": "4.3%",
+      "vs_forecast": "in_line",
+      "why": "Q3 growth was confirmed at a strong 4.3%, as expected, which supports the dollar.",
+      "source": {
+        "name": "BEA",
+        "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+      }
+    },
+    {
+      "country": "JPY",
+      "title": "BOJ Gov Ueda Speaks",
+      "date": "2026-12-23T22:44:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Ueda repeated the BoJ will keep raising rates but gave no timing, so little new for the yen near 162.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-24",
+      "events": [
+        {
+          "text": "US markets close early at 1 pm ET",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "Indian markets closed for Christmas",
+          "section": "indian"
+        },
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        },
+        {
+          "text": "Tokyo core CPI y/y",
+          "section": "forex"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
