@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-25-midday",
+  "edition_id": "2026-12-25-evening",
   "date": "2026-12-25",
-  "slot": "midday",
-  "title": "Friday Midday Edition",
-  "generated_at": "2026-12-25T13:55:00+05:30",
+  "slot": "evening",
+  "title": "Friday Evening Edition",
+  "generated_at": "2026-12-25T20:55:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -165,10 +165,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2779",
-      "change": "+0.23%",
+      "value": "1.2792",
+      "change": "+0.33%",
       "dir": "up",
-      "as_of": "2026-12-25T07:49:10+00:00",
+      "as_of": "2026-12-25T09:51:08+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -261,13 +261,13 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,901",
-      "change": "+1.45%",
+      "value": "49,385",
+      "change": "+0.18%",
       "dir": "up",
-      "as_of": "2026-12-25T08:09:12+00:00",
+      "as_of": "2026-12-25T15:07:33+00:00",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BTC-USD"
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
       }
     }
   ],
@@ -277,32 +277,52 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-canada-advisory-protests-2026-12-24",
-          "headline": "Canada warns its citizens, including OCI holders, not to join protests in India",
-          "summary": "Canada updated its India travel advice to say foreigners, including Overseas Citizens of India cardholders, may not join demonstrations against the Indian government or its projects. It warns that taking part could lead to deportation. The change follows India's Home Ministry barring foreigners and OCI holders from protests, strikes and marches. Indian markets are shut today for Christmas.",
-          "importance": 2,
-          "published_at": "2026-12-24T11:03:00-05:00",
-          "sources": [
-            {
-              "name": "Government of Canada",
-              "url": "https://travel.gc.ca/destinations/india"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/canadian-government-updates-travel-advisory-for-india/"
-            }
-          ],
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: All India Radio.",
           "image": null,
           "impact": [],
           "lead": false,
           "why_it_matters": null,
           "tags": [
-            "Canada",
-            "OCI",
-            "Immigration",
-            "Diplomacy"
+            "Markets",
+            "Holiday",
+            "NSE",
+            "BSE"
+          ],
+          "id": "indian-markets-shut-christmas-2026-12-25",
+          "headline": "Indian markets shut for Christmas; trading resumes Monday after a three-day break",
+          "summary": "NSE and BSE were closed today for Christmas, with no trading in equities, derivatives, currency or commodity contracts. Markets reopen on Monday, December 28. In the last session on Thursday the Sensex fell 786 points to 82,179 and the Nifty 246 points to 25,280.",
+          "importance": 3,
+          "published_at": "2026-12-25T16:12:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/equity-markets-to-open-on-monday-following-three-day-break/"
+            }
+          ]
+        },
+        {
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "Modi",
+            "States",
+            "Governance"
+          ],
+          "id": "indian-chief-secretaries-conference-2026-12-25",
+          "headline": "PM Modi to chair two-day national conference of chief secretaries from Friday",
+          "summary": "PM Modi will chair the sixth National Conference of Chief Secretaries in Delhi on December 26 and 27. Themes include mining for growth, stronger state finances and technology in governance. Special sessions will cover how states can use free trade agreements and piped natural gas.",
+          "importance": 2,
+          "published_at": "2026-12-25T19:17:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-tomorrow/"
+            }
           ]
         }
       ]
@@ -315,7 +335,49 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": []
+      "stories": [
+        {
+          "verified": true,
+          "note": "Anadolu's preview put the total at ¥151.7 trillion; Al Jazeera gives ¥151.66 trillion after approval.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/JPY",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Borrowing held near ¥40 trillion eases debt worries, but record spending keeps fiscal risk in focus."
+            }
+          ],
+          "lead": false,
+          "why_it_matters": "Bond investors watch whether Tokyo keeps borrowing in check, which matters for the yen and Japanese yields.",
+          "tags": [
+            "Japan",
+            "Budget",
+            "Yen",
+            "Takaichi"
+          ],
+          "id": "forex-japan-record-budget-2027-2026-12-25",
+          "headline": "Japan's cabinet approves a record ¥151.6 trillion budget for 2027",
+          "summary": "Japan's cabinet approved a record draft budget of about ¥151.6 trillion (about $936 billion) for the year from April, up about 24% from this year. Tokyo plans ¥39.5 trillion of new bonds, about the same as before. Defence spending rises to about ¥13.3 trillion, and Japan also raised its five-year payment for hosting US troops to a record ¥1.66 trillion.",
+          "importance": 3,
+          "published_at": "2026-12-25T07:47:58+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/japan-approves-largest-draft-budget-worth-about-151-6-trillion-yen/"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "commodities",
@@ -327,124 +389,123 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-china-warns-chip-bill-countermeasures-2026-12-25",
-          "headline": "China warns of 'resolute countermeasures' if Trump signs the chip export bill",
-          "summary": "What's new since this morning: China's embassy in Washington again urged the US to drop the Export Controls Modernization Act and warned it would hit back. A Commerce Ministry report to the WTO also accused the US of breaking trade rules. Trump told NBC he will sign the bill, which keeps Nvidia's Blackwell-class chips out of China for at least 18 months.",
+          "verified": true,
+          "note": "Violation counts are claims by each side; not independently confirmed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
+            "credit": "Sergiy Chalyi/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+            "alt": "Ukrainian soldiers share a candlelit Christmas Eve dinner near the front line in Zaporizhia"
+          },
+          "impact": [],
+          "lead": true,
+          "why_it_matters": "Whether the US-brokered pauses hold is the first test of the latest White House-led peace talks.",
+          "tags": [
+            "Russia",
+            "Ukraine",
+            "Ceasefire"
+          ],
+          "id": "world-russia-ukraine-christmas-truce-2026-12-24",
+          "headline": "Christmas truce: Kremlin says it is holding as both sides report thousands of violations",
+          "summary": "What's new: Ukraine's General Staff reported 101 clashes and 4,033 Russian kamikaze drones in 24 hours, while Russia's Defence Ministry said Ukraine broke the truce 3,210 times. Kremlin spokesman Dmitry Peskov said Moscow is observing the ceasefire, which ends late on Friday. Two more 48-hour pauses are planned for New Year and Orthodox Christmas.",
           "importance": 4,
-          "published_at": "2026-12-25T04:52:42+00:00",
+          "published_at": "2026-12-25T13:23:27+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
             },
             {
-              "name": "Washington Times",
-              "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/kyiv-and-moscow-accuse-each-other-of-violating-two-day-christmas-ceasefire/"
             }
-          ],
-          "verified": true,
-          "note": "No specific countermeasure has been named by China.",
+          ]
+        },
+        {
+          "verified": false,
+          "note": "Single source: Al Jazeera. Her aides give conflicting accounts of whether and when she will return.",
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
-            "credit": "Mario Tama/Getty Images via AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-            "alt": "Container ships stacked with containers at the Port of Los Angeles"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-1.1-1798182319.jpg?resize=1920%2C1440",
+            "credit": "Md Ramjan Ali/Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+            "alt": "Border Guard Bangladesh personnel beside sandbag barricades at the Benapole-Petrapole crossing"
           },
+          "impact": [],
+          "lead": false,
+          "why_it_matters": "Unrest at the busy Benapole-Petrapole crossing could disrupt India-Bangladesh land trade.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India",
+            "Border"
+          ],
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Bangladesh tightens India border security over a possible Sheikh Hasina return",
+          "summary": "Bangladesh has put sandbag barricades at the Benapole-Petrapole crossing with India and set up checkpoints, amid talk that ousted PM Sheikh Hasina may return from exile this weekend. The government says she would be arrested on arrival. Her Awami League called a 48-hour nationwide 'lockdown' for Saturday and Sunday but gave no return date.",
+          "importance": 3,
+          "published_at": "2026-12-25T10:48:41+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+            }
+          ]
+        },
+        {
+          "verified": false,
+          "note": "Claim by Iran's IRGC; single source: Al Jazeera.",
+          "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "down",
-              "why": "Chinese retaliation could hit US chipmakers that sell into China."
-            },
-            {
-              "on": "company",
-              "detail": "Nvidia",
-              "level": "medium",
-              "dir": "down",
-              "why": "The bill keeps its top Blackwell chips out of China for at least 18 months."
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "New threats keep the Hormuz risk premium in crude prices."
             }
           ],
-          "lead": true,
-          "why_it_matters": "A US-China chip fight could unsettle the trade truce just extended to July 10 and hit tech stocks worldwide.",
+          "lead": false,
+          "why_it_matters": null,
           "tags": [
-            "China",
+            "Iran",
+            "IRGC",
             "US",
-            "Chips",
-            "Trade"
-          ]
-        },
-        {
-          "id": "world-kinshasa-floods-115-2026-12-25",
-          "headline": "Floods kill at least 115 people in DR Congo's capital Kinshasa",
-          "summary": "Several days of heavy rain since Monday have killed at least 115 people in Kinshasa, local authorities say, with 12 missing and about 5,600 households affected. The governor blamed collapsing walls, landslides and overflowing rivers. The weather agency warns heavy rain may last until February.",
+            "Hormuz"
+          ],
+          "id": "world-irgc-threat-us-ai-infrastructure-2026-12-25",
+          "headline": "Iran's IRGC says it will target US AI infrastructure if the war resumes",
+          "summary": "IRGC spokesman Hossein Mohebbi warned that Iran would turn US artificial intelligence infrastructure 'into ashes' if fighting resumes. Foreign Minister Abbas Araghchi said reopening the Strait of Hormuz depends on the US ending its 'aggression'.",
           "importance": 3,
-          "published_at": "2026-12-25T03:31:33+00:00",
+          "published_at": "2026-12-25T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
             }
-          ],
+          ]
+        },
+        {
           "verified": false,
-          "note": "Single source: Al Jazeera.",
+          "note": "Claim by Sudan's army; not independently confirmed. Single source: Al Jazeera.",
           "image": null,
           "impact": [],
           "lead": false,
           "why_it_matters": null,
           "tags": [
-            "DR Congo",
-            "Floods",
-            "Disaster"
-          ]
-        },
-        {
-          "id": "world-peru-landslide-64-2026-12-25",
-          "headline": "Peru landslide death toll rises to 64; Peru-Brazil highway cut",
-          "summary": "A landslide on Monday near Chacaneque in southern Peru's Carabaya province has killed at least 64 people, the local prosecutor said. It swept away more than 200 metres of the highway linking Peru and Brazil across the Andes. Peru has declared a nationwide state of emergency.",
-          "importance": 3,
-          "published_at": "2026-12-25T06:55:02+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
-            }
+            "Sudan",
+            "RSF",
+            "Ethiopia"
           ],
-          "verified": false,
-          "note": "Single source: Al Jazeera.",
-          "image": null,
-          "impact": [],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "Peru",
-            "Landslide",
-            "Disaster"
-          ]
-        },
-        {
-          "id": "world-iraq-army-nationwide-2026-12-25",
-          "headline": "Iraq's prime minister says the army will deploy nationwide to end armed groups' weapons",
-          "summary": "Prime Minister Ali al-Zaidi said security forces will be deployed across Iraq, aiming to end uncontrolled weapons within six months and separate armed factions from the Popular Mobilisation Forces. He has already disbanded three brigades linked to Iran-backed Kataib Hezbollah.",
+          "id": "world-sudan-rsf-ethiopia-border-2026-12-25",
+          "headline": "Sudan's army says RSF fighters crossed from Ethiopia to attack Gadarif",
+          "summary": "Sudan's army says Rapid Support Forces fighters crossed the border from Ethiopia and attacked its positions in eastern Gadarif state from dawn on Friday, and that it pushed them back. The Gallabat crossing has been closed. It came a day after Ethiopia's PM Abiy Ahmed warned the RSF to stay away from the border.",
           "importance": 2,
-          "published_at": "2026-12-25T00:00:00+03:00",
+          "published_at": "2026-12-25T10:04:12+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country"
+              "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
             }
-          ],
-          "verified": false,
-          "note": "Single source: Al Jazeera (citing the Iraqi News Agency).",
-          "image": null,
-          "impact": [],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "Iraq",
-            "Security",
-            "Kataib Hezbollah"
           ]
         }
       ]
@@ -452,7 +513,41 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "verified": false,
+          "note": "Single source: All India Radio (citing the Defence Ministry).",
+          "image": null,
+          "impact": [
+            {
+              "on": "indian_stocks",
+              "detail": "Defence",
+              "level": "low",
+              "dir": "up",
+              "why": "Another step in home-made naval systems supports the defence manufacturing theme."
+            }
+          ],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "DRDO",
+            "Navy",
+            "Underwater drone",
+            "Defence"
+          ],
+          "id": "built-drdo-heauv-deep-dive-2026-12-25",
+          "headline": "DRDO's long-endurance underwater drone completes deep-dive trials in the Arabian Sea",
+          "summary": "DRDO's Naval Science and Technological Laboratory says its High Endurance Autonomous Underwater Vehicle made several deep dives over three days of trials this month. It showed autonomous navigation and an Indian-made autopilot, and its indigenous sonars detected targets and mapped the seabed. Defence Minister Rajnath Singh praised DRDO, the Navy and industry.",
+          "importance": 3,
+          "published_at": "2026-12-25T14:18:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
+            }
+          ]
+        }
+      ]
     }
   ],
   "weekend_special": null,
@@ -473,15 +568,20 @@
   ],
   "week_ahead": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "events": [
         {
-          "text": "Indian markets closed for Christmas",
+          "text": "PM Modi chairs National Conference of Chief Secretaries (Dec 26-27)",
           "section": "indian"
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "events": [
         {
-          "text": "US markets closed for Christmas",
-          "section": "us"
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
         }
       ]
     },
@@ -491,6 +591,15 @@
         {
           "text": "Parliament's Winter Session ends",
           "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire due to start (to Jan 2)",
+          "section": "world"
         }
       ]
     }
