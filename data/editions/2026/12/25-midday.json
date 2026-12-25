@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-25-midday",
+  "date": "2026-12-25",
+  "slot": "midday",
+  "title": "Friday Midday Edition",
+  "generated_at": "2026-12-25T13:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2779",
+      "change": "+0.23%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,901",
+      "change": "+1.45%",
+      "dir": "up",
+      "as_of": "2026-12-25T08:09:12+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-canada-advisory-protests-2026-12-24",
+          "headline": "Canada warns its citizens, including OCI holders, not to join protests in India",
+          "summary": "Canada updated its India travel advice to say foreigners, including Overseas Citizens of India cardholders, may not join demonstrations against the Indian government or its projects. It warns that taking part could lead to deportation. The change follows India's Home Ministry barring foreigners and OCI holders from protests, strikes and marches. Indian markets are shut today for Christmas.",
+          "importance": 2,
+          "published_at": "2026-12-24T11:03:00-05:00",
+          "sources": [
+            {
+              "name": "Government of Canada",
+              "url": "https://travel.gc.ca/destinations/india"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/canadian-government-updates-travel-advisory-for-india/"
+            }
+          ],
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "Canada",
+            "OCI",
+            "Immigration",
+            "Diplomacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-china-warns-chip-bill-countermeasures-2026-12-25",
+          "headline": "China warns of 'resolute countermeasures' if Trump signs the chip export bill",
+          "summary": "What's new since this morning: China's embassy in Washington again urged the US to drop the Export Controls Modernization Act and warned it would hit back. A Commerce Ministry report to the WTO also accused the US of breaking trade rules. Trump told NBC he will sign the bill, which keeps Nvidia's Blackwell-class chips out of China for at least 18 months.",
+          "importance": 4,
+          "published_at": "2026-12-25T04:52:42+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+            },
+            {
+              "name": "Washington Times",
+              "url": "https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/"
+            }
+          ],
+          "verified": true,
+          "note": "No specific countermeasure has been named by China.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
+            "credit": "Mario Tama/Getty Images via AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+            "alt": "Container ships stacked with containers at the Port of Los Angeles"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "medium",
+              "dir": "down",
+              "why": "Chinese retaliation could hit US chipmakers that sell into China."
+            },
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "down",
+              "why": "The bill keeps its top Blackwell chips out of China for at least 18 months."
+            }
+          ],
+          "lead": true,
+          "why_it_matters": "A US-China chip fight could unsettle the trade truce just extended to July 10 and hit tech stocks worldwide.",
+          "tags": [
+            "China",
+            "US",
+            "Chips",
+            "Trade"
+          ]
+        },
+        {
+          "id": "world-kinshasa-floods-115-2026-12-25",
+          "headline": "Floods kill at least 115 people in DR Congo's capital Kinshasa",
+          "summary": "Several days of heavy rain since Monday have killed at least 115 people in Kinshasa, local authorities say, with 12 missing and about 5,600 households affected. The governor blamed collapsing walls, landslides and overflowing rivers. The weather agency warns heavy rain may last until February.",
+          "importance": 3,
+          "published_at": "2026-12-25T03:31:33+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+            }
+          ],
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "DR Congo",
+            "Floods",
+            "Disaster"
+          ]
+        },
+        {
+          "id": "world-peru-landslide-64-2026-12-25",
+          "headline": "Peru landslide death toll rises to 64; Peru-Brazil highway cut",
+          "summary": "A landslide on Monday near Chacaneque in southern Peru's Carabaya province has killed at least 64 people, the local prosecutor said. It swept away more than 200 metres of the highway linking Peru and Brazil across the Andes. Peru has declared a nationwide state of emergency.",
+          "importance": 3,
+          "published_at": "2026-12-25T06:55:02+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+            }
+          ],
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "Peru",
+            "Landslide",
+            "Disaster"
+          ]
+        },
+        {
+          "id": "world-iraq-army-nationwide-2026-12-25",
+          "headline": "Iraq's prime minister says the army will deploy nationwide to end armed groups' weapons",
+          "summary": "Prime Minister Ali al-Zaidi said security forces will be deployed across Iraq, aiming to end uncontrolled weapons within six months and separate armed factions from the Popular Mobilisation Forces. He has already disbanded three brigades linked to Iran-backed Kataib Hezbollah.",
+          "importance": 2,
+          "published_at": "2026-12-25T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country"
+            }
+          ],
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing the Iraqi News Agency).",
+          "image": null,
+          "impact": [],
+          "lead": false,
+          "why_it_matters": null,
+          "tags": [
+            "Iraq",
+            "Security",
+            "Kataib Hezbollah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "JPY",
+      "title": "Tokyo Core CPI y/y",
+      "date": "2026-12-24T18:30:00-05:00",
+      "impact": "Medium",
+      "actual": "3.1%",
+      "vs_forecast": "worse",
+      "why": "Tokyo core inflation rose but missed the 3.2% forecast, giving the yen little support for faster BoJ hikes.",
+      "source": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "Indian markets closed for Christmas",
+          "section": "indian"
+        },
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
