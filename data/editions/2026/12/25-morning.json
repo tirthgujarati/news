@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-25-morning",
+  "date": "2026-12-25",
+  "slot": "morning",
+  "title": "Friday Morning Edition",
+  "generated_at": "2026-12-25T07:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,494.25",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:14:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.40",
+      "change": "+0.35%",
+      "dir": "up",
+      "as_of": "2026-12-25T00:43:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0705",
+      "change": "+0.28%",
+      "dir": "up",
+      "as_of": "2026-12-25T02:06:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2781",
+      "change": "+0.24%",
+      "dir": "up",
+      "as_of": "2026-12-25T02:06:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.88",
+      "change": "+0.05%",
+      "dir": "up",
+      "as_of": "2026-12-25T02:06:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.0bn",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-11T00:00:00+05:30",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,562",
+      "change": "+5.46%",
+      "dir": "up",
+      "as_of": "2026-12-25T02:06:16+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "low",
+              "dir": "up",
+              "why": "More rural wage days support spending in drought-hit villages."
+            }
+          ],
+          "verified": false,
+          "tags": [
+            "Rural jobs",
+            "Drought",
+            "Welfare"
+          ],
+          "id": "indian-vbgramg-drought-50-days-2026-12-24",
+          "headline": "Drought-hit areas in five states get 50 extra days of guaranteed rural work",
+          "summary": "The Rural Development Ministry added 50 days of guaranteed wage work under the VB-G RAM G scheme for households in notified drought areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. That lifts their limit to 175 days in 2026-27. Indian stock and currency markets are shut on Friday for Christmas.",
+          "importance": 2,
+          "published_at": "2026-12-24T18:55:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/drought-affected-areas-of-five-states-get-additional-50-days-of-guaranteed-employment-under-vb-g-ram-g/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "verified": false,
+          "tags": [
+            "Online safety",
+            "Deepfakes",
+            "IT ministry"
+          ],
+          "id": "indian-online-harm-consultation-2026-12-24",
+          "headline": "Government opens consultation on protecting people from online harm",
+          "summary": "IT Minister Ashwini Vaishnaw released a consultation paper on online safety covering cyberbullying, financial fraud and impersonation, and on letting people report such abuse and get it fixed. He said platforms must remove abusive content and deepfakes as soon as they learn of them. No deadline for comments was given.",
+          "importance": 2,
+          "published_at": "2026-12-24T20:36:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-unveils-consultation-paper-aimed-at-protecting-citizens-from-various-forms-of-online-harm/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "It ends days of doubt over the bill and locks in tighter limits on US AI chip sales to China, a key risk for Nvidia and other chipmakers.",
+          "lead": true,
+          "note": null,
+          "image": {
+            "url": "https://i.abcnewsfe.com/a/e8dd8727-4227-45c6-993b-bf0cfcc1adb1/trump-santa-norad-20261224-ap-jh_1798157010334_hpMain_16x9.jpg?w=1600",
+            "credit": "Jacquelyn Martin/AP Photo",
+            "source_url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+            "alt": "Donald and Melania Trump take NORAD Santa-tracker calls at Mar-a-Lago on Christmas Eve"
+          },
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Nvidia",
+              "level": "medium",
+              "dir": "down",
+              "why": "The bill names its Blackwell and H200 chips and limits sales to China."
+            },
+            {
+              "on": "us_stocks",
+              "detail": "Chips",
+              "level": "medium",
+              "dir": "down",
+              "why": "Tighter export rules can cut chipmakers' China sales."
+            }
+          ],
+          "verified": true,
+          "tags": [
+            "Chips",
+            "Export controls",
+            "Nvidia",
+            "China"
+          ],
+          "id": "us-trump-will-sign-chip-export-bill-2026-12-24",
+          "headline": "Trump says he will sign the AI chip export control bill",
+          "summary": "President Trump said he will sign the Export Controls Modernization Act, which Congress passed with no votes against, after saying only \"we'll see\" on Tuesday. The bill bars export licences to China for the most advanced chips, such as Nvidia's Blackwell, and makes licences for older chips like the H200 need 15 days' notice to Congress. Trump said many details are left to the president, and has warned it could hurt chip stocks.",
+          "importance": 5,
+          "published_at": "2026-12-24T19:20:00-05:00",
+          "sources": [
+            {
+              "name": "ABC News (AP)",
+              "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DOW JONES",
+              "level": "medium",
+              "dir": "up",
+              "why": "The Dow gained 0.86% to a close above 50,500."
+            },
+            {
+              "on": "index",
+              "detail": "S&P 500",
+              "level": "medium",
+              "dir": "up",
+              "why": "The S&P 500 rose 0.71% as the Santa rally period began."
+            }
+          ],
+          "verified": true,
+          "tags": [
+            "S&P 500",
+            "Dow",
+            "Nasdaq",
+            "Close"
+          ],
+          "id": "us-christmas-eve-open-higher-2026-12-24",
+          "headline": "Wall Street closes short Christmas Eve session up; Dow ends at 50,539",
+          "summary": "Update on the close: the S&P 500 ended at 7,430.93, up 0.71%, the Dow at 50,539.15, up 0.86%, and the Nasdaq Composite up 0.63%, in a session that ended at 1 pm ET. CNBC points to the extended US-China trade truce and a rebound in tech, with cybersecurity names like Fortinet and Palo Alto at 52-week highs. US markets are closed on Friday.",
+          "importance": 4,
+          "published_at": "2026-12-24T13:39:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Reuters (via Investing.com) gives November's reading as 2.8%; the Forex Factory calendar lists 2.9%.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/JPY",
+              "level": "low",
+              "dir": "up",
+              "why": "A small miss on inflation gives the yen little support for faster BoJ hikes."
+            }
+          ],
+          "verified": true,
+          "tags": [
+            "Yen",
+            "Japan",
+            "Inflation",
+            "BoJ"
+          ],
+          "id": "forex-tokyo-core-cpi-3-1-2026-12-25",
+          "headline": "Tokyo core inflation rises to 3.1% in December, just under forecasts",
+          "summary": "Consumer prices in Tokyo excluding fresh food rose 3.1% from a year earlier in December, the fastest since June 2025 but below the 3.2% expected. A narrower gauge that also strips out fuel rose to 2.6% from 2.5%. The yen stayed weak near 161.9 per dollar; the Bank of Japan, now at 1.5%, next meets on January 21-22.",
+          "importance": 3,
+          "published_at": "2026-12-24T18:41:00-05:00",
+          "sources": [
+            {
+              "name": "Reuters (via Investing.com)",
+              "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
+            },
+            {
+              "name": "Business Today (Malaysia)",
+              "url": "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Closing prices from Yahoo Finance futures quotes; earlier Brent levels differed by source.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "down",
+              "why": "Brent fell about 2.7% as fears of new US action on Iran eased."
+            },
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "medium",
+              "dir": "up",
+              "why": "Bitcoin rose over 5% in a day to near $49,500."
+            }
+          ],
+          "verified": true,
+          "tags": [
+            "Oil",
+            "Brent",
+            "Bitcoin",
+            "Gold"
+          ],
+          "id": "commodities-brent-falls-bitcoin-49k-2026-12-24",
+          "headline": "Brent ends Christmas Eve near $88, down about 2.7%; Bitcoin climbs to about $49,500",
+          "summary": "Brent crude futures closed near $88.22 a barrel on Thursday, down about 2.7%, and WTI near $80.93, as US-Iran tension eased after Trump said he had no immediate plan to act against Iran. Gold settled near $3,647 an ounce and silver near $42.75. Bitcoin was near $49,560 early on Friday, up over 5% in a day; CNBC put it near $48,400 on Thursday afternoon.",
+          "importance": 3,
+          "published_at": "2026-12-24T13:44:00-05:00",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Hormuz carries much of India's oil and gas imports, so rival claims about attacks there keep shipping and crude risk high.",
+          "lead": false,
+          "note": "Claim by Iran's military, disputed by the US; not independently confirmed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg?resize=1920%2C1440",
+            "credit": "Lewis Pugh Foundation via AP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+            "alt": "File photo from November 17: an LPG tanker burning in the Strait of Hormuz off Oman"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Ship attack claims add supply risk, but the US says the strait stays open."
+            }
+          ],
+          "verified": false,
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Shipping",
+            "US"
+          ],
+          "id": "world-iran-says-14-ships-hit-mines-2026-12-25",
+          "headline": "Iran says 14 ships hit mines near Hormuz in two days; US says Iran is lying",
+          "summary": "Iran's military says two more oil tankers struck sea mines and caught fire east of the Strait of Hormuz, taking its count to 14 over two days. US Treasury Secretary Scott Bessent said the IRGC was lying and that the strait is open to all but Iran. Neither side's account has been independently confirmed; an AFP analysis points to drone and missile strikes, not mines.",
+          "importance": 4,
+          "published_at": "2026-12-25T06:37:00+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/us/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines20261225063708/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Meta",
+              "level": "low",
+              "dir": "down",
+              "why": "A sales halt in one EU country could spur similar privacy cases elsewhere."
+            }
+          ],
+          "verified": true,
+          "tags": [
+            "Meta",
+            "Privacy",
+            "Netherlands",
+            "AI"
+          ],
+          "id": "world-dutch-court-halts-meta-glasses-2026-12-24",
+          "headline": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
+          "summary": "An Amsterdam court, in an interim ruling, told Meta to stop selling its Ray-Ban and Oakley camera glasses in the Netherlands at once and not to use recordings of people there to train AI. It said the glasses look like ordinary eyewear and their recording light is not enough to warn people. Meta faces fines of up to €10 million if it does not comply and says it will appeal.",
+          "importance": 3,
+          "published_at": "2026-12-24T00:00:00+01:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+            },
+            {
+              "name": "SBS News",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909396"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source for the new details: All India Radio.",
+          "image": null,
+          "impact": [],
+          "verified": false,
+          "tags": [
+            "Oman",
+            "Indian crew",
+            "Shipping"
+          ],
+          "id": "world-al-tarf-tanker-oman-2026-12-24",
+          "headline": "Tanker hit off Oman: eight Indian crew safe ashore, two still missing",
+          "summary": "Update: Shipping Minister Sarbananda Sonowal says eight Indian seafarers and one Bangladeshi from the MT AL TARF have been brought safely ashore at Shinas. Three injured Indians are in hospitals in Sohar and Shinas, and Oman's coast guard is still searching for two missing Indians.",
+          "importance": 3,
+          "published_at": "2026-12-25T06:49:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/govt-closely-monitoring-situation-of-nicaragua-flagged-oil-tanker-mt-al-tarf-sarbananda-sonowal/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Casualties and cause disputed: Reuters reported five killed; Iraq's security media cell denies any victims.",
+          "image": null,
+          "impact": [],
+          "verified": true,
+          "tags": [
+            "Iraq",
+            "Kataib Hezbollah",
+            "Iran"
+          ],
+          "id": "world-iraq-jurf-al-sakhar-blasts-2026-12-24",
+          "headline": "Explosions hit vehicles in Kataib Hezbollah stronghold in Iraq; cause disputed",
+          "summary": "Two vehicles were hit by explosions in Jurf al-Sakhar, in Iraq's Babil province, an area long held by the Iran-backed group Kataib Hezbollah. Sources close to the group told AFP it was an air attack, while Iraq's security spokesman said no one was killed or hurt as of 2 am. Reuters had reported five dead.",
+          "importance": 2,
+          "published_at": "2026-12-24T00:00:00+03:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+            },
+            {
+              "name": "News24",
+              "url": "https://news24online.com/india/breaking-news-live-updates-december-25-2026-india-news-pm-modi-parliament-winter-session-rahul-gandhi-yogi-adityanath-manipur-violence-arunachal-pradesh-siang-dam-delhi-fog-gaganyaan-sheikh-hasina-wor/966017"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "JPY",
+      "title": "Tokyo Core CPI y/y",
+      "date": "2026-12-24T18:30:00-05:00",
+      "impact": "Medium",
+      "actual": "3.1%",
+      "vs_forecast": "worse",
+      "why": "Tokyo core inflation rose but missed the 3.2% forecast, giving the yen little support for faster BoJ hikes.",
+      "source": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
+      }
+    },
+    {
+      "country": "JPY",
+      "title": "BOJ Gov Ueda Speaks",
+      "date": "2026-12-23T22:44:00-05:00",
+      "impact": "High",
+      "actual": "Neutral",
+      "vs_forecast": "in_line",
+      "why": "Ueda repeated the BoJ will keep raising rates but gave no timing, so little new for the yen near 162.",
+      "source": {
+        "name": "Bank of Japan",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "text": "Indian markets closed for Christmas",
+          "section": "indian"
+        },
+        {
+          "text": "US markets closed for Christmas",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    }
+  ]
+}
