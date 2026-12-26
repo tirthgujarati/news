@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-26-morning",
+  "date": "2026-12-26",
+  "slot": "morning",
+  "title": "Saturday Morning Edition",
+  "generated_at": "2026-12-26T07:39:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,976",
+      "change": "+0.91%",
+      "dir": "up",
+      "as_of": "2026-12-26T02:05:53+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": []
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-india-reserves-700bn-2026-12-25",
+          "headline": "India's forex reserves dip $1.1 billion to $700.8 billion",
+          "summary": "India's foreign exchange reserves fell by $1.1 billion to $700.8 billion in the week to December 18, RBI data show. Gold holdings fell by about $2 billion to $93.3 billion, while foreign currency assets rose by $920 million to $584.6 billion.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing RBI data. RBI's weekly supplement could not be opened to cross-check.",
+          "published_at": "2026-12-25T21:16:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Forex reserves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-finland-russian-missile-2026-12-23",
+          "headline": "Finland says jets likely shot down an armed Russian cruise missile",
+          "summary": "President Alexander Stubb says the object Finnish jets downed over central Finland on Wednesday was highly likely an armed Kh-101 cruise missile from Russia. It spent about 35 minutes in Finnish airspace and fell in a forest; nobody was hurt. Finland summoned Russia's ambassador, and the Kremlin says it will wait for an investigation.",
+          "why_it_matters": "It would be the first Russian cruise missile shot down over a NATO country in the Nordic-Baltic region since the Ukraine war began.",
+          "importance": 4,
+          "lead": true,
+          "verified": true,
+          "note": "The shootdown is confirmed by AP and Al Jazeera (AFP/AP/Reuters); the Kh-101 identification is Finland's assessment, not yet confirmed by an investigation.",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+            },
+            {
+              "name": "AP (via ClickOrlando)",
+              "url": "https://www.clickorlando.com/gallery/news/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
+            "credit": "Handout/Finnish Air Force via Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+            "alt": "Aerial view of smoke and fire in a snowy forest near Pihtipudas where the object came down"
+          },
+          "impact": [],
+          "tags": [
+            "Finland",
+            "Russia",
+            "NATO"
+          ]
+        },
+        {
+          "id": "world-iran-says-14-ships-hit-mines-2026-12-25",
+          "headline": "Iran's IRGC says two more oil tankers hit mines near Hormuz",
+          "summary": "What's new: the IRGC says two more tankers exploded and caught fire after hitting naval mines near the Strait of Hormuz, making four since Thursday, and calls them oil smugglers. Iran's army warned tanker owners not to enter the restricted area without permission. Separately, an air strike hit a vessel at Yemen's Houthi-run Ras Isa fuel port; no one has said who carried it out.",
+          "why_it_matters": "Repeated mine claims keep the risk to Gulf oil shipping, which India depends on, in focus.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iran's IRGC; not independently confirmed. The US earlier said Iran's mine claims were false. AIR says west of the strait; Al Jazeera says east.",
+          "published_at": "2026-12-26T07:27:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/irgc-claims-2-more-oil-tankers-exploded-after-striking-naval-mines-near-strait-of-hormuz/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "New mine claims add to Gulf supply risk, though earlier claims barely lifted prices."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Oil",
+            "Shipping"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-26",
+      "events": [
+        {
+          "text": "PM Modi chairs National Conference of Chief Secretaries (Dec 26-27)",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire due to start (to Jan 2)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}

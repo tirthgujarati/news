@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-25-evening",
-  "date": "2026-12-25",
-  "slot": "evening",
-  "title": "Friday Evening Edition",
-  "generated_at": "2026-12-25T20:55:00+05:30",
+  "edition_id": "2026-12-26-morning",
+  "date": "2026-12-26",
+  "slot": "morning",
+  "title": "Saturday Morning Edition",
+  "generated_at": "2026-12-26T07:39:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -201,13 +201,13 @@
     {
       "id": "fx_reserves",
       "label": "India forex reserves",
-      "value": "$702.0bn",
-      "change": "+0.49%",
-      "dir": "up",
-      "as_of": "2026-12-11T00:00:00+05:30",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
       "source": {
-        "name": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
       }
     },
     {
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,385",
-      "change": "+0.18%",
+      "value": "49,976",
+      "change": "+0.91%",
       "dir": "up",
-      "as_of": "2026-12-25T15:07:33+00:00",
+      "as_of": "2026-12-26T02:05:53+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -275,57 +275,7 @@
     {
       "id": "indian",
       "title": "India & Markets",
-      "stories": [
-        {
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "image": null,
-          "impact": [],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "Markets",
-            "Holiday",
-            "NSE",
-            "BSE"
-          ],
-          "id": "indian-markets-shut-christmas-2026-12-25",
-          "headline": "Indian markets shut for Christmas; trading resumes Monday after a three-day break",
-          "summary": "NSE and BSE were closed today for Christmas, with no trading in equities, derivatives, currency or commodity contracts. Markets reopen on Monday, December 28. In the last session on Thursday the Sensex fell 786 points to 82,179 and the Nifty 246 points to 25,280.",
-          "importance": 3,
-          "published_at": "2026-12-25T16:12:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/equity-markets-to-open-on-monday-following-three-day-break/"
-            }
-          ]
-        },
-        {
-          "verified": false,
-          "note": "Single source: All India Radio.",
-          "image": null,
-          "impact": [],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "Modi",
-            "States",
-            "Governance"
-          ],
-          "id": "indian-chief-secretaries-conference-2026-12-25",
-          "headline": "PM Modi to chair two-day national conference of chief secretaries from Friday",
-          "summary": "PM Modi will chair the sixth National Conference of Chief Secretaries in Delhi on December 26 and 27. Themes include mining for growth, stronger state finances and technology in governance. Special sessions will cover how states can use free trade agreements and piped natural gas.",
-          "importance": 2,
-          "published_at": "2026-12-25T19:17:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-tomorrow/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "us",
@@ -337,44 +287,26 @@
       "title": "Forex",
       "stories": [
         {
-          "verified": true,
-          "note": "Anadolu's preview put the total at ¥151.7 trillion; Al Jazeera gives ¥151.66 trillion after approval.",
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/JPY",
-              "level": "low",
-              "dir": "mixed",
-              "why": "Borrowing held near ¥40 trillion eases debt worries, but record spending keeps fiscal risk in focus."
-            }
-          ],
-          "lead": false,
-          "why_it_matters": "Bond investors watch whether Tokyo keeps borrowing in check, which matters for the yen and Japanese yields.",
-          "tags": [
-            "Japan",
-            "Budget",
-            "Yen",
-            "Takaichi"
-          ],
-          "id": "forex-japan-record-budget-2027-2026-12-25",
-          "headline": "Japan's cabinet approves a record ¥151.6 trillion budget for 2027",
-          "summary": "Japan's cabinet approved a record draft budget of about ¥151.6 trillion (about $936 billion) for the year from April, up about 24% from this year. Tokyo plans ¥39.5 trillion of new bonds, about the same as before. Defence spending rises to about ¥13.3 trillion, and Japan also raised its five-year payment for hosting US troops to a record ¥1.66 trillion.",
+          "id": "forex-india-reserves-700bn-2026-12-25",
+          "headline": "India's forex reserves dip $1.1 billion to $700.8 billion",
+          "summary": "India's foreign exchange reserves fell by $1.1 billion to $700.8 billion in the week to December 18, RBI data show. Gold holdings fell by about $2 billion to $93.3 billion, while foreign currency assets rose by $920 million to $584.6 billion.",
+          "why_it_matters": null,
           "importance": 3,
-          "published_at": "2026-12-25T07:47:58+00:00",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing RBI data. RBI's weekly supplement could not be opened to cross-check.",
+          "published_at": "2026-12-25T21:16:00+05:30",
           "sources": [
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn"
-            },
-            {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/japan-approves-largest-draft-budget-worth-about-151-6-trillion-yen/"
-            },
-            {
-              "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090"
+              "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
             }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Forex reserves"
           ]
         }
       ]
@@ -389,71 +321,58 @@
       "title": "World",
       "stories": [
         {
-          "verified": true,
-          "note": "Violation counts are claims by each side; not independently confirmed.",
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
-            "credit": "Sergiy Chalyi/Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-            "alt": "Ukrainian soldiers share a candlelit Christmas Eve dinner near the front line in Zaporizhia"
-          },
-          "impact": [],
-          "lead": true,
-          "why_it_matters": "Whether the US-brokered pauses hold is the first test of the latest White House-led peace talks.",
-          "tags": [
-            "Russia",
-            "Ukraine",
-            "Ceasefire"
-          ],
-          "id": "world-russia-ukraine-christmas-truce-2026-12-24",
-          "headline": "Christmas truce: Kremlin says it is holding as both sides report thousands of violations",
-          "summary": "What's new: Ukraine's General Staff reported 101 clashes and 4,033 Russian kamikaze drones in 24 hours, while Russia's Defence Ministry said Ukraine broke the truce 3,210 times. Kremlin spokesman Dmitry Peskov said Moscow is observing the ceasefire, which ends late on Friday. Two more 48-hour pauses are planned for New Year and Orthodox Christmas.",
+          "id": "world-finland-russian-missile-2026-12-23",
+          "headline": "Finland says jets likely shot down an armed Russian cruise missile",
+          "summary": "President Alexander Stubb says the object Finnish jets downed over central Finland on Wednesday was highly likely an armed Kh-101 cruise missile from Russia. It spent about 35 minutes in Finnish airspace and fell in a forest; nobody was hurt. Finland summoned Russia's ambassador, and the Kremlin says it will wait for an investigation.",
+          "why_it_matters": "It would be the first Russian cruise missile shot down over a NATO country in the Nordic-Baltic region since the Ukraine war began.",
           "importance": 4,
-          "published_at": "2026-12-25T13:23:27+00:00",
+          "lead": true,
+          "verified": true,
+          "note": "The shootdown is confirmed by AP and Al Jazeera (AFP/AP/Reuters); the Kh-101 identification is Finland's assessment, not yet confirmed by an investigation.",
+          "published_at": "2026-12-25T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/kyiv-and-moscow-accuse-each-other-of-violating-two-day-christmas-ceasefire/"
+              "name": "AP (via ClickOrlando)",
+              "url": "https://www.clickorlando.com/gallery/news/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
             }
-          ]
-        },
-        {
-          "verified": false,
-          "note": "Single source: Al Jazeera. Her aides give conflicting accounts of whether and when she will return.",
+          ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-1.1-1798182319.jpg?resize=1920%2C1440",
-            "credit": "Md Ramjan Ali/Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
-            "alt": "Border Guard Bangladesh personnel beside sandbag barricades at the Benapole-Petrapole crossing"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
+            "credit": "Handout/Finnish Air Force via Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+            "alt": "Aerial view of smoke and fire in a snowy forest near Pihtipudas where the object came down"
           },
           "impact": [],
-          "lead": false,
-          "why_it_matters": "Unrest at the busy Benapole-Petrapole crossing could disrupt India-Bangladesh land trade.",
           "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "India",
-            "Border"
-          ],
-          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
-          "headline": "Bangladesh tightens India border security over a possible Sheikh Hasina return",
-          "summary": "Bangladesh has put sandbag barricades at the Benapole-Petrapole crossing with India and set up checkpoints, amid talk that ousted PM Sheikh Hasina may return from exile this weekend. The government says she would be arrested on arrival. Her Awami League called a 48-hour nationwide 'lockdown' for Saturday and Sunday but gave no return date.",
-          "importance": 3,
-          "published_at": "2026-12-25T10:48:41+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
-            }
+            "Finland",
+            "Russia",
+            "NATO"
           ]
         },
         {
+          "id": "world-iran-says-14-ships-hit-mines-2026-12-25",
+          "headline": "Iran's IRGC says two more oil tankers hit mines near Hormuz",
+          "summary": "What's new: the IRGC says two more tankers exploded and caught fire after hitting naval mines near the Strait of Hormuz, making four since Thursday, and calls them oil smugglers. Iran's army warned tanker owners not to enter the restricted area without permission. Separately, an air strike hit a vessel at Yemen's Houthi-run Ras Isa fuel port; no one has said who carried it out.",
+          "why_it_matters": "Repeated mine claims keep the risk to Gulf oil shipping, which India depends on, in focus.",
+          "importance": 3,
+          "lead": false,
           "verified": false,
-          "note": "Claim by Iran's IRGC; single source: Al Jazeera.",
+          "note": "Claim by Iran's IRGC; not independently confirmed. The US earlier said Iran's mine claims were false. AIR says west of the strait; Al Jazeera says east.",
+          "published_at": "2026-12-26T07:27:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/irgc-claims-2-more-oil-tankers-exploded-after-striking-naval-mines-near-strait-of-hormuz/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+            }
+          ],
           "image": null,
           "impact": [
             {
@@ -461,51 +380,14 @@
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "New threats keep the Hormuz risk premium in crude prices."
+              "why": "New mine claims add to Gulf supply risk, though earlier claims barely lifted prices."
             }
           ],
-          "lead": false,
-          "why_it_matters": null,
           "tags": [
             "Iran",
-            "IRGC",
-            "US",
-            "Hormuz"
-          ],
-          "id": "world-irgc-threat-us-ai-infrastructure-2026-12-25",
-          "headline": "Iran's IRGC says it will target US AI infrastructure if the war resumes",
-          "summary": "IRGC spokesman Hossein Mohebbi warned that Iran would turn US artificial intelligence infrastructure 'into ashes' if fighting resumes. Foreign Minister Abbas Araghchi said reopening the Strait of Hormuz depends on the US ending its 'aggression'.",
-          "importance": 3,
-          "published_at": "2026-12-25T00:00:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
-            }
-          ]
-        },
-        {
-          "verified": false,
-          "note": "Claim by Sudan's army; not independently confirmed. Single source: Al Jazeera.",
-          "image": null,
-          "impact": [],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "Sudan",
-            "RSF",
-            "Ethiopia"
-          ],
-          "id": "world-sudan-rsf-ethiopia-border-2026-12-25",
-          "headline": "Sudan's army says RSF fighters crossed from Ethiopia to attack Gadarif",
-          "summary": "Sudan's army says Rapid Support Forces fighters crossed the border from Ethiopia and attacked its positions in eastern Gadarif state from dawn on Friday, and that it pushed them back. The Gallabat crossing has been closed. It came a day after Ethiopia's PM Abiy Ahmed warned the RSF to stay away from the border.",
-          "importance": 2,
-          "published_at": "2026-12-25T10:04:12+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
-            }
+            "Hormuz",
+            "Oil",
+            "Shipping"
           ]
         }
       ]
@@ -513,59 +395,11 @@
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": [
-        {
-          "verified": false,
-          "note": "Single source: All India Radio (citing the Defence Ministry).",
-          "image": null,
-          "impact": [
-            {
-              "on": "indian_stocks",
-              "detail": "Defence",
-              "level": "low",
-              "dir": "up",
-              "why": "Another step in home-made naval systems supports the defence manufacturing theme."
-            }
-          ],
-          "lead": false,
-          "why_it_matters": null,
-          "tags": [
-            "DRDO",
-            "Navy",
-            "Underwater drone",
-            "Defence"
-          ],
-          "id": "built-drdo-heauv-deep-dive-2026-12-25",
-          "headline": "DRDO's long-endurance underwater drone completes deep-dive trials in the Arabian Sea",
-          "summary": "DRDO's Naval Science and Technological Laboratory says its High Endurance Autonomous Underwater Vehicle made several deep dives over three days of trials this month. It showed autonomous navigation and an Indian-made autopilot, and its indigenous sonars detected targets and mapped the seabed. Defence Minister Rajnath Singh praised DRDO, the Navy and industry.",
-          "importance": 3,
-          "published_at": "2026-12-25T14:18:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/drdo-successfully-completes-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     }
   ],
   "weekend_special": null,
-  "forex_results": [
-    {
-      "country": "JPY",
-      "title": "Tokyo Core CPI y/y",
-      "date": "2026-12-24T18:30:00-05:00",
-      "impact": "Medium",
-      "actual": "3.1%",
-      "vs_forecast": "worse",
-      "why": "Tokyo core inflation rose but missed the 3.2% forecast, giving the yen little support for faster BoJ hikes.",
-      "source": {
-        "name": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
-      }
-    }
-  ],
+  "forex_results": [],
   "week_ahead": [
     {
       "date": "2026-12-26",
