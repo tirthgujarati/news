@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-26-evening",
+  "date": "2026-12-26",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2026-12-26T20:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,289",
+      "change": "-0.20%",
+      "dir": "down",
+      "as_of": "2026-12-26T15:06:39+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-chief-secretaries-conference-2026-12-25",
+          "headline": "PM Modi opens two-day Chief Secretaries meet on mining, state finances and tech",
+          "summary": "What's new: the sixth National Conference of Chief Secretaries began in New Delhi on Saturday with PM Modi in the chair and chief secretaries of all states and UTs taking part. The four main themes are mining for growth, stronger state finances, technology in governance and developed states by 2047. Special sessions cover how states can use free trade agreements, piped gas, the PM SETU scheme and stopping fertiliser diversion.",
+          "why_it_matters": "States' plans on mining, finances and trade deals shape how fast reforms reach the ground.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-26T18:01:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Modi",
+            "States",
+            "Governance",
+            "Mining"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Violence and highway blockades as banned Awami League enforces Bangladesh lockdown",
+          "summary": "What's new: the Awami League began a two-day nationwide lockdown on Saturday ahead of Sheikh Hasina's planned return from India on Monday. Police say over 10,000 supporters gathered in Faridpur's Bhanga, where BNP offices, a police box and an expressway toll plaza were set on fire; main highways to Khulna and Barishal were blocked. Rival clashes have killed at least 26 people since November, Al Jazeera reports citing police and rights groups.",
+          "why_it_matters": "Unrest near the Benapole-Petrapole crossing, India's busiest land route to Bangladesh, could disrupt trade and strain ties with Dhaka.",
+          "importance": 4,
+          "lead": true,
+          "verified": true,
+          "note": "Crowd estimates differ: All India Radio cites police at over 10,000 in Bhanga; Al Jazeera cites police at about 15,000 in Faridpur district.",
+          "published_at": "2026-12-26T15:18:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/violence-arson-and-highway-blockades-during-awami-league-lockdown-in-bangladesh/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcc583fb5-1798294616.jpg?resize=1200%2C900",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+            "alt": "Protesters holding flaming torches and a Bangladesh flag at a night rally against Hasina in Dhaka"
+          },
+          "impact": [],
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Awami League",
+            "India"
+          ]
+        },
+        {
+          "id": "world-kataib-hezbollah-baghdad-embassy-2026-12-26",
+          "headline": "Kataib Hezbollah tells Baghdad residents to keep away from US embassy",
+          "summary": "The Iran-backed Iraqi group Kataib Hezbollah told people to stay at least 250 metres from the US embassy from 6pm local time on Saturday. It also gave staff and bank depositors linked to Prime Minister Ali al-Zaidi three days to quit or withdraw. Iraq's interior minister ordered security forces deployed across Baghdad.",
+          "why_it_matters": "A fresh militia threat against US targets in Iraq raises the risk of the Gulf conflict widening, which keeps oil supply worries alive.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. The threats are the group's own statement.",
+          "published_at": "2026-12-26T12:38:46+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "More militia threats in Iraq add to Gulf supply risk."
+            }
+          ],
+          "tags": [
+            "Iraq",
+            "Kataib Hezbollah",
+            "US",
+            "Iran"
+          ]
+        },
+        {
+          "id": "world-sudan-rsf-ethiopia-border-2026-12-25",
+          "headline": "Sudan calls Ethiopian 'aggression' via the RSF a declaration of war",
+          "summary": "What's new: Sudan's foreign minister Mohieddin Salem says Ethiopia is attacking Sudan through RSF fighters and called it a declaration of war. Sudan's army says it pushed fighters back at the al-Qallabat crossing, which it has closed indefinitely. Ethiopia denies any role.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Sudan's accusation; Ethiopia denies it and it is not independently confirmed.",
+          "published_at": "2026-12-26T07:55:15+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Sudan",
+            "Ethiopia",
+            "RSF"
+          ]
+        },
+        {
+          "id": "world-chad-boko-haram-attack-2026-12-26",
+          "headline": "Chad's army says Boko Haram attack killed 56 soldiers near Niger border",
+          "summary": "Chad's army says at least 56 soldiers were killed and 145 hurt when Boko Haram attacked a patrol in the Lake Chad region on Thursday, in fighting that lasted about five hours. The army says more than 200 militants were killed. The African Union and France condemned the attack.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "All casualty figures come from Chad's army; the militant death toll is not independently confirmed.",
+          "published_at": "2026-12-26T09:08:28+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/boko-haram-attack-kills-56-chadian-soldiers-injures-145-in-lake-chad-region/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Chad",
+            "Boko Haram",
+            "Africa"
+          ]
+        },
+        {
+          "id": "world-congo-ebola-7000-deaths-2026-12-26",
+          "headline": "Ebola deaths in DR Congo pass 7,000, the second-worst outbreak on record",
+          "summary": "Congo's health ministry reports 7,021 deaths from 13,946 confirmed Ebola cases since the outbreak was declared in May. It is caused by the Bundibugyo strain, which has no approved vaccine or treatment, and fighting in the east is slowing the response. WHO chief Tedros has called for a pause in hostilities.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-26T11:35:49+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/ebola-outbreak-death-toll-in-dr-congo-crosses-7000/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Ebola",
+            "DR Congo",
+            "Health"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-27",
+      "events": [
+        {
+          "text": "National Conference of Chief Secretaries ends in New Delhi",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire due to start (to Jan 2)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
