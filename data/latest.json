@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-26-morning",
+  "edition_id": "2026-12-26-midday",
   "date": "2026-12-26",
-  "slot": "morning",
-  "title": "Saturday Morning Edition",
-  "generated_at": "2026-12-26T07:39:00+05:30",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-26T13:45:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,976",
-      "change": "+0.91%",
-      "dir": "up",
-      "as_of": "2026-12-26T02:05:53+00:00",
+      "value": "49,177",
+      "change": "-1.52%",
+      "dir": "down",
+      "as_of": "2026-12-26T08:06:59+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -275,7 +275,41 @@
     {
       "id": "indian",
       "title": "India & Markets",
-      "stories": []
+      "stories": [
+        {
+          "id": "indian-jk-snowfall-disruption-2026-12-26",
+          "headline": "Heavy snow shuts Srinagar flights and Jammu-Srinagar highway; 7 dead in J&K",
+          "summary": "Heavy snow and rain have killed 7 people and injured 4 in Jammu and Kashmir in the past day, and a five-year-old girl is missing. Flights at Srinagar airport were suspended and the Jammu-Srinagar highway and mountain passes are shut. IMD has a red warning for J&K and expects the wet spell to last until December 28.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-26T13:25:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rain-and-snowfall-likely-to-continue-in-jk-till-dec-28/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/heavy-snowfall-disrupts-air-rail-services-in-j-multiple-avalanches-hit-areas-in-drass/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/5-4.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/rain-and-snowfall-likely-to-continue-in-jk-till-dec-28/",
+            "alt": "A person with an umbrella walks along a snow-covered road lined with snowy trees in Kashmir"
+          },
+          "impact": [],
+          "tags": [
+            "Jammu and Kashmir",
+            "Weather",
+            "Snow"
+          ]
+        }
+      ]
     },
     {
       "id": "us",
@@ -285,31 +319,7 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": [
-        {
-          "id": "forex-india-reserves-700bn-2026-12-25",
-          "headline": "India's forex reserves dip $1.1 billion to $700.8 billion",
-          "summary": "India's foreign exchange reserves fell by $1.1 billion to $700.8 billion in the week to December 18, RBI data show. Gold holdings fell by about $2 billion to $93.3 billion, while foreign currency assets rose by $920 million to $584.6 billion.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: All India Radio, citing RBI data. RBI's weekly supplement could not be opened to cross-check.",
-          "published_at": "2026-12-25T21:16:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
-            }
-          ],
-          "image": null,
-          "impact": [],
-          "tags": [
-            "RBI",
-            "Forex reserves"
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "commodities",
@@ -321,56 +331,93 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-finland-russian-missile-2026-12-23",
-          "headline": "Finland says jets likely shot down an armed Russian cruise missile",
-          "summary": "President Alexander Stubb says the object Finnish jets downed over central Finland on Wednesday was highly likely an armed Kh-101 cruise missile from Russia. It spent about 35 minutes in Finnish airspace and fell in a forest; nobody was hurt. Finland summoned Russia's ambassador, and the Kremlin says it will wait for an investigation.",
-          "why_it_matters": "It would be the first Russian cruise missile shot down over a NATO country in the Nordic-Baltic region since the Ukraine war began.",
+          "id": "world-us-warship-off-cuba-2026-12-26",
+          "headline": "US Navy sea base filmed off Cuba as Trump weighs military action",
+          "summary": "Video from a cruise ship, verified by Reuters, shows the USS Hershel \"Woody\" Williams, a floating base for helicopters and special forces, about 12 km off Cuba's coast on December 24. Trump says he will decide in the next couple of weeks whether military action against Cuba is needed. The FAA has rerouted some international flights into South Florida until Saturday night, citing unspecified special operations.",
+          "why_it_matters": "A US strike on Cuba would open a new conflict and could add to risk-off moves in oil and the dollar.",
           "importance": 4,
           "lead": true,
           "verified": true,
-          "note": "The shootdown is confirmed by AP and Al Jazeera (AFP/AP/Reuters); the Kh-101 identification is Finland's assessment, not yet confirmed by an investigation.",
-          "published_at": "2026-12-25T00:00:00+00:00",
+          "note": "The Pentagon has not said what the ship is doing; the FAA did not link its rerouting to Cuba.",
+          "published_at": "2026-12-26T02:38:16+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
             },
             {
-              "name": "AP (via ClickOrlando)",
-              "url": "https://www.clickorlando.com/gallery/news/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+              "name": "Hurriyet Daily News (AFP)",
+              "url": "https://www.hurriyetdailynews.com/us-warship-spotted-off-cuba-as-trump-weighs-military-action-231036"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
-            "credit": "Handout/Finnish Air Force via Reuters",
-            "source_url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-            "alt": "Aerial view of smoke and fire in a snowy forest near Pihtipudas where the object came down"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+            "credit": "Scott Sanfilippo/ScottsCruises.com via Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+            "alt": "The grey US Navy sea base USS Hershel Woody Williams at sea with helicopters on its deck"
           },
-          "impact": [],
+          "impact": [
+            {
+              "on": "oil",
+              "level": "low",
+              "dir": "up",
+              "why": "A possible US strike on Cuba adds to geopolitical risk, though Cuba is not an oil supplier."
+            }
+          ],
           "tags": [
-            "Finland",
-            "Russia",
-            "NATO"
+            "US",
+            "Cuba",
+            "Trump",
+            "Military"
           ]
         },
         {
-          "id": "world-iran-says-14-ships-hit-mines-2026-12-25",
-          "headline": "Iran's IRGC says two more oil tankers hit mines near Hormuz",
-          "summary": "What's new: the IRGC says two more tankers exploded and caught fire after hitting naval mines near the Strait of Hormuz, making four since Thursday, and calls them oil smugglers. Iran's army warned tanker owners not to enter the restricted area without permission. Separately, an air strike hit a vessel at Yemen's Houthi-run Ras Isa fuel port; no one has said who carried it out.",
-          "why_it_matters": "Repeated mine claims keep the risk to Gulf oil shipping, which India depends on, in focus.",
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Awami League says Hasina will return on Dec 28 via Benapole; Dhaka steps up security",
+          "summary": "What's new: Sheikh Hasina's Awami League has set a date, saying she will cross back from India through the Benapole land port on the morning of December 28. Bangladesh has added SWAT teams at Dhaka airport, more border guard platoons with drones and thermal cameras, and ordered Benapole hotels to close for now. Dhaka wants India to extradite her as a convicted person.",
+          "why_it_matters": "Unrest at the busy Benapole-Petrapole crossing could disrupt India-Bangladesh land trade.",
           "importance": 3,
           "lead": false,
-          "verified": false,
-          "note": "Claim by Iran's IRGC; not independently confirmed. The US earlier said Iran's mine claims were false. AIR says west of the strait; Al Jazeera says east.",
-          "published_at": "2026-12-26T07:27:00+05:30",
+          "verified": true,
+          "note": "The return date is the Awami League's announcement; earlier dates have slipped, and it is unclear how she would travel.",
+          "published_at": "2026-12-26T11:47:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/irgc-claims-2-more-oil-tankers-exploded-after-striking-naval-mines-near-strait-of-hormuz/"
+              "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/"
             },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India",
+            "Border"
+          ]
+        },
+        {
+          "id": "world-iran-no-ceasefire-talks-2026-12-26",
+          "headline": "Iran's Araghchi says no serious ceasefire talks with the US are under way",
+          "summary": "Iran's foreign minister Abbas Araghchi says Tehran has seen no serious US moves on a ceasefire since the US midterm elections. He told Russia's TASS that Washington has turned back to sanctions and economic pressure, and said reopening the Strait of Hormuz depends on the war ending.",
+          "why_it_matters": "No talks means the Hormuz disruption that lifts India's oil import bill is likely to drag on.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Iran's own account of the talks; the US has not commented. Both outlets report the same TASS interview.",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "sources": [
             {
               "name": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/world/2241437"
             }
           ],
           "image": null,
@@ -380,14 +427,14 @@
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "New mine claims add to Gulf supply risk, though earlier claims barely lifted prices."
+              "why": "No ceasefire talks keep Hormuz supply risk in place."
             }
           ],
           "tags": [
             "Iran",
-            "Hormuz",
-            "Oil",
-            "Shipping"
+            "US",
+            "Ceasefire",
+            "Hormuz"
           ]
         }
       ]
@@ -416,6 +463,10 @@
         {
           "text": "Indian and US markets reopen after the Christmas break",
           "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
         }
       ]
     },

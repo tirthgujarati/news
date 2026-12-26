@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-26-midday",
+  "date": "2026-12-26",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2026-12-26T13:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,177",
+      "change": "-1.52%",
+      "dir": "down",
+      "as_of": "2026-12-26T08:06:59+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-jk-snowfall-disruption-2026-12-26",
+          "headline": "Heavy snow shuts Srinagar flights and Jammu-Srinagar highway; 7 dead in J&K",
+          "summary": "Heavy snow and rain have killed 7 people and injured 4 in Jammu and Kashmir in the past day, and a five-year-old girl is missing. Flights at Srinagar airport were suspended and the Jammu-Srinagar highway and mountain passes are shut. IMD has a red warning for J&K and expects the wet spell to last until December 28.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "published_at": "2026-12-26T13:25:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rain-and-snowfall-likely-to-continue-in-jk-till-dec-28/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/heavy-snowfall-disrupts-air-rail-services-in-j-multiple-avalanches-hit-areas-in-drass/"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/5-4.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/rain-and-snowfall-likely-to-continue-in-jk-till-dec-28/",
+            "alt": "A person with an umbrella walks along a snow-covered road lined with snowy trees in Kashmir"
+          },
+          "impact": [],
+          "tags": [
+            "Jammu and Kashmir",
+            "Weather",
+            "Snow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-us-warship-off-cuba-2026-12-26",
+          "headline": "US Navy sea base filmed off Cuba as Trump weighs military action",
+          "summary": "Video from a cruise ship, verified by Reuters, shows the USS Hershel \"Woody\" Williams, a floating base for helicopters and special forces, about 12 km off Cuba's coast on December 24. Trump says he will decide in the next couple of weeks whether military action against Cuba is needed. The FAA has rerouted some international flights into South Florida until Saturday night, citing unspecified special operations.",
+          "why_it_matters": "A US strike on Cuba would open a new conflict and could add to risk-off moves in oil and the dollar.",
+          "importance": 4,
+          "lead": true,
+          "verified": true,
+          "note": "The Pentagon has not said what the ship is doing; the FAA did not link its rerouting to Cuba.",
+          "published_at": "2026-12-26T02:38:16+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+            },
+            {
+              "name": "Hurriyet Daily News (AFP)",
+              "url": "https://www.hurriyetdailynews.com/us-warship-spotted-off-cuba-as-trump-weighs-military-action-231036"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
+            "credit": "Scott Sanfilippo/ScottsCruises.com via Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+            "alt": "The grey US Navy sea base USS Hershel Woody Williams at sea with helicopters on its deck"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "level": "low",
+              "dir": "up",
+              "why": "A possible US strike on Cuba adds to geopolitical risk, though Cuba is not an oil supplier."
+            }
+          ],
+          "tags": [
+            "US",
+            "Cuba",
+            "Trump",
+            "Military"
+          ]
+        },
+        {
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Awami League says Hasina will return on Dec 28 via Benapole; Dhaka steps up security",
+          "summary": "What's new: Sheikh Hasina's Awami League has set a date, saying she will cross back from India through the Benapole land port on the morning of December 28. Bangladesh has added SWAT teams at Dhaka airport, more border guard platoons with drones and thermal cameras, and ordered Benapole hotels to close for now. Dhaka wants India to extradite her as a convicted person.",
+          "why_it_matters": "Unrest at the busy Benapole-Petrapole crossing could disrupt India-Bangladesh land trade.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "The return date is the Awami League's announcement; earlier dates have slipped, and it is unclear how she would travel.",
+          "published_at": "2026-12-26T11:47:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/former-pm-sheikh-hasina-to-return-to-bangladesh-on-december-28-announces-awami-league-party/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India",
+            "Border"
+          ]
+        },
+        {
+          "id": "world-iran-no-ceasefire-talks-2026-12-26",
+          "headline": "Iran's Araghchi says no serious ceasefire talks with the US are under way",
+          "summary": "Iran's foreign minister Abbas Araghchi says Tehran has seen no serious US moves on a ceasefire since the US midterm elections. He told Russia's TASS that Washington has turned back to sanctions and economic pressure, and said reopening the Strait of Hormuz depends on the war ending.",
+          "why_it_matters": "No talks means the Hormuz disruption that lifts India's oil import bill is likely to drag on.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "Iran's own account of the talks; the US has not commented. Both outlets report the same TASS interview.",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/world/2241437"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "No ceasefire talks keep Hormuz supply risk in place."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "US",
+            "Ceasefire",
+            "Hormuz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-26",
+      "events": [
+        {
+          "text": "PM Modi chairs National Conference of Chief Secretaries (Dec 26-27)",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire due to start (to Jan 2)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
