@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-26-evening",
-  "date": "2026-12-26",
-  "slot": "evening",
-  "title": "Saturday Evening Edition",
-  "generated_at": "2026-12-26T20:55:00+05:30",
+  "edition_id": "2026-12-27-morning",
+  "date": "2026-12-27",
+  "slot": "morning",
+  "title": "Sunday Morning Edition",
+  "generated_at": "2026-12-27T07:45:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,289",
-      "change": "-0.20%",
+      "value": "49,353",
+      "change": "-1.26%",
       "dir": "down",
-      "as_of": "2026-12-26T15:06:39+00:00",
+      "as_of": "2026-12-27T02:06:28+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -277,28 +277,27 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-chief-secretaries-conference-2026-12-25",
-          "headline": "PM Modi opens two-day Chief Secretaries meet on mining, state finances and tech",
-          "summary": "What's new: the sixth National Conference of Chief Secretaries began in New Delhi on Saturday with PM Modi in the chair and chief secretaries of all states and UTs taking part. The four main themes are mining for growth, stronger state finances, technology in governance and developed states by 2047. Special sessions cover how states can use free trade agreements, piped gas, the PM SETU scheme and stopping fertiliser diversion.",
-          "why_it_matters": "States' plans on mining, finances and trade deals shape how fast reforms reach the ground.",
-          "importance": 3,
+          "why_it_matters": null,
           "lead": false,
           "verified": false,
           "note": "Single source: All India Radio.",
-          "published_at": "2026-12-26T18:01:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/pm-modi-chairs-6th-national-conference-of-chief-secretaries-in-new-delhi/"
-            }
-          ],
           "image": null,
           "impact": [],
           "tags": [
-            "Modi",
-            "States",
-            "Governance",
-            "Mining"
+            "Chandigarh",
+            "BJP",
+            "Local elections"
+          ],
+          "id": "indian-chandigarh-mc-poll-2026-12-26",
+          "headline": "BJP-Akali Dal alliance wins majority in Chandigarh civic polls",
+          "summary": "The BJP won 17 seats and its ally the Shiromani Akali Dal one, giving the alliance 18 and a majority in the Chandigarh Municipal Corporation. Congress won 12 seats, AAP two and independents two.",
+          "importance": 2,
+          "published_at": "2026-12-26T21:21:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bjp-akali-dal-alliance-secures-majority-in-chandigarh-municipal-corporation-elections/"
+            }
           ]
         }
       ]
@@ -323,55 +322,40 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
-          "headline": "Violence and highway blockades as banned Awami League enforces Bangladesh lockdown",
-          "summary": "What's new: the Awami League began a two-day nationwide lockdown on Saturday ahead of Sheikh Hasina's planned return from India on Monday. Police say over 10,000 supporters gathered in Faridpur's Bhanga, where BNP offices, a police box and an expressway toll plaza were set on fire; main highways to Khulna and Barishal were blocked. Rival clashes have killed at least 26 people since November, Al Jazeera reports citing police and rights groups.",
-          "why_it_matters": "Unrest near the Benapole-Petrapole crossing, India's busiest land route to Bangladesh, could disrupt trade and strain ties with Dhaka.",
-          "importance": 4,
+          "why_it_matters": "It shows the holiday truces are only short pauses; the next 48-hour ceasefire is due from 30 December.",
           "lead": true,
-          "verified": true,
-          "note": "Crowd estimates differ: All India Radio cites police at over 10,000 in Bhanga; Al Jazeera cites police at about 15,000 in Faridpur district.",
-          "published_at": "2026-12-26T15:18:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/violence-arson-and-highway-blockades-during-awami-league-lockdown-in-bangladesh/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-            }
-          ],
+          "verified": false,
+          "note": "Single source: Al Jazeera. North Korean missile claim is Zelenskyy's; not independently confirmed.",
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcc583fb5-1798294616.jpg?resize=1200%2C900",
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
             "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-            "alt": "Protesters holding flaming torches and a Bangladesh flag at a night rally against Hasina in Dhaka"
+            "source_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+            "alt": "Residents look out of a broken window of a damaged apartment block after an air raid in Kyiv"
           },
           "impact": [],
           "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "Awami League",
-            "India"
-          ]
-        },
-        {
-          "id": "world-kataib-hezbollah-baghdad-embassy-2026-12-26",
-          "headline": "Kataib Hezbollah tells Baghdad residents to keep away from US embassy",
-          "summary": "The Iran-backed Iraqi group Kataib Hezbollah told people to stay at least 250 metres from the US embassy from 6pm local time on Saturday. It also gave staff and bank depositors linked to Prime Minister Ali al-Zaidi three days to quit or withdraw. Iraq's interior minister ordered security forces deployed across Baghdad.",
-          "why_it_matters": "A fresh militia threat against US targets in Iraq raises the risk of the Gulf conflict widening, which keeps oil supply worries alive.",
+            "Ukraine",
+            "Russia",
+            "North Korea",
+            "Ceasefire"
+          ],
+          "id": "world-kyiv-power-plant-strike-2026-12-26",
+          "headline": "Russia strikes Kyiv power plant hours after Christmas truce ends",
+          "summary": "Hours after the 48-hour Christmas ceasefire expired on Saturday, a strike on a Kyiv power plant killed one person and sent 13 to hospital, and cut water on the city's left bank. Russia's defence ministry says it hit a heat and power plant serving Ukraine's military. Zelenskyy says Russia used North Korean ballistic missiles and is stockpiling for a big strike before year end.",
           "importance": 4,
-          "lead": false,
-          "verified": false,
-          "note": "Single source: Al Jazeera. The threats are the group's own statement.",
-          "published_at": "2026-12-26T12:38:46+00:00",
+          "published_at": "2026-12-26T18:44:12+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
+              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
             }
-          ],
+          ]
+        },
+        {
+          "why_it_matters": "A strike on Hezbollah's top military figure raises the risk of a wider flare-up in the Iran war region, which matters for oil.",
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Israel's military; not independently confirmed. Single source: Al Jazeera.",
           "image": null,
           "impact": [
             {
@@ -379,94 +363,108 @@
               "detail": "Brent",
               "level": "low",
               "dir": "up",
-              "why": "More militia threats in Iraq add to Gulf supply risk."
+              "why": "Escalation risk around the Iran war can add a risk premium to crude."
             }
           ],
           "tags": [
-            "Iraq",
-            "Kataib Hezbollah",
-            "US",
-            "Iran"
+            "Israel",
+            "Hezbollah",
+            "Lebanon",
+            "Iran war"
+          ],
+          "id": "world-israel-hezbollah-chief-of-staff-2026-12-27",
+          "headline": "Israel says it killed Hezbollah chief of staff Bilal Abou Issa near Beirut",
+          "summary": "Israel's military says an air strike near Beirut killed Hezbollah's chief of staff, Bilal Abou Issa; Hezbollah has not confirmed it. Hezbollah supporters blocked Beirut's airport road as the group resumed protests over a weapons-smuggling case. Iraq is on alert after a militia threat against the US embassy.",
+          "importance": 4,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            }
           ]
         },
         {
-          "id": "world-sudan-rsf-ethiopia-border-2026-12-25",
-          "headline": "Sudan calls Ethiopian 'aggression' via the RSF a declaration of war",
-          "summary": "What's new: Sudan's foreign minister Mohieddin Salem says Ethiopia is attacking Sudan through RSF fighters and called it a declaration of war. Sudan's army says it pushed fighters back at the al-Qallabat crossing, which it has closed indefinitely. Ethiopia denies any role.",
-          "why_it_matters": null,
-          "importance": 3,
+          "why_it_matters": "Renewed Houthi attacks on the Saudi capital add to Gulf supply risk.",
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera. Sudan's accusation; Ethiopia denies it and it is not independently confirmed.",
-          "published_at": "2026-12-26T07:55:15+00:00",
+          "note": "Single source: Al Jazeera. Blame and targets are each side's claims.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Houthi strikes on Saudi Arabia raise Gulf supply worries."
+            }
+          ],
+          "tags": [
+            "Saudi Arabia",
+            "Yemen",
+            "Houthis"
+          ],
+          "id": "world-riyadh-missile-debris-deaths-2026-12-26",
+          "headline": "Saudi Arabia says Houthi missile debris killed two women in Riyadh",
+          "summary": "Saudi Civil Defence says debris from an intercepted missile killed two women, an Egyptian and a Syrian, and injured 24 in Riyadh on Saturday, the first deaths there from such attacks since October. Saudi authorities blame the Houthis, who say they targeted two Riyadh power stations. Yemen's government says a Houthi attack on a school in Taiz killed seven.",
+          "importance": 3,
+          "published_at": "2026-12-26T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
             }
-          ],
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Sudan",
-            "Ethiopia",
-            "RSF"
           ]
         },
         {
-          "id": "world-chad-boko-haram-attack-2026-12-26",
-          "headline": "Chad's army says Boko Haram attack killed 56 soldiers near Niger border",
-          "summary": "Chad's army says at least 56 soldiers were killed and 145 hurt when Boko Haram attacked a patrol in the Lake Chad region on Thursday, in fighting that lasted about five hours. The army says more than 200 militants were killed. The African Union and France condemned the attack.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": "All casualty figures come from Chad's army; the militant death toll is not independently confirmed.",
-          "published_at": "2026-12-26T09:08:28+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/boko-haram-attack-kills-56-chadian-soldiers-injures-145-in-lake-chad-region/"
-            }
-          ],
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing the Dominican Ministry of Industry and Commerce).",
           "image": null,
           "impact": [],
           "tags": [
-            "Chad",
-            "Boko Haram",
-            "Africa"
+            "Cuba",
+            "US",
+            "Dominican Republic"
+          ],
+          "id": "world-dominican-cuba-fuel-seizure-2026-12-27",
+          "headline": "Dominican Republic seizes Cuba-bound diesel with US help",
+          "summary": "The Dominican Republic says it seized about 265,740 litres of diesel in 10 containers from the ship MV Grace, bound for Cuba, with help from US agencies. It comes as Trump says he will decide within weeks on military action against Cuba, and Cuba's president says the island is on high combat readiness.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:02+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+            }
           ]
         },
         {
-          "id": "world-congo-ebola-7000-deaths-2026-12-26",
-          "headline": "Ebola deaths in DR Congo pass 7,000, the second-worst outbreak on record",
-          "summary": "Congo's health ministry reports 7,021 deaths from 13,946 confirmed Ebola cases since the outbreak was declared in May. It is caused by the Bundibugyo strain, which has no approved vaccine or treatment, and fighting in the east is slowing the response. WHO chief Tedros has called for a pause in hostilities.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
           "verified": true,
           "note": null,
-          "published_at": "2026-12-26T11:35:49+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/ebola-outbreak-death-toll-in-dr-congo-crosses-7000/"
-            }
-          ],
           "image": null,
           "impact": [],
           "tags": [
-            "Ebola",
-            "DR Congo",
-            "Health"
+            "Nigeria",
+            "Disaster"
+          ],
+          "id": "world-nigeria-bauchi-crowd-crush-2026-12-26",
+          "headline": "Crowd crush at Christmas charity event in Nigeria's Bauchi kills 20",
+          "summary": "At least 20 people died when a crowd broke through the main gate at a Christmas gift event at Bauchi's Government House, the state governor said. It was Nigeria's second deadly crush in two days, after 19 died in Calabar on Christmas Day.",
+          "importance": 2,
+          "published_at": "2026-12-26T15:43:43+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/crowd-crush-at-nigeria-christmas-event-kills-20/"
+            }
           ]
         }
       ]
@@ -480,15 +478,6 @@
   "weekend_special": null,
   "forex_results": [],
   "week_ahead": [
-    {
-      "date": "2026-12-27",
-      "events": [
-        {
-          "text": "National Conference of Chief Secretaries ends in New Delhi",
-          "section": "indian"
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "events": [
@@ -515,7 +504,7 @@
       "date": "2026-12-31",
       "events": [
         {
-          "text": "Second 48-hour Russia-Ukraine holiday ceasefire due to start (to Jan 2)",
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
           "section": "world"
         }
       ]

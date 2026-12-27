@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27-morning",
+  "date": "2026-12-27",
+  "slot": "morning",
+  "title": "Sunday Morning Edition",
+  "generated_at": "2026-12-27T07:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,353",
+      "change": "-1.26%",
+      "dir": "down",
+      "as_of": "2026-12-27T02:06:28+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Chandigarh",
+            "BJP",
+            "Local elections"
+          ],
+          "id": "indian-chandigarh-mc-poll-2026-12-26",
+          "headline": "BJP-Akali Dal alliance wins majority in Chandigarh civic polls",
+          "summary": "The BJP won 17 seats and its ally the Shiromani Akali Dal one, giving the alliance 18 and a majority in the Chandigarh Municipal Corporation. Congress won 12 seats, AAP two and independents two.",
+          "importance": 2,
+          "published_at": "2026-12-26T21:21:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bjp-akali-dal-alliance-secures-majority-in-chandigarh-municipal-corporation-elections/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "It shows the holiday truces are only short pauses; the next 48-hour ceasefire is due from 30 December.",
+          "lead": true,
+          "verified": false,
+          "note": "Single source: Al Jazeera. North Korean missile claim is Zelenskyy's; not independently confirmed.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+            "alt": "Residents look out of a broken window of a damaged apartment block after an air raid in Kyiv"
+          },
+          "impact": [],
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "North Korea",
+            "Ceasefire"
+          ],
+          "id": "world-kyiv-power-plant-strike-2026-12-26",
+          "headline": "Russia strikes Kyiv power plant hours after Christmas truce ends",
+          "summary": "Hours after the 48-hour Christmas ceasefire expired on Saturday, a strike on a Kyiv power plant killed one person and sent 13 to hospital, and cut water on the city's left bank. Russia's defence ministry says it hit a heat and power plant serving Ukraine's military. Zelenskyy says Russia used North Korean ballistic missiles and is stockpiling for a big strike before year end.",
+          "importance": 4,
+          "published_at": "2026-12-26T18:44:12+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A strike on Hezbollah's top military figure raises the risk of a wider flare-up in the Iran war region, which matters for oil.",
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Israel's military; not independently confirmed. Single source: Al Jazeera.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Escalation risk around the Iran war can add a risk premium to crude."
+            }
+          ],
+          "tags": [
+            "Israel",
+            "Hezbollah",
+            "Lebanon",
+            "Iran war"
+          ],
+          "id": "world-israel-hezbollah-chief-of-staff-2026-12-27",
+          "headline": "Israel says it killed Hezbollah chief of staff Bilal Abou Issa near Beirut",
+          "summary": "Israel's military says an air strike near Beirut killed Hezbollah's chief of staff, Bilal Abou Issa; Hezbollah has not confirmed it. Hezbollah supporters blocked Beirut's airport road as the group resumed protests over a weapons-smuggling case. Iraq is on alert after a militia threat against the US embassy.",
+          "importance": 4,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Renewed Houthi attacks on the Saudi capital add to Gulf supply risk.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Blame and targets are each side's claims.",
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Houthi strikes on Saudi Arabia raise Gulf supply worries."
+            }
+          ],
+          "tags": [
+            "Saudi Arabia",
+            "Yemen",
+            "Houthis"
+          ],
+          "id": "world-riyadh-missile-debris-deaths-2026-12-26",
+          "headline": "Saudi Arabia says Houthi missile debris killed two women in Riyadh",
+          "summary": "Saudi Civil Defence says debris from an intercepted missile killed two women, an Egyptian and a Syrian, and injured 24 in Riyadh on Saturday, the first deaths there from such attacks since October. Saudi authorities blame the Houthis, who say they targeted two Riyadh power stations. Yemen's government says a Houthi attack on a school in Taiz killed seven.",
+          "importance": 3,
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (citing the Dominican Ministry of Industry and Commerce).",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Cuba",
+            "US",
+            "Dominican Republic"
+          ],
+          "id": "world-dominican-cuba-fuel-seizure-2026-12-27",
+          "headline": "Dominican Republic seizes Cuba-bound diesel with US help",
+          "summary": "The Dominican Republic says it seized about 265,740 litres of diesel in 10 containers from the ship MV Grace, bound for Cuba, with help from US agencies. It comes as Trump says he will decide within weeks on military action against Cuba, and Cuba's president says the island is on high combat readiness.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:02+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Nigeria",
+            "Disaster"
+          ],
+          "id": "world-nigeria-bauchi-crowd-crush-2026-12-26",
+          "headline": "Crowd crush at Christmas charity event in Nigeria's Bauchi kills 20",
+          "summary": "At least 20 people died when a crowd broke through the main gate at a Christmas gift event at Bauchi's Government House, the state governor said. It was Nigeria's second deadly crush in two days, after 19 died in Calabar on Christmas Day.",
+          "importance": 2,
+          "published_at": "2026-12-26T15:43:43+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/crowd-crush-at-nigeria-christmas-event-kills-20/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
