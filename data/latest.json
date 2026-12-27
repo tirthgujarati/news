@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-27-morning",
+  "edition_id": "2026-12-27-midday",
   "date": "2026-12-27",
-  "slot": "morning",
-  "title": "Sunday Morning Edition",
-  "generated_at": "2026-12-27T07:45:00+05:30",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-27T13:50:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,353",
-      "change": "-1.26%",
-      "dir": "down",
-      "as_of": "2026-12-27T02:06:28+00:00",
+      "value": "49,543",
+      "change": "+0.73%",
+      "dir": "up",
+      "as_of": "2026-12-27T08:07:39+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -277,6 +277,36 @@
       "title": "India & Markets",
       "stories": [
         {
+          "why_it_matters": "It is the government's own year-end scorecard on growth, exports and trade deals ahead of markets reopening on Monday.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. Figures are the government's own claims.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/PM-MODI-CORRECT-RATIO.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+            "alt": "Prime Minister Narendra Modi speaking in front of Indian flags"
+          },
+          "impact": [],
+          "tags": [
+            "Mann Ki Baat",
+            "Modi",
+            "Economy",
+            "Exports"
+          ],
+          "id": "indian-mann-ki-baat-141-2026-12-27",
+          "headline": "PM Modi says economy grew nearly 8% this year in 141st Mann Ki Baat",
+          "summary": "In his year-end radio address, PM Modi said the economy grew at nearly 8% and that trade deals signed this year open doors for farmers and artisans. He said farm exports are near ₹5 lakh crore a year and total exports last year were $860 billion. He also listed India hosting the AI Impact Summit and BRICS Summit.",
+          "importance": 3,
+          "published_at": "2026-12-27T11:37:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/"
+            }
+          ]
+        },
+        {
           "why_it_matters": null,
           "lead": false,
           "verified": false,
@@ -284,19 +314,19 @@
           "image": null,
           "impact": [],
           "tags": [
-            "Chandigarh",
-            "BJP",
-            "Local elections"
+            "Delhi",
+            "Housing",
+            "Parliament"
           ],
-          "id": "indian-chandigarh-mc-poll-2026-12-26",
-          "headline": "BJP-Akali Dal alliance wins majority in Chandigarh civic polls",
-          "summary": "The BJP won 17 seats and its ally the Shiromani Akali Dal one, giving the alliance 18 and a majority in the Chandigarh Municipal Corporation. Congress won 12 seats, AAP two and independents two.",
+          "id": "indian-delhi-unauthorised-structures-law-2026-12-27",
+          "headline": "President signs law shielding Delhi's unauthorised colonies from action till 2030",
+          "summary": "President Droupadi Murmu has given assent to the Delhi Laws (Special Provisions) Second Amendment Act, 2026, which Parliament passed this week. It protects slums, unauthorised colonies, village abadi areas and some other structures from punitive action until 31 December 2030; the old cover was due to lapse at the end of 2026.",
           "importance": 2,
-          "published_at": "2026-12-26T21:21:00+05:30",
+          "published_at": "2026-12-27T09:05:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/bjp-akali-dal-alliance-secures-majority-in-chandigarh-municipal-corporation-elections/"
+              "url": "https://newsonair.gov.in/president-gives-assent-to-national-capital-territory-of-delhi-laws-special-provisions-second-amendment-act-2026/"
             }
           ]
         }
@@ -322,97 +352,80 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "It shows the holiday truces are only short pauses; the next 48-hour ceasefire is due from 30 December.",
+          "why_it_matters": "It shows Hezbollah challenging Lebanon's government directly while Israel steps up strikes, raising the risk of wider unrest in the region.",
           "lead": true,
           "verified": false,
-          "note": "Single source: Al Jazeera. North Korean missile claim is Zelenskyy's; not independently confirmed.",
+          "note": "Single source: Al Jazeera.",
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
-            "alt": "Residents look out of a broken window of a damaged apartment block after an air raid in Kyiv"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360449710119-1798342514.jpg?resize=1200%2C800",
+            "credit": "Hussein Malla/AP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+            "alt": "Passengers pull suitcases past burning tyres on the road to Beirut airport"
           },
           "impact": [],
           "tags": [
-            "Ukraine",
-            "Russia",
-            "North Korea",
-            "Ceasefire"
-          ],
-          "id": "world-kyiv-power-plant-strike-2026-12-26",
-          "headline": "Russia strikes Kyiv power plant hours after Christmas truce ends",
-          "summary": "Hours after the 48-hour Christmas ceasefire expired on Saturday, a strike on a Kyiv power plant killed one person and sent 13 to hospital, and cut water on the city's left bank. Russia's defence ministry says it hit a heat and power plant serving Ukraine's military. Zelenskyy says Russia used North Korean ballistic missiles and is stockpiling for a big strike before year end.",
-          "importance": 4,
-          "published_at": "2026-12-26T18:44:12+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
-            }
-          ]
-        },
-        {
-          "why_it_matters": "A strike on Hezbollah's top military figure raises the risk of a wider flare-up in the Iran war region, which matters for oil.",
-          "lead": false,
-          "verified": false,
-          "note": "Claim by Israel's military; not independently confirmed. Single source: Al Jazeera.",
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Escalation risk around the Iran war can add a risk premium to crude."
-            }
-          ],
-          "tags": [
-            "Israel",
-            "Hezbollah",
             "Lebanon",
-            "Iran war"
+            "Hezbollah",
+            "Beirut",
+            "Aviation"
           ],
-          "id": "world-israel-hezbollah-chief-of-staff-2026-12-27",
-          "headline": "Israel says it killed Hezbollah chief of staff Bilal Abou Issa near Beirut",
-          "summary": "Israel's military says an air strike near Beirut killed Hezbollah's chief of staff, Bilal Abou Issa; Hezbollah has not confirmed it. Hezbollah supporters blocked Beirut's airport road as the group resumed protests over a weapons-smuggling case. Iraq is on alert after a militia threat against the US embassy.",
+          "id": "world-beirut-airport-hezbollah-sit-in-2026-12-27",
+          "headline": "Beirut airport halts flights for six hours as Hezbollah blocks access roads",
+          "summary": "Lebanon stopped all flights at Beirut airport from 6am to noon on Sunday after Hezbollah supporters blocked the roads with barricades and burning tyres. Middle East Airlines cancelled 36 Sunday flights. Hezbollah then paused the sit-in so supporters could attend the funeral of its chief of staff, killed by Israel, but says protests go on until the government reverses its curbs on the group.",
           "importance": 4,
           "published_at": "2026-12-27T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+              "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
             }
           ]
         },
         {
-          "why_it_matters": "Renewed Houthi attacks on the Saudi capital add to Gulf supply risk.",
+          "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera. Blame and targets are each side's claims.",
+          "note": "Single source: Al Jazeera. US claim of Russian role in the blasts is denied by Moscow and unconfirmed.",
           "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "low",
-              "dir": "up",
-              "why": "Houthi strikes on Saudi Arabia raise Gulf supply worries."
-            }
-          ],
+          "impact": [],
           "tags": [
-            "Saudi Arabia",
-            "Yemen",
-            "Houthis"
+            "Serbia",
+            "Election"
           ],
-          "id": "world-riyadh-missile-debris-deaths-2026-12-26",
-          "headline": "Saudi Arabia says Houthi missile debris killed two women in Riyadh",
-          "summary": "Saudi Civil Defence says debris from an intercepted missile killed two women, an Egyptian and a Syrian, and injured 24 in Riyadh on Saturday, the first deaths there from such attacks since October. Saudi authorities blame the Houthis, who say they targeted two Riyadh power stations. Yemen's government says a Houthi attack on a school in Taiz killed seven.",
+          "id": "world-serbia-presidential-election-2026-12-27",
+          "headline": "Serbia votes for president two weeks after deadly explosives factory blasts",
+          "summary": "More than 6.4 million Serbians can vote on Sunday in a three-way race; chemistry professor Radomir Saicic, backed by the student movement, is seen as the frontrunner against outgoing interior minister Ivica Dacic and businessman Bogoljub Karic. Polls close at 19:00 GMT; a run-off follows within 15 days if no one passes 50%. The vote comes after blasts at the Prva Iskra plant on 12 December killed at least 20.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the 26 December figures: Al Jazeera. Earlier rallies were also reported by CBS News.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Israel",
+            "Protests",
+            "Netanyahu",
+            "Eisenkot"
+          ],
+          "id": "world-tel-aviv-rally-eisenkot-2026-12-26",
+          "headline": "Thousands rally in Tel Aviv against Eisenkot's government for a third weekend",
+          "summary": "Netanyahu, now opposition leader, addressed Saturday's rally by video and told supporters not to use violence. Police say 31 officers were hurt and 29 people arrested as protesters blocked a main road and lit fires. PM Gadi Eisenkot called threats against ministers a direct danger and convened his National Security Council on Sunday.",
           "importance": 3,
           "published_at": "2026-12-26T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
             }
           ]
         },
@@ -420,50 +433,48 @@
           "why_it_matters": null,
           "lead": false,
           "verified": false,
-          "note": "Single source: Al Jazeera (citing the Dominican Ministry of Industry and Commerce).",
+          "note": "Single source: Al Jazeera. Claims are by the Polish and Finnish governments.",
           "image": null,
           "impact": [],
           "tags": [
-            "Cuba",
-            "US",
-            "Dominican Republic"
+            "Poland",
+            "Finland",
+            "Russia",
+            "NATO"
           ],
-          "id": "world-dominican-cuba-fuel-seizure-2026-12-27",
-          "headline": "Dominican Republic seizes Cuba-bound diesel with US help",
-          "summary": "The Dominican Republic says it seized about 265,740 litres of diesel in 10 containers from the ship MV Grace, bound for Cuba, with help from US agencies. It comes as Trump says he will decide within weeks on military action against Cuba, and Cuba's president says the island is on high combat readiness.",
+          "id": "world-poland-finland-russian-airspace-2026-12-26",
+          "headline": "Poland and Finland report new Russian airspace violations",
+          "summary": "Poland's military says a Russian drone entered its airspace on Saturday, probably pushed off course by Ukrainian jamming, and is searching for it near Hrubieszow. Finland is investigating a suspected incursion by a Russian military plane over the Gulf of Finland on Friday, and says an object it shot down this week was likely an armed Russian cruise missile.",
           "importance": 3,
-          "published_at": "2026-12-27T00:00:02+00:00",
+          "published_at": "2026-12-26T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+              "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "verified": true,
-          "note": null,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Statement by Iran's government.",
           "image": null,
           "impact": [],
           "tags": [
-            "Nigeria",
-            "Disaster"
+            "Iran",
+            "Nuclear",
+            "NPT"
           ],
-          "id": "world-nigeria-bauchi-crowd-crush-2026-12-26",
-          "headline": "Crowd crush at Christmas charity event in Nigeria's Bauchi kills 20",
-          "summary": "At least 20 people died when a crowd broke through the main gate at a Christmas gift event at Bauchi's Government House, the state governor said. It was Nigeria's second deadly crush in two days, after 19 died in Calabar on Christmas Day.",
+          "id": "world-iran-npt-commitment-2026-12-27",
+          "headline": "Iran's Araghchi says Tehran stays committed to the nuclear treaty",
+          "summary": "Foreign Minister Abbas Araghchi says Iran remains in the Non-Proliferation Treaty and that its policy of using nuclear energy only for peaceful purposes has not changed.",
           "importance": 2,
-          "published_at": "2026-12-26T15:43:43+00:00",
+          "published_at": "2026-12-27T00:00:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/crowd-crush-at-nigeria-christmas-event-kills-20/"
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
             }
           ]
         }
@@ -497,6 +508,10 @@
         {
           "text": "Parliament's Winter Session ends",
           "section": "indian"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
         }
       ]
     },

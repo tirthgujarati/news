@@ -1,0 +1,528 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27-midday",
+  "date": "2026-12-27",
+  "slot": "midday",
+  "title": "Sunday Midday Edition",
+  "generated_at": "2026-12-27T13:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,543",
+      "change": "+0.73%",
+      "dir": "up",
+      "as_of": "2026-12-27T08:07:39+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "It is the government's own year-end scorecard on growth, exports and trade deals ahead of markets reopening on Monday.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. Figures are the government's own claims.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/PM-MODI-CORRECT-RATIO.png",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/",
+            "alt": "Prime Minister Narendra Modi speaking in front of Indian flags"
+          },
+          "impact": [],
+          "tags": [
+            "Mann Ki Baat",
+            "Modi",
+            "Economy",
+            "Exports"
+          ],
+          "id": "indian-mann-ki-baat-141-2026-12-27",
+          "headline": "PM Modi says economy grew nearly 8% this year in 141st Mann Ki Baat",
+          "summary": "In his year-end radio address, PM Modi said the economy grew at nearly 8% and that trade deals signed this year open doors for farmers and artisans. He said farm exports are near ₹5 lakh crore a year and total exports last year were $860 billion. He also listed India hosting the AI Impact Summit and BRICS Summit.",
+          "importance": 3,
+          "published_at": "2026-12-27T11:37:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-to-address-141st-episode-of-mann-ki-baat-tomorrow/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Delhi",
+            "Housing",
+            "Parliament"
+          ],
+          "id": "indian-delhi-unauthorised-structures-law-2026-12-27",
+          "headline": "President signs law shielding Delhi's unauthorised colonies from action till 2030",
+          "summary": "President Droupadi Murmu has given assent to the Delhi Laws (Special Provisions) Second Amendment Act, 2026, which Parliament passed this week. It protects slums, unauthorised colonies, village abadi areas and some other structures from punitive action until 31 December 2030; the old cover was due to lapse at the end of 2026.",
+          "importance": 2,
+          "published_at": "2026-12-27T09:05:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/president-gives-assent-to-national-capital-territory-of-delhi-laws-special-provisions-second-amendment-act-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "It shows Hezbollah challenging Lebanon's government directly while Israel steps up strikes, raising the risk of wider unrest in the region.",
+          "lead": true,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360449710119-1798342514.jpg?resize=1200%2C800",
+            "credit": "Hussein Malla/AP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+            "alt": "Passengers pull suitcases past burning tyres on the road to Beirut airport"
+          },
+          "impact": [],
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Beirut",
+            "Aviation"
+          ],
+          "id": "world-beirut-airport-hezbollah-sit-in-2026-12-27",
+          "headline": "Beirut airport halts flights for six hours as Hezbollah blocks access roads",
+          "summary": "Lebanon stopped all flights at Beirut airport from 6am to noon on Sunday after Hezbollah supporters blocked the roads with barricades and burning tyres. Middle East Airlines cancelled 36 Sunday flights. Hezbollah then paused the sit-in so supporters could attend the funeral of its chief of staff, killed by Israel, but says protests go on until the government reverses its curbs on the group.",
+          "importance": 4,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. US claim of Russian role in the blasts is denied by Moscow and unconfirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Serbia",
+            "Election"
+          ],
+          "id": "world-serbia-presidential-election-2026-12-27",
+          "headline": "Serbia votes for president two weeks after deadly explosives factory blasts",
+          "summary": "More than 6.4 million Serbians can vote on Sunday in a three-way race; chemistry professor Radomir Saicic, backed by the student movement, is seen as the frontrunner against outgoing interior minister Ivica Dacic and businessman Bogoljub Karic. Polls close at 19:00 GMT; a run-off follows within 15 days if no one passes 50%. The vote comes after blasts at the Prva Iskra plant on 12 December killed at least 20.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source for the 26 December figures: Al Jazeera. Earlier rallies were also reported by CBS News.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Israel",
+            "Protests",
+            "Netanyahu",
+            "Eisenkot"
+          ],
+          "id": "world-tel-aviv-rally-eisenkot-2026-12-26",
+          "headline": "Thousands rally in Tel Aviv against Eisenkot's government for a third weekend",
+          "summary": "Netanyahu, now opposition leader, addressed Saturday's rally by video and told supporters not to use violence. Police say 31 officers were hurt and 29 people arrested as protesters blocked a main road and lit fires. PM Gadi Eisenkot called threats against ministers a direct danger and convened his National Security Council on Sunday.",
+          "importance": 3,
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Claims are by the Polish and Finnish governments.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Poland",
+            "Finland",
+            "Russia",
+            "NATO"
+          ],
+          "id": "world-poland-finland-russian-airspace-2026-12-26",
+          "headline": "Poland and Finland report new Russian airspace violations",
+          "summary": "Poland's military says a Russian drone entered its airspace on Saturday, probably pushed off course by Ukrainian jamming, and is searching for it near Hrubieszow. Finland is investigating a suspected incursion by a Russian military plane over the Gulf of Finland on Friday, and says an object it shot down this week was likely an armed Russian cruise missile.",
+          "importance": 3,
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Statement by Iran's government.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Iran",
+            "Nuclear",
+            "NPT"
+          ],
+          "id": "world-iran-npt-commitment-2026-12-27",
+          "headline": "Iran's Araghchi says Tehran stays committed to the nuclear treaty",
+          "summary": "Foreign Minister Abbas Araghchi says Iran remains in the Non-Proliferation Treaty and that its policy of using nuclear energy only for peaceful purposes has not changed.",
+          "importance": 2,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
