@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-27-evening",
+  "date": "2026-12-27",
+  "slot": "evening",
+  "title": "Sunday Evening Edition",
+  "generated_at": "2026-12-27T20:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.46",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-25T03:58:11+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0716",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-25T07:49:10+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2792",
+      "change": "+0.33%",
+      "dir": "up",
+      "as_of": "2026-12-25T09:51:08+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "161.75",
+      "change": "-0.04%",
+      "dir": "down",
+      "as_of": "2026-12-25T08:00:52+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.06",
+      "change": "-0.29%",
+      "dir": "down",
+      "as_of": "2026-12-24T18:04:34-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.8bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-1-1bn-last-week/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,646.70",
+      "change": "+0.78%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.75",
+      "change": "+3.12%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.22",
+      "change": "-2.68%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:43:37-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.93",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-24T13:44:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,806",
+      "change": "+1.03%",
+      "dir": "up",
+      "as_of": "2026-12-27T15:07:48+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Steady foreign buying supports Nifty and the rupee as markets reopen on Monday after the Christmas break.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio (depository data). Mid-month figure of ₹30,683 crore reported earlier by Free Press Journal.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "Net foreign buying adds demand for large-cap Indian stocks."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Foreign equity inflows bring dollars in, which supports the rupee."
+            }
+          ],
+          "tags": [
+            "FPI",
+            "Equities",
+            "Flows"
+          ],
+          "id": "indian-fpi-december-inflows-2026-12-27",
+          "headline": "FPIs put ₹31,958 crore into Indian stocks so far in December",
+          "summary": "Foreign portfolio investors bought a net ₹31,958 crore of Indian equities this month, ₹17,265 crore on the exchanges and ₹14,693 crore through IPOs and other primary deals, depository data show. That cuts their net selling for 2026 to about ₹1.06 lakh crore. They pulled ₹3,949 crore out of Indian debt in December.",
+          "importance": 4,
+          "published_at": "2026-12-27T15:28:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/fpis-invest-%e2%82%b931958-crore-in-indian-equities-in-december-so-far/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Parliament",
+            "BJP",
+            "Winter Session"
+          ],
+          "id": "indian-bjp-whip-lok-sabha-2026-12-27",
+          "headline": "BJP orders its MPs to attend Parliament for key bills on Monday and Tuesday",
+          "summary": "The BJP has issued a three-line whip telling its Lok Sabha members to be present all day on Monday and to back the government, as important legislative business is listed for passage. A separate whip asks Rajya Sabha members to attend on Tuesday. The bills were not named.",
+          "importance": 3,
+          "published_at": "2026-12-27T20:32:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bjp-issues-three-line-whip-to-mps-ahead-of-key-legislative-business/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Coal India",
+            "Mining",
+            "West Bengal"
+          ],
+          "id": "indian-asansol-coal-mine-blast-2026-12-14",
+          "headline": "Coal Minister reviews Chinakuri rescue as search goes on for 22 trapped workers",
+          "summary": "Coal Minister G Kishan Reddy chaired a review at Eastern Coalfields' headquarters in Asansol on the rescue at Chinakuri No. 3 colliery. New today: teams from ECL, Coal India, the Army and NDRF, with Australian tunnel expert Arnold Dix, are still trying to reach 22 workers believed trapped underground.",
+          "importance": 2,
+          "published_at": "2026-12-27T20:30:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/coal-minister-g-kishan-reddy-holds-high-level-meeting-on-chinakuri-mine-rescue-operation/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Karnataka",
+            "Road accident"
+          ],
+          "id": "indian-bengaluru-mysuru-highway-crash-2026-12-27",
+          "headline": "Nine pilgrims, including two children, killed in crash on Bengaluru-Mysuru highway",
+          "summary": "An SUV carrying three Mysuru families back from Tirupati hit a road divider near Bidadi in Ramanagara district early on Sunday, killing nine. Two other children were critically injured, and Bidadi police have registered a case.",
+          "importance": 2,
+          "published_at": "2026-12-27T14:16:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/karnataka-9-pilgrims-killed-after-car-crashes-into-road-divider-on-bengaluru-mysuru-highway/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "It is Israel's biggest blow to Hezbollah since Eisenkot took office and raises the risk of a wider Lebanon war while the Iran conflict goes on.",
+          "lead": true,
+          "verified": true,
+          "note": "Israel's description of his role is its own claim; Hezbollah confirmed the death.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
+            "credit": "Mohamed Azakir/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+            "alt": "Rescue workers with torches inside a damaged apartment building at night"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "A sharper Israel-Hezbollah fight adds to Middle East supply risk."
+            }
+          ],
+          "tags": [
+            "Israel",
+            "Hezbollah",
+            "Lebanon"
+          ],
+          "id": "world-hezbollah-chief-of-staff-killed-2026-12-26",
+          "headline": "Israel kills Hezbollah's military chief near Beirut, then strikes the Bekaa",
+          "summary": "An Israeli strike on a flat in Dohet al-Hoss, south of Beirut, on Saturday killed Hezbollah chief of staff Mohammad Ali Sharaf, known as Abu Issa, and two others; Hezbollah confirmed his death on Sunday. Israel then hit the Bekaa valley, and PM Eisenkot said such killings will go on. President Aoun called it a dangerous escalation.",
+          "importance": 5,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/idf-announces-killing-of-hezbollah-chief-of-staff-bilal-abu-issa-in-lebanon/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Unrest on India's border could disrupt Benapole-Petrapole trade and strain India-Bangladesh ties.",
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio, citing local media and police. The sabotage plot is a police claim.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India"
+          ],
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Bangladesh on high alert as Hasina's planned Monday return nears; BNP leader killed",
+          "summary": "Ahead of Sheikh Hasina's planned return through Benapole on Monday, army, border guards and police are patrolling the Jessore-Benapole highway, and trains to Benapole are suspended until December 31. New: a BNP-linked farmers' leader was beaten to death in Dhaka, and police say they detained 50 Awami League activists over an alleged sabotage plot.",
+          "importance": 4,
+          "published_at": "2026-12-27T14:20:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/bangladesh-on-high-alert-krishak-dal-leader-killed-50-arrested-border-vigilance-intensified-ahead-of-hasinas-return/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio. Casualty figures are each side's own claims.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Russia",
+            "Ukraine",
+            "Ceasefire"
+          ],
+          "id": "world-russia-ukraine-strikes-after-truce-2026-12-27",
+          "headline": "Ukraine says Russian attacks killed 10 after the Christmas truce ended",
+          "summary": "Ukrainian officials said Russian strikes killed 10 people, four each in Donetsk and Kharkiv and one each in Zaporizhzhia and Ivano-Frankivsk. Russia's Bryansk governor said Ukrainian strikes injured four people there. Two more short pauses are planned: December 31 to January 2 and January 6 to 8.",
+          "importance": 3,
+          "published_at": "2026-12-27T20:27:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/russia-ukraine-strikes-kill-10-in-ukraine-injure-several-in-russia/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with Anadolu). Army and RSF claims conflict and are not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Sudan",
+            "Ethiopia",
+            "RSF"
+          ],
+          "id": "world-sudan-rsf-ethiopia-border-2026-12-25",
+          "headline": "About 5,000 flee Sudan's Gallabat as army and RSF fight near Ethiopia",
+          "summary": "The UN migration agency IOM says about 4,975 people fled the border town of Gallabat on Friday alone, and the crossing to Ethiopia is closed. New since Saturday: the RSF says it took Gallabat, while the army says it pushed the attack back and hit RSF positions from the air.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera interview.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Afghanistan",
+            "Pakistan",
+            "India"
+          ],
+          "id": "world-afghanistan-pakistan-talks-2026-12-27",
+          "headline": "Afghan FM Muttaqi says Pakistan's demands are 'unacceptable' but talks go on",
+          "summary": "Taliban Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul has not quit talks to end months of cross-border fighting with Pakistan and welcomes mediation by Qatar, Turkey and Saudi Arabia. He said ties with India are normal and aimed at no one.",
+          "importance": 2,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera. Trial was small and funded by the maker and Cuba's health ministry.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=770%2C513&quality=80",
+            "credit": "@EmbaCubaUS",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
+            "alt": "A hand holds up a small vial labelled NeuralCIM"
+          },
+          "impact": [],
+          "tags": [
+            "Cuba",
+            "Alzheimer's",
+            "Biotech"
+          ],
+          "id": "built-cuba-neuralcim-alzheimers-2026-12-27",
+          "headline": "Cuba approves NeuralCIM, its own drug for mild to moderate Alzheimer's",
+          "summary": "Cuba's medicines regulator gave full registration to NeuralCIM, made by Havana's Center of Molecular Immunology. In a 170-patient trial, memory and thinking scores improved over 48 weeks on the drug and worsened on placebo; the authors called for larger, longer studies. It is approved only in Cuba.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Lok Sabha takes up key bills; BJP whip asks all its MPs to attend",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "events": [
+        {
+          "text": "Rajya Sabha takes up key bills; BJP whip asks its MPs to attend",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
