@@ -1,0 +1,642 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-28-evening",
+  "date": "2026-12-28",
+  "slot": "evening",
+  "title": "Monday Evening Edition",
+  "generated_at": "2026-12-28T20:41:58+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,390.65",
+      "change": "+0.44%",
+      "dir": "up",
+      "as_of": "2026-12-28T15:41:03+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,519.08",
+      "change": "+0.41%",
+      "dir": "up",
+      "as_of": "2026-12-28T16:05:00+05:30",
+      "source": {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "63,391.75",
+      "change": "+0.66%",
+      "dir": "up",
+      "as_of": "2026-12-28T15:41:03+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,386.05",
+      "change": "+0.40%",
+      "dir": "up",
+      "as_of": "2026-12-28T15:41:03+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "61,081.35",
+      "change": "+0.35%",
+      "dir": "up",
+      "as_of": "2026-12-28T15:41:03+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,392.39",
+      "change": "-0.52%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:38:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,765.42",
+      "change": "-0.85%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:38:06+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,371.46",
+      "change": "-0.33%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:38:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,695.11",
+      "change": "-0.23%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:23:10+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-28T20:23:03+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.51",
+      "change": "+0.54%",
+      "dir": "up",
+      "as_of": "2026-12-28T16:10:00+05:30",
+      "source": {
+        "name": "PTI (via The Hans India)",
+        "url": "https://www.thehansindia.com/business/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-1156844"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.76",
+      "change": "+0.31%",
+      "dir": "up",
+      "as_of": "2026-12-28T19:55:41+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0671",
+      "change": "-0.31%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:37:42+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2776",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:37:42+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.59",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-28T20:38:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.44",
+      "change": "+0.36%",
+      "dir": "up",
+      "as_of": "2026-12-28T20:28:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.87bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,598.00",
+      "change": "-1.34%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:28:11+05:30",
+      "source": {
+        "name": "Yahoo Finance (COMEX futures)",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "41.87",
+      "change": "-2.08%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:28:07+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.34",
+      "change": "-0.73%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:28:13+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "48,512",
+      "change": "-2.80%",
+      "dir": "down",
+      "as_of": "2026-12-28T20:38:15+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-markets-recover-midday-2026-12-28",
+          "headline": "Update: Sensex and Nifty close 0.4% higher as banks and IT lead the recovery",
+          "summary": "Update: the midday recovery held. The Nifty closed up 110 points (0.44%) at 25,390.65 and the Sensex up 340 points (0.41%) at 82,519.08, after an early bank-led dip. Bank Nifty rose 0.66%; media and metal stocks fell, and the Nifty Smallcap 100 slipped 0.38%.",
+          "why_it_matters": "Indian stocks shrugged off a weak Asia, the US strike on Cuba and Brent near $91, though analysts see 25,500-25,600 as resistance.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Sensex close from Business Today and Zee Business; Yahoo Finance's delayed quote showed 82,479, so the reported close is used.",
+          "published_at": "2026-12-28T16:05:00+05:30",
+          "tags": [
+            "Nifty",
+            "Sensex",
+            "Markets"
+          ],
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
+            },
+            {
+              "name": "Zee Business",
+              "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-340-points-nifty-reclaims-25390-bank-nifty-it-stocks-lead-rally-what-next-407753"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "medium",
+              "dir": "up",
+              "why": "Banks led the late recovery; Bank Nifty beat the Nifty 50."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "low",
+              "dir": "up",
+              "why": "Benchmarks closed higher but gains were thin in year-end trade."
+            }
+          ]
+        },
+        {
+          "id": "indian-iip-november-2026-12-28",
+          "headline": "India's factory output growth slows sharply to 2.8% in November",
+          "summary": "Industrial output grew 2.8% in November, down from a revised 14.2% in October, government data showed. Mining shrank 4.7% and manufacturing grew 2.8%, while electricity rose 9.8%. Consumer durables and non-durables both fell slightly.",
+          "why_it_matters": "The slowdown, well below economists' forecasts, is a sign that demand cooled after the festive season.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "The ministry partly blamed fewer working days as the festive calendar shifted.",
+          "published_at": "2026-12-28T16:45:00+05:30",
+          "tags": [
+            "IIP",
+            "Economy",
+            "Manufacturing"
+          ],
+          "sources": [
+            {
+              "name": "PTI (via ThePrint)",
+              "url": "https://theprint.in/india/industrial-production-growth-slips-to-2-8-pc-in-nov-govt-data/3138312/"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/indias-index-of-industrial-production-grows-28-yoy-in-november-202620261228163013/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "down",
+              "why": "Factory growth fell to 2.8% from 14.2% as mining contracted."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "low",
+              "dir": "down",
+              "why": "Mining output fell 4.7% in November."
+            }
+          ]
+        },
+        {
+          "id": "indian-gst-bills-arrest-powers-2026-12-28",
+          "headline": "Rajya Sabha returns GST bills that end tax officers' power to arrest",
+          "summary": "The Rajya Sabha returned three GST amendment bills to the Lok Sabha by voice vote, clearing them through Parliament. They remove GST officers' arrest powers, raise the prosecution threshold to Rs 5 crore and ease penalties. Finance Minister Sitharaman says the changes will help businesses, especially small firms.",
+          "why_it_matters": "Decriminalising GST lapses should cut disputes and fear of harsh action for small and mid-sized businesses.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": "As money bills, they needed only to be returned by the Rajya Sabha. CGST and UTGST changes take effect from April 1, 2027.",
+          "published_at": "2026-12-28T18:24:12+05:30",
+          "tags": [
+            "GST",
+            "Parliament",
+            "Tax"
+          ],
+          "sources": [
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/rajya-sabha-returns-three-gst-amendment-bills-to-lok-sabha-fm-sitharaman-defends-process-reforms20261228182412/"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/parliament-approves-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-limit-to-5-crore"
+            },
+            {
+              "name": "PTI (via ThePrint)",
+              "url": "https://theprint.in/india/rajya-sabha-takes-up-debate-on-three-gst-amendment-bills/3138243/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "indian-rbi-bank-npa-low-2026-12-28",
+          "headline": "RBI says bank bad loans fell to a multi-decade low of 1.5% in September",
+          "summary": "RBI's yearly Trend and Progress of Banking report says commercial banks' gross bad-loan ratio fell to 1.5% at end-September 2026, from 1.7% in March. Their capital ratio stood at 17.6%, and return on assets held at 1.4%.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-28T17:47:00+05:30",
+          "tags": [
+            "RBI",
+            "Banks",
+            "NPA"
+          ],
+          "sources": [
+            {
+              "name": "RBI",
+              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+            },
+            {
+              "name": "PTI (via ThePrint)",
+              "url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "BANK NIFTY",
+              "level": "low",
+              "dir": "up",
+              "why": "Cleaner bank balance sheets support lender valuations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "id": "us-stocks-open-lower-cuba-chips-2026-12-28",
+          "headline": "Wall Street opens lower after the Cuba strike; chip stocks fall again",
+          "summary": "US stocks fell after the opening bell on Monday. By about 10 am New York time the S&P 500 was down 0.6%, the Nasdaq Composite 1.1% and the Dow 0.3%. Nvidia fell about 2% and Micron about 3% as worries over the new China chip export law continued.",
+          "why_it_matters": "Chip stocks drive the Nasdaq, and the export curbs plus the Cuba strike are souring the year-end mood.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Index moves from CNBC; levels in the snapshot from Yahoo Finance.",
+          "published_at": "2026-12-28T10:01:00-05:00",
+          "tags": [
+            "Wall Street",
+            "Chips",
+            "Nvidia"
+          ],
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NASDAQ 100",
+              "level": "high",
+              "dir": "down",
+              "why": "Chipmakers fell on the China export curbs, dragging the Nasdaq."
+            },
+            {
+              "on": "index",
+              "detail": "S&P 500",
+              "level": "medium",
+              "dir": "down",
+              "why": "Broad selling after the US strike on Cuba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-93-10-2026-12-28",
+          "headline": "Update: rupee falls 50 paise to close at 93.51 per dollar",
+          "summary": "Update: the rupee weakened through the day, touching 93.55 before closing at 93.51 (provisional) against the dollar, from 93.01 on Thursday. Dealers blamed a firmer dollar, US yields near 5%, high crude prices and dollar demand from importers.",
+          "why_it_matters": "A weaker rupee makes imported oil and goods costlier for India.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Business Standard reports a 93.50 close against a 92.94 previous close; PTI's figures are used.",
+          "published_at": "2026-12-28T16:10:00+05:30",
+          "tags": [
+            "Rupee",
+            "Dollar"
+          ],
+          "sources": [
+            {
+              "name": "PTI (via The Hans India)",
+              "url": "https://www.thehansindia.com/business/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-1156844"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Importer demand and a firm dollar pushed the rupee to 93.51."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-cuba-cuts-ties-us-2026-12-28",
+          "headline": "Cuba cuts diplomatic ties with the US and orders American diplomats out",
+          "summary": "After the US strike on Havana, Cuba's foreign minister Bruno Rodriguez said Cuba is ending diplomatic relations with the US. He ordered US diplomats to leave by a deadline still to be set and halted return flights for migrants. Russia, China, Brazil and France condemned the strike; Trump says Cuba will face a harsher attack if it retaliates.",
+          "why_it_matters": "It ends the diplomatic ties restored in 2015 and raises the risk of a wider US-Cuba conflict.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Cuba says one person was hurt in the strike.",
+          "published_at": "2026-12-28T00:00:00-05:00",
+          "tags": [
+            "Cuba",
+            "US",
+            "Diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "AP (via NBC Miami)",
+              "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+            },
+            {
+              "name": "Reuters (via US News)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-28/kremlin-calls-us-strike-on-cuba-an-unprovoked-act-of-aggression-that-may-hurt-us-russia-ties"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b326408a349-1798464520.jpg?resize=1200%2C675",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+            "alt": "Cuban soldiers sift through rubble at the Havana shipyard after the US strike"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "Safe-haven buying after the strike has lifted the dollar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-29",
+      "events": [
+        {
+          "text": "Rajya Sabha takes up key bills; BJP whip asks its MPs to attend",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "India November fiscal deficit data",
+          "section": "indian"
+        },
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        },
+        {
+          "text": "February Brent contract expires; US EIA crude stocks (9 PM IST)",
+          "section": "commodities"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "China official manufacturing and services PMIs (7 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "US weekly jobless claims (7 PM IST)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "text": "US China chip export bill due to become law without Trump's signature",
+          "section": "us"
+        },
+        {
+          "text": "US and most global markets closed for New Year's Day",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}
