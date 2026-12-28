@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-28-weekend",
+  "edition_id": "2026-12-28-morning",
   "date": "2026-12-28",
-  "slot": "weekend",
-  "title": "Monday Weekend Edition",
-  "generated_at": "2026-12-28T05:37:46+05:30",
+  "slot": "morning",
+  "title": "Monday Morning Edition",
+  "generated_at": "2026-12-28T07:42:52+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -117,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,470.25",
-      "change": "-0.32%",
+      "value": "7,468.00",
+      "change": "-0.35%",
       "dir": "down",
-      "as_of": "2026-12-27T23:55:25+00:00",
+      "as_of": "2026-12-28T01:58:54+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0702",
-      "change": "-0.02%",
+      "value": "1.0693",
+      "change": "-0.10%",
       "dir": "down",
-      "as_of": "2026-12-28T00:04:43+00:00",
+      "as_of": "2026-12-28T02:08:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2787",
-      "change": "-0.07%",
+      "value": "1.2773",
+      "change": "-0.18%",
       "dir": "down",
-      "as_of": "2026-12-28T00:04:43+00:00",
+      "as_of": "2026-12-28T02:08:45+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "161.94",
-      "change": "+0.09%",
+      "value": "162.17",
+      "change": "+0.23%",
       "dir": "up",
-      "as_of": "2026-12-28T00:05:27+00:00",
+      "as_of": "2026-12-28T02:09:09+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -201,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.15",
-      "change": "+0.08%",
+      "value": "106.24",
+      "change": "+0.17%",
       "dir": "up",
-      "as_of": "2026-12-27T23:55:27+00:00",
+      "as_of": "2026-12-28T01:59:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,639.70",
-      "change": "-0.19%",
+      "value": "3,631.20",
+      "change": "-0.43%",
       "dir": "down",
-      "as_of": "2026-12-27T23:55:25+00:00",
+      "as_of": "2026-12-28T01:59:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "42.72",
-      "change": "-0.08%",
+      "value": "42.38",
+      "change": "-0.88%",
       "dir": "down",
-      "as_of": "2026-12-27T23:55:12+00:00",
+      "as_of": "2026-12-28T01:59:07+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,22 +249,22 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "90.80",
-      "change": "+0.17%",
-      "dir": "up",
-      "as_of": "2026-12-24T00:00:00-05:00",
+      "value": "87.90",
+      "change": "-0.36%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:59:04+00:00",
       "source": {
-        "name": "HDFC Sky",
-        "url": "https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "80.24",
-      "change": "-0.85%",
+      "value": "80.71",
+      "change": "-0.27%",
       "dir": "down",
-      "as_of": "2026-12-27T23:55:12+00:00",
+      "as_of": "2026-12-28T01:59:03+00:00",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "49,171",
-      "change": "-0.21%",
+      "value": "48,677",
+      "change": "-1.03%",
       "dir": "down",
-      "as_of": "2026-12-28T00:05:09+00:00",
+      "as_of": "2026-12-28T02:11:22+00:00",
       "source": {
         "name": "CoinGecko",
         "url": "https://www.coingecko.com/en/coins/bitcoin"
@@ -289,152 +289,78 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-markets-reopen-after-break-2026-12-25",
-          "headline": "Indian markets reopen today after a three-day Christmas break",
-          "summary": "NSE and BSE reopen on Monday after staying shut from Friday to Sunday. On Thursday, the last session, the Sensex fell 786 points to 82,179 and the Nifty 246 points to 25,280, nearly 1%. Analysts watch Nifty support near 25,200 and the rupee near 93 per dollar.",
-          "why_it_matters": "Traders get their first chance to react to the weekend's chip-bill and Gulf news.",
-          "importance": 3,
+          "why_it_matters": "Weak Asian cues and chip-curb worries could weigh on the Nifty's first session since Thursday's near-1% fall.",
           "lead": false,
           "verified": true,
-          "note": "Support level from NationPress's analyst round-up.",
-          "published_at": "2026-12-25T16:12:00+05:30",
+          "note": "Update to the reopening story: adds Monday's Asian open. Asia figures from CNBC, checked against Yahoo Finance quotes.",
           "tags": [
-            "Sensex",
+            "Asia",
             "Nifty",
             "Markets"
           ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Most Asian markets opened lower, a soft cue for India's open."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "mixed",
+              "why": "New US chip export curbs keep tech stocks across Asia under watch."
+            }
+          ],
+          "id": "indian-asia-slips-markets-reopen-2026-12-28",
+          "headline": "Asian shares slip as Indian markets reopen after the Christmas break",
+          "summary": "Asian markets opened the year's last trading week lower: South Korea's Kospi fell about 1.2%, Hong Kong's Hang Seng about 0.7% and Japan's Nikkei about 0.4%. US stock futures were slightly lower after Trump said he would let the China chip export bill become law unsigned. This is the backdrop as NSE and BSE reopen today.",
+          "importance": 4,
+          "published_at": "2026-12-28T09:00:00+09:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EKS11"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Trade",
+            "FTA",
+            "MSME"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "indian-fta-exporter-outreach-2026-12-28",
+          "headline": "Centre plans month-long drive to help exporters use India's trade deals",
+          "summary": "The government plans a nationwide campaign from January 5 to February 5 to teach exporters, mainly small firms, how to use India's free trade agreements. Workshops in hubs like Tiruppur, Bhadohi and Ludhiana will explain tariff cuts, rules of origin and customs rules.",
+          "importance": 2,
+          "published_at": "2026-12-28T06:42:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/equity-markets-to-open-on-monday-following-three-day-break/"
-            },
-            {
-              "name": "NationPress",
-              "url": "https://www.nationpress.com/business/nifty-eyes-yields-rupee-in-2026-finale"
+              "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/"
             }
-          ],
-          "image": null,
-          "impact": []
+          ]
         }
       ]
     },
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "id": "us-chip-export-bill-law-2026-12-27",
-          "headline": "Trump lets China chip export bill become law unsigned; US stock futures dip",
-          "summary": "Trump said on Sunday he will not sign the Export Controls Modernization Act, which Congress passed unanimously, but will let it become law. It tightens curbs on AI chip and chip-tool sales to China and makes exporters track where advanced chips end up. He said China's planned big farm purchases are now off. S&P 500 futures fell 0.3% and Nasdaq 100 futures 0.4% on Sunday evening.",
-          "why_it_matters": "It reopens a US-China tech fight days after a trade truce was extended, and Beijing has vowed countermeasures, which hits chip stocks and global risk mood.",
-          "importance": 5,
-          "lead": true,
-          "verified": true,
-          "note": "Trump's claim that China's farm purchases are 'DEAD' is his own; Beijing has not announced any cancellation.",
-          "published_at": "2026-12-27T17:03:00-05:00",
-          "tags": [
-            "US-China",
-            "Chips",
-            "Export controls",
-            "Trump",
-            "Futures"
-          ],
-          "sources": [
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-            },
-            {
-              "name": "Bloomberg (via SWI swissinfo.ch)",
-              "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-            }
-          ],
-          "image": {
-            "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/97cf88b3-a070-4c3f-a155-113f2f54dacc/thumbnail/1200x630/be95b40bca5e6bfa19debe29ab16fce4/gettyimages-2310719563.jpg",
-            "credit": "Getty Images via CBS News",
-            "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
-            "alt": "Donald Trump speaking at a table in front of a US flag"
-          },
-          "impact": [
-            {
-              "on": "us_stocks",
-              "detail": "Chips",
-              "level": "high",
-              "dir": "down",
-              "why": "New curbs limit chip and chip-tool sales to China, a big market for US chipmakers."
-            },
-            {
-              "on": "index",
-              "detail": "NASDAQ 100",
-              "level": "medium",
-              "dir": "down",
-              "why": "Chip stocks weigh heavily on the tech index; futures fell 0.4% on Sunday."
-            },
-            {
-              "on": "index",
-              "detail": "US FUTURES",
-              "level": "medium",
-              "dir": "down",
-              "why": "S&P 500 futures slipped 0.3% as investors priced in US-China friction."
-            }
-          ]
-        },
-        {
-          "id": "us-fed-minutes-hike-bets-2026-12-27",
-          "headline": "Fed minutes due Wednesday with 10-year yield above 5% and a January hike priced",
-          "summary": "The Fed publishes the minutes of its December meeting on Wednesday at 2 pm ET (00:30 IST Thursday). Traders are betting on another rate rise next month, Bloomberg says, and the 10-year Treasury yield is holding just above 5%, near 5.02% on Sunday.",
-          "why_it_matters": "A hawkish read would firm the dollar and keep pressure on the rupee and foreign flows into India.",
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": "Yield from Investing.com quotes; hike bets from Bloomberg; release time from the Forex Factory calendar.",
-          "published_at": "2026-12-27T18:32:00-05:00",
-          "tags": [
-            "Fed",
-            "Rates",
-            "Treasuries",
-            "Dollar"
-          ],
-          "sources": [
-            {
-              "name": "Bloomberg (via SWI swissinfo.ch)",
-              "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-            },
-            {
-              "name": "Forex Factory",
-              "url": "https://www.forexfactory.com/calendar"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "rates",
-              "level": "medium",
-              "dir": "up",
-              "why": "Markets expect the Fed to raise rates again in January."
-            },
-            {
-              "on": "index",
-              "detail": "DXY",
-              "level": "low",
-              "dir": "up",
-              "why": "Higher US rates support the dollar."
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
@@ -446,119 +372,14 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-gulf-tanker-attacks-2026-12-26",
-          "headline": "Tanker hit off Saudi Jubail and Houthis strike Jeddah grid as oil trading resumes",
-          "summary": "UKMTO says a projectile hit a tanker's engine room about 69 nautical miles northeast of Jubail late on Saturday, starting a fire; the crew is safe. It was the second such hit there in two days. On Sunday the Saudi-led coalition said the Houthis hit a transformer at a Jeddah power station. Iran's navy and Revolutionary Guards say four more tankers hit mines or were struck near Hormuz. Brent last settled at $90.80 on Thursday.",
-          "why_it_matters": "Attacks inside the Gulf keep a war premium on crude, and India imports most of its oil.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Jubail hits per UKMTO (The New Arab, TASS); Jeddah per the coalition (Al Jazeera, Anadolu). Iran's mine claims are its own and not independently confirmed; the US has called such claims false.",
-          "published_at": "2026-12-26T22:45:00+00:00",
-          "tags": [
-            "Oil",
-            "Brent",
-            "Gulf",
-            "Houthis",
-            "Iran"
-          ],
-          "sources": [
-            {
-              "name": "The New Arab",
-              "url": "https://newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia"
-            },
-            {
-              "name": "TASS",
-              "url": "https://tass.com/world/2241631"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
-            },
-            {
-              "name": "Anadolu Agency",
-              "url": "https://www.aa.com.tr/en/middle-east/houthis-attack-power-transmission-station-in-jeddah-saudi-led-coalition/4172532"
-            },
-            {
-              "name": "HDFC Sky",
-              "url": "https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher"
-            },
-            {
-              "name": "The Tribune",
-              "url": "https://www.tribuneindia.com/news/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "up",
-              "why": "Fresh tanker and grid attacks keep a supply-risk premium on Gulf crude.",
-              "companies": [
-                {
-                  "symbol": "BPCL",
-                  "name": "BPCL",
-                  "level": "high",
-                  "dir": "down",
-                  "why": "Refines imported crude and sells fuel at held prices; OMCs lost ₹88,153 crore on fuel in Apr-Nov.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "IOC",
-                  "name": "Indian Oil",
-                  "level": "high",
-                  "dir": "down",
-                  "why": "Same: India's largest refiner and fuel retailer, with pump prices unchanged.",
-                  "basis": "exposure"
-                },
-                {
-                  "symbol": "ONGC",
-                  "name": "ONGC",
-                  "level": "medium",
-                  "dir": "up",
-                  "why": "Produces and sells crude, so it earns more per barrel when oil stays high.",
-                  "basis": "exposure"
-                }
-              ]
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "Dearer oil raises India's import bill and refiners' dollar demand."
-            }
-          ]
-        },
-        {
-          "id": "commodities-bitcoin-below-50000-2026-12-28",
-          "headline": "Bitcoin eases to about $49,200, still just short of $50,000",
-          "summary": "Bitcoin traded near $49,170 early Monday, about 0.2% lower over 24 hours, after spending the weekend just under $50,000. It is still up about 7% over the past week; its weekly high was about $50,680 on Christmas Day. Ether was near $1,571.",
           "why_it_matters": null,
-          "importance": 2,
           "lead": false,
           "verified": true,
-          "note": null,
-          "published_at": "2026-12-28T00:05:09+00:00",
+          "note": "Update: Bitcoin fell further since the Weekend Special. Prices from CoinGecko and Yahoo Finance.",
           "tags": [
             "Bitcoin",
-            "Crypto"
-          ],
-          "sources": [
-            {
-              "name": "CoinGecko",
-              "url": "https://www.coingecko.com/en/coins/bitcoin"
-            },
-            {
-              "name": "Bloomberg (via SWI swissinfo.ch)",
-              "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-            },
-            {
-              "name": "The Company Chronicle",
-              "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
-            }
+            "Crypto",
+            "Gold"
           ],
           "image": null,
           "impact": [
@@ -566,8 +387,23 @@
               "on": "crypto",
               "detail": "Bitcoin",
               "level": "low",
-              "dir": "mixed",
-              "why": "Holding just below $50,000 in thin holiday trade."
+              "dir": "down",
+              "why": "Selling continued in thin holiday trade."
+            }
+          ],
+          "id": "commodities-bitcoin-below-50000-2026-12-28",
+          "headline": "Bitcoin slides further to about $48,700 as risk mood stays weak",
+          "summary": "Bitcoin fell about 1% in 24 hours to near $48,700, down from about $49,200 in the Weekend Special. Gold and silver also eased in early Asian trade, and Brent was a little lower near $88.",
+          "importance": 2,
+          "published_at": "2026-12-28T07:41:00+05:30",
+          "sources": [
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
             }
           ]
         }
@@ -578,407 +414,157 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-iraq-kataib-hezbollah-standoff-2026-12-26",
-          "headline": "Iraq puts forces on top alert; militia's US embassy deadline passes quietly",
-          "summary": "What's new: Iraq put its armed forces on maximum combat readiness and sent security units across Baghdad after Kataib Hezbollah told residents to keep away from the US embassy. The 6pm deadline passed without incident. The group still gives depositors of a bank and staff of firms it links to PM Ali al-Zaidi three days to withdraw or quit, and it claimed a drone attack on a US base in Kuwait.",
-          "why_it_matters": "A clash between Iraq's government and an Iran-backed militia would add risk to Iraqi oil, a major supply for India.",
-          "importance": 4,
-          "lead": false,
+          "why_it_matters": "Her return could trigger a standoff on India's border and strain India-Bangladesh ties.",
+          "lead": true,
           "verified": true,
-          "note": "The Kuwait drone attack is Kataib Hezbollah's own claim and not independently confirmed.",
-          "published_at": "2026-12-27T00:00:00+03:00",
+          "note": "Update: a police officer killed, arrest warning and West Bengal security pledge are new. Casualty details are police statements.",
           "tags": [
-            "Iraq",
-            "Kataib Hezbollah",
-            "US embassy",
-            "Oil"
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India"
           ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+            "credit": "Dibyangshu Sarkar/AFP",
+            "alt": "A man carries a large welcome poster of Sheikh Hasina near the Benapole border crossing at night"
+          },
+          "impact": [],
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Deadly riots in Bangladesh as Hasina plans to cross back from India today",
+          "summary": "A police officer was shot dead in Jessore and another badly hurt in Chittagong as Awami League supporters clashed with police on Sunday, police told AFP. Bangladesh's chief prosecutor says Hasina will be arrested if she crosses at Benapole today. West Bengal's chief minister promised her full security up to the border.",
+          "importance": 5,
+          "published_at": "2026-12-27T23:30:00+00:00",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
+              "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
             },
             {
-              "name": "The Defense Post",
-              "url": "https://thedefensepost.com/2026/12/27/iraq-raises-forces-to-highest-alert-over-kataib-hezbollah-threats/"
-            }
-          ],
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25629faa82-1797612191.jpg?resize=1920%2C1440",
-            "credit": "AFP via Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
-            "alt": "Iraqi officials and uniformed security commanders talking outdoors"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "level": "low",
-              "dir": "up",
-              "why": "Unrest in Iraq adds risk to supply from a major Gulf producer."
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/violence-escalates-in-bangladesh-ahead-of-sheikh-hasinas-proposed-return/"
             }
           ]
         },
         {
-          "id": "world-serbia-saicic-wins-presidency-2026-12-27",
-          "headline": "Student-backed professor Radomir Saicic wins Serbia's presidential vote",
-          "summary": "Chemistry professor Radomir Saicic, backed by Serbia's student movement, won Sunday's election by a landslide, with preliminary counts giving him over 80% and enough to avoid a run-off. Ivica Dacic was second with about 9 to 10%. Turnout was low at about 33%, and official results are still due.",
           "why_it_matters": null,
-          "importance": 3,
           "lead": false,
-          "verified": true,
-          "note": "Preliminary figures differ: about 82% (Xinhua) to 86.6% (the students' own count, France 24).",
-          "published_at": "2026-12-27T22:07:00+01:00",
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP).",
           "tags": [
-            "Serbia",
-            "Election"
-          ],
-          "sources": [
-            {
-              "name": "France 24",
-              "url": "https://www.france24.com/en/live-news/20261227-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
-            },
-            {
-              "name": "Xinhua",
-              "url": "https://english.news.cn/20261228/d5e9abbdcc9f47558740ae84d5af152c/c.html"
-            }
+            "Malaysia",
+            "Politics"
           ],
           "image": null,
-          "impact": []
+          "impact": [],
+          "id": "world-malaysia-bn-stays-in-government-2026-12-28",
+          "headline": "Malaysia's Barisan Nasional obeys king and stays in Anwar's government",
+          "summary": "Barisan Nasional leader Ahmad Zahid Hamidi says its ministers will stay in office after a royal order, days after the coalition said it would quit. Zahid says elections could come by June 2027; PM Anwar Ibrahim meets the king today.",
+          "importance": 3,
+          "published_at": "2026-12-28T00:52:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera live blog. Cause of the blasts not yet clear.",
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Iran"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "More fighting in the region adds to supply worries."
+            }
+          ],
+          "id": "world-beirut-explosions-2026-12-28",
+          "headline": "Three explosions hit Beirut a day after Israel killed a Hezbollah commander",
+          "summary": "Three blasts struck Beirut's Hay Madi area amid Hezbollah protests against a government crackdown, a day after Israeli forces killed Hezbollah commander Mohammad Ali Sharaf. Iran also unveiled a $38bn budget, saying almost 13% goes to defence.",
+          "importance": 3,
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP and AP).",
+          "tags": [
+            "Nigeria"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-nigeria-third-stampede-2026-12-28",
+          "headline": "Third Christmas stampede in two days kills 12 in Nigeria",
+          "summary": "At least 12 people died in a crush in Ebonyi State as crowds gathered to greet a returning local figure, police said. Stampedes in Bauchi and southern Nigeria killed at least 20 and 19 people earlier.",
+          "importance": 2,
+          "published_at": "2026-12-28T01:29:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
+            }
+          ]
         }
       ]
     },
     {
       "id": "built",
       "title": "Built This Week",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "tags": [
+            "Space",
+            "Rockets"
+          ],
+          "image": {
+            "url": "https://spacenews.com/wp-content/uploads/2026/12/electron-20261227.jpeg",
+            "source_url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/",
+            "credit": "Rocket Lab",
+            "alt": "Rocket Lab's Electron rocket lifting off at night"
+          },
+          "impact": [],
+          "id": "built-rocket-lab-record-2026-12-27",
+          "headline": "Rocket Lab ends 2026 with a record 26th Electron launch, all successful",
+          "summary": "Rocket Lab launched an Earth observation satellite for a confidential customer from New Zealand, its 26th Electron mission of the year and 105th overall. Every 2026 mission succeeded; the company plans to debut its reusable Neutron rocket next.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Rocket Lab (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html"
+            },
+            {
+              "name": "SpaceNews",
+              "url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "weekend_special": {
-    "title": "Weekend: Fri to Sun",
-    "stories": [
-      {
-        "rank": 1,
-        "id": "us-chip-export-bill-law-2026-12-27",
-        "headline": "Trump lets China chip curbs become law; Beijing vows countermeasures",
-        "summary": "On Sunday Trump said he won't sign the Export Controls Modernization Act but will let it become law, reversing a Christmas Eve promise to sign it. It curbs AI chip and chip-tool sales to China, forces exporters to track advanced chips and raises penalties. China has vowed countermeasures, and Trump said China's planned big US farm purchases are now off. S&P 500 futures fell 0.3% to about 7,475 and Nasdaq 100 futures 0.4% on Sunday evening; Chinese and Japanese stocks had fallen about 0.7% on Friday.",
-        "why_it_matters": "A fresh US-China tech clash days after the trade truce was extended raises the risk of Chinese retaliation, such as rare earth curbs. That hurts chip stocks first and dents global risk appetite in a thin holiday week.",
-        "importance": 5,
-        "lead": false,
-        "verified": true,
-        "note": "Trump's claim that China's farm purchases are 'DEAD' is his own; Beijing has not announced any cancellation.",
-        "published_at": "2026-12-27T17:03:00-05:00",
-        "tags": [
-          "US-China",
-          "Chips",
-          "Export controls",
-          "Trump",
-          "Futures"
-        ],
-        "sources": [
-          {
-            "name": "NBC News",
-            "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-          },
-          {
-            "name": "CBS News",
-            "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
-          },
-          {
-            "name": "Investing.com",
-            "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-          },
-          {
-            "name": "Bloomberg (via SWI swissinfo.ch)",
-            "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-          },
-          {
-            "name": "All India Radio",
-            "url": "https://newsonair.gov.in/asian-markets-end-on-positive-note-european-indices-show-upward-trends/"
-          }
-        ],
-        "image": null,
-        "impact": [
-          {
-            "on": "us_stocks",
-            "detail": "Chips",
-            "level": "high",
-            "dir": "down",
-            "why": "New curbs limit chip and chip-tool sales to China, a big market for US chipmakers."
-          },
-          {
-            "on": "index",
-            "detail": "NASDAQ 100",
-            "level": "medium",
-            "dir": "down",
-            "why": "Chip stocks weigh heavily on the tech index; futures fell 0.4% on Sunday."
-          },
-          {
-            "on": "index",
-            "detail": "US FUTURES",
-            "level": "medium",
-            "dir": "down",
-            "why": "S&P 500 futures slipped 0.3% as investors priced in US-China friction."
-          },
-          {
-            "on": "index",
-            "detail": "NIFTY IT",
-            "level": "low",
-            "dir": "down",
-            "why": "Indian IT tends to follow US tech mood, which the chip fight sours."
-          }
-        ],
-        "monday_effect": "NIFTY 50 could open a little soft on weak US futures and Asian chip names, after Thursday's 1% fall to 25,280. NIFTY IT may lag with US tech. Direct hit to Indian firms is small, since India makes few advanced chips. USD/INR likely steady to slightly weaker near 93. Moderate confidence: holiday volumes are thin.",
-        "watch_next": "China's actual countermeasures (rare earth curbs would deepen the sell-off); Nasdaq's Monday close; whether Beijing confirms or denies dropping farm purchases."
-      },
-      {
-        "rank": 2,
-        "id": "commodities-gulf-tanker-attacks-2026-12-26",
-        "headline": "Gulf attacks keep oil near $90: tankers hit off Saudi coast, Jeddah grid struck",
-        "summary": "UKMTO says a projectile hit a tanker's engine room about 69 nautical miles northeast of Saudi Arabia's Jubail late on Saturday, a day after a similar hit nearby; crews are safe and no one has claimed them. On Sunday the Saudi-led coalition said the Houthis hit a transformer at a Jeddah power station and promised a firm response. Iran's navy and Revolutionary Guards say four tankers hit mines or were struck near Hormuz. Brent's February contract settled at $90.80 on Thursday; it reopened slightly lower early Monday and WTI was near $80.4.",
-        "why_it_matters": "Attacks are now hitting ships deep inside the Gulf and Saudi infrastructure, not just Hormuz, so the war premium in crude is unlikely to fade fast. For India, high crude means pressure on the rupee, fuel retailers' margins and inflation.",
-        "importance": 4,
-        "lead": false,
-        "verified": true,
-        "note": "Jubail hits per UKMTO (The New Arab, TASS); Jeddah per the coalition (Al Jazeera, Anadolu). Iran's mine claims are its own and not independently confirmed; the US has called such claims false.",
-        "published_at": "2026-12-26T22:45:00+00:00",
-        "tags": [
-          "Oil",
-          "Brent",
-          "Gulf",
-          "Houthis",
-          "Iran"
-        ],
-        "sources": [
-          {
-            "name": "The New Arab",
-            "url": "https://newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia"
-          },
-          {
-            "name": "TASS",
-            "url": "https://tass.com/world/2241631"
-          },
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
-          },
-          {
-            "name": "Anadolu Agency",
-            "url": "https://www.aa.com.tr/en/middle-east/houthis-attack-power-transmission-station-in-jeddah-saudi-led-coalition/4172532"
-          },
-          {
-            "name": "HDFC Sky",
-            "url": "https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher"
-          },
-          {
-            "name": "Bloomberg (via SWI swissinfo.ch)",
-            "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-          },
-          {
-            "name": "The Tribune",
-            "url": "https://www.tribuneindia.com/news/world/two-more-tankers-catch-fire-after-hitting-naval-mines-near-strait-of-hormuz-irgc"
-          }
-        ],
-        "image": null,
-        "impact": [
-          {
-            "on": "oil",
-            "detail": "Brent",
-            "level": "medium",
-            "dir": "up",
-            "why": "Fresh tanker and grid attacks keep a supply-risk premium on Gulf crude.",
-            "companies": [
-              {
-                "symbol": "BPCL",
-                "name": "BPCL",
-                "level": "high",
-                "dir": "down",
-                "why": "Refines imported crude and sells fuel at held prices; OMCs lost ₹88,153 crore on fuel in Apr-Nov.",
-                "basis": "exposure"
-              },
-              {
-                "symbol": "IOC",
-                "name": "Indian Oil",
-                "level": "high",
-                "dir": "down",
-                "why": "Same: India's largest refiner and fuel retailer, with pump prices unchanged.",
-                "basis": "exposure"
-              },
-              {
-                "symbol": "ONGC",
-                "name": "ONGC",
-                "level": "medium",
-                "dir": "up",
-                "why": "Produces and sells crude, so it earns more per barrel when oil stays high.",
-                "basis": "exposure"
-              }
-            ]
-          },
-          {
-            "on": "index",
-            "detail": "USD/INR",
-            "level": "medium",
-            "dir": "up",
-            "why": "Dearer oil raises India's import bill and refiners' dollar demand."
-          },
-          {
-            "on": "index",
-            "detail": "NIFTY ENERGY",
-            "level": "low",
-            "dir": "mixed",
-            "why": "Producers gain from high crude while fuel retailers lose margin."
-          }
-        ],
-        "monday_effect": "With Brent holding near $90 rather than jumping, the hit is likely mild: BPCL and Indian Oil could stay under pressure and ONGC firm. The rupee, which closed at 92.94 on Thursday, may stay weak near 93. Fairly confident on direction, not size: a big new Gulf strike could move oil sharply either way.",
-        "watch_next": "Any claim or naming of the Jubail tankers; more Houthi strikes on Saudi energy sites; Brent's first settlement on Monday and the February contract's expiry on Wednesday."
-      },
-      {
-        "rank": 3,
-        "id": "us-fed-minutes-hike-bets-2026-12-27",
-        "headline": "Fed minutes Wednesday: US 10-year above 5% as traders bet on a January hike",
-        "summary": "The Fed releases minutes of its December meeting on Wednesday at 2 pm ET (00:30 IST Thursday). Traders are betting on another rate rise next month, Bloomberg says, and the 10-year Treasury yield is holding just above 5%, at about 5.02% in Sunday quotes. The dollar index is firm near 106.",
-        "why_it_matters": "US yields above 5% pull money toward the dollar and away from emerging markets like India. Hawkish minutes would confirm a January hike and add to pressure on the rupee and on FPI flows.",
-        "importance": 3,
-        "lead": false,
-        "verified": true,
-        "note": "Yield from Investing.com quotes; hike bets from Bloomberg; release time from the Forex Factory calendar.",
-        "published_at": "2026-12-27T18:32:00-05:00",
-        "tags": [
-          "Fed",
-          "Rates",
-          "Treasuries",
-          "Dollar"
-        ],
-        "sources": [
-          {
-            "name": "Bloomberg (via SWI swissinfo.ch)",
-            "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-          },
-          {
-            "name": "Investing.com",
-            "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-          },
-          {
-            "name": "Forex Factory",
-            "url": "https://www.forexfactory.com/calendar"
-          }
-        ],
-        "image": null,
-        "impact": [
-          {
-            "on": "rates",
-            "level": "medium",
-            "dir": "up",
-            "why": "Markets expect the Fed to raise rates again in January."
-          },
-          {
-            "on": "index",
-            "detail": "USD/INR",
-            "level": "medium",
-            "dir": "up",
-            "why": "High US yields and a firm dollar weigh on the rupee."
-          },
-          {
-            "on": "index",
-            "detail": "DXY",
-            "level": "low",
-            "dir": "up",
-            "why": "Higher US rates support the dollar."
-          }
-        ],
-        "monday_effect": "Little direct effect at Monday's open, as the minutes come Wednesday night. Until then high US yields likely keep USD/INR near 93 and rate-sensitive BANK NIFTY and NIFTY REALTY cautious. Fairly confident this stays a background drag this week.",
-        "watch_next": "The minutes' tone on a January hike; the 10-year yield holding above or slipping below 5%; US jobless claims on Thursday."
-      },
-      {
-        "rank": 4,
-        "id": "world-iraq-kataib-hezbollah-standoff-2026-12-26",
-        "headline": "Iraq on top alert as Iran-backed militia threatens US embassy and PM's businesses",
-        "summary": "Kataib Hezbollah told Baghdad residents to stay 250 metres from the US embassy from Saturday evening, and gave depositors of a bank and staff of firms it links to PM Ali al-Zaidi three days to pull out. Iraq put its forces on maximum combat readiness; the embassy deadline passed without incident on Sunday. The group also claimed a drone attack on a US base in Kuwait. Analysts told Al Jazeera recent tanker strikes off Basra halted Iraqi crude exports for two days.",
-        "why_it_matters": "Iraq is one of India's biggest crude suppliers. An open fight between Baghdad and an Iran-backed militia, or attacks on US sites, would add a fresh supply risk on top of the Gulf tanker attacks.",
-        "importance": 4,
-        "lead": false,
-        "verified": true,
-        "note": "The Kuwait drone attack is Kataib Hezbollah's own claim and not independently confirmed.",
-        "published_at": "2026-12-27T00:00:00+03:00",
-        "tags": [
-          "Iraq",
-          "Kataib Hezbollah",
-          "US embassy",
-          "Oil"
-        ],
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
-          },
-          {
-            "name": "The Defense Post",
-            "url": "https://thedefensepost.com/2026/12/27/iraq-raises-forces-to-highest-alert-over-kataib-hezbollah-threats/"
-          }
-        ],
-        "image": null,
-        "impact": [
-          {
-            "on": "oil",
-            "detail": "Brent",
-            "level": "low",
-            "dir": "up",
-            "why": "Unrest in Iraq adds risk to supply from a major Gulf producer."
-          },
-          {
-            "on": "index",
-            "detail": "USD/INR",
-            "level": "low",
-            "dir": "up",
-            "why": "Any oil spike from Iraq would raise India's import bill."
-          }
-        ],
-        "monday_effect": "Probably small at the open, since the deadline passed quietly. It mainly adds to the oil risk that could keep fuel retailers like BPCL and Indian Oil cautious and USD/INR firm. Low confidence: it matters only if violence breaks out.",
-        "watch_next": "Whether the three-day deadline on the PM-linked bank and firms (ending about Tuesday) brings violence; any attack on US sites; news on Iraq's Basra crude exports."
-      },
-      {
-        "rank": 5,
-        "id": "commodities-bitcoin-below-50000-2026-12-28",
-        "headline": "Bitcoin holds a 7% weekly gain but slips below $49,200 as risk mood cools",
-        "summary": "Bitcoin spent the weekend just under $50,000 and was near $49,170 early Monday, about 0.2% lower over 24 hours (Bloomberg had it 1.1% lower at about $49,100). It is still up about 7% over the past week after touching about $50,680 on Christmas Day. US spot bitcoin funds took in almost no new money over the holiday-shortened week.",
-        "why_it_matters": "Crypto is the only big market that traded through the long weekend, so it is an early read on risk mood. Its dip after the chip-bill news matches the softer US futures.",
-        "importance": 2,
-        "lead": false,
-        "verified": true,
-        "note": null,
-        "published_at": "2026-12-28T00:05:09+00:00",
-        "tags": [
-          "Bitcoin",
-          "Crypto"
-        ],
-        "sources": [
-          {
-            "name": "CoinGecko",
-            "url": "https://www.coingecko.com/en/coins/bitcoin"
-          },
-          {
-            "name": "Bloomberg (via SWI swissinfo.ch)",
-            "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
-          },
-          {
-            "name": "The Company Chronicle",
-            "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
-          }
-        ],
-        "image": null,
-        "impact": [
-          {
-            "on": "crypto",
-            "detail": "Bitcoin",
-            "level": "low",
-            "dir": "down",
-            "why": "Slipped with US futures after the chip bill news; ETF inflows are flat."
-          }
-        ],
-        "monday_effect": "No direct effect on Indian indices. It points to a slightly cautious global risk mood at the open, in line with softer US futures. Low confidence.",
-        "watch_next": "A clean break above $50,000 would signal risk appetite returning; a fall back toward $48,000 would confirm the cooling."
-      }
-    ]
-  },
+  "weekend_special": null,
   "forex_results": [],
   "week_ahead": [
     {
@@ -994,6 +580,14 @@
         },
         {
           "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        },
+        {
+          "text": "Malaysia PM Anwar Ibrahim meets the king",
+          "section": "world"
+        },
+        {
+          "text": "Malaysia PM Anwar Ibrahim meets the king",
           "section": "world"
         }
       ]

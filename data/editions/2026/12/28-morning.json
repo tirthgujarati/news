@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-28-morning",
+  "date": "2026-12-28",
+  "slot": "morning",
+  "title": "Monday Morning Edition",
+  "generated_at": "2026-12-28T07:42:52+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,280.40",
+      "change": "-0.96%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,179.20",
+      "change": "-0.95%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:30:00+05:30",
+      "source": {
+        "name": "The Week",
+        "url": "https://www.theweek.in/news/biz-tech/2026/12/24/nifty-sensex-crash-ahead-of-christmas-break-why-indian-it-stocks-have-been-bleeding.html"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,977.10",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,273.35",
+      "change": "-0.37%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,868.70",
+      "change": "-0.9%",
+      "dir": "down",
+      "as_of": "2026-12-24T15:41:08+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:41:06-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "28,003.51",
+      "change": "+0.50%",
+      "dir": "up",
+      "as_of": "2026-12-24T14:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:50:51-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%",
+      "dir": "up",
+      "as_of": "2026-12-24T13:22:02-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,468.00",
+      "change": "-0.35%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:58:54+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.03%",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-24T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "92.94",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2026-12-24T17:59:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/rupee-depreciates-by-6-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.42",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-27T03:30:05+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0693",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2026-12-28T02:08:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2773",
+      "change": "-0.18%",
+      "dir": "down",
+      "as_of": "2026-12-28T02:08:45+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.17",
+      "change": "+0.23%",
+      "dir": "up",
+      "as_of": "2026-12-28T02:09:09+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.24",
+      "change": "+0.17%",
+      "dir": "up",
+      "as_of": "2026-12-28T01:59:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.87bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,631.20",
+      "change": "-0.43%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:59:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.38",
+      "change": "-0.88%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:59:07+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "87.90",
+      "change": "-0.36%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:59:04+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.71",
+      "change": "-0.27%",
+      "dir": "down",
+      "as_of": "2026-12-28T01:59:03+00:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "48,677",
+      "change": "-1.03%",
+      "dir": "down",
+      "as_of": "2026-12-28T02:11:22+00:00",
+      "source": {
+        "name": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Weak Asian cues and chip-curb worries could weigh on the Nifty's first session since Thursday's near-1% fall.",
+          "lead": false,
+          "verified": true,
+          "note": "Update to the reopening story: adds Monday's Asian open. Asia figures from CNBC, checked against Yahoo Finance quotes.",
+          "tags": [
+            "Asia",
+            "Nifty",
+            "Markets"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Most Asian markets opened lower, a soft cue for India's open."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "mixed",
+              "why": "New US chip export curbs keep tech stocks across Asia under watch."
+            }
+          ],
+          "id": "indian-asia-slips-markets-reopen-2026-12-28",
+          "headline": "Asian shares slip as Indian markets reopen after the Christmas break",
+          "summary": "Asian markets opened the year's last trading week lower: South Korea's Kospi fell about 1.2%, Hong Kong's Hang Seng about 0.7% and Japan's Nikkei about 0.4%. US stock futures were slightly lower after Trump said he would let the China chip export bill become law unsigned. This is the backdrop as NSE and BSE reopen today.",
+          "importance": 4,
+          "published_at": "2026-12-28T09:00:00+09:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5EKS11"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "tags": [
+            "Trade",
+            "FTA",
+            "MSME"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "indian-fta-exporter-outreach-2026-12-28",
+          "headline": "Centre plans month-long drive to help exporters use India's trade deals",
+          "summary": "The government plans a nationwide campaign from January 5 to February 5 to teach exporters, mainly small firms, how to use India's free trade agreements. Workshops in hubs like Tiruppur, Bhadohi and Ludhiana will explain tariff cuts, rules of origin and customs rules.",
+          "importance": 2,
+          "published_at": "2026-12-28T06:42:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/centre-planning-nationwide-outreach-campaign-to-help-indian-exporters-tap-opportunities-under-on-ftas/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": "Update: Bitcoin fell further since the Weekend Special. Prices from CoinGecko and Yahoo Finance.",
+          "tags": [
+            "Bitcoin",
+            "Crypto",
+            "Gold"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "low",
+              "dir": "down",
+              "why": "Selling continued in thin holiday trade."
+            }
+          ],
+          "id": "commodities-bitcoin-below-50000-2026-12-28",
+          "headline": "Bitcoin slides further to about $48,700 as risk mood stays weak",
+          "summary": "Bitcoin fell about 1% in 24 hours to near $48,700, down from about $49,200 in the Weekend Special. Gold and silver also eased in early Asian trade, and Brent was a little lower near $88.",
+          "importance": 2,
+          "published_at": "2026-12-28T07:41:00+05:30",
+          "sources": [
+            {
+              "name": "CoinGecko",
+              "url": "https://www.coingecko.com/en/coins/bitcoin"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Her return could trigger a standoff on India's border and strain India-Bangladesh ties.",
+          "lead": true,
+          "verified": true,
+          "note": "Update: a police officer killed, arrest warning and West Bengal security pledge are new. Casualty details are police statements.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "India"
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440",
+            "source_url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+            "credit": "Dibyangshu Sarkar/AFP",
+            "alt": "A man carries a large welcome poster of Sheikh Hasina near the Benapole border crossing at night"
+          },
+          "impact": [],
+          "id": "world-bangladesh-hasina-return-alert-2026-12-25",
+          "headline": "Deadly riots in Bangladesh as Hasina plans to cross back from India today",
+          "summary": "A police officer was shot dead in Jessore and another badly hurt in Chittagong as Awami League supporters clashed with police on Sunday, police told AFP. Bangladesh's chief prosecutor says Hasina will be arrested if she crosses at Benapole today. West Bengal's chief minister promised her full security up to the border.",
+          "importance": 5,
+          "published_at": "2026-12-27T23:30:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/violence-escalates-in-bangladesh-ahead-of-sheikh-hasinas-proposed-return/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP).",
+          "tags": [
+            "Malaysia",
+            "Politics"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-malaysia-bn-stays-in-government-2026-12-28",
+          "headline": "Malaysia's Barisan Nasional obeys king and stays in Anwar's government",
+          "summary": "Barisan Nasional leader Ahmad Zahid Hamidi says its ministers will stay in office after a royal order, days after the coalition said it would quit. Zahid says elections could come by June 2027; PM Anwar Ibrahim meets the king today.",
+          "importance": 3,
+          "published_at": "2026-12-28T00:52:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera live blog. Cause of the blasts not yet clear.",
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Iran"
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "More fighting in the region adds to supply worries."
+            }
+          ],
+          "id": "world-beirut-explosions-2026-12-28",
+          "headline": "Three explosions hit Beirut a day after Israel killed a Hezbollah commander",
+          "summary": "Three blasts struck Beirut's Hay Madi area amid Hezbollah protests against a government crackdown, a day after Israeli forces killed Hezbollah commander Mohammad Ali Sharaf. Iran also unveiled a $38bn budget, saying almost 13% goes to defence.",
+          "importance": 3,
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera (with AFP and AP).",
+          "tags": [
+            "Nigeria"
+          ],
+          "image": null,
+          "impact": [],
+          "id": "world-nigeria-third-stampede-2026-12-28",
+          "headline": "Third Christmas stampede in two days kills 12 in Nigeria",
+          "summary": "At least 12 people died in a crush in Ebonyi State as crowds gathered to greet a returning local figure, police said. Stampedes in Bauchi and southern Nigeria killed at least 20 and 19 people earlier.",
+          "importance": 2,
+          "published_at": "2026-12-28T01:29:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "tags": [
+            "Space",
+            "Rockets"
+          ],
+          "image": {
+            "url": "https://spacenews.com/wp-content/uploads/2026/12/electron-20261227.jpeg",
+            "source_url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/",
+            "credit": "Rocket Lab",
+            "alt": "Rocket Lab's Electron rocket lifting off at night"
+          },
+          "impact": [],
+          "id": "built-rocket-lab-record-2026-12-27",
+          "headline": "Rocket Lab ends 2026 with a record 26th Electron launch, all successful",
+          "summary": "Rocket Lab launched an Earth observation satellite for a confidential customer from New Zealand, its 26th Electron mission of the year and 105th overall. Every 2026 mission succeeded; the company plans to debut its reusable Neutron rocket next.",
+          "importance": 3,
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Rocket Lab (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html"
+            },
+            {
+              "name": "SpaceNews",
+              "url": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "text": "Indian and US markets reopen after the Christmas break",
+          "section": "indian"
+        },
+        {
+          "text": "Lok Sabha takes up key bills; BJP whip asks all its MPs to attend",
+          "section": "indian"
+        },
+        {
+          "text": "Awami League says Sheikh Hasina returns to Bangladesh via Benapole",
+          "section": "world"
+        },
+        {
+          "text": "Malaysia PM Anwar Ibrahim meets the king",
+          "section": "world"
+        },
+        {
+          "text": "Malaysia PM Anwar Ibrahim meets the king",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "events": [
+        {
+          "text": "Rajya Sabha takes up key bills; BJP whip asks its MPs to attend",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        },
+        {
+          "text": "February Brent contract expires; US EIA crude stocks (9 PM IST)",
+          "section": "commodities"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "China official manufacturing and services PMIs (7 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "US weekly jobless claims (7 PM IST)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "text": "US China chip export bill due to become law without Trump's signature",
+          "section": "us"
+        },
+        {
+          "text": "US and most global markets closed for New Year's Day",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}
