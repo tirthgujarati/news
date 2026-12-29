@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-29-midday",
+  "date": "2026-12-29",
+  "slot": "midday",
+  "title": "Tuesday Midday Edition",
+  "generated_at": "2026-12-29T13:42:51+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,188.05",
+      "change": "-0.80%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:41:59+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "81,989.07",
+      "change": "-0.64%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:27:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,728.15",
+      "change": "-1.05%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:42:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,190.00",
+      "change": "-0.69%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:42:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,811.65",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:42:01+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,418.97",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-29T03:06:52+05:30",
+      "source": {
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,924.63",
+      "change": "-0.28%",
+      "dir": "down",
+      "as_of": "2026-12-29T03:45:59+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "50,481.92",
+      "change": "-0.11%",
+      "dir": "down",
+      "as_of": "2026-12-29T03:06:55+05:30",
+      "source": {
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,692.19",
+      "change": "-0.34%",
+      "dir": "down",
+      "as_of": "2026-12-29T03:02:02+05:30",
+      "source": {
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,482.50",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:32:01+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.04%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-29T01:29:53+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.61",
+      "change": "+0.03%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:41:53+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.89",
+      "change": "+0.48%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:41:53+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0675",
+      "change": "-0.22%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:41:43+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2782",
+      "change": "-0.03%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:41:43+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.64",
+      "change": "+0.45%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:42:02+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/USDJPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "106.49",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:32:01+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.87bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,625.70",
+      "change": "+0.63%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:32:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.66",
+      "change": "+2.68%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:32:01+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.32",
+      "change": "+0.19%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:24:46+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZG27.NYM"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.47",
+      "change": "+0.73%",
+      "dir": "up",
+      "as_of": "2026-12-29T13:32:02+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "48,387",
+      "change": "-1.18%",
+      "dir": "down",
+      "as_of": "2026-12-29T13:42:02+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-markets-slide-expiry-2026-12-29",
+          "headline": "Sensex and Nifty slide about 0.7% by midday as banks and BEL drag on expiry day",
+          "summary": "Both indices opened flat and turned briefly higher, then selling built through the session. By 1:42 pm the Nifty was at 25,188 (-0.8%) and the Sensex near 81,989 (-0.6%); Bank Nifty fell 1.05%, the PSU Bank index about 2% and Nifty IT 1%. HDFC Bank and Bharat Electronics were the biggest drags, on the last monthly F&O expiry of 2026. Foreign investors had bought a net Rs 1,298 crore of shares on Monday.",
+          "why_it_matters": "The slide wipes out Monday's gain and leaves Indian stocks on course for their first yearly fall in 11 years.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": "Midday levels from Yahoo Finance index data, matching Goodreturns' 12:57 pm report (Nifty 25,222, -0.66%). Early-trade figures from PTI via DD News.",
+          "published_at": "2026-12-29T12:57:00+05:30",
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Banks",
+            "F&O expiry"
+          ],
+          "sources": [
+            {
+              "name": "DD News (PTI)",
+              "url": "https://ddnews.gov.in/en/stock-markets-rebound-after-falling-in-early-trade/"
+            },
+            {
+              "name": "Goodreturns",
+              "url": "https://www.goodreturns.in/news/stock-market-today-sensex-down-nifty-drops-0-66-as-hdfc-bank-bel-drag-market-5-reasons-behind-fall-1556955.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Selling deepened after noon, taking the Nifty about 0.8% lower.",
+              "companies": [
+                {
+                  "symbol": "HDFCBANK",
+                  "name": "HDFC Bank",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 1.2%, the biggest drag on the Nifty.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "BEL",
+                  "name": "BEL",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Fell about 3%, the second-biggest drag.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "PSU BANK",
+              "level": "medium",
+              "dir": "down",
+              "why": "Government-owned lenders fell about 2%, the weakest sector.",
+              "companies": [
+                {
+                  "symbol": "SBIN",
+                  "name": "SBI",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Among the main drags on the index, per Goodreturns.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "down",
+              "why": "IT stocks fell about 1%, with Infosys among early losers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-93-6-2026-12-29",
+          "headline": "Rupee stays weak near 93.6 per dollar, close to a six-week low",
+          "summary": "The rupee opened at 93.55, slipped to 93.72 and was at 93.63 in early trade, after Monday's 57-paise fall to 93.58. It was near 93.61 at 1:42 pm. Dealers cite a firm dollar, high crude prices, thin year-end trade and month-end dollar buying by oil companies.",
+          "why_it_matters": "A weaker rupee makes India's oil imports dearer just as crude stays near $90.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Monday's close was reported as 93.51 (provisional) on Monday and 93.58 in PTI's Tuesday report; we use 93.58.",
+          "published_at": "2026-12-29T00:00:00+05:30",
+          "tags": [
+            "Rupee",
+            "Dollar",
+            "Crude"
+          ],
+          "sources": [
+            {
+              "name": "PTI (via The Pioneer)",
+              "url": "https://dailypioneer.com/business/rupee-falls-5-paise-93-63-against-us-dollar-early-trade"
+            },
+            {
+              "name": "Deccan Herald (PTI)",
+              "url": "https://www.deccanherald.com/business/markets/rupee-falls-5-paise-amid-rising-crude-prices-us-attack-on-cuba-4270854"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Dollar demand from importers and high crude keep pressure on the rupee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-qatar-lng-carrier-hit-2026-12-29",
+          "headline": "Nakilat says Qatari LNG carrier Bu Samra was hit by unidentified objects in Hormuz",
+          "summary": "Qatar's gas shipping firm Nakilat says its carrier Bu Samra was struck by several unidentified objects while crossing the Strait of Hormuz on Monday; no crew were hurt. It is the fourth attack on a Qatari gas carrier this month. Iran separately says more ships are on fire in the strait. Brent's February contract was little changed near $90.3 by early afternoon in India after rising above $91 earlier.",
+          "why_it_matters": "Repeated hits on Gulf gas and oil ships keep a risk premium in crude and LNG prices that India imports.",
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera, citing Nakilat. Iran's claim of more burning ships is not independently confirmed.",
+          "published_at": "2026-12-29T00:00:00+03:00",
+          "tags": [
+            "Hormuz",
+            "LNG",
+            "Qatar",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            },
+            {
+              "name": "Al Jazeera (live blog)",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "More attacks near Hormuz add supply risk, though prices barely moved."
+            }
+          ]
+        },
+        {
+          "id": "commodities-silver-gold-rebound-2026-12-29",
+          "headline": "Silver jumps about 2.7% to $42.7 and gold edges up to $3,626",
+          "summary": "Silver futures rose about 2.7% to near $42.7 an ounce and gold futures 0.6% to about $3,626 by early afternoon in India, extending Monday's late recovery. On MCX, silver jumped over Rs 2,200 and gold gained about Rs 930 per 10 grams by noon.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-29T01:50:00-05:00",
+          "tags": [
+            "Silver",
+            "Gold",
+            "MCX"
+          ],
+          "sources": [
+            {
+              "name": "Kitco",
+              "url": "https://www.kitco.com/charts/silver"
+            },
+            {
+              "name": "Zee Business",
+              "url": "https://www.zeebiz.com/markets/commodities/news-mcx-gold-silver-outlook-today-december-29-grey-metal-jumps-over-rs-2200-yellow-gains-too-can-gains-sustain-407791"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/SI%3DF"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "up",
+              "why": "Silver rose nearly 3% in Asian and Indian hours."
+            },
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Gold edged up despite a slightly firmer dollar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-wang-yi-cuba-us-ties-2026-12-29",
+          "headline": "China's Wang Yi condemns US strike on Cuba but calls 2026 'historic' for US ties",
+          "summary": "In a year-end speech in Beijing, Foreign Minister Wang Yi said China opposes the US use of force against Cuba and backs Cuba's sovereignty. He also praised a landmark year in China-US relations, citing Trump-Xi meetings and a trade truce extended to July. He did not mention the new US AI chip export law that China has threatened to answer.",
+          "why_it_matters": "Beijing is criticising Washington on Cuba while protecting its trade truce, a sign it wants to avoid a new tariff fight.",
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "published_at": "2026-12-29T00:00:00+08:00",
+          "tags": [
+            "China",
+            "US",
+            "Cuba",
+            "Diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b333ec8-1798520520.jpg?resize=1200%2C900",
+            "credit": "Tingshu Wang/Reuters",
+            "source_url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
+            "alt": "Chinese Foreign Minister Wang Yi speaks at a podium in Beijing"
+          },
+          "impact": []
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "text": "India November fiscal deficit data",
+          "section": "indian"
+        },
+        {
+          "text": "Parliament's Winter Session ends",
+          "section": "indian"
+        },
+        {
+          "text": "February Brent contract expires; US EIA crude stocks (9 PM IST)",
+          "section": "commodities"
+        },
+        {
+          "text": "US Fed releases FOMC meeting minutes (00:30 IST Dec 31)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "text": "China official manufacturing and services PMIs (7 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "Second 48-hour Russia-Ukraine holiday ceasefire starts (2:31 AM IST)",
+          "section": "world"
+        },
+        {
+          "text": "US weekly jobless claims (7 PM IST)",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "text": "US China chip export bill due to become law without Trump's signature",
+          "section": "us"
+        },
+        {
+          "text": "US and most global markets closed for New Year's Day",
+          "section": "us"
+        }
+      ]
+    }
+  ]
+}
