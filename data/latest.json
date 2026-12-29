@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-28-evening",
-  "date": "2026-12-28",
-  "slot": "evening",
-  "title": "Monday Evening Edition",
-  "generated_at": "2026-12-28T20:41:58+05:30",
+  "edition_id": "2026-12-29-morning",
+  "date": "2026-12-29",
+  "slot": "morning",
+  "title": "Tuesday Morning Edition",
+  "generated_at": "2026-12-29T07:41:59+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -69,22 +69,22 @@
     {
       "id": "spx",
       "label": "S&P 500",
-      "value": "7,392.39",
-      "change": "-0.52%",
+      "value": "7,418.97",
+      "change": "-0.16%",
       "dir": "down",
-      "as_of": "2026-12-28T20:38:11+05:30",
+      "as_of": "2026-12-29T03:06:52+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
       }
     },
     {
       "id": "nasdaq",
       "label": "Nasdaq 100",
-      "value": "27,765.42",
-      "change": "-0.85%",
+      "value": "27,924.63",
+      "change": "-0.28%",
       "dir": "down",
-      "as_of": "2026-12-28T20:38:06+05:30",
+      "as_of": "2026-12-29T03:45:59+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENDX"
@@ -93,34 +93,46 @@
     {
       "id": "dow",
       "label": "Dow Jones",
-      "value": "50,371.46",
-      "change": "-0.33%",
+      "value": "50,481.92",
+      "change": "-0.11%",
       "dir": "down",
-      "as_of": "2026-12-28T20:38:11+05:30",
+      "as_of": "2026-12-29T03:06:55+05:30",
       "source": {
-        "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5EDJI"
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
       }
     },
     {
       "id": "russell",
       "label": "Russell 2000",
-      "value": "2,695.11",
-      "change": "-0.23%",
+      "value": "2,692.19",
+      "change": "-0.34%",
       "dir": "down",
-      "as_of": "2026-12-28T20:23:10+05:30",
+      "as_of": "2026-12-29T03:02:02+05:30",
+      "source": {
+        "name": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
+      }
+    },
+    {
+      "id": "us_fut",
+      "label": "S&P 500 futures",
+      "value": "7,475.50",
+      "change": "-0.06%",
+      "dir": "down",
+      "as_of": "2026-12-29T07:26:13+05:30",
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/%5ERUT"
+        "url": "https://finance.yahoo.com/quote/ES%3DF"
       }
     },
     {
       "id": "us10y",
       "label": "US 10Y yield",
-      "value": "5.03%",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-28T20:23:03+05:30",
+      "value": "5.04%",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2026-12-29T01:29:53+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -153,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0671",
-      "change": "-0.31%",
+      "value": "1.0679",
+      "change": "-0.18%",
       "dir": "down",
-      "as_of": "2026-12-28T20:37:42+05:30",
+      "as_of": "2026-12-29T07:35:45+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -165,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2776",
-      "change": "-0.16%",
-      "dir": "down",
-      "as_of": "2026-12-28T20:37:42+05:30",
+      "value": "1.2785",
+      "change": "-0.01%",
+      "dir": "flat",
+      "as_of": "2026-12-29T07:35:45+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.59",
-      "change": "+0.49%",
+      "value": "162.67",
+      "change": "+0.47%",
       "dir": "up",
-      "as_of": "2026-12-28T20:38:14+05:30",
+      "as_of": "2026-12-29T07:36:22+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.44",
-      "change": "+0.36%",
-      "dir": "up",
-      "as_of": "2026-12-28T20:28:14+05:30",
+      "value": "106.35",
+      "change": null,
+      "dir": "flat",
+      "as_of": "2026-12-29T07:26:23+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,598.00",
-      "change": "-1.34%",
-      "dir": "down",
-      "as_of": "2026-12-28T20:28:11+05:30",
+      "value": "3,616.90",
+      "change": "+0.38%",
+      "dir": "up",
+      "as_of": "2026-12-29T07:26:16+05:30",
       "source": {
         "name": "Yahoo Finance (COMEX futures)",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -225,22 +237,34 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "41.87",
-      "change": "-2.08%",
-      "dir": "down",
-      "as_of": "2026-12-28T20:28:07+05:30",
+      "value": "42.38",
+      "change": "+1.98%",
+      "dir": "up",
+      "as_of": "2026-12-29T07:26:12+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
       }
     },
     {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.15",
+      "change": "-0.72%",
+      "dir": "down",
+      "as_of": "2026-12-28T00:00:00-05:00",
+      "source": {
+        "name": "Reuters (via Euronext)",
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
+      }
+    },
+    {
       "id": "wti",
       "label": "WTI crude",
-      "value": "80.34",
-      "change": "-0.73%",
-      "dir": "down",
-      "as_of": "2026-12-28T20:28:13+05:30",
+      "value": "80.48",
+      "change": "+0.74%",
+      "dir": "up",
+      "as_of": "2026-12-29T07:26:21+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -249,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "48,512",
-      "change": "-2.80%",
+      "value": "48,813",
+      "change": "-0.86%",
       "dir": "down",
-      "as_of": "2026-12-28T20:38:15+05:30",
+      "as_of": "2026-12-29T07:36:20+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -265,161 +289,32 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-markets-recover-midday-2026-12-28",
-          "headline": "Update: Sensex and Nifty close 0.4% higher as banks and IT lead the recovery",
-          "summary": "Update: the midday recovery held. The Nifty closed up 110 points (0.44%) at 25,390.65 and the Sensex up 340 points (0.41%) at 82,519.08, after an early bank-led dip. Bank Nifty rose 0.66%; media and metal stocks fell, and the Nifty Smallcap 100 slipped 0.38%.",
-          "why_it_matters": "Indian stocks shrugged off a weak Asia, the US strike on Cuba and Brent near $91, though analysts see 25,500-25,600 as resistance.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "Sensex close from Business Today and Zee Business; Yahoo Finance's delayed quote showed 82,479, so the reported close is used.",
-          "published_at": "2026-12-28T16:05:00+05:30",
-          "tags": [
-            "Nifty",
-            "Sensex",
-            "Markets"
-          ],
-          "sources": [
-            {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28"
-            },
-            {
-              "name": "Zee Business",
-              "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-340-points-nifty-reclaims-25390-bank-nifty-it-stocks-lead-rally-what-next-407753"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5ENSEI"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "BANK NIFTY",
-              "level": "medium",
-              "dir": "up",
-              "why": "Banks led the late recovery; Bank Nifty beat the Nifty 50."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY 50",
-              "level": "low",
-              "dir": "up",
-              "why": "Benchmarks closed higher but gains were thin in year-end trade."
-            }
-          ]
-        },
-        {
-          "id": "indian-iip-november-2026-12-28",
-          "headline": "India's factory output growth slows sharply to 2.8% in November",
-          "summary": "Industrial output grew 2.8% in November, down from a revised 14.2% in October, government data showed. Mining shrank 4.7% and manufacturing grew 2.8%, while electricity rose 9.8%. Consumer durables and non-durables both fell slightly.",
-          "why_it_matters": "The slowdown, well below economists' forecasts, is a sign that demand cooled after the festive season.",
-          "importance": 4,
-          "lead": false,
-          "verified": true,
-          "note": "The ministry partly blamed fewer working days as the festive calendar shifted.",
-          "published_at": "2026-12-28T16:45:00+05:30",
-          "tags": [
-            "IIP",
-            "Economy",
-            "Manufacturing"
-          ],
-          "sources": [
-            {
-              "name": "PTI (via ThePrint)",
-              "url": "https://theprint.in/india/industrial-production-growth-slips-to-2-8-pc-in-nov-govt-data/3138312/"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/indias-index-of-industrial-production-grows-28-yoy-in-november-202620261228163013/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "india_economy",
-              "level": "medium",
-              "dir": "down",
-              "why": "Factory growth fell to 2.8% from 14.2% as mining contracted."
-            },
-            {
-              "on": "index",
-              "detail": "NIFTY METAL",
-              "level": "low",
-              "dir": "down",
-              "why": "Mining output fell 4.7% in November."
-            }
-          ]
-        },
-        {
-          "id": "indian-gst-bills-arrest-powers-2026-12-28",
-          "headline": "Rajya Sabha returns GST bills that end tax officers' power to arrest",
-          "summary": "The Rajya Sabha returned three GST amendment bills to the Lok Sabha by voice vote, clearing them through Parliament. They remove GST officers' arrest powers, raise the prosecution threshold to Rs 5 crore and ease penalties. Finance Minister Sitharaman says the changes will help businesses, especially small firms.",
-          "why_it_matters": "Decriminalising GST lapses should cut disputes and fear of harsh action for small and mid-sized businesses.",
+          "id": "indian-railways-amendment-bill-hsr-2026-12-28",
+          "headline": "Rajya Sabha passes Railways Amendment Bill to set rules for bullet trains",
+          "summary": "The Rajya Sabha passed the Railways (Amendment) Bill, 2026 by voice vote after the opposition walked out. It creates a legal framework to build, certify and run high-speed rail and other new transport systems, with a separate safety commissioner for bullet trains. It also brings deliberate train-wrecking cases under the NIA.",
+          "why_it_matters": "Without it, safety certification of India's first bullet-train corridor could not begin, says Railways Minister Ashwini Vaishnaw.",
           "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "As money bills, they needed only to be returned by the Rajya Sabha. CGST and UTGST changes take effect from April 1, 2027.",
-          "published_at": "2026-12-28T18:24:12+05:30",
+          "note": "The opposition, led by Mallikarjun Kharge, wanted the bill sent to a parliamentary committee.",
+          "published_at": "2026-12-28T00:00:00+05:30",
           "tags": [
-            "GST",
-            "Parliament",
-            "Tax"
+            "Railways",
+            "Bullet train",
+            "Parliament"
           ],
           "sources": [
             {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/rajya-sabha-returns-three-gst-amendment-bills-to-lok-sabha-fm-sitharaman-defends-process-reforms20261228182412/"
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html"
             },
             {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/parliament-approves-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-limit-to-5-crore"
-            },
-            {
-              "name": "PTI (via ThePrint)",
-              "url": "https://theprint.in/india/rajya-sabha-takes-up-debate-on-three-gst-amendment-bills/3138243/"
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rs-passes-railways-amendment-bill-creating-transportation-systems-for-first-high-speed-railway-corridor/"
             }
           ],
           "image": null,
           "impact": []
-        },
-        {
-          "id": "indian-rbi-bank-npa-low-2026-12-28",
-          "headline": "RBI says bank bad loans fell to a multi-decade low of 1.5% in September",
-          "summary": "RBI's yearly Trend and Progress of Banking report says commercial banks' gross bad-loan ratio fell to 1.5% at end-September 2026, from 1.7% in March. Their capital ratio stood at 17.6%, and return on assets held at 1.4%.",
-          "why_it_matters": null,
-          "importance": 3,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "published_at": "2026-12-28T17:47:00+05:30",
-          "tags": [
-            "RBI",
-            "Banks",
-            "NPA"
-          ],
-          "sources": [
-            {
-              "name": "RBI",
-              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
-            },
-            {
-              "name": "PTI (via ThePrint)",
-              "url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "BANK NIFTY",
-              "level": "low",
-              "dir": "up",
-              "why": "Cleaner bank balance sheets support lender valuations."
-            }
-          ]
         }
       ]
     },
@@ -429,44 +324,53 @@
       "stories": [
         {
           "id": "us-stocks-open-lower-cuba-chips-2026-12-28",
-          "headline": "Wall Street opens lower after the Cuba strike; chip stocks fall again",
-          "summary": "US stocks fell after the opening bell on Monday. By about 10 am New York time the S&P 500 was down 0.6%, the Nasdaq Composite 1.1% and the Dow 0.3%. Nvidia fell about 2% and Micron about 3% as worries over the new China chip export law continued.",
-          "why_it_matters": "Chip stocks drive the Nasdaq, and the export curbs plus the Cuba strike are souring the year-end mood.",
+          "headline": "Update: Wall Street closes slightly lower as Big Tech and chips weigh",
+          "summary": "Update: stocks pared early losses but still closed lower. The S&P 500 fell 0.2% to 7,418.97, the Dow 0.1% to 50,481.92 and the Nasdaq Composite 0.4% to 25,090.63. Alphabet and Meta fell about 1% and China-linked tech fell on the new chip export law; S&P 500 futures were nearly flat early Tuesday.",
+          "why_it_matters": "A calm close after the Cuba strike points to a quiet start for Asia, with Wednesday's Fed minutes the next big test.",
           "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Index moves from CNBC; levels in the snapshot from Yahoo Finance.",
-          "published_at": "2026-12-28T10:01:00-05:00",
+          "note": "The S&P 500 had been down as much as 0.7% early in the day.",
+          "published_at": "2026-12-28T16:00:00-05:00",
           "tags": [
             "Wall Street",
             "Chips",
-            "Nvidia"
+            "Big Tech"
           ],
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+              "name": "AP (via NewsTimes)",
+              "url": "https://www.newstimes.com/business/article/how-major-us-stock-indexes-fared-monday-12-28-2026-22600350.php"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b327f61a813-1798471521.jpg?resize=1200%2C675",
+            "credit": "Charly Triballeau/AFP",
+            "source_url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+            "alt": "A trader watches screens on the New York Stock Exchange floor on December 28"
+          },
           "impact": [
             {
               "on": "index",
               "detail": "NASDAQ 100",
-              "level": "high",
+              "level": "medium",
               "dir": "down",
-              "why": "Chipmakers fell on the China export curbs, dragging the Nasdaq."
+              "why": "Big Tech and China-linked chip stocks led the losses."
             },
             {
               "on": "index",
               "detail": "S&P 500",
-              "level": "medium",
+              "level": "low",
               "dir": "down",
-              "why": "Broad selling after the US strike on Cuba."
+              "why": "The index recovered most of an early 0.7% drop to close 0.2% lower."
             }
           ]
         }
@@ -475,87 +379,92 @@
     {
       "id": "forex",
       "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "forex-rupee-93-10-2026-12-28",
-          "headline": "Update: rupee falls 50 paise to close at 93.51 per dollar",
-          "summary": "Update: the rupee weakened through the day, touching 93.55 before closing at 93.51 (provisional) against the dollar, from 93.01 on Thursday. Dealers blamed a firmer dollar, US yields near 5%, high crude prices and dollar demand from importers.",
-          "why_it_matters": "A weaker rupee makes imported oil and goods costlier for India.",
-          "importance": 4,
+          "id": "commodities-oil-settles-lower-cuba-2026-12-28",
+          "headline": "Oil gives up its Cuba spike; Brent settles 0.7% lower at $90.15",
+          "summary": "Oil jumped briefly after the US strike on Havana, then fell as traders judged it would not hit supply. Brent settled down 65 cents at $90.15 a barrel and WTI near $79.89. Analysts said Cuba is not an oil supplier; the focus stays on US-Iran talks and tanker attacks in the Gulf.",
+          "why_it_matters": "Brent around $90 still keeps India's import bill and the rupee under pressure.",
+          "importance": 3,
           "lead": false,
           "verified": true,
-          "note": "Business Standard reports a 93.50 close against a 92.94 previous close; PTI's figures are used.",
-          "published_at": "2026-12-28T16:10:00+05:30",
+          "note": "WTI traded near $80.5 in early Asian trade on Tuesday (Yahoo Finance).",
+          "published_at": "2026-12-28T00:00:00-05:00",
           "tags": [
-            "Rupee",
-            "Dollar"
+            "Oil",
+            "Brent",
+            "Cuba"
           ],
           "sources": [
             {
-              "name": "PTI (via The Hans India)",
-              "url": "https://www.thehansindia.com/business/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar-1156844"
+              "name": "Reuters (via Euronext)",
+              "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
             },
             {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
-              "dir": "up",
-              "why": "Importer demand and a firm dollar pushed the rupee to 93.51."
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "down",
+              "why": "The Cuba strike did not threaten supply, so the early spike faded."
             }
           ]
         }
       ]
     },
     {
-      "id": "commodities",
-      "title": "Commodities & Crypto",
-      "stories": []
-    },
-    {
       "id": "world",
       "title": "World",
       "stories": [
         {
-          "id": "world-cuba-cuts-ties-us-2026-12-28",
-          "headline": "Cuba cuts diplomatic ties with the US and orders American diplomats out",
-          "summary": "After the US strike on Havana, Cuba's foreign minister Bruno Rodriguez said Cuba is ending diplomatic relations with the US. He ordered US diplomats to leave by a deadline still to be set and halted return flights for migrants. Russia, China, Brazil and France condemned the strike; Trump says Cuba will face a harsher attack if it retaliates.",
-          "why_it_matters": "It ends the diplomatic ties restored in 2015 and raises the risk of a wider US-Cuba conflict.",
+          "id": "world-us-strike-cuba-2026-12-28",
+          "headline": "Update: Cuba's Díaz-Canel vows no concessions as Trump says 'we're not finished'",
+          "summary": "Update: in uniform, President Miguel Díaz-Canel led a rally outside the US embassy in Havana and said Cuba will make no concessions under US pressure. Trump says further action is possible and diplomacy could fail; Cuba denies any talks. American, Delta, Southwest and Air Europa halted Cuba flights and the FAA kept curbs on Cuban airspace until Tuesday.",
+          "why_it_matters": "Neither side is backing down, so the risk of more US strikes and wider regional disruption stays high.",
           "importance": 5,
           "lead": true,
           "verified": true,
-          "note": "Cuba says one person was hurt in the strike.",
-          "published_at": "2026-12-28T00:00:00-05:00",
+          "note": "Trump's claim that the Havana shipyard built drones and missiles is not independently confirmed.",
+          "published_at": "2026-12-29T00:00:00+00:00",
           "tags": [
             "Cuba",
             "US",
-            "Diplomacy"
+            "Trump"
           ],
           "sources": [
             {
-              "name": "AP (via NBC Miami)",
-              "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+            },
+            {
+              "name": "Al Jazeera (with Reuters)",
+              "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
             },
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+              "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
             },
             {
-              "name": "Reuters (via US News)",
-              "url": "https://www.usnews.com/news/world/articles/2026-12-28/kremlin-calls-us-strike-on-cuba-an-unprovoked-act-of-aggression-that-may-hurt-us-russia-ties"
+              "name": "Tribune (via Daily Gazette)",
+              "url": "https://www.dailygazette.com/tribune/combative-d-az-canel-says-cuba-won-t-make-concessions-to-trump-talks-are-very/article_d9564144-abd2-50de-9644-851bf0d7ef12.html"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b326408a349-1798464520.jpg?resize=1200%2C675",
-            "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
-            "alt": "Cuban soldiers sift through rubble at the Havana shipyard after the US strike"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T213051Z_1198043344_RC28HPAFJNMO_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-2-1798502656.jpg?resize=1200%2C675",
+            "credit": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+            "alt": "Cuban President Díaz-Canel and leaders in uniform march at a Havana rally"
           },
           "impact": [
             {
@@ -563,9 +472,69 @@
               "detail": "DXY",
               "level": "low",
               "dir": "up",
-              "why": "Safe-haven buying after the strike has lifted the dollar."
+              "why": "Ongoing US-Cuba tension keeps some safe-haven demand for the dollar."
             }
           ]
+        },
+        {
+          "id": "world-putin-finland-missile-2026-12-28",
+          "headline": "Putin tells Finland's Stubb a Russian missile strayed into Finland by mistake",
+          "summary": "In a call he asked for, Putin told Finnish President Alexander Stubb that the Kh-101 cruise missile shot down over Finland on December 23 was Russian and blames a technical fault. Stubb demanded a full account and Russian cooperation. Russian strikes killed at least eight people in Ukraine on Monday.",
+          "why_it_matters": "It was the first Russian cruise missile downed over a NATO country in the war, so the admission eases fears of a deliberate attack.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "The 'technical malfunction' explanation is Russia's own and is not independently confirmed.",
+          "published_at": "2026-12-28T18:15:48+00:00",
+          "tags": [
+            "Russia",
+            "Finland",
+            "NATO"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+            },
+            {
+              "name": "AP (via ABC News)",
+              "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+            }
+          ],
+          "image": null,
+          "impact": []
+        },
+        {
+          "id": "world-taiwan-rejects-trump-china-2026-12-28",
+          "headline": "Taiwan rejects Trump post calling its chips 'made in China (Taiwan!)'",
+          "summary": "Attacking the new US chip export law, Trump wrote that almost all chips are made in \"China (Taiwan!)\". Taiwan's foreign ministry called it erroneous and said Taiwan and China are not subordinate to each other. China said Taiwan is its internal affair and urged the US to act with caution.",
+          "why_it_matters": "Taiwan makes most of the world's advanced chips, so doubts over US support add to chip-sector worries.",
+          "importance": 3,
+          "lead": false,
+          "verified": true,
+          "note": null,
+          "published_at": "2026-12-28T09:06:26+00:00",
+          "tags": [
+            "Taiwan",
+            "China",
+            "Chips"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+            }
+          ],
+          "image": null,
+          "impact": []
         }
       ]
     },
@@ -578,15 +547,6 @@
   "weekend_special": null,
   "forex_results": [],
   "week_ahead": [
-    {
-      "date": "2026-12-29",
-      "events": [
-        {
-          "text": "Rajya Sabha takes up key bills; BJP whip asks its MPs to attend",
-          "section": "indian"
-        }
-      ]
-    },
     {
       "date": "2026-12-30",
       "events": [
