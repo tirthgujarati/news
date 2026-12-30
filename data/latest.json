@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-30-morning",
+  "edition_id": "2026-12-30-midday",
   "date": "2026-12-30",
-  "slot": "morning",
-  "title": "Wednesday Morning Edition",
-  "generated_at": "2026-12-30T07:55:00+05:30",
+  "slot": "midday",
+  "title": "Wednesday Midday Edition",
+  "generated_at": "2026-12-30T13:45:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,274.85",
-      "change": "-0.46%",
+      "value": "25,072.00",
+      "change": "-0.80%",
       "dir": "down",
-      "as_of": "2026-12-29T15:30:00+05:30",
+      "as_of": "2026-12-30T13:40:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEI"
@@ -21,22 +21,22 @@
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "82,182",
-      "change": "-0.41%",
+      "value": "81,693.82",
+      "change": "-0.59%",
       "dir": "down",
-      "as_of": "2026-12-29T15:30:00+05:30",
+      "as_of": "2026-12-30T13:25:00+05:30",
       "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/domestic-markets-end-lower/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "62,849.75",
-      "change": "-0.86%",
+      "value": "62,430.35",
+      "change": "-0.67%",
       "dir": "down",
-      "as_of": "2026-12-29T15:30:00+05:30",
+      "as_of": "2026-12-30T13:40:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
@@ -45,10 +45,10 @@
     {
       "id": "finnifty",
       "label": "Fin Nifty",
-      "value": "28,269.60",
-      "change": "-0.41%",
+      "value": "27,933.30",
+      "change": "-1.19%",
       "dir": "down",
-      "as_of": "2026-12-29T15:30:00+05:30",
+      "as_of": "2026-12-30T13:40:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
@@ -57,10 +57,10 @@
     {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "60,947.50",
-      "change": "-0.22%",
+      "value": "60,183.20",
+      "change": "-1.25%",
       "dir": "down",
-      "as_of": "2026-12-29T15:30:00+05:30",
+      "as_of": "2026-12-30T13:40:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -117,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,463.25",
-      "change": "+0.11%",
+      "value": "7,459.75",
+      "change": "+0.06%",
       "dir": "up",
-      "as_of": "2026-12-30T07:26:00+05:30",
+      "as_of": "2026-12-30T13:27:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -141,22 +141,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "93.57",
-      "change": "+0.07%",
+      "value": "93.69",
+      "change": "+0.13%",
       "dir": "up",
-      "as_of": "2026-12-29T17:56:00+05:30",
+      "as_of": "2026-12-30T13:40:00+05:30",
       "source": {
-        "name": "All India Radio",
-        "url": "https://newsonair.gov.in/rupee-depreciates-by-7-paise-against-us-dollar/"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.43",
-      "change": "-0.22%",
-      "dir": "down",
-      "as_of": "2026-12-30T07:35:00+05:30",
+      "value": "99.56",
+      "change": "+0.14%",
+      "dir": "up",
+      "as_of": "2026-12-30T13:37:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -165,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0630",
-      "change": "-0.43%",
-      "dir": "down",
-      "as_of": "2026-12-30T07:35:00+05:30",
+      "value": "1.0632",
+      "change": "+0.02%",
+      "dir": "up",
+      "as_of": "2026-12-30T13:36:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -177,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2731",
-      "change": "-0.36%",
+      "value": "1.2726",
+      "change": "-0.05%",
       "dir": "down",
-      "as_of": "2026-12-30T07:35:00+05:30",
+      "as_of": "2026-12-30T13:36:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -189,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.71",
-      "change": "+0.08%",
-      "dir": "up",
-      "as_of": "2026-12-30T07:36:00+05:30",
+      "value": "162.47",
+      "change": "-0.13%",
+      "dir": "down",
+      "as_of": "2026-12-30T13:37:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/USDJPY%3DX"
@@ -201,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "106.79",
-      "change": "+0.37%",
-      "dir": "up",
-      "as_of": "2026-12-30T07:26:00+05:30",
+      "value": "106.78",
+      "change": "-0.02%",
+      "dir": "down",
+      "as_of": "2026-12-30T13:27:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -225,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,560.70",
-      "change": "-0.10%",
-      "dir": "down",
-      "as_of": "2026-12-30T07:26:00+05:30",
+      "value": "3,571.20",
+      "change": "+0.20%",
+      "dir": "up",
+      "as_of": "2026-12-30T13:27:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -237,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "41.30",
-      "change": "+0.41%",
+      "value": "41.58",
+      "change": "+0.26%",
       "dir": "up",
-      "as_of": "2026-12-30T07:26:00+05:30",
+      "as_of": "2026-12-30T13:26:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -249,22 +249,22 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "86.30",
-      "change": "-1.01%",
+      "value": "86.20",
+      "change": "-1.12%",
       "dir": "down",
-      "as_of": "2026-12-30T07:25:00+05:30",
+      "as_of": "2026-12-30T13:27:00+05:30",
       "source": {
         "name": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/quote/BZH27.NYM"
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
       }
     },
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "78.26",
-      "change": "-0.85%",
+      "value": "78.08",
+      "change": "-1.08%",
       "dir": "down",
-      "as_of": "2026-12-30T07:26:00+05:30",
+      "as_of": "2026-12-30T13:26:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -273,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "48,143",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-30T07:36:00+05:30",
+      "value": "48,544",
+      "change": "+1.06%",
+      "dir": "up",
+      "as_of": "2026-12-30T13:37:00+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -289,56 +289,144 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "It is New Delhi's first detailed account of the failed crossing and keeps India-Bangladesh ties tense.",
+          "why_it_matters": "A second straight losing day leaves Indian stocks weak into the last session of 2026, even as foreign buying picks up.",
           "lead": true,
-          "note": "Single source: All India Radio (MEA statement). Claim by India's MEA; not independently confirmed.",
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/1-16.png",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-rejects-bangladeshs-allegations-over-petrapole-border-disturbances/",
-            "alt": "The Ministry of External Affairs sign at Jawaharlal Nehru Bhawan in New Delhi"
-          },
-          "impact": [],
-          "id": "indian-mea-hasina-petrapole-2026-12-30",
-          "headline": "India says Hasina turned back at Petrapole over safety fears, rejects Dhaka's charges",
-          "summary": "India's foreign ministry rejected a Bangladesh statement on unrest at the Petrapole-Benapole crossing. It says Sheikh Hasina chose to go home on Monday, but found the gates locked and armed men throwing stones into India, so she came back. It says extradition needs careful legal review and asked Dhaka to rein in those stirring trouble.",
-          "importance": 4,
-          "verified": false,
-          "published_at": "2026-12-30T06:23:50+05:30",
-          "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "MEA",
-            "Petrapole"
+          "note": "Midday levels from Yahoo Finance index data; Business Standard's live blog also reported the Nifty breaking 25,100. Early-trade levels and FII figure from PTI via DT Next.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "Early gains faded and the Nifty slipped about 0.8% by midday."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "medium",
+              "dir": "down",
+              "why": "Metal stocks were the weakest group in the afternoon.",
+              "companies": [
+                {
+                  "symbol": "HINDALCO",
+                  "name": "Hindalco",
+                  "level": "medium",
+                  "dir": "down",
+                  "why": "Down about 2.6%, among the top Nifty losers.",
+                  "basis": "direct"
+                },
+                {
+                  "symbol": "JSWSTEEL",
+                  "name": "JSW Steel",
+                  "level": "low",
+                  "dir": "down",
+                  "why": "Among the top Nifty losers at noon, per Upstox.",
+                  "basis": "direct"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY MIDCAP",
+              "level": "medium",
+              "dir": "down",
+              "why": "Mid-sized stocks fell harder than the main indices, about 1.25%."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY PHARMA",
+              "level": "low",
+              "dir": "down",
+              "why": "Pharma shares were among the sector losers.",
+              "companies": [
+                {
+                  "symbol": "DRREDDY",
+                  "name": "Dr Reddy's",
+                  "level": "low",
+                  "dir": "down",
+                  "why": "Among the top Nifty losers at noon, per Upstox.",
+                  "basis": "direct"
+                }
+              ]
+            }
           ],
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Metals",
+            "FII"
+          ],
+          "id": "indian-markets-reverse-midday-2026-12-30",
+          "headline": "Sensex and Nifty give up an early rally and fall 0.6-0.8% by midday; metals lead losses",
+          "summary": "Both indices opened higher, with the Sensex up about 565 points in early trade, but selling took over before noon. By 1:40 pm the Nifty was near 25,072 (-0.8%) and the Sensex near 81,694 (-0.6%); the Midcap 100 and Fin Nifty fell more than 1%. Metal and pharma stocks led the fall, with Hindalco down about 2.6%, while IT held flat. Foreign investors had bought a net Rs 4,731 crore of shares on Tuesday.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-30T13:01:00+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-rejects-bangladeshs-allegations-over-petrapole-border-disturbances/"
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/nifty-falls-0-3-sensex-declines-142-points-cupid-honasa-supreet-chemicals-juniper-green-among-buzzing-stocks/article-205812/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+            },
+            {
+              "name": "DT Next (PTI)",
+              "url": "https://www.dtnext.in/news/business/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "note": "Single source: All India Radio (Finance Ministry data).",
+          "note": "Single source: All India Radio.",
           "image": null,
           "impact": [],
-          "id": "indian-atal-pension-10-crore-2026-12-30",
-          "headline": "Atal Pension Yojana crosses 10 crore enrolments; women are 55% of new sign-ups",
-          "summary": "The finance ministry says the government pension scheme for unorganised-sector workers passed 10 crore gross enrolments as of December 16. It added one crore subscribers in 2026-27, its fastest ever, and women made up 55.35% of this year's enrolments.",
-          "importance": 2,
-          "verified": false,
-          "published_at": "2026-12-30T06:51:49+05:30",
           "tags": [
-            "Pension",
-            "Atal Pension Yojana",
-            "Finance Ministry"
+            "MEA",
+            "Foreign Secretary",
+            "Diplomacy"
           ],
+          "id": "indian-foreign-secretary-kapoor-2026-12-30",
+          "headline": "Pavan Kapoor takes charge as India's new Foreign Secretary",
+          "summary": "Pavan Kapoor, a 1990-batch diplomat and Deputy National Security Adviser, took over as Foreign Secretary for a two-year term. He replaces Vikram Misri, who held the post from July 2024. Kapoor has served as India's ambassador to Russia, the UAE and Israel.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-30T13:08:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/atal-pension-yojana-crosses-10-crore-enrolments-records-fastest-ever-addition-of-one-crore-subscribers-in-2026-27/"
+              "url": "https://newsonair.gov.in/1990-batch-ifs-officer-pavan-kapoor-assumes-charge-as-indias-new-foreign-secretary/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio. New since 29 Dec: Lok Sabha passage completes Parliament's approval.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Parliament",
+            "Railways",
+            "Bullet train"
+          ],
+          "id": "indian-railways-amendment-bill-hsr-2026-12-28",
+          "headline": "Update: Parliament passes Railways Bill after Lok Sabha approval",
+          "summary": "The Lok Sabha passed the Railways (Amendment) Bill, 2026 on Tuesday night, a day after the Rajya Sabha, so it now goes for the President's assent. It sets rules for high-speed rail and new transport technologies, and gives the Railway Protection Force power to act at once against stone-pelting and track tampering.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-30T08:19:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/parliament-passes-railways-amendment-bill-2026/"
             }
           ]
         }
@@ -349,46 +437,43 @@
       "title": "US Market",
       "stories": [
         {
-          "why_it_matters": "A soft US close with the 10-year yield above 5% gives Asian and Indian markets little support on the last trading days of the year.",
+          "why_it_matters": "It is the first known theft of model code from a top AI lab and could bring tighter scrutiny of AI security.",
           "lead": false,
-          "note": null,
+          "note": "Google's own disclosure, reported by Al Jazeera, NBC News and Reuters; details not independently confirmed.",
           "image": null,
           "impact": [
             {
-              "on": "index",
-              "detail": "NASDAQ 100",
+              "on": "company",
+              "detail": "Alphabet",
               "level": "medium",
               "dir": "down",
-              "why": "Big tech led the losses; the Nasdaq 100 fell about 0.6%."
-            },
-            {
-              "on": "rates",
-              "detail": "US 10Y",
-              "level": "low",
-              "dir": "up",
-              "why": "The 10-year yield rose to about 5.06%, weighing on richly valued stocks."
+              "why": "A breach of its flagship AI models could weigh on Alphabet shares."
             }
           ],
-          "id": "us-stocks-close-lower-tech-2026-12-29",
-          "headline": "Update: Wall Street closes lower as big tech drags; Nasdaq falls 0.6%",
-          "summary": "The S&P 500 ended 0.3% lower at 7,393.40, the Dow slipped 0.1% to 50,455.94 and the Nasdaq Composite lost 0.6% to 24,936.33. Selling in highly valued tech stocks outweighed gains elsewhere, as Treasury yields rose and oil fell. The S&P 500 is still up about 8% for the year.",
-          "importance": 3,
-          "verified": true,
-          "published_at": "2026-12-29T16:33:23-05:00",
           "tags": [
-            "S&P 500",
-            "Nasdaq",
-            "Dow",
-            "Treasury yields"
+            "Google",
+            "Alphabet",
+            "AI",
+            "Cybersecurity"
           ],
+          "id": "us-google-gemini-code-stolen-2026-12-29",
+          "headline": "Google says a hacker stole code from two Gemini 4 AI models",
+          "summary": "Google says an attacker used a flaw involving an employee's login to reach a cloud test system on December 24-25 and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. It says it found no sign the models were tampered with or that customer or training data was taken, and has called in law enforcement. Experts say the damage depends on whether model weights were taken, which Google has not said.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-30T00:00:00+05:30",
           "sources": [
             {
-              "name": "AP via WTOP",
-              "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
             },
             {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/%5EGSPC"
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960"
+            },
+            {
+              "name": "Reuters via Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
             }
           ]
         }
@@ -397,39 +482,80 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": []
+      "stories": [
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Rupee level from Yahoo Finance; opening and drivers from PTI via DT Next and FXStreet. PTI puts Tuesday's close at 93.63, All India Radio at 93.57.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "The dollar edged higher against the rupee for a fourth session."
+            }
+          ],
+          "tags": [
+            "Rupee",
+            "USD/INR",
+            "Dollar"
+          ],
+          "id": "forex-rupee-93-7-2026-12-30",
+          "headline": "Rupee slips for a fourth day to about 93.69 per dollar",
+          "summary": "The rupee opened near 93.63 and weakened to around 93.69 per dollar by 1:40 pm, its fourth straight day of losses. Traders said strong foreign buying of Indian shares and softer crude stopped a steeper fall, while the dollar index held near 106.8 ahead of the Fed minutes.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-30T10:10:00+05:30",
+          "sources": [
+            {
+              "name": "DT Next (PTI)",
+              "url": "https://www.dtnext.in/news/business/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/indian-rupee-weakens-further-as-us-dollar-extends-rally-202612300554"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Cheaper crude eases India's import bill and helps the rupee and oil marketing companies.",
+          "why_it_matters": null,
           "lead": false,
-          "note": "Tuesday settles from CNBC; the API figure from FXStreet and Investing.com reports. Official EIA data is due tonight.",
+          "note": "New since the morning edition: the market shrugged off the Houthi claims. Prices from Yahoo Finance; Reuters had Brent's expiring February contract at $88.35 at 0420 GMT.",
           "image": null,
           "impact": [
             {
               "on": "oil",
-              "detail": "WTI",
+              "detail": "Brent",
               "level": "medium",
               "dir": "down",
-              "why": "A big surprise rise in US crude stocks points to weaker demand.",
+              "why": "A big US stock build outweighed new supply threats in the Gulf.",
               "companies": [
                 {
                   "symbol": "BPCL",
                   "name": "BPCL",
-                  "level": "medium",
+                  "level": "low",
                   "dir": "up",
-                  "why": "Buys crude to refine and sell fuel, so lower crude widens margins.",
+                  "why": "Refiner and fuel retailer, so cheaper crude helps margins.",
                   "basis": "exposure"
                 },
                 {
                   "symbol": "IOC",
                   "name": "Indian Oil",
-                  "level": "medium",
+                  "level": "low",
                   "dir": "up",
-                  "why": "Same: refiner and fuel retailer that buys crude.",
+                  "why": "Same: buys crude to refine and sell as fuel.",
                   "basis": "exposure"
                 },
                 {
@@ -437,43 +563,60 @@
                   "name": "ONGC",
                   "level": "low",
                   "dir": "down",
-                  "why": "Sells the crude it produces, so it earns less per barrel.",
+                  "why": "Sells crude, so it earns less per barrel.",
                   "basis": "exposure"
                 }
               ]
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "A lower oil import bill eases dollar demand, which helps the rupee."
             }
           ],
-          "id": "commodities-oil-falls-api-build-2026-12-30",
-          "headline": "US crude slides for a fifth day as an industry report shows a surprise US crude build",
-          "summary": "Brent settled 0.9% lower at $89.37 and WTI 1.2% lower at $78.93 on Tuesday, giving up early gains from attacks on ships near Hormuz. In Asian trade on Wednesday, WTI fell further to about $78.3 after the American Petroleum Institute estimated US crude stocks rose by about 8.5 million barrels, against forecasts of a draw. The February Brent contract expires today.",
-          "importance": 4,
-          "verified": true,
-          "published_at": "2026-12-30T01:46:00+05:30",
           "tags": [
             "Oil",
             "Brent",
             "WTI",
-            "API"
+            "Houthis"
           ],
+          "id": "commodities-oil-falls-api-build-2026-12-30",
+          "headline": "Update: oil falls about 1% despite Houthi claims of attacks on Saudi sites",
+          "summary": "Brent and WTI were both down about 1.1% by midday. A surprise 8.5 million barrel build in US crude stocks reported by the American Petroleum Institute outweighed Houthi claims of strikes on Saudi energy sites, which Riyadh has not confirmed. Traders await official US stock data from the EIA tonight.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-30T09:50:00+05:30",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html"
+              "name": "Reuters via Global Banking & Finance",
+              "url": "https://www.globalbankingandfinance.com/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy/"
             },
             {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/wti-slips-below-7850-on-surprise-us-inventory-build-despite-strait-of-hormuz-risks-202612300146"
+              "name": "OilPrice.com",
+              "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
             },
             {
-              "name": "Investing.com",
-              "url": "https://au.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-4856998"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/CL%3DF"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: Al Jazeera. Claim by South Korea's spy agency; not independently confirmed.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Crypto",
+            "North Korea",
+            "Hacking"
+          ],
+          "id": "commodities-north-korea-crypto-7bn-2026-12-30",
+          "headline": "South Korea's spy agency says North Korea stole a record $7bn in crypto in 2026",
+          "summary": "South Korea's National Intelligence Service says North Korean hackers stole a record of about $7 billion in cryptocurrency this year. Bitcoin was up about 1% near $48,500 by midday.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-30T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says"
             }
           ]
         }
@@ -484,58 +627,120 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "No UN action leaves room for more US strikes, which Trump says are possible if talks with Havana fail.",
+          "why_it_matters": "Yanbu is Saudi Arabia's main export route around Hormuz, so any hit there threatens oil supply to India.",
           "lead": false,
-          "note": null,
+          "note": "Claim by the Houthis; Saudi Arabia has not confirmed it. Reported by Al Jazeera and Reuters.",
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33fad1148d-1798568657.jpg?resize=1920%2C1440",
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
             "credit": "AFP",
-            "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
-            "alt": "US envoy Mike Waltz holds up a printed map of Cuba at the UN Security Council"
+            "source_url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+            "alt": "Smoke and fire rising over Sanaa, Yemen, at night after a reported Saudi-led coalition strike"
           },
-          "impact": [],
-          "id": "world-unsc-cuba-strike-meeting-2026-12-29",
-          "headline": "UN Security Council spars over US strike on Cuba but takes no action",
-          "summary": "At an emergency meeting called by Russia and China, UN chief Antonio Guterres said the US strike on a Cuban drone site broke international law; China, Russia and France also criticised it. US envoy Mike Waltz said Trump acted to stop Cuba becoming 'the Houthis of the Caribbean', without giving evidence; Cuba denies any threat. The council ended without a vote. The EU, with 26 of 27 members, urged maximum restraint.",
-          "importance": 4,
-          "verified": true,
-          "published_at": "2026-12-29T19:15:05Z",
-          "tags": [
-            "Cuba",
-            "US",
-            "UN Security Council"
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "low",
+              "dir": "up",
+              "why": "Threats to Saudi Red Sea ports add supply risk, though prices fell today."
+            }
           ],
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Red Sea",
+            "Oil"
+          ],
+          "id": "world-houthis-saudi-energy-sites-2026-12-30",
+          "headline": "Houthis say they struck Saudi energy sites and warn Red Sea ports to evacuate",
+          "summary": "Yemen's Houthis say they hit energy storage sites in Najran and Jazan, an Aramco pumping station east of Yanbu and Abha airport late on Tuesday, in revenge for Saudi-led air strikes. They told seven Saudi Red Sea ports, including Jeddah and Yanbu, to evacuate and warned ships to stay away. Saudi Arabia has not confirmed the attacks; its coalition says it destroyed Houthi missile and drone workshops.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-30T00:00:00+05:30",
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+              "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
             },
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/un-security-council-to-hold-emergency-meeting-on-us-military-strikes-on-cuba-today/"
+              "name": "Reuters via Global Banking & Finance",
+              "url": "https://www.globalbankingandfinance.com/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy/"
             }
           ]
         },
         {
           "why_it_matters": null,
           "lead": false,
-          "note": "Single source: All India Radio.",
+          "note": "Claim by Iran's IRGC; tankers not named and not independently confirmed. Single source: Al Jazeera.",
           "image": null,
           "impact": [],
-          "id": "world-bangladesh-fresh-violence-2026-12-29",
-          "headline": "Fresh arson and attacks across Bangladesh; Awami League shutdown in Gopalganj",
-          "summary": "Arson and vandalism were reported in Gazipur, Jashore and Rajshahi, and police arrested 40 alleged Awami League and Chhatra League activists. A 48-hour shutdown called by the banned Awami League began in Gopalganj, emptying highways as joint forces deployed.",
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Tankers",
+            "US"
+          ],
+          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
+          "headline": "Iran says two 'smuggling' tankers caught fire in Hormuz; Trump says Iran wants a deal",
+          "summary": "Iran's Revolutionary Guards say two tankers using unauthorised routes in the Strait of Hormuz exploded and caught fire. Iran also criticised South Korea's growing naval mission near the strait. Trump says Iran wants a deal but is holding out until Democrats take Congress on January 3.",
+          "importance": 4,
+          "verified": false,
+          "published_at": "2026-12-30T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "New since 29 Dec: Trump's claim of talks and Cuba's denial. Single source: Al Jazeera.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Cuba",
+            "US",
+            "Rubio"
+          ],
+          "id": "world-us-strike-cuba-2026-12-28",
+          "headline": "Update: Trump says Rubio sent to deliver US terms; Cuba denies any talks",
+          "summary": "Trump says he has sent Secretary of State Marco Rubio to give Cuba the US terms and that he talks to Cuban leaders every day. Cuba's UN envoy Ernesto Soberon Guzman says there have been no talks since the US strikes, and called US claims that Havana is building offensive weapons false.",
           "importance": 3,
           "verified": false,
-          "published_at": "2026-12-29T19:17:02+05:30",
+          "published_at": "2026-12-30T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "New since the morning edition: the security operation and arrests. Single source: All India Radio.",
+          "image": null,
+          "impact": [],
           "tags": [
             "Bangladesh",
             "Awami League"
           ],
+          "id": "world-bangladesh-fresh-violence-2026-12-29",
+          "headline": "Update: Bangladesh launches nationwide security drive as Awami League shutdown goes on",
+          "summary": "Bangladesh began a nationwide security operation after days of violence. Two lawyers who back the Awami League and a retired army officer were arrested, and the party's shutdown disrupted traffic for a second day.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-30T13:36:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/fresh-violence-vandalism-in-several-parts-of-bangladesh/"
+              "url": "https://newsonair.gov.in/bangladesh-launches-nationwide-security-operation-amid-widespread-violence/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/two-awami-league-supporting-lawyers-and-a-retired-army-officer-arrested-party-shutdown-disrupts-traffic-for-second-day/"
             }
           ]
         }
@@ -548,38 +753,29 @@
         {
           "why_it_matters": null,
           "lead": false,
-          "note": "Single source: All India Radio (Defence Ministry statement).",
+          "note": "Single source: All India Radio. 'Most powerful' is the minister's claim.",
           "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/3-10.png",
+            "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/24-3.png",
             "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/india-successfully-tests-advanced-pinaka-long-range-guided-rocket-raksha-mantri-congratulates-drdo/",
-            "alt": "A Pinaka rocket lifts off from a truck-mounted launcher in a cloud of smoke"
+            "source_url": "https://newsonair.gov.in/hydrogen-train-to-operate-on-delhi-jind-section-after-safety-clearance/",
+            "alt": "Railways Minister Ashwini Vaishnaw speaking in the Lok Sabha"
           },
-          "impact": [
-            {
-              "on": "indian_stocks",
-              "detail": "Defence",
-              "level": "low",
-              "dir": "up",
-              "why": "A successful home-grown rocket test supports the defence manufacturing theme."
-            }
+          "impact": [],
+          "tags": [
+            "Hydrogen",
+            "Indian Railways",
+            "Clean energy"
           ],
-          "id": "built-drdo-pinaka-lrgr-2026-12-30",
-          "headline": "DRDO test-fires advanced Pinaka guided rocket to its full range",
-          "summary": "DRDO flight-tested an advanced Pinaka Long Range Guided Rocket at its maximum intended range from Chandipur, Odisha, the defence ministry says. Fired from an in-service launcher, it flew its planned manoeuvres and hit the target precisely, meeting the Army's draft requirements. Defence Minister Rajnath Singh called it a big step for home-grown deep-strike rockets.",
+          "id": "built-hydrogen-train-delhi-jind-2026-12-30",
+          "headline": "India's 2,400 kW hydrogen train finishes trials, awaits safety nod for Delhi-Jind run",
+          "summary": "Railways Minister Ashwini Vaishnaw says tests of India's home-built hydrogen train on the Sonipat-Delhi stretch are complete. The case has gone to the Commissioner of Railway Safety, and the train will run on the Delhi-Jind section once cleared. He called its 2,400 kW power the highest of any hydrogen train.",
           "importance": 3,
           "verified": false,
-          "published_at": "2026-12-30T06:36:58+05:30",
-          "tags": [
-            "DRDO",
-            "Pinaka",
-            "Defence",
-            "Rocket"
-          ],
+          "published_at": "2026-12-30T12:28:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/india-successfully-tests-advanced-pinaka-long-range-guided-rocket-raksha-mantri-congratulates-drdo/"
+              "url": "https://newsonair.gov.in/hydrogen-train-to-operate-on-delhi-jind-section-after-safety-clearance/"
             }
           ]
         }
