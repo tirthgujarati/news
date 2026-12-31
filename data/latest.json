@@ -1,54 +1,66 @@
 {
   "schema_version": 1,
-  "edition_id": "2026-12-31-morning",
+  "edition_id": "2026-12-31-midday",
   "date": "2026-12-31",
-  "slot": "morning",
-  "title": "Thursday Morning Edition",
-  "generated_at": "2026-12-31T07:43:00+05:30",
+  "slot": "midday",
+  "title": "Thursday Midday Edition",
+  "generated_at": "2026-12-31T13:58:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
       "label": "Nifty 50",
-      "value": "25,078.65",
-      "change": "-0.78%",
-      "dir": "down",
-      "as_of": "2026-12-30T15:30:00+05:30",
+      "value": "25,157.15",
+      "change": "+0.31%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:37:31+05:30",
       "source": {
-        "name": "Nation Press (IANS)",
-        "url": "https://www.nationpress.com/business/sensex-sheds-636-nifty-clings-above-25000"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
       }
     },
     {
       "id": "sensex",
       "label": "Sensex",
-      "value": "81,546.42",
-      "change": "-0.77%",
-      "dir": "down",
-      "as_of": "2026-12-30T15:30:00+05:30",
+      "value": "82,099.52",
+      "change": "+0.68%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:22:29+05:30",
       "source": {
-        "name": "Nation Press (IANS)",
-        "url": "https://www.nationpress.com/business/sensex-sheds-636-nifty-clings-above-25000"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
       }
     },
     {
       "id": "banknifty",
       "label": "Bank Nifty",
-      "value": "62,653.45",
-      "change": "-0.31%",
-      "dir": "down",
-      "as_of": "2026-12-30T15:30:00+05:30",
+      "value": "62,633.25",
+      "change": "-0.03%",
+      "dir": "flat",
+      "as_of": "2026-12-31T13:37:32+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
       }
     },
     {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,060.45",
+      "change": "+0.74%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:37:32+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
       "id": "midcap",
       "label": "Nifty Midcap 100",
-      "value": "60,416.95",
-      "change": "-0.87%",
-      "dir": "down",
-      "as_of": "2026-12-30T15:30:00+05:30",
+      "value": "60,427.20",
+      "change": "+0.02%",
+      "dir": "flat",
+      "as_of": "2026-12-31T13:37:32+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
@@ -105,10 +117,10 @@
     {
       "id": "us_fut",
       "label": "S&P 500 futures",
-      "value": "7,386.50",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-31T06:34:55+05:30",
+      "value": "7,363.25",
+      "change": "-0.38%",
+      "dir": "down",
+      "as_of": "2026-12-31T12:34:58+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/ES%3DF"
@@ -118,9 +130,9 @@
       "id": "us10y",
       "label": "US 10Y yield",
       "value": "5.06%",
-      "change": "0.00%",
-      "dir": "flat",
-      "as_of": "2026-12-30T14:59:54-05:00",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-31T01:29:54+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -129,22 +141,22 @@
     {
       "id": "usdinr",
       "label": "USD/INR",
-      "value": "93.68",
-      "change": "+0.05%",
+      "value": "93.74",
+      "change": "+0.18%",
       "dir": "up",
-      "as_of": "2026-12-30T00:00:00+05:30",
+      "as_of": "2026-12-31T13:36:33+05:30",
       "source": {
-        "name": "Metro Vaartha (PTI)",
-        "url": "https://english.metrovaartha.com/economy/market/rupee-falls-5-paise-to-close-at-9368-against-us-dollar"
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
       }
     },
     {
       "id": "eurinr",
       "label": "EUR/INR",
-      "value": "99.28",
-      "change": "-0.08%",
+      "value": "99.04",
+      "change": "-0.33%",
       "dir": "down",
-      "as_of": "2026-12-31T03:25:44+05:30",
+      "as_of": "2026-12-31T13:36:33+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURINR%3DX"
@@ -153,10 +165,10 @@
     {
       "id": "eurusd",
       "label": "EUR/USD",
-      "value": "1.0590",
-      "change": "-0.12%",
+      "value": "1.0569",
+      "change": "-0.56%",
       "dir": "down",
-      "as_of": "2026-12-31T07:40:44+05:30",
+      "as_of": "2026-12-31T13:36:41+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
@@ -165,10 +177,10 @@
     {
       "id": "gbpusd",
       "label": "GBP/USD",
-      "value": "1.2689",
-      "change": "-0.13%",
+      "value": "1.2671",
+      "change": "-0.48%",
       "dir": "down",
-      "as_of": "2026-12-31T07:40:44+05:30",
+      "as_of": "2026-12-31T13:36:41+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
@@ -177,10 +189,10 @@
     {
       "id": "usdjpy",
       "label": "USD/JPY",
-      "value": "162.37",
-      "change": "-0.01%",
-      "dir": "flat",
-      "as_of": "2026-12-31T07:40:57+05:30",
+      "value": "162.49",
+      "change": "-0.15%",
+      "dir": "down",
+      "as_of": "2026-12-31T13:37:33+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/JPY%3DX"
@@ -189,10 +201,10 @@
     {
       "id": "dxy",
       "label": "Dollar index",
-      "value": "107.02",
-      "change": "+0.02%",
+      "value": "107.17",
+      "change": "+0.16%",
       "dir": "up",
-      "as_of": "2026-12-31T07:30:56+05:30",
+      "as_of": "2026-12-31T13:27:32+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
@@ -213,10 +225,10 @@
     {
       "id": "gold_usd",
       "label": "Gold (USD/oz)",
-      "value": "3,521.60",
-      "change": "-0.34%",
-      "dir": "down",
-      "as_of": "2026-12-31T06:34:57+05:30",
+      "value": "3,581.40",
+      "change": "+1.35%",
+      "dir": "up",
+      "as_of": "2026-12-31T12:34:56+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/GC%3DF"
@@ -225,10 +237,10 @@
     {
       "id": "silver",
       "label": "Silver (USD/oz)",
-      "value": "40.34",
+      "value": "42.51",
       "change": null,
       "dir": "flat",
-      "as_of": "2026-12-31T06:34:58+05:30",
+      "as_of": "2026-12-31T12:34:56+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/SI%3DF"
@@ -237,10 +249,10 @@
     {
       "id": "brent",
       "label": "Brent crude",
-      "value": "85.87",
-      "change": null,
-      "dir": "flat",
-      "as_of": "2026-12-31T06:34:06+05:30",
+      "value": "87.86",
+      "change": "+0.95%",
+      "dir": "up",
+      "as_of": "2026-12-31T12:34:25+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BZ%3DF"
@@ -249,10 +261,10 @@
     {
       "id": "wti",
       "label": "WTI crude",
-      "value": "77.74",
+      "value": "79.72",
       "change": null,
       "dir": "flat",
-      "as_of": "2026-12-31T06:34:56+05:30",
+      "as_of": "2026-12-31T12:34:56+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/CL%3DF"
@@ -261,10 +273,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "50,850",
-      "change": "+1.82%",
+      "value": "51,071",
+      "change": "+2.27%",
       "dir": "up",
-      "as_of": "2026-12-31T07:40:53+05:30",
+      "as_of": "2026-12-31T13:37:31+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,64 +289,127 @@
       "title": "India & Markets",
       "stories": [
         {
-          "why_it_matters": "A clean bill of health for banks supports lenders' shares as Indian markets end 2026, while gold-loan stress is a new watch point.",
-          "lead": false,
+          "id": "indian-yes-bank-smbc-control-2026-12-31",
+          "headline": "Yes Bank board backs SMBC takeover plan; shares fall about 7%",
+          "summary": "Yes Bank's board approved a plan for Japan's SMBC to take majority control through a ₹22.10-a-share open offer for up to 26%, a merger of SMBC's four Indian branches, and fresh equity of up to ₹53,180 crore. SMBC's stake would rise from 24.89% to between 62% and 74%. The shares fell as much as 6.9% to ₹20.22, below the offer price; shareholders vote on January 23.",
+          "why_it_matters": "It is one of the largest foreign takeovers of an Indian bank and still needs RBI, SEBI, CCI and government approval.",
+          "importance": 5,
+          "lead": true,
           "verified": true,
-          "note": "Released after Tuesday's market close and not in the last edition. NPA and stress-test figures from Business Standard; gold-loan detail from Inside AI coverage of the report.",
-          "image": null,
+          "note": "Business Today gives the offer price as ₹21.10; the bank's disclosure, as reported by Nation Press, says ₹22.10, which is used here.",
+          "published_at": "2026-12-31T12:15:08+05:30",
+          "sources": [
+            {
+              "name": "Nation Press",
+              "url": "https://www.nationpress.com/business/yes-bank-slides-7percent-on-smbc-takeover-deal"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/yes-bank-rs-4700-crore-gone-after-smbc-open-offer-why-stock-fell-after-20-rally-in-4-days-576537-2026-12-31"
+            }
+          ],
+          "image": {
+            "url": "https://nation-press.s3.ap-south-1.amazonaws.com/yes_bank_shares_fall_7_pc_after_board_approves_smbc_deal_banner_c8d1794c_b9e4_415d_8750_f76c2f09e6ca_d559b2b662.webp",
+            "credit": "Nation Press",
+            "source_url": "https://www.nationpress.com/business/yes-bank-slides-7percent-on-smbc-takeover-deal",
+            "alt": "A Yes Bank branch front with a guard seated at the entrance"
+          },
           "impact": [
+            {
+              "on": "company",
+              "detail": "Yes Bank",
+              "level": "high",
+              "dir": "down",
+              "why": "Shares slid below the offer price on worries about dilution of earnings per share."
+            },
             {
               "on": "index",
               "detail": "BANK NIFTY",
               "level": "low",
-              "dir": "up",
-              "why": "RBI sees banks well capitalised with bad loans near record lows."
+              "dir": "mixed",
+              "why": "A big foreign bet on an Indian lender, but Yes Bank is not in the index."
             }
           ],
           "tags": [
-            "RBI",
+            "Yes Bank",
+            "SMBC",
             "Banks",
-            "NPA",
-            "FSR"
-          ],
-          "id": "indian-rbi-financial-stability-report-2026-12-30",
-          "headline": "RBI says banks stay strong; bad loans seen at 1.6% through March 2028",
-          "summary": "The RBI's December Financial Stability Report says the financial system remains resilient despite global and geopolitical risks. Banks' gross bad-loan ratio fell to 1.6% in September from 1.8% in March, and the RBI's baseline stress test keeps it at 1.6% until March 2028; in a severe shock one bank could slip below the minimum capital level. It flagged AI-linked cyber threats and a sharp rise in bad loans in NBFC gold-loan books.",
-          "importance": 4,
-          "published_at": "2026-12-30T18:24:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-says-indian-financial-system-remains-resilient-amid-global-uncertainties/"
-            },
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/finance/news/banks-gross-npa-ratio-may-remain-at-1-6-by-march-2028-rbi-126123001189_1.html"
-            }
+            "Takeover"
           ]
         },
         {
+          "id": "indian-markets-final-session-2026-12-31",
+          "headline": "Sensex up about 0.7% at midday in 2026's last session; metals lead",
+          "summary": "Indian shares shrugged off Wall Street's fall and opened higher. By about 1:30 PM the Sensex was up 0.68% at 82,100 and the Nifty 50 up 0.31% at 25,157, with Fin Nifty up 0.7% and Bank Nifty flat. Metal stocks led at the open while pharma and cement lagged; foreign investors sold a net ₹369 crore on Wednesday while domestic funds bought ₹2,479 crore.",
           "why_it_matters": null,
+          "importance": 4,
           "lead": false,
-          "verified": false,
-          "note": "New since Dec 26: death toll up to six. Single source for the new toll: All India Radio.",
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Ladakh",
-            "Avalanche",
-            "Army"
-          ],
-          "id": "indian-ladakh-avalanche-2026-12-26",
-          "headline": "Update: six bodies recovered after avalanches near Dras in Ladakh; 63 rescued",
-          "summary": "Six bodies have now been recovered from the avalanches that hit Minamarg near Dras on December 26, up from two reported earlier, and 63 civilians have been rescued. The Army, with the Air Force, has flown in avalanche rescue teams, medicines and food while searching for the missing.",
-          "importance": 2,
-          "published_at": "2026-12-31T07:35:00+05:30",
+          "verified": true,
+          "note": "Opening moves and flows from Nation Press; midday index levels from Yahoo Finance.",
+          "published_at": "2026-12-31T09:35:02+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indian-army-intensifies-rescue-and-relief-operations-in-avalanche-hit-minamarg-near-dras-in-ladakh/"
+              "name": "Nation Press",
+              "url": "https://www.nationpress.com/business/metals-lift-sensex-on-final-trading-day-of-2026"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
             }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "medium",
+              "dir": "up",
+              "why": "Metal stocks led the market's gains at the open."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY PHARMA",
+              "level": "low",
+              "dir": "down",
+              "why": "Pharma was among the weakest sectors in early trade."
+            }
+          ],
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Markets"
+          ]
+        },
+        {
+          "id": "indian-icici-bank-app-outage-2026-12-31",
+          "headline": "ICICI Bank customers report iMobile app and net banking outage",
+          "summary": "ICICI Bank customers reported being unable to log in to the iMobile app and net banking on Thursday, with Downdetector complaints spiking around 12:49 PM. The bank had not said what caused the disruption or when it would be fixed.",
+          "why_it_matters": null,
+          "importance": 3,
+          "lead": false,
+          "verified": false,
+          "note": "Single source: Nation Press. ICICI Bank has not commented.",
+          "published_at": "2026-12-31T13:33:09+05:30",
+          "sources": [
+            {
+              "name": "Nation Press",
+              "url": "https://www.nationpress.com/business/icici-bank-imobile-app-login-services-hit"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "ICICI Bank",
+              "symbol": "ICICIBANK",
+              "level": "low",
+              "dir": "down",
+              "why": "A digital outage can dent customer trust, though such glitches rarely move the stock much."
+            }
+          ],
+          "tags": [
+            "ICICI Bank",
+            "Outage"
           ]
         }
       ]
@@ -342,180 +417,49 @@
     {
       "id": "us",
       "title": "US Market",
-      "stories": [
-        {
-          "why_it_matters": "Higher US rates for longer strengthen the dollar and pull money from emerging markets like India, adding pressure on the rupee and gold.",
-          "lead": true,
-          "verified": true,
-          "note": "January hike odds from CME FedWatch as quoted by CNBC.",
-          "image": {
-            "url": "https://api.stockanalysis.com/api/assets/photo/social/556c3e25-b506-4100-94ae-72b6203dc03c.jpg",
-            "credit": "Stock Analysis",
-            "source_url": "https://stockanalysis.com/news/fed-minutes-december-2026/",
-            "alt": "The Federal Reserve's Eccles Building in Washington on a sunny day"
-          },
-          "impact": [
-            {
-              "on": "index",
-              "detail": "DXY",
-              "level": "high",
-              "dir": "up",
-              "why": "More expected hikes keep the dollar near a 22-month high."
-            },
-            {
-              "on": "rates",
-              "level": "medium",
-              "dir": "up",
-              "why": "Officials signalled further increases in 2027."
-            },
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "medium",
-              "dir": "up",
-              "why": "A stronger dollar and higher US yields weigh on the rupee."
-            },
-            {
-              "on": "gold",
-              "level": "medium",
-              "dir": "down",
-              "why": "Higher rates make non-yielding gold less attractive."
-            }
-          ],
-          "tags": [
-            "Fed",
-            "Rates",
-            "Inflation",
-            "FOMC"
-          ],
-          "id": "us-fed-minutes-more-hikes-2026-12-30",
-          "headline": "Fed minutes: almost all officials see more rate hikes ahead in 2027",
-          "summary": "Minutes of the Fed's December 8-9 meeting show almost all officials expect further rate rises to be needed, and a couple saw merit in a half-point hike before backing the 0.25-point rise to 4%-4.25%, passed 12-0. Most said progress on inflation had stalled, and many worried it could become entrenched. Traders see about an 85% chance of another hike in January.",
-          "importance": 5,
-          "published_at": "2026-12-30T14:00:00-05:00",
-          "sources": [
-            {
-              "name": "Federal Reserve",
-              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-            },
-            {
-              "name": "Bloomberg",
-              "url": "https://bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
-            },
-            {
-              "name": "Stock Analysis",
-              "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": true,
-          "note": "Closing levels from Yahoo Finance index data. Update since the last edition, which had the flat open.",
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "S&P 500",
-              "level": "medium",
-              "dir": "down",
-              "why": "Third straight loss as rate-hike bets firmed."
-            },
-            {
-              "on": "index",
-              "detail": "RUSSELL 2000",
-              "level": "medium",
-              "dir": "down",
-              "why": "Small caps, most sensitive to borrowing costs, fell 1.5%."
-            }
-          ],
-          "tags": [
-            "S&P 500",
-            "Dow",
-            "Nasdaq",
-            "Wall Street"
-          ],
-          "id": "us-wall-street-falls-fed-minutes-2026-12-30",
-          "headline": "Wall Street falls for a third day; S&P 500 down 0.8% after hawkish minutes",
-          "summary": "The S&P 500 closed 0.84% lower at 7,331, the Dow fell 0.98% to 49,963 and the Nasdaq 100 lost 0.72%; small caps dropped 1.5%. The losses deepened after the Fed minutes pointed to more rate hikes. SpaceX fell over 2% after a New York Times report on its AI work, while cybersecurity stocks such as CrowdStrike rose about 4.7%.",
-          "importance": 4,
-          "published_at": "2026-12-30T16:04:00-05:00",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-            },
-            {
-              "name": "Stock Analysis",
-              "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
-            }
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "forex",
       "title": "Forex",
       "stories": [
         {
-          "why_it_matters": "A strong dollar adds to pressure on the rupee, which has weakened for four sessions to about 93.68.",
+          "id": "forex-rupee-six-week-low-2026-12-31",
+          "headline": "Rupee slips to about 93.74 per dollar, near a six-week low",
+          "summary": "The rupee weakened on the last trading day of 2026 as the dollar firmed after the hawkish Fed minutes and oil bounced. USD/INR traded near 93.74 by midday after nearing 93.90 early on. On Wednesday it had closed 8 paise lower at 93.71.",
+          "why_it_matters": "A weaker rupee raises India's import bill as oil prices climb again.",
+          "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "Latest levels from Yahoo Finance quotes at 7:40 am IST.",
-          "image": {
-            "url": "https://s.yimg.com/lo/mysterio/api/2ae931dcae2319272cf618688b931959816e3979048b76ed42b18ab1e70cc11a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fa6913b65ef6fa2ec3974a4a69b18d562.jpg_up.jpg",
-            "credit": "Reuters",
-            "source_url": "https://finance.yahoo.com/markets/currencies/articles/dollar-gains-fed-meeting-minutes-151407223.html",
-            "alt": "US one-dollar banknotes spread out on a table"
-          },
+          "note": "Wednesday's final close of 93.71 (PTI via ThePrint) updates the provisional 93.68 in the last edition. Midday level from Yahoo Finance.",
+          "published_at": "2026-12-31T11:22:00+05:30",
+          "sources": [
+            {
+              "name": "FXStreet",
+              "url": "https://fxstreet.com/news/indian-rupee-tumbles-in-opening-on-final-day-of-2026-202612310552"
+            },
+            {
+              "name": "ThePrint (PTI)",
+              "url": "https://theprint.in/economy/rupee-falls-8-paise-to-close-at-93-71-against-us-dollar/3140477/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
           "impact": [
-            {
-              "on": "index",
-              "detail": "DXY",
-              "level": "medium",
-              "dir": "up",
-              "why": "Fed minutes backed more hikes, supporting the dollar."
-            },
-            {
-              "on": "index",
-              "detail": "EUR/USD",
-              "level": "medium",
-              "dir": "down",
-              "why": "Wider US-Europe rate gap keeps the euro under pressure."
-            },
             {
               "on": "index",
               "detail": "USD/INR",
               "level": "medium",
               "dir": "up",
-              "why": "Broad dollar strength weighs on the rupee at the open."
+              "why": "A firm dollar and dearer oil push the rupee lower."
             }
           ],
           "tags": [
-            "Dollar",
-            "DXY",
-            "Euro",
-            "Yen"
-          ],
-          "id": "forex-dollar-22-month-high-2026-12-30",
-          "headline": "Dollar holds near a 22-month high after Fed minutes; euro heads for worst year since 2015",
-          "summary": "The dollar index held gains near 107 after the minutes, close to its highest in about 22 months, and is on track for its best year since 2015. The euro slipped to about $1.059 and is heading for an annual loss of nearly 10%. The yen was steady near 162 per dollar, keeping talk of Japanese intervention alive.",
-          "importance": 4,
-          "published_at": "2026-12-30T20:01:07+00:00",
-          "sources": [
-            {
-              "name": "Yahoo Finance (Reuters)",
-              "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-gains-fed-meeting-minutes-151407223.html"
-            },
-            {
-              "name": "Global Banking & Finance (Reuters)",
-              "url": "https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/29/dollar-price-today-euro-federal-reserve.html"
-            }
+            "Rupee",
+            "USD/INR"
           ]
         }
       ]
@@ -525,37 +469,92 @@
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "why_it_matters": "Cheaper crude eases India's import bill and helps fuel retailers, even as Hormuz risks remain.",
+          "id": "commodities-gold-silver-rebound-2026-12-31",
+          "headline": "Gold rebounds from a one-month low; silver jumps but both end 2026 deep down",
+          "summary": "COMEX gold rose about 1.4% to near $3,581 an ounce after dipping to around $3,510, its lowest in a month. Silver climbed about 4% to over $42. Even so, gold is heading for its steepest yearly fall since 2013 and silver for its worst since 1981 as the Fed kept raising rates.",
+          "why_it_matters": null,
+          "importance": 4,
           "lead": false,
           "verified": true,
-          "note": "New since the last edition: official EIA data and settlement prices. Settlement figures from news reports; early-Asia prices from Yahoo Finance futures quotes.",
+          "note": "Gold confirmed by Nation Press, FXStreet and Yahoo Finance. Silver gain is about 3.7% per Nation Press; Yahoo shows a larger move.",
+          "published_at": "2026-12-31T11:43:53+05:30",
+          "sources": [
+            {
+              "name": "Nation Press",
+              "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/gold-rebounds-swiftly-from-monthly-low-defends-3-500-amid-thin-year-end-liquidity-202612310444"
+            }
+          ],
           "image": {
-            "url": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/featured-8.jpg",
-            "credit": "Invezz",
-            "source_url": "https://invezz.com/en-ae/news/2026/12/30/brent-and-wti-fall-after-large-us-crude-stock-build/",
-            "alt": "White oil storage tanks in a dry open field"
+            "url": "https://nation-press.s3.ap-south-1.amazonaws.com/gold_heading_for_steepest_annual_drop_since_2013_amid_fed_tightening_banner_e53fa452_547f_49af_850d_0b45e27f65bf_1ad3c9f1f0.webp",
+            "credit": "Nation Press",
+            "source_url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes",
+            "alt": "Women trying on gold jewellery in a jewellery showroom"
           },
+          "impact": [
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "up",
+              "why": "Bargain buying lifted gold off support near $3,500."
+            },
+            {
+              "on": "silver",
+              "level": "medium",
+              "dir": "up",
+              "why": "Silver bounced off support near $40."
+            }
+          ],
+          "tags": [
+            "Gold",
+            "Silver"
+          ]
+        },
+        {
+          "id": "commodities-oil-rebounds-hormuz-2026-12-31",
+          "headline": "Oil bounces back as Iran claims more tankers hit in Hormuz",
+          "summary": "Oil recovered part of Wednesday's drop: WTI rose about 2.7% to near $79.50 early on Thursday and traded near $79.70 later, while Brent was up about 1% near $87.90. The rise followed Iran's claim that seven more tankers struck mines in the Strait of Hormuz.",
+          "why_it_matters": "Dearer crude hurts India's import bill and refiners' margins.",
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Early move from investingLive; later prices from Yahoo Finance futures quotes.",
+          "published_at": "2026-12-31T06:41:00+05:30",
+          "sources": [
+            {
+              "name": "investingLive",
+              "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
+            }
+          ],
+          "image": null,
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
               "level": "medium",
-              "dir": "down",
-              "why": "A surprise US crude build points to ample supply.",
+              "dir": "up",
+              "why": "Fresh Hormuz attack claims revived supply fears.",
               "companies": [
                 {
                   "symbol": "BPCL",
                   "name": "BPCL",
                   "level": "medium",
-                  "dir": "up",
-                  "why": "Buys crude to refine, so cheaper oil widens fuel margins.",
+                  "dir": "down",
+                  "why": "Buys crude to refine, so dearer oil squeezes margins.",
                   "basis": "exposure"
                 },
                 {
                   "symbol": "IOC",
                   "name": "Indian Oil",
                   "level": "medium",
-                  "dir": "up",
+                  "dir": "down",
                   "why": "Same: refiner and fuel retailer.",
                   "basis": "exposure"
                 },
@@ -563,8 +562,8 @@
                   "symbol": "ONGC",
                   "name": "ONGC",
                   "level": "low",
-                  "dir": "down",
-                  "why": "Sells crude, so it earns less per barrel.",
+                  "dir": "up",
+                  "why": "Sells crude, so it earns more per barrel.",
                   "basis": "exposure"
                 }
               ]
@@ -574,67 +573,7 @@
             "Oil",
             "Brent",
             "WTI",
-            "EIA"
-          ],
-          "id": "commodities-oil-eia-build-settle-2026-12-30",
-          "headline": "Update: oil settles about 3% lower after official data confirm a big US stock build",
-          "summary": "The EIA said US crude stocks rose by about 5 million barrels in the week to December 25, against forecasts for a 2 million barrel draw, confirming the industry estimate. Expiring February Brent settled near $87.03, down about 2.6%, and WTI near $76.36, down 3.3%. Prices bounced in early Asian trade, with Brent near $85.9 and WTI near $77.7 by 6:30 am IST.",
-          "importance": 4,
-          "published_at": "2026-12-30T00:00:00-05:00",
-          "sources": [
-            {
-              "name": "Invezz",
-              "url": "https://invezz.com/en-ae/news/2026/12/30/brent-and-wti-fall-after-large-us-crude-stock-build/"
-            },
-            {
-              "name": "Business Recorder (Reuters)",
-              "url": "https://www.brecorder.com/news/40455979/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BZ%3DF"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": true,
-          "note": null,
-          "image": null,
-          "impact": [
-            {
-              "on": "gold",
-              "level": "medium",
-              "dir": "down",
-              "why": "Higher expected US rates and a firm dollar cut gold's appeal."
-            },
-            {
-              "on": "silver",
-              "level": "medium",
-              "dir": "down",
-              "why": "Silver fell 1.3% alongside gold."
-            }
-          ],
-          "tags": [
-            "Gold",
-            "Silver",
-            "Fed"
-          ],
-          "id": "commodities-gold-five-week-low-2026-12-30",
-          "headline": "Gold slips to a five-week low as Fed minutes point to more hikes",
-          "summary": "Spot gold fell about 0.4% to near $3,529 an ounce after touching its lowest since November 25, and February futures settled 0.9% lower at $3,533.60. Silver lost 1.3% to about $40.6. Gold is down more than 18% this year, its worst year since 2013, as rising US rates and a strong dollar weigh.",
-          "importance": 3,
-          "published_at": "2026-12-30T00:00:00-05:00",
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
-            },
-            {
-              "name": "Nation Thailand",
-              "url": "https://www.nationthailand.com/business/trading-investment/40075255"
-            }
+            "Hormuz"
           ]
         }
       ]
@@ -644,36 +583,15 @@
       "title": "World",
       "stories": [
         {
-          "why_it_matters": "Any return to US strikes on Iran would threaten oil flows through Hormuz, a key route for India's crude imports.",
+          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
+          "headline": "Update: Iran says a seventh tanker caught fire in Hormuz; Trump weighs strikes",
+          "summary": "Iran's navy says a seventh tanker has caught fire in the Strait of Hormuz in 24 hours, up from six, and Iranian media say 13 ships have been hit over two nights after entering a restricted zone. The claims have not been independently confirmed. Trump met his security team at Mar-a-Lago on resuming major combat; no decision was reported.",
+          "why_it_matters": "Any US move to resume war with Iran would hit oil, the rupee and Indian markets.",
+          "importance": 5,
           "lead": false,
           "verified": false,
-          "note": "New since midday Dec 30: tanker count up from two to six. Count is a claim by Iran's navy; not independently confirmed.",
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1-1796420952.jpg",
-            "credit": "Lewis Pugh Foundation via AP",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
-            "alt": "An LPG tanker burning in the Strait of Hormuz off Oman (file photo from November 17)"
-          },
-          "impact": [
-            {
-              "on": "oil",
-              "detail": "Brent",
-              "level": "medium",
-              "dir": "up",
-              "why": "Tanker fires and possible US strikes raise supply risk in Hormuz."
-            }
-          ],
-          "tags": [
-            "Iran",
-            "Hormuz",
-            "Tankers",
-            "US"
-          ],
-          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
-          "headline": "Update: Iran's navy says a sixth tanker caught fire in Hormuz; Trump weighs new strikes",
-          "summary": "Iran's navy says a sixth tanker has caught fire in the Strait of Hormuz within 24 hours, blaming mines; it has not named the ships. Britain's UKMTO separately reported an unidentified projectile hitting a tanker, with the crew safe. Al Jazeera says Trump held talks with senior military officials on whether to resume major strikes on Iran; no decision has been announced.",
-          "importance": 5,
-          "published_at": "2026-12-31T00:00:00+00:00",
+          "note": "Claim by Iran's navy; not independently confirmed. New since the last edition: a seventh tanker and the 13-ship count.",
+          "published_at": "2026-12-31T06:41:00+05:30",
           "sources": [
             {
               "name": "Al Jazeera",
@@ -681,81 +599,28 @@
             },
             {
               "name": "investingLive",
-              "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/"
+              "url": "https://investinglive.com/commodities/iran-claims-that-seven-oil-tankers-hit-naval-mines-in-the-strait-of-hormuz/"
             }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": true,
-          "note": "New since the last edition: the truce is now in effect. Barrage figures are Ukraine's.",
-          "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34a7eff0126-1798612975.jpg",
-            "credit": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
-            "alt": "A damaged apartment block with rubble in front and a fire truck ladder beside it"
-          },
-          "impact": [],
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "Ceasefire"
           ],
-          "id": "world-ukraine-russia-pow-swap-2026-12-30",
-          "headline": "Update: New Year truce begins in Ukraine after a heavy Russian barrage",
-          "summary": "A 48-hour US-brokered ceasefire took effect at 21:01 GMT on Wednesday and runs to Friday night, after Russia fired about 55 missiles and 350 drones that cut power to over 420,000 households, Zelenskyy says. Both sides traded claims of minor violations but no large strikes were reported. The Kremlin says US envoys are arranging new peace talks in Abu Dhabi as early as January.",
-          "importance": 4,
-          "published_at": "2026-12-30T21:01:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
-            },
-            {
-              "name": "Meduza",
-              "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
-            },
-            {
-              "name": "Manila Times",
-              "url": "https://www.manilatimes.net/2026/12/31/world/new-year-ceasefire-between-russia-and-ukraine-begins/2499354"
-            }
-          ]
-        },
-        {
-          "why_it_matters": null,
-          "lead": false,
-          "verified": true,
-          "note": "NBS figures as reported by FXStreet and Newsquawk; the NBS English release was not yet posted.",
-          "image": null,
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26249358444418-1-1-1793266735.jpg",
+            "credit": "AP Photo/Vahid Salemi",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+            "alt": "A motorboat passes a cargo ship anchored in the Strait of Hormuz off Bandar Abbas (file photo)"
+          },
           "impact": [
             {
-              "on": "index",
-              "detail": "NIFTY METAL",
-              "level": "low",
-              "dir": "mixed",
-              "why": "China's factories are still shrinking, keeping metal demand soft."
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "More tanker attacks threaten Gulf oil supply."
             }
           ],
           "tags": [
-            "China",
-            "PMI",
-            "Economy"
-          ],
-          "id": "world-china-pmi-december-2026-12-31",
-          "headline": "China's factory activity shrinks for a third month; services edge back to 50",
-          "summary": "China's official manufacturing PMI rose to 49.5 in December from 49.4, in line with forecasts but still below the 50 line that separates growth from contraction. The non-manufacturing PMI improved to 50.0 from 49.7.",
-          "importance": 3,
-          "published_at": "2026-12-31T09:30:00+08:00",
-          "sources": [
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
-            },
-            {
-              "name": "Newsquawk",
-              "url": "https://www.newsquawk.com/headlines/chinese-nbs-manufacturing-pmi-dec-495-vs-exp-495-prev-494"
-            }
+            "Iran",
+            "Hormuz",
+            "US"
           ]
         }
       ]
