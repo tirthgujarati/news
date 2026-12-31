@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "edition_id": "2026-12-31-evening",
+  "date": "2026-12-31",
+  "slot": "evening",
+  "title": "Thursday Evening Edition",
+  "generated_at": "2026-12-31T20:50:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,309.90",
+      "change": "+0.92%",
+      "dir": "up",
+      "as_of": "2026-12-31T15:41:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,249.19",
+      "change": "+0.86%",
+      "dir": "up",
+      "as_of": "2026-12-31T00:00:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/benchmark-domestic-equity-indices-end-higher-on-last-trading-session-of-year-2026/"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,959.55",
+      "change": "+0.49%",
+      "dir": "up",
+      "as_of": "2026-12-31T15:41:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,216.00",
+      "change": "+1.29%",
+      "dir": "up",
+      "as_of": "2026-12-31T15:41:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,870.75",
+      "change": "+0.75%",
+      "dir": "up",
+      "as_of": "2026-12-31T15:41:14+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,299.22",
+      "change": "-0.44%",
+      "dir": "down",
+      "as_of": "2026-12-31T10:06:47-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,399.89",
+      "change": "-0.56%",
+      "dir": "down",
+      "as_of": "2026-12-31T10:06:46-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,721.11",
+      "change": "-0.48%",
+      "dir": "down",
+      "as_of": "2026-12-31T10:06:48-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EDJI"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,621.94",
+      "change": "-0.88%",
+      "dir": "down",
+      "as_of": "2026-12-31T09:51:45-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.18%",
+      "change": "+2.35%",
+      "dir": "up",
+      "as_of": "2026-12-31T08:51:44-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.45",
+      "change": "-0.28%",
+      "dir": "down",
+      "as_of": "2026-12-31T00:00:00+05:30",
+      "source": {
+        "name": "DT Next (PTI)",
+        "url": "https://www.dtnext.in/news/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "99.02",
+      "change": "-0.26%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:00:44+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0585",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2026-12-31T20:36:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2708",
+      "change": "+0.02%",
+      "dir": "flat",
+      "as_of": "2026-12-31T20:36:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.75",
+      "change": "+0.23%",
+      "dir": "up",
+      "as_of": "2026-12-31T20:36:48+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "107.18",
+      "change": "+0.17%",
+      "dir": "up",
+      "as_of": "2026-12-31T09:56:48-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.87bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,583.60",
+      "change": "+1.42%",
+      "dir": "up",
+      "as_of": "2026-12-31T09:04:57-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.82",
+      "change": "+5.54%",
+      "dir": "up",
+      "as_of": "2026-12-31T09:04:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "88.99",
+      "change": "+5.54%",
+      "dir": "up",
+      "as_of": "2026-12-31T09:04:55-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.39",
+      "change": "+5.28%",
+      "dir": "up",
+      "as_of": "2026-12-31T09:04:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "50,646",
+      "change": "+3.71%",
+      "dir": "up",
+      "as_of": "2026-12-31T20:36:47+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Indian stocks closed 2026 on a firm note even as Wall Street and oil turned against them later in the day.",
+          "lead": false,
+          "note": "Close confirmed by All India Radio and PTI (via DT Next). Updates the midday story: final close and gainers.",
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2025/10/SENSEX-8.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/benchmark-domestic-equity-indices-end-higher-on-last-trading-session-of-year-2026/",
+            "alt": "The BSE tower in Mumbai seen from below, beside a round building"
+          },
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "medium",
+              "dir": "up",
+              "why": "Metal stocks rose about 2%, leading the market."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "up",
+              "why": "The Nifty gained 0.9% with 25 of 30 Sensex stocks higher."
+            },
+            {
+              "on": "company",
+              "detail": "Sun Pharma",
+              "symbol": "SUNPHARMA",
+              "level": "low",
+              "dir": "down",
+              "why": "Fell 3%, the biggest loser in the Sensex."
+            }
+          ],
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Markets"
+          ],
+          "id": "indian-markets-final-session-2026-12-31",
+          "headline": "Update: Sensex jumps 703 points to 82,249 in 2026's last session; metals lead",
+          "summary": "Indian shares ended the year higher, snapping a two-day fall. The Sensex closed up 702.77 points at 82,249.19 and the Nifty 50 up 231.25 at 25,309.90, with the Nifty Midcap 100 up 0.75%. Metal, power and capital goods stocks led; Kotak Mahindra Bank, Shriram Finance and NTPC were top Sensex gainers, while Sun Pharma fell 3% and Titan 1.6%.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-31T18:38:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/benchmark-domestic-equity-indices-end-higher-on-last-trading-session-of-year-2026/"
+            },
+            {
+              "name": "DT Next (PTI)",
+              "url": "https://www.dtnext.in/news/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "A slightly faster use of the deficit target leaves less room for spending in the last four months of the year.",
+          "lead": false,
+          "note": "Single source: ANI, reporting Controller General of Accounts data.",
+          "image": null,
+          "impact": [
+            {
+              "on": "rates",
+              "level": "low",
+              "dir": "mixed",
+              "why": "Deficit is close to last year's pace, so little change for bond yields."
+            }
+          ],
+          "tags": [
+            "Fiscal deficit",
+            "Economy"
+          ],
+          "id": "indian-fiscal-deficit-apr-nov-2026-12-31",
+          "headline": "India's fiscal deficit reaches 63.2% of full-year target by November",
+          "summary": "Government accounts data show the Centre's fiscal deficit for April to November at about ₹10.71 lakh crore, 63.2% of the annual budget target, against 62.3% at the same point last year. Total receipts other than borrowing were about ₹21.34 lakh crore, 58.4% of the full-year aim.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-31T17:06:47+05:30",
+          "sources": [
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/indias-fiscal-deficit-reaches-632-of-annual-target-in-april-november-up-from-623-last-year20261231170647/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Forex"
+          ],
+          "id": "indian-rbi-forex-help-desks-2026-12-31",
+          "headline": "RBI to open daily help desks for foreign exchange queries from January 1",
+          "summary": "Each office of the RBI's Foreign Exchange Department will run a one-hour help desk, 3:30 to 4:30 PM, on every working day, in person or by email. The central office will hold monthly virtual meetings and quarterly talks with trade bodies.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-31T20:04:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rbi-to-introduce-forex-help-desks-online-access-to-old-fdi-records-from-jan-1/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": [
+        {
+          "why_it_matters": "Higher oil and yields into 2027 raise the risk of more Fed hikes, which weighs on global stocks.",
+          "lead": false,
+          "note": "Index levels from Yahoo Finance quotes; open confirmed by Invezz (Dow opened 232 points lower). US markets are closed on Friday for New Year's Day.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "S&P 500",
+              "level": "medium",
+              "dir": "down",
+              "why": "Dearer oil and rising yields hit shares on the last day of the year."
+            },
+            {
+              "on": "rates",
+              "level": "medium",
+              "dir": "up",
+              "why": "The 10-year yield climbed above 5.1% as oil fed inflation worries."
+            }
+          ],
+          "tags": [
+            "Wall Street",
+            "S&P 500",
+            "Treasury yields"
+          ],
+          "id": "us-wall-street-opens-lower-oil-2026-12-31",
+          "headline": "Wall Street opens lower on 2026's last day as oil jumps; 10-year yield tops 5.1%",
+          "summary": "US stocks fell at the open of the year's final session as oil surged on Iran strike fears. By about 10 AM New York time the S&P 500 was down 0.4%, the Nasdaq 100 down 0.6% and the Dow down 0.5%, set for a fourth daily loss. The 10-year Treasury yield rose to about 5.18%; Palantir hit a record high.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-31T10:06:47-05:00",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+            },
+            {
+              "name": "Invezz",
+              "url": "https://invezz.com/sg/news/2026/12/31/dow-jones-opens-232-pts-lower-as-oil-surges-in-final-session-of-2026/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Cyberattacks have curbed filings in about 15 states, so claims may rise later.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "DXY",
+              "level": "low",
+              "dir": "up",
+              "why": "A tight jobs market backs the Fed's plans for more hikes."
+            }
+          ],
+          "tags": [
+            "Jobless claims",
+            "US economy"
+          ],
+          "id": "us-jobless-claims-188k-2026-12-31",
+          "headline": "US jobless claims rise to 188,000, slightly below forecasts",
+          "summary": "Initial claims for unemployment benefits rose by 6,000 to 188,000 in the week to December 26, below the 190,000 economists expected. Continuing claims fell to about 1.637 million, the lowest since February 2023. Cyberattacks on some state systems have disrupted filings.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-31T08:30:00-05:00",
+          "sources": [
+            {
+              "name": "The Tribune",
+              "url": "https://www.tribuneindia.com/news/business/us-initial-jobless-claims-rise-by-6000-to-188000-in-week-ended-december-26"
+            },
+            {
+              "name": "KELO (Reuters)",
+              "url": "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "A weaker rupee over 2026 made imports such as oil dearer for India.",
+          "lead": false,
+          "note": "Close is PTI's provisional figure. Updates the midday story, which had the rupee near 93.74.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "down",
+              "why": "The rupee firmed 26 paise on the day, helped by RBI support."
+            }
+          ],
+          "tags": [
+            "Rupee",
+            "USD/INR"
+          ],
+          "id": "forex-rupee-six-week-low-2026-12-31",
+          "headline": "Update: rupee recovers 26 paise to end 2026 at 93.45, but posts ninth yearly fall",
+          "summary": "The rupee bounced late to close at 93.45 per dollar (provisional), up 26 paise from Wednesday, after trading between 93.43 and 93.91. For the year it lost 351 paise, or 3.9%, its ninth straight annual decline. Traders credited RBI support and easing import costs, though oil's jump is a new risk.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2026-12-31T00:00:00+05:30",
+          "sources": [
+            {
+              "name": "DT Next (PTI)",
+              "url": "https://www.dtnext.in/news/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+            },
+            {
+              "name": "Daily Pioneer",
+              "url": "https://dailypioneer.com/business/rupee-gains-26-paise-to-close-at-9345-but-posts-ninth-straight-annual-decline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "why_it_matters": "Dearer crude raises India's import bill, pressures the rupee and squeezes refiners and paint makers.",
+          "lead": true,
+          "note": "Prices from CNBC and Al Jazeera, with later quotes from Yahoo Finance. Updates the midday story: the rise widened from about 1% to about 6%.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
+            "credit": "Vahid Salemi/AP",
+            "source_url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+            "alt": "A small boat passes cargo ships anchored in haze in the Strait of Hormuz off Bandar Abbas"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "Fears of a renewed US-Iran war threaten Gulf supply.",
+              "companies": [
+                {
+                  "symbol": "BPCL",
+                  "name": "BPCL",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Buys crude to refine, so dearer oil squeezes fuel margins.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "IOC",
+                  "name": "Indian Oil",
+                  "level": "high",
+                  "dir": "down",
+                  "why": "Same: refiner and fuel retailer.",
+                  "basis": "exposure"
+                },
+                {
+                  "symbol": "ONGC",
+                  "name": "ONGC",
+                  "level": "medium",
+                  "dir": "up",
+                  "why": "Sells crude, so it earns more per barrel.",
+                  "basis": "exposure"
+                }
+              ]
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "A bigger oil bill adds dollar demand, which weighs on the rupee."
+            }
+          ],
+          "tags": [
+            "Oil",
+            "Brent",
+            "Iran"
+          ],
+          "id": "commodities-oil-rebounds-hormuz-2026-12-31",
+          "headline": "Update: oil jumps about 6% as Trump weighs new strikes on Iran",
+          "summary": "Brent rose about 6% to near $89 a barrel and WTI to near $81 after The New York Times and Axios said Trump is weighing major new strikes on Iran; he met his security team but has made no decision. Brent is on course for a 47% gain in 2026, its biggest since 2021.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-31T03:40:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BZ%3DF"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": null,
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY METAL",
+              "level": "low",
+              "dir": "up",
+              "why": "Higher global copper prices tend to lift metal stocks."
+            }
+          ],
+          "tags": [
+            "Copper",
+            "Tariffs"
+          ],
+          "id": "commodities-copper-us-tariff-2026-12-31",
+          "headline": "Copper surges as a 15% US tariff on refined copper starts January 1",
+          "summary": "US copper futures jumped as much as 11% to about $6.10 a pound after the White House set a 15% tariff on refined copper imports from January 1, rising to 30% in 2028. London and Shanghai prices gained up to 9%, and Freeport-McMoRan rose 13% before the open.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2026-12-31T07:52:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "A return to war with Iran would hit oil supply, the rupee and Indian markets.",
+          "lead": false,
+          "note": "Araghchi's warning confirmed by Al Jazeera and CNBC. Iran's claims of tankers hitting mines remain unconfirmed. New since midday: Iran's warnings.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20250316__372L9LJ__v7__MidRes__YemenUsConflict-1775530182.jpg?resize=1800%2C1200&quality=80",
+            "credit": "AFP",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+            "alt": "A US Navy fighter jet takes off from an aircraft carrier deck (file photo)"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "The risk of renewed US strikes and Iranian retaliation threatens Gulf supply."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "US",
+            "Hormuz"
+          ],
+          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
+          "headline": "Update: Iran warns any US attack threatens the whole region as Trump weighs strikes",
+          "summary": "Iran's foreign minister Abbas Araghchi said any US attack would threaten the entire region and undercut regional talks, and posted \"Do not threaten us.\" Army chief Amir Hatami said US pressure and a naval blockade had made Tehran more determined. Trump has met his security team on resuming combat but has not decided.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: CNBC, reporting the Pentagon report.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "China",
+            "Taiwan",
+            "US"
+          ],
+          "id": "world-china-taiwan-pentagon-report-2026-12-29",
+          "headline": "Pentagon says China rehearsed keeping US forces out of a Taiwan conflict",
+          "summary": "The Pentagon's yearly China military report, released on Tuesday, says Beijing aims to be able to win a Taiwan conflict involving the US at an acceptable cost by 2027, and that drills rehearsed blockading Taiwan's ports. A separate US intelligence assessment in March found no fixed timetable for unification.",
+          "importance": 3,
+          "verified": false,
+          "published_at": "2026-12-31T00:39:00-05:00",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Single source: All India Radio.",
+          "image": null,
+          "impact": [],
+          "tags": [
+            "IMEC",
+            "Israel",
+            "India"
+          ],
+          "id": "world-israel-imec-committee-2026-12-31",
+          "headline": "Israel's cabinet to vote on a committee to push the India-Middle East-Europe corridor",
+          "summary": "Israel's government will vote on January 3 to set up a ministerial committee to advance the India-Middle East-Europe Economic Corridor (IMEC), co-chaired by Foreign Minister Yair Lapid and Economy Minister Shaul Meridor. It would meet within 30 days and present a plan within 120 days.",
+          "importance": 2,
+          "verified": false,
+          "published_at": "2026-12-31T18:30:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/israeli-govt-to-vote-to-establish-ministerial-committee-to-advance-india-middle-east-europe-economic-corridor-on-jan-3/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [
+    {
+      "country": "USD",
+      "title": "FOMC Meeting Minutes",
+      "date": "2026-12-30T14:00:00-05:00",
+      "impact": "High",
+      "actual": "Hawkish",
+      "vs_forecast": "better",
+      "why": "Almost all Fed officials expect more hikes in 2027, which supports the dollar and weighs on the rupee.",
+      "source": {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      }
+    }
+  ],
+  "week_ahead": [
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "text": "US and most global markets closed for New Year's Day",
+          "section": "us"
+        },
+        {
+          "text": "US 15% tariff on refined copper imports takes effect",
+          "section": "commodities"
+        },
+        {
+          "text": "US China chip export bill due to become law without Trump's signature",
+          "section": "us"
+        },
+        {
+          "text": "RBI forex help desks start at its regional offices",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "events": [
+        {
+          "text": "Israel cabinet votes on IMEC ministerial committee",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "events": [
+        {
+          "text": "Third 48-hour Russia-Ukraine holiday truce begins (runs to Jan 7)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
