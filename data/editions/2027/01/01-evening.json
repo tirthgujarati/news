@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "edition_id": "2027-01-01-evening",
+  "date": "2027-01-01",
+  "slot": "evening",
+  "title": "Friday Evening Edition",
+  "generated_at": "2027-01-01T20:45:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,275.50",
+      "change": "-0.14%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,154.55",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:48:01+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,838.00",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,169.05",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,795.45",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:26-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,264.36",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-31T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,520.78",
+      "change": "-0.88%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:41-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,621.44",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:06-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.20%",
+      "change": "+2.85%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.56",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2027-01-01T17:57:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indian-rupee-slips-9-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.64",
+      "change": "-0.56%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:32:57+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0552",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2027-01-01T09:59:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2667",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2027-01-01T10:00:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.55",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2027-01-01T20:34:13+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "107.45",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-31T18:00:03-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.43bn",
+      "change": "+0.22%",
+      "dir": "up",
+      "as_of": "2026-12-25T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/indias-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi20270101173841/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,588.90",
+      "change": "+1.56%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:55-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.54",
+      "change": "+5.63%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.26",
+      "change": "+3.71%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:50-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.64",
+      "change": "+5.61%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "48,959",
+      "change": "-0.74%",
+      "dir": "down",
+      "as_of": "2027-01-01T20:38:10+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-maruti-december-sales-2027-01-01",
+          "headline": "Maruti's December sales fall 19% to 1.76 lakh cars after a supplier fire",
+          "summary": "Maruti Suzuki sold 1,76,153 vehicles in December, down 19% from 2,17,854 a year ago, as a fire at a supplier's plant cut parts supply. Exports rose about 45% to 37,332 units. For the full year 2026 the company still posted record sales, with domestic sales above 20 lakh for the first time.",
+          "why_it_matters": "India's biggest carmaker missed December estimates, which could weigh on its shares when markets reopen on Monday.",
+          "importance": 4,
+          "verified": true,
+          "note": "New since midday: Maruti had not reported when the midday edition went out. Estimates of the miss vary by outlet.",
+          "lead": true,
+          "published_at": "2027-01-01T14:03:35+05:30",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-logs-highest-sales-in-2026-domestic-sales-cross-20-lakh-mark-for-first-time-576748-2027-01-01"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Maruti",
+              "symbol": "MARUTI",
+              "level": "medium",
+              "dir": "down",
+              "why": "December sales fell 19% and missed estimates because of a parts shortage."
+            }
+          ],
+          "tags": [
+            "Maruti",
+            "Auto",
+            "Sales"
+          ]
+        },
+        {
+          "id": "indian-markets-first-session-2027-01-01",
+          "headline": "Update: Sensex, Nifty end 2027's first session slightly lower; realty drags",
+          "summary": "The Sensex closed 95 points lower at 82,154.55 and the Nifty fell 34 points to 25,275.50, after the Sensex had dropped as much as 467 points as oil stayed near $90. Nifty Realty fell 1.3% and PSU banks 0.9%, while auto and FMCG shares gained. Adani Ports fell 1.9% and Axis Bank rose 1.7%.",
+          "why_it_matters": null,
+          "importance": 3,
+          "verified": true,
+          "note": "Updated from midday with closing levels. ANI gives the Sensex close as 82,154.09 in one place; most sources say 82,154.55.",
+          "lead": false,
+          "published_at": "2027-01-01T17:02:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/domestic-equity-indices-trade-flat-in-final-hour-of-session/"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+            },
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/nifty-sensex-end-lower-on-first-trading-day-of-2027-eicher-motors-gains-4-2-after-strong-december-sales/article-205947/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY REALTY",
+              "level": "low",
+              "dir": "down",
+              "why": "Realty was the weakest sector, down about 1.3% on the day."
+            }
+          ],
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Markets"
+          ]
+        },
+        {
+          "id": "indian-rbi-fraud-payout-rules-2027-01-01",
+          "headline": "New RBI rules start: up to Rs 25,000 back for cyber fraud victims",
+          "summary": "From January 1, individuals who lose up to Rs 50,000 in an unauthorised electronic transaction can claim a one-time payout of 85% of the loss, capped at Rs 25,000, if they report it within five days to their bank and the cybercrime portal or 1930. New loan recovery rules also ban threats and shaming of borrowers and require certified agents. Banks no longer have to send SMS alerts for payments of Rs 500 or less.",
+          "why_it_matters": "It gives bank customers a clear refund path for small frauds and limits harsh recovery practices.",
+          "importance": 3,
+          "verified": true,
+          "note": null,
+          "lead": false,
+          "published_at": "2027-01-01T20:16:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/new-rbi-rules-on-cyber-fraud-loan-recovery-and-customer-protection-take-effect/"
+            },
+            {
+              "name": "Outlook Money",
+              "url": "https://www.outlookmoney.com/banking/cyber-fraud-compensation-from-january-1-2027-who-can-claim-and-when-will-customers-get-a-full-refund"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Banking",
+            "Cyber fraud"
+          ]
+        },
+        {
+          "id": "indian-rbi-new-banknotes-2027-01-01",
+          "headline": "RBI to issue Rs 10, Rs 20 and Rs 100 notes with extra security features",
+          "summary": "The RBI says new Rs 10 and Rs 20 notes will have a clearer Gandhi watermark, three-colour security fibres and slightly thicker paper, and Rs 100 notes will get a varnish coating to last longer. Designs stay the same, and all existing notes remain legal tender.",
+          "why_it_matters": null,
+          "importance": 2,
+          "verified": false,
+          "note": "Single source: All India Radio.",
+          "lead": false,
+          "published_at": "2027-01-01T20:06:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rbi-to-issue-enhanced-%e2%82%b910-%e2%82%b920-and-%e2%82%b9100-banknotes/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Currency notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "id": "forex-rupee-weak-start-2027-2027-01-01",
+          "headline": "Update: rupee ends 2027's first day 9 paise weaker at 93.56 per dollar",
+          "summary": "The rupee closed at 93.56 per dollar, down 9 paise on the day, after falling to 93.90 in early trade. It recovered much of the early loss as the session went on.",
+          "why_it_matters": null,
+          "importance": 3,
+          "verified": true,
+          "note": "Updated from midday with the closing rate. Close from All India Radio; Yahoo Finance showed about 93.555.",
+          "lead": false,
+          "published_at": "2027-01-01T17:57:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indian-rupee-slips-9-paise-against-us-dollar/"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "up",
+              "why": "The rupee closed slightly weaker as oil stayed high."
+            }
+          ],
+          "tags": [
+            "Rupee",
+            "Dollar"
+          ]
+        },
+        {
+          "id": "forex-reserves-702bn-2027-01-01",
+          "headline": "India's forex reserves rise $1.56 billion to $702.43 billion",
+          "summary": "Reserves rose $1.56 billion to $702.43 billion in the week to December 25, RBI data show. Foreign currency assets rose $3.62 billion to $588.25 billion, while gold holdings fell about $2 billion to $91.26 billion.",
+          "why_it_matters": null,
+          "importance": 3,
+          "verified": true,
+          "note": null,
+          "lead": false,
+          "published_at": "2027-01-01T17:38:41+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/indias-forex-reserves-cross-702-billion-mark/"
+            },
+            {
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/indias-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi20270101173841/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "low",
+              "dir": "down",
+              "why": "Bigger reserves give the RBI more room to support the rupee."
+            }
+          ],
+          "tags": [
+            "Forex reserves",
+            "RBI"
+          ]
+        },
+        {
+          "id": "forex-rbi-swap-inflows-2027-01-01",
+          "headline": "RBI says its special dollar swap window has brought in $166.88 billion",
+          "summary": "Provisional RBI data show $166.88 billion has come in through the special USD-INR swap facility opened on June 8, 2026, up to December 31. Most of it, about $133 billion, came via FCNR(B) deposits; the window for company loans runs to January 15.",
+          "why_it_matters": null,
+          "importance": 2,
+          "verified": false,
+          "note": "Single source: All India Radio, citing provisional RBI data.",
+          "lead": false,
+          "published_at": "2027-01-01T19:43:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "RBI",
+            "Rupee",
+            "Swap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": [
+        {
+          "id": "commodities-gold-silver-india-2027-01-01",
+          "headline": "Gold rises to Rs 1.24 lakh per 10 grams in India; silver tops Rs 1.47 lakh",
+          "summary": "24-carat gold closed at Rs 1,23,841 per 10 grams, up almost 0.5%, and silver at Rs 1,47,825 per kg, up more than 0.9%, according to India Bullion and Jewellers Association rates.",
+          "why_it_matters": null,
+          "importance": 2,
+          "verified": false,
+          "note": "Single source: All India Radio, citing IBJA closing rates.",
+          "lead": false,
+          "published_at": "2027-01-01T20:02:00+05:30",
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/gold-climbs-to-%e2%82%b91-23-lakh-silver-crosses-%e2%82%b91-47-lakh-per-kg/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "gold",
+              "level": "low",
+              "dir": "up",
+              "why": "Domestic gold rose about 0.5% on IBJA closing rates."
+            }
+          ],
+          "tags": [
+            "Gold",
+            "Silver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
+          "headline": "Update: Iran says more tankers hit mines in Hormuz; blasts reported inside Iran",
+          "summary": "Iran's navy says more oil tankers hit mines and caught fire in and near the Strait of Hormuz on Friday; reports of its statements give counts from two to six, and it gives no ship names. Residents reported blasts in Bandar Abbas, Qeshm and near Isfahan overnight, but Iran denies any attack and US Central Command denies US involvement. New since midday: the fresh tanker claims and the overnight blasts.",
+          "why_it_matters": "Any threat to Hormuz shipping keeps oil high, which hurts India's import bill and the rupee.",
+          "importance": 5,
+          "verified": false,
+          "note": "Tanker claims are by Iran's navy and not independently confirmed; counts differ between Al Jazeera, Euronews and Tasnim. Blasts reported by residents; cause unconfirmed.",
+          "lead": false,
+          "published_at": "2027-01-01T13:12:00+01:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+            },
+            {
+              "name": "Tasnim",
+              "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786099/six-tankers-catch-fire-in-strait-of-hormuz-iran-naval-forces-say"
+            }
+          ],
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
+            "credit": "EPA via Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+            "alt": "Cars pass a large billboard of Iran's leaders on a street in Tehran"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "New tanker attacks in Hormuz add supply risk when oil trading resumes."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "Hormuz",
+            "Oil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2027-01-03",
+      "events": [
+        {
+          "text": "Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt, Pakistan due in Tehran",
+          "section": "world"
+        },
+        {
+          "text": "Israel cabinet votes on IMEC ministerial committee",
+          "section": "world"
+        },
+        {
+          "text": "Democrats take control of both chambers of the US Congress",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "events": [
+        {
+          "text": "Third 48-hour Russia-Ukraine holiday truce begins (runs to Jan 7)",
+          "section": "world"
+        },
+        {
+          "text": "Lula sworn in for a new term as Brazil's president",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
