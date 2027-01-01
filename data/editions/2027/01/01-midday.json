@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "edition_id": "2027-01-01-midday",
+  "date": "2027-01-01",
+  "slot": "midday",
+  "title": "Friday Midday Edition",
+  "generated_at": "2027-01-01T13:55:00+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,296.90",
+      "change": "-0.05%",
+      "dir": "down",
+      "as_of": "2027-01-01T13:36:59+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,341.00",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2027-01-01T13:22:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5EBSESN"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,898.45",
+      "change": "-0.10%",
+      "dir": "down",
+      "as_of": "2027-01-01T13:37:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,208.15",
+      "change": "-0.03%",
+      "dir": "down",
+      "as_of": "2027-01-01T13:37:00+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,879.70",
+      "change": "+0.01%",
+      "dir": "up",
+      "as_of": "2027-01-01T13:37:01+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:26-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,264.36",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-31T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,520.78",
+      "change": "-0.88%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:41-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,621.44",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:06-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.20%",
+      "change": "+2.85%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.61",
+      "change": "+0.16%",
+      "dir": "up",
+      "as_of": "2027-01-01T13:36:58+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/INR%3DX"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.71",
+      "change": "-0.25%",
+      "dir": "down",
+      "as_of": "2027-01-01T13:36:59+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0552",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2027-01-01T09:59:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2667",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2027-01-01T10:00:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.55",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2027-01-01T13:32:02+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "107.45",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-31T18:00:03-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$700.87bn",
+      "change": "-0.16%",
+      "dir": "down",
+      "as_of": "2026-12-18T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,588.90",
+      "change": "+1.56%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:55-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.54",
+      "change": "+5.63%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.26",
+      "change": "+3.71%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:50-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.64",
+      "change": "+5.61%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "49,353",
+      "change": "+0.06%",
+      "dir": "up",
+      "as_of": "2027-01-01T13:36:58+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "why_it_matters": "Strong tax receipts give the government room on its deficit ahead of the February budget.",
+          "lead": true,
+          "note": "Figures are provisional and may change slightly.",
+          "image": null,
+          "impact": [
+            {
+              "on": "india_economy",
+              "level": "medium",
+              "dir": "up",
+              "why": "Faster tax growth points to strong spending and imports and eases deficit worries."
+            }
+          ],
+          "tags": [
+            "GST",
+            "Tax",
+            "Economy"
+          ],
+          "id": "indian-gst-december-24pct-2027-01-01",
+          "headline": "GST collections jump 24% to Rs 2.16 lakh crore in December",
+          "summary": "Gross GST collections rose 24% from a year ago to about Rs 2.16 lakh crore in December, government data show. Domestic receipts grew about 18% and tax on imports about 38%; refunds rose 44%, so net collections were up 20% at Rs 1.74 lakh crore. For April to December, gross GST is up 15.8% at over Rs 19.1 lakh crore.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2027-01-01T13:05:56+05:30",
+          "sources": [
+            {
+              "name": "The Tribune (PTI)",
+              "url": "https://www.tribuneindia.com/news/business/gross-gst-collections-up-24-to-over-rs-2-16-lakh-crore-in-december"
+            },
+            {
+              "name": "IANS",
+              "url": "https://ianslive.in/gst-collections-surge-24-pc-to-rs-216-lakh-crore-in-dec--20270101130150"
+            },
+            {
+              "name": "Zee Business",
+              "url": "https://www.zeebiz.com/economy-infra/news-gst-collections-hit-rs-216-lakh-crore-in-november-gujarat-up-lead-state-wise-growth-408010"
+            }
+          ]
+        },
+        {
+          "why_it_matters": "Strong December sales point to healthy consumer demand going into 2027, lifting auto shares.",
+          "lead": false,
+          "note": "Hyundai and Tata Motors CV figures from Upstox's live report of company releases only.",
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "Eicher Motors",
+              "symbol": "EICHERMOT",
+              "level": "high",
+              "dir": "up",
+              "why": "Royal Enfield's best-ever month sent the stock up about 5% to a record."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY AUTO",
+              "level": "medium",
+              "dir": "up",
+              "why": "Strong December volumes lifted the auto index about 0.7% by midday."
+            },
+            {
+              "on": "company",
+              "detail": "Mahindra",
+              "symbol": "M&M",
+              "level": "low",
+              "dir": "up",
+              "why": "Sales rose 29% with SUVs up 23%, though the stock was flat."
+            }
+          ],
+          "tags": [
+            "Auto sales",
+            "Royal Enfield",
+            "Mahindra"
+          ],
+          "id": "indian-december-auto-sales-2027-01-01",
+          "headline": "Royal Enfield posts record month, up 46%; Mahindra's December sales rise 29%",
+          "summary": "Royal Enfield sold a record 1,51,474 motorcycles in December, up 46% from a year ago, and Eicher Motors shares rose about 5% to a new high. Mahindra's auto sales rose 29% to 1,10,940 vehicles, with domestic SUVs up 23% at 62,612. Hyundai India's total sales rose 12.7% to 66,129 and Tata Motors' truck and bus sales rose 18% to 50,154; Maruti had not reported by midday.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2027-01-01T11:46:00+05:30",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/industry/auto/royal-enfield-reports-46-growth-in-december-sales-to-record-151-000-units-127010100347_1.html"
+            },
+            {
+              "name": "Rushlane",
+              "url": "https://www.rushlane.com/mahindra-sales-dec-2026-suvs-up-23-to-62612-units-12564241.html"
+            },
+            {
+              "name": "Upstox",
+              "url": "https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/"
+            }
+          ]
+        },
+        {
+          "why_it_matters": null,
+          "lead": false,
+          "note": "Midday levels from Yahoo Finance; FPI figure from PTI only.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "NIFTY IT",
+              "level": "low",
+              "dir": "down",
+              "why": "IT shares led the losers, the index was down about 0.5% at midday."
+            }
+          ],
+          "tags": [
+            "Sensex",
+            "Nifty",
+            "Markets"
+          ],
+          "id": "indian-markets-first-session-2027-01-01",
+          "headline": "Sensex, Nifty recover early losses to trade flat in thin New Year session",
+          "summary": "The Sensex fell about 300 points at the open on the first trading day of 2027, with Asian markets shut for the holiday. By 1:37 PM the Nifty was nearly flat at 25,297 as auto shares gained and IT shares like HCL Tech slipped. Foreign investors bought a net Rs 1,493 crore on Thursday, PTI reported.",
+          "importance": 3,
+          "verified": true,
+          "published_at": "2027-01-01T09:37:39+05:30",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-300-pts-nifty-at-25200-hcl-tech-adani-ports-bajaj-finance-top-losers-576721-2027-01-01"
+            },
+            {
+              "name": "National Herald (PTI)",
+              "url": "https://www.nationalheraldindia.com/business/rupee-opens-2027-on-weak-note-falls-44-paise-to-9390-as-crude-surges"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/%5ENSEI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": [
+        {
+          "why_it_matters": "Costlier oil keeps pressure on the rupee and on India's import bill.",
+          "lead": false,
+          "note": "Opening levels from PTI; midday rate from Yahoo Finance.",
+          "image": null,
+          "impact": [
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Higher crude and a firm dollar push the rupee weaker."
+            }
+          ],
+          "tags": [
+            "Rupee",
+            "Dollar",
+            "Oil"
+          ],
+          "id": "forex-rupee-weak-start-2027-2027-01-01",
+          "headline": "Rupee starts 2027 weaker, slipping to 93.90 per dollar before paring losses",
+          "summary": "The rupee opened at 93.75 per dollar and fell to 93.90 in early trade, 44 paise weaker than Thursday's close of 93.46, as oil jumped on US-Iran tension and the dollar firmed. By 1:37 PM it had recovered to about 93.61.",
+          "importance": 4,
+          "verified": true,
+          "published_at": "2027-01-01T10:14:00+05:30",
+          "sources": [
+            {
+              "name": "National Herald (PTI)",
+              "url": "https://www.nationalheraldindia.com/business/rupee-opens-2027-on-weak-note-falls-44-paise-to-9390-as-crude-surges"
+            },
+            {
+              "name": "Deccan Herald (PTI)",
+              "url": "https://www.deccanherald.com/business/markets/rupee-starts-2027-in-the-red-falls-44-paise-to-9390-as-oil-surges-on-iran-tensions-4274114"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/INR%3DX"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "why_it_matters": "Talk of de-escalation could cool oil, but Hormuz remains a risk for India's fuel and the rupee.",
+          "lead": false,
+          "note": "Trump's remark reported by Reuters and Al Jazeera. Meeting date and guest list from Axios via Reuters; not yet confirmed by Iran.",
+          "image": {
+            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
+            "credit": "EPA via Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+            "alt": "Cars pass a large billboard of Iran's leaders on a street in Tehran"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "mixed",
+              "why": "Lower strike fears may cool crude, but mine threats in Hormuz keep risk high."
+            }
+          ],
+          "tags": [
+            "Iran",
+            "US",
+            "Hormuz",
+            "Diplomacy"
+          ],
+          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
+          "headline": "Update: Trump says no Iran strike is 'imminent'; Tehran to host 5 ministers",
+          "summary": "President Trump said at Mar-a-Lago that nothing is imminent on Iran but that Tehran is misbehaving, and he would not say if strikes were planned. Iran says it will host regional security talks; Axios reports the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan will come to Tehran on Sunday. New since the morning: Trump's comments and the list of invited countries.",
+          "importance": 5,
+          "verified": true,
+          "published_at": "2027-01-01T15:14:00+09:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+            },
+            {
+              "name": "The Korea Times (Reuters)",
+              "url": "https://www.koreatimes.co.kr/world/20270101/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks"
+            },
+            {
+              "name": "CBC",
+              "url": "https://cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "text": "US and most global markets closed for New Year's Day",
+          "section": "us"
+        },
+        {
+          "text": "Maruti Suzuki and other automakers report December sales",
+          "section": "indian"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "events": [
+        {
+          "text": "Israel cabinet votes on IMEC ministerial committee",
+          "section": "world"
+        },
+        {
+          "text": "Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt, Pakistan due in Tehran (Axios)",
+          "section": "world"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "events": [
+        {
+          "text": "Third 48-hour Russia-Ukraine holiday truce begins (runs to Jan 7)",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
