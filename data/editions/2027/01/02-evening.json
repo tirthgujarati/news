@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "edition_id": "2027-01-02-evening",
+  "date": "2027-01-02",
+  "slot": "evening",
+  "title": "Saturday Evening Edition",
+  "generated_at": "2027-01-02T20:40:57+05:30",
+  "snapshot": [
+    {
+      "id": "nifty",
+      "label": "Nifty 50",
+      "value": "25,275.50",
+      "change": "-0.14%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:11+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEI"
+      }
+    },
+    {
+      "id": "sensex",
+      "label": "Sensex",
+      "value": "82,154.55",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:48:01+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
+      }
+    },
+    {
+      "id": "banknifty",
+      "label": "Bank Nifty",
+      "value": "62,838.00",
+      "change": "-0.19%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENSEBANK"
+      }
+    },
+    {
+      "id": "finnifty",
+      "label": "Fin Nifty",
+      "value": "28,169.05",
+      "change": "-0.17%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_FIN_SERVICE.NS"
+      }
+    },
+    {
+      "id": "midcap",
+      "label": "Nifty Midcap 100",
+      "value": "60,795.45",
+      "change": "-0.12%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:41:12+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/NIFTY_MIDCAP_100.NS"
+      }
+    },
+    {
+      "id": "spx",
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:26-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "nasdaq",
+      "label": "Nasdaq 100",
+      "value": "27,264.36",
+      "change": "-1.06%",
+      "dir": "down",
+      "as_of": "2026-12-31T17:15:59-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ENDX"
+      }
+    },
+    {
+      "id": "dow",
+      "label": "Dow Jones",
+      "value": "49,520.78",
+      "change": "-0.88%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:41-05:00",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "id": "russell",
+      "label": "Russell 2000",
+      "value": "2,621.44",
+      "change": "-0.90%",
+      "dir": "down",
+      "as_of": "2026-12-31T16:30:06-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ERUT"
+      }
+    },
+    {
+      "id": "us10y",
+      "label": "US 10Y yield",
+      "value": "5.20%",
+      "change": "+2.85%",
+      "dir": "up",
+      "as_of": "2026-12-31T13:59:54-06:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/%5ETNX"
+      }
+    },
+    {
+      "id": "usdinr",
+      "label": "USD/INR",
+      "value": "93.56",
+      "change": "+0.10%",
+      "dir": "up",
+      "as_of": "2027-01-01T17:57:00+05:30",
+      "source": {
+        "name": "All India Radio",
+        "url": "https://newsonair.gov.in/indian-rupee-slips-9-paise-against-us-dollar/"
+      }
+    },
+    {
+      "id": "eurinr",
+      "label": "EUR/INR",
+      "value": "98.64",
+      "change": "-0.56%",
+      "dir": "down",
+      "as_of": "2027-01-01T15:32:57+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURINR%3DX"
+      }
+    },
+    {
+      "id": "eurusd",
+      "label": "EUR/USD",
+      "value": "1.0552",
+      "change": "+0.11%",
+      "dir": "up",
+      "as_of": "2027-01-01T09:59:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/EURUSD%3DX"
+      }
+    },
+    {
+      "id": "gbpusd",
+      "label": "GBP/USD",
+      "value": "1.2667",
+      "change": "-0.08%",
+      "dir": "down",
+      "as_of": "2027-01-01T10:00:45+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GBPUSD%3DX"
+      }
+    },
+    {
+      "id": "usdjpy",
+      "label": "USD/JPY",
+      "value": "162.55",
+      "change": "+0.08%",
+      "dir": "up",
+      "as_of": "2027-01-01T20:34:13+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX"
+      }
+    },
+    {
+      "id": "dxy",
+      "label": "Dollar index",
+      "value": "107.45",
+      "change": "+0.42%",
+      "dir": "up",
+      "as_of": "2026-12-31T18:00:03-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
+      }
+    },
+    {
+      "id": "fx_reserves",
+      "label": "India forex reserves",
+      "value": "$702.43bn",
+      "change": "+0.22%",
+      "dir": "up",
+      "as_of": "2026-12-25T00:00:00+05:30",
+      "source": {
+        "name": "ANI",
+        "url": "https://www.aninews.in/news/business/indias-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi20270101173841/"
+      }
+    },
+    {
+      "id": "gold_usd",
+      "label": "Gold (USD/oz)",
+      "value": "3,588.90",
+      "change": "+1.56%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:55-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/GC%3DF"
+      }
+    },
+    {
+      "id": "silver",
+      "label": "Silver (USD/oz)",
+      "value": "42.54",
+      "change": "+5.63%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/SI%3DF"
+      }
+    },
+    {
+      "id": "brent",
+      "label": "Brent crude",
+      "value": "90.26",
+      "change": "+3.71%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:50-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BZ%3DF"
+      }
+    },
+    {
+      "id": "wti",
+      "label": "WTI crude",
+      "value": "80.64",
+      "change": "+5.61%",
+      "dir": "up",
+      "as_of": "2026-12-31T16:59:58-05:00",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/CL%3DF"
+      }
+    },
+    {
+      "id": "btc",
+      "label": "Bitcoin",
+      "value": "46,620",
+      "change": "-2.94%",
+      "dir": "down",
+      "as_of": "2027-01-02T20:37:49+05:30",
+      "source": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/quote/BTC-USD"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "indian",
+      "title": "India & Markets",
+      "stories": [
+        {
+          "id": "indian-ccs-west-asia-2027-01-02",
+          "headline": "Modi chairs security cabinet on West Asia war; energy supply, Indians' safety in focus",
+          "summary": "Prime Minister Modi chaired a Cabinet Committee on Security meeting on the renewed US-Israeli war with Iran. It reviewed the impact on energy markets, trade and sea routes, and Modi said the safety of Indians in the region, including seafarers, is the top priority. The MEA has set up a 24-hour special control room to help Indians in West Asia and the Gulf.",
+          "why_it_matters": "India imports most of its oil through the Gulf, so a long war threatens fuel supply, the rupee and the roughly one crore Indians who live there.",
+          "importance": 5,
+          "lead": true,
+          "verified": true,
+          "note": null,
+          "published_at": "2027-01-02T20:29:00+05:30",
+          "tags": [
+            "CCS",
+            "West Asia",
+            "Energy security",
+            "MEA"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/pm-modi-chairs-meeting-to-assess-countrys-preparedness-amid-renewed-hostilities-in-west-asia/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/mea-sets-up-control-room-for-assistance-in-view-of-west-asia-developments/"
+            },
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/india/story/safety-of-indians-remains-top-priority-pm-modi-reviews-west-asia-situation-lays-down-the-riot-act-for-ccs-576823-2027-01-02"
+            }
+          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/PM.jpg",
+            "credit": "News On AIR",
+            "source_url": "https://newsonair.gov.in/pm-modi-chairs-meeting-to-assess-countrys-preparedness-amid-renewed-hostilities-in-west-asia/",
+            "alt": "PM Modi chairs a meeting with ministers and officials around a large round table"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "medium",
+              "dir": "up",
+              "why": "The meeting flags risks to energy supply and sea routes through the Gulf."
+            }
+          ]
+        },
+        {
+          "id": "indian-flights-cancelled-west-asia-2027-01-02",
+          "headline": "Indian airlines cancel over 170 West Asia flights as airspace shuts",
+          "summary": "IndiGo, Air India, Air India Express and Akasa Air cancelled at least 174 flights on Saturday as airspace closed across parts of the Middle East; IndiGo alone cancelled more than 100. Air India diverted 19 flights and is offering refunds or free rescheduling. The Civil Aviation Ministry has opened a control room for passenger complaints.",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": true,
+          "note": "Counts differ by outlet: Deccan Herald says 174, Hans India 186; All India Radio gives Air India 18 cancelled, 19 diverted.",
+          "published_at": "2027-01-02T20:30:00+05:30",
+          "tags": [
+            "Airlines",
+            "IndiGo",
+            "Air India",
+            "West Asia"
+          ],
+          "sources": [
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/flight-operations-disrupted-following-closure-of-airspace-in-parts-of-middle-east/"
+            },
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/indigo-air-india-ai-express-and-akasa-air-cancel-174-flights-amid-west-asia-tensions-4275268"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/civil-aviation-ministry-establishes-control-room-for-redressal-of-passenger-grievances/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "company",
+              "detail": "IndiGo",
+              "symbol": "INDIGO",
+              "level": "medium",
+              "dir": "down",
+              "why": "Over 100 cancelled Gulf flights hit revenue, and dearer jet fuel adds to costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "US Market",
+      "stories": []
+    },
+    {
+      "id": "forex",
+      "title": "Forex",
+      "stories": []
+    },
+    {
+      "id": "commodities",
+      "title": "Commodities & Crypto",
+      "stories": []
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "stories": [
+        {
+          "id": "world-trump-iran-presser-2027-01-02",
+          "headline": "Trump says Iran strikes will go on until all military goals are met",
+          "summary": "At a Mar-a-Lago news conference with Rubio, Hegseth and military and spy chiefs, Trump said the new strikes were far bigger than the February 2026 attacks and would continue until Iran can never get a nuclear weapon. He said Iran had plotted to kill US officials and blamed Democrats, who take over Congress on Sunday, for giving Iran hope.",
+          "why_it_matters": "A long campaign keeps the risk of a Gulf oil shock high when markets reopen on Monday.",
+          "importance": 5,
+          "lead": false,
+          "verified": true,
+          "note": "Trump's claims about Iranian plots are his own and not independently confirmed.",
+          "published_at": "2027-01-02T09:00:00-05:00",
+          "tags": [
+            "Trump",
+            "Iran",
+            "US"
+          ],
+          "sources": [
+            {
+              "name": "NPR (WUSF)",
+              "url": "https://www.wusf.org/2027-01-02/trump-holds-news-conference-on-renewed-attacks-on-iran"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "image": {
+            "url": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/21/31/c4ab75ca4079a3160e18985dc231/gettyimages-2311959165.jpg",
+            "credit": "Mandel Ngan / AFP via Getty Images",
+            "source_url": "https://www.wusf.org/2027-01-02/trump-holds-news-conference-on-renewed-attacks-on-iran",
+            "alt": "Trump walks ahead of Rubio and Hegseth at Mar-a-Lago"
+          },
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "An open-ended US campaign raises the chance of lasting Gulf supply losses."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Dearer oil raises India's import bill, which weighs on the rupee."
+            },
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "up",
+              "why": "Investors tend to buy gold as a haven during wars."
+            }
+          ]
+        },
+        {
+          "id": "world-us-israel-strikes-iran-2027-01-02",
+          "headline": "Update: Saudi Arabia says missile debris killed 12 in Riyadh; US embassies hit",
+          "summary": "New since midday: Saudi civil defence says debris from two intercepted Iranian ballistic missiles killed 12 people and injured 13 in Riyadh. Saudi Arabia says two drones hit the US embassy in Riyadh, and Qatar says a drone damaged the US embassy in Doha, with no injuries at either. Iran's health ministry says US-Israeli strikes have killed at least 97 people and injured 389, and Iranian media say ex-nuclear negotiator Ali Bagheri Kani was killed.",
+          "why_it_matters": "Deaths inside Saudi Arabia draw the biggest Gulf oil producer closer to the war; it says it can respond when it chooses.",
+          "importance": 5,
+          "lead": false,
+          "verified": true,
+          "note": "Riyadh toll from Saudi civil defence; Iran's toll and Bagheri Kani's death are Iranian official and media figures, not independently confirmed.",
+          "published_at": "2027-01-02T15:21:09+03:00",
+          "tags": [
+            "Iran",
+            "Saudi Arabia",
+            "Qatar",
+            "Gulf"
+          ],
+          "sources": [
+            {
+              "name": "Saudi Gazette",
+              "url": "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh"
+            },
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2027/01/02/saudi-arabia-says-iranian-missile-debris-killed-12-in-riyadh/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/west-asia-crisis-iran-retaliates-against-fresh-attacks-air-defence-interceptions-reported-across-several-countries/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "Attacks on Saudi Arabia threaten the world's largest oil exporter."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "A wider Gulf war and costlier oil usually hit Indian stocks."
+            }
+          ]
+        },
+        {
+          "id": "world-araghchi-hormuz-closed-2027-01-02",
+          "headline": "Iran's foreign minister says Hormuz is closed and Khamenei is alive",
+          "summary": "Abbas Araghchi told CNN the Strait of Hormuz is now closed, blaming US attacks on ships in the Gulf, and said an offer to reopen it within two days is off. He said Supreme Leader Mojtaba Khamenei was not killed, but admitted he had not spoken to him. An Israeli official told CNN Israel believes Khamenei is dead; US officials have not confirmed either way.",
+          "why_it_matters": "About a fifth of the world's oil passes through Hormuz, and most of India's Gulf crude and gas comes this way.",
+          "importance": 5,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iran's foreign minister; closure and Khamenei's status not independently confirmed.",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "tags": [
+            "Hormuz",
+            "Iran",
+            "Khamenei",
+            "Oil"
+          ],
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmyefljoj00533b6y6wegxx5d"
+            },
+            {
+              "name": "Daily Sabah",
+              "url": "https://www.dailysabah.com/world/mid-east/iran-fm-confident-khamenei-is-fine-despite-no-personal-contact"
+            }
+          ],
+          "image": null,
+          "impact": [
+            {
+              "on": "oil",
+              "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "A Hormuz closure would cut a large share of world oil supply."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
+              "level": "medium",
+              "dir": "up",
+              "why": "Higher crude costs widen India's import bill and pressure the rupee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "title": "Built This Week",
+      "stories": []
+    }
+  ],
+  "weekend_special": null,
+  "forex_results": [],
+  "week_ahead": [
+    {
+      "date": "2027-01-03",
+      "events": [
+        {
+          "text": "Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt, Pakistan due in Tehran",
+          "section": "world"
+        },
+        {
+          "text": "Israel cabinet votes on IMEC ministerial committee",
+          "section": "world"
+        },
+        {
+          "text": "Democrats take control of both chambers of the US Congress",
+          "section": "us"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "events": [
+        {
+          "text": "Third 48-hour Russia-Ukraine holiday truce begins (runs to Jan 7)",
+          "section": "world"
+        },
+        {
+          "text": "Lula sworn in for a new term as Brazil's president",
+          "section": "world"
+        }
+      ]
+    }
+  ]
+}
