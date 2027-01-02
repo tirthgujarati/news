@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2027-01-01-evening",
-  "date": "2027-01-01",
-  "slot": "evening",
-  "title": "Friday Evening Edition",
-  "generated_at": "2027-01-01T20:45:00+05:30",
+  "edition_id": "2027-01-02-morning",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "title": "Saturday Morning Edition",
+  "generated_at": "2027-01-02T07:50:00+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "48,959",
-      "change": "-0.74%",
+      "value": "47,222",
+      "change": "-3.94%",
       "dir": "down",
-      "as_of": "2027-01-01T20:38:10+05:30",
+      "as_of": "2027-01-02T07:38:43+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,100 +277,60 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-maruti-december-sales-2027-01-01",
-          "headline": "Maruti's December sales fall 19% to 1.76 lakh cars after a supplier fire",
-          "summary": "Maruti Suzuki sold 1,76,153 vehicles in December, down 19% from 2,17,854 a year ago, as a fire at a supplier's plant cut parts supply. Exports rose about 45% to 37,332 units. For the full year 2026 the company still posted record sales, with domestic sales above 20 lakh for the first time.",
-          "why_it_matters": "India's biggest carmaker missed December estimates, which could weigh on its shares when markets reopen on Monday.",
+          "id": "indian-gurez-avalanche-2026-12-31",
+          "headline": "Update: Kashmir avalanche toll rises to 72 in Gurez valley; 10 still missing",
+          "summary": "Police say 72 people have died in avalanches in the Gurez and Tulail area of Bandipora district, most of them in Gund Gul Sheikh village, with 13 more in Abdulan village; 10 people are still missing. The Army, Air Force and NDRF are evacuating people, and phone links to Tulail came back after 71 hours. New since the last report: the toll has more than doubled from 31.",
+          "why_it_matters": "It is one of the deadliest avalanche disasters in Kashmir in decades, after the heaviest snowfall in the valley in years.",
           "importance": 4,
           "verified": true,
-          "note": "New since midday: Maruti had not reported when the midday edition went out. Estimates of the miss vary by outlet.",
-          "lead": true,
-          "published_at": "2027-01-01T14:03:35+05:30",
+          "note": "Police toll via Greater Kashmir and Al Jazeera; a minister earlier gave 65 feared dead. Figures have varied between sources.",
+          "lead": false,
+          "published_at": "2027-01-01T21:04:00+05:30",
           "sources": [
             {
-              "name": "Business Today",
-              "url": "https://www.businesstoday.in/markets/stocks/story/maruti-suzuki-logs-highest-sales-in-2026-domestic-sales-cross-20-lakh-mark-for-first-time-576748-2027-01-01"
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
             },
             {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/maruti-suzuki-december-sales-fall-191-per-cent-to-176-lakh-units-amid-component-supply-disruptions-exports-rise-45-pc"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "company",
-              "detail": "Maruti",
-              "symbol": "MARUTI",
-              "level": "medium",
-              "dir": "down",
-              "why": "December sales fell 19% and missed estimates because of a parts shortage."
-            }
-          ],
-          "tags": [
-            "Maruti",
-            "Auto",
-            "Sales"
-          ]
-        },
-        {
-          "id": "indian-markets-first-session-2027-01-01",
-          "headline": "Update: Sensex, Nifty end 2027's first session slightly lower; realty drags",
-          "summary": "The Sensex closed 95 points lower at 82,154.55 and the Nifty fell 34 points to 25,275.50, after the Sensex had dropped as much as 467 points as oil stayed near $90. Nifty Realty fell 1.3% and PSU banks 0.9%, while auto and FMCG shares gained. Adani Ports fell 1.9% and Axis Bank rose 1.7%.",
-          "why_it_matters": null,
-          "importance": 3,
-          "verified": true,
-          "note": "Updated from midday with closing levels. ANI gives the Sensex close as 82,154.09 in one place; most sources say 82,154.55.",
-          "lead": false,
-          "published_at": "2027-01-01T17:02:00+05:30",
-          "sources": [
+              "name": "Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-death-toll-reaches-72-10-still-missing-12976719"
+            },
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/domestic-equity-indices-trade-flat-in-final-hour-of-session/"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/sensex-nifty-erase-opening-losses-end-flat-on-first-trading-of-2027-amid-geopolitical-concerns-elevated-crude20270101154801"
-            },
-            {
-              "name": "Upstox",
-              "url": "https://upstox.com/news/market-news/stocks/nifty-sensex-end-lower-on-first-trading-day-of-2027-eicher-motors-gains-4-2-after-strong-december-sales/article-205947/"
+              "url": "https://newsonair.gov.in/death-toll-rises-to-30-in-deadly-avalanche-incident-in-gurez-area-of-bandipora-district-in-j-26-still-missing-rescue-relief-operations-underway-on-war-footing/"
             }
           ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "NIFTY REALTY",
-              "level": "low",
-              "dir": "down",
-              "why": "Realty was the weakest sector, down about 1.3% on the day."
-            }
-          ],
+          "image": {
+            "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/Avlanche-rescue-un-gurez-kashmir.jpg",
+            "credit": "All India Radio",
+            "source_url": "https://newsonair.gov.in/death-toll-rises-to-30-in-deadly-avalanche-incident-in-gurez-area-of-bandipora-district-in-j-26-still-missing-rescue-relief-operations-underway-on-war-footing/",
+            "alt": "Rescuers carry a child away from an Army helicopter in the snow-covered Gurez valley"
+          },
+          "impact": [],
           "tags": [
-            "Sensex",
-            "Nifty",
-            "Markets"
+            "Kashmir",
+            "Avalanche",
+            "Disaster"
           ]
         },
         {
-          "id": "indian-rbi-fraud-payout-rules-2027-01-01",
-          "headline": "New RBI rules start: up to Rs 25,000 back for cyber fraud victims",
-          "summary": "From January 1, individuals who lose up to Rs 50,000 in an unauthorised electronic transaction can claim a one-time payout of 85% of the loss, capped at Rs 25,000, if they report it within five days to their bank and the cybercrime portal or 1930. New loan recovery rules also ban threats and shaming of borrowers and require certified agents. Banks no longer have to send SMS alerts for payments of Rs 500 or less.",
-          "why_it_matters": "It gives bank customers a clear refund path for small frauds and limits harsh recovery practices.",
-          "importance": 3,
+          "id": "indian-rbi-digital-initiatives-2027-01-01",
+          "headline": "RBI launches UDGAM 2.0 to search unclaimed deposits across 40 banks",
+          "summary": "The RBI launched four digital services: UDGAM 2.0, a single search for unclaimed deposits now covering 40 banks with more to join; a unified Lead Bank Scheme portal replacing 36 separate state portals; a PRAVAAH module for filing regulatory reports online; and a new RBI website.",
+          "why_it_matters": null,
+          "importance": 2,
           "verified": true,
           "note": null,
           "lead": false,
-          "published_at": "2027-01-01T20:16:00+05:30",
+          "published_at": "2027-01-01T20:18:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/new-rbi-rules-on-cyber-fraud-loan-recovery-and-customer-protection-take-effect/"
+              "url": "https://newsonair.gov.in/rbi-unveils-four-digital-initiatives-to-streamline-banking-services/"
             },
             {
-              "name": "Outlook Money",
-              "url": "https://www.outlookmoney.com/banking/cyber-fraud-compensation-from-january-1-2027-who-can-claim-and-when-will-customers-get-a-full-refund"
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/business/rbi-launches-four-digital-initiatives-introduces-centralised-portal-for-unclaimed-deposits-and-regulatory-reporting20270101185733/"
             }
           ],
           "image": null,
@@ -378,30 +338,35 @@
           "tags": [
             "RBI",
             "Banking",
-            "Cyber fraud"
+            "Unclaimed deposits"
           ]
         },
         {
-          "id": "indian-rbi-new-banknotes-2027-01-01",
-          "headline": "RBI to issue Rs 10, Rs 20 and Rs 100 notes with extra security features",
-          "summary": "The RBI says new Rs 10 and Rs 20 notes will have a clearer Gandhi watermark, three-colour security fibres and slightly thicker paper, and Rs 100 notes will get a varnish coating to last longer. Designs stay the same, and all existing notes remain legal tender.",
+          "id": "indian-rozgar-mela-21st-2027-01-02",
+          "headline": "PM Modi to hand out over 71,000 government job letters at 21st Rozgar Mela today",
+          "summary": "Prime Minister Modi will join the 21st Rozgar Mela by video link today to give appointment letters to more than 71,000 new recruits in departments such as Railways, Posts, Home Affairs and Defence. ANI reports he will also release about Rs 3,900 crore in hiring incentives under the PM-VBRY employment scheme.",
           "why_it_matters": null,
           "importance": 2,
-          "verified": false,
-          "note": "Single source: All India Radio.",
+          "verified": true,
+          "note": "Announced event; the Rs 3,900 crore incentive figure is from the ANI report only.",
           "lead": false,
-          "published_at": "2027-01-01T20:06:00+05:30",
+          "published_at": "2027-01-02T07:09:00+05:30",
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-to-issue-enhanced-%e2%82%b910-%e2%82%b920-and-%e2%82%b9100-banknotes/"
+              "url": "https://newsonair.gov.in/pm-modi-to-distribute-over-71000-appointment-letters-today-to-newly-appointed-youth-in-various-govt-depts-organisations/"
+            },
+            {
+              "name": "Free Press Journal (ANI)",
+              "url": "https://freepressjournal.in/india/pm-narendra-modi-to-disburse-3900-crore-employment-incentives-distribute-71000-appointment-letters-at-rozgar-mela-on-january-2"
             }
           ],
           "image": null,
           "impact": [],
           "tags": [
-            "RBI",
-            "Currency notes"
+            "Jobs",
+            "Rozgar Mela",
+            "Government"
           ]
         }
       ]
@@ -414,135 +379,50 @@
     {
       "id": "forex",
       "title": "Forex",
-      "stories": [
-        {
-          "id": "forex-rupee-weak-start-2027-2027-01-01",
-          "headline": "Update: rupee ends 2027's first day 9 paise weaker at 93.56 per dollar",
-          "summary": "The rupee closed at 93.56 per dollar, down 9 paise on the day, after falling to 93.90 in early trade. It recovered much of the early loss as the session went on.",
-          "why_it_matters": null,
-          "importance": 3,
-          "verified": true,
-          "note": "Updated from midday with the closing rate. Close from All India Radio; Yahoo Finance showed about 93.555.",
-          "lead": false,
-          "published_at": "2027-01-01T17:57:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indian-rupee-slips-9-paise-against-us-dollar/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/INR%3DX"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "up",
-              "why": "The rupee closed slightly weaker as oil stayed high."
-            }
-          ],
-          "tags": [
-            "Rupee",
-            "Dollar"
-          ]
-        },
-        {
-          "id": "forex-reserves-702bn-2027-01-01",
-          "headline": "India's forex reserves rise $1.56 billion to $702.43 billion",
-          "summary": "Reserves rose $1.56 billion to $702.43 billion in the week to December 25, RBI data show. Foreign currency assets rose $3.62 billion to $588.25 billion, while gold holdings fell about $2 billion to $91.26 billion.",
-          "why_it_matters": null,
-          "importance": 3,
-          "verified": true,
-          "note": null,
-          "lead": false,
-          "published_at": "2027-01-01T17:38:41+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/indias-forex-reserves-cross-702-billion-mark/"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/indias-forex-reserves-rise-by-usd-156-billion-to-usd-70243-billion-rbi20270101173841/"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "index",
-              "detail": "USD/INR",
-              "level": "low",
-              "dir": "down",
-              "why": "Bigger reserves give the RBI more room to support the rupee."
-            }
-          ],
-          "tags": [
-            "Forex reserves",
-            "RBI"
-          ]
-        },
-        {
-          "id": "forex-rbi-swap-inflows-2027-01-01",
-          "headline": "RBI says its special dollar swap window has brought in $166.88 billion",
-          "summary": "Provisional RBI data show $166.88 billion has come in through the special USD-INR swap facility opened on June 8, 2026, up to December 31. Most of it, about $133 billion, came via FCNR(B) deposits; the window for company loans runs to January 15.",
-          "why_it_matters": null,
-          "importance": 2,
-          "verified": false,
-          "note": "Single source: All India Radio, citing provisional RBI data.",
-          "lead": false,
-          "published_at": "2027-01-01T19:43:00+05:30",
-          "sources": [
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-reports-166-88-billion-forex-inflows-under-special-swap-facility/"
-            }
-          ],
-          "image": null,
-          "impact": [],
-          "tags": [
-            "RBI",
-            "Rupee",
-            "Swap"
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
       "stories": [
         {
-          "id": "commodities-gold-silver-india-2027-01-01",
-          "headline": "Gold rises to Rs 1.24 lakh per 10 grams in India; silver tops Rs 1.47 lakh",
-          "summary": "24-carat gold closed at Rs 1,23,841 per 10 grams, up almost 0.5%, and silver at Rs 1,47,825 per kg, up more than 0.9%, according to India Bullion and Jewellers Association rates.",
-          "why_it_matters": null,
-          "importance": 2,
-          "verified": false,
-          "note": "Single source: All India Radio, citing IBJA closing rates.",
+          "id": "commodities-bitcoin-iran-strikes-2027-01-02",
+          "headline": "Bitcoin falls about 4% to near $47,200 as US-Israeli strikes hit Iran",
+          "summary": "Bitcoin dropped to about $46,400 early on Saturday as news of the strikes spread, its lowest in the past day, before steadying near $47,200, about 4% lower over 24 hours. Crypto sites reported a burst of forced selling of leveraged bets. Oil and gold markets are shut for the weekend, so crypto is the first market to react.",
+          "why_it_matters": "Bitcoin trades all weekend, so its fall is an early sign of how risky assets may open on Monday.",
+          "importance": 3,
+          "verified": true,
+          "note": "Price from Yahoo Finance data, confirmed by Coinbase's spot price; the liquidation detail is from crypto outlets.",
           "lead": false,
-          "published_at": "2027-01-01T20:02:00+05:30",
+          "published_at": "2027-01-02T07:38:43+05:30",
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/gold-climbs-to-%e2%82%b91-23-lakh-silver-crosses-%e2%82%b91-47-lakh-per-kg/"
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/quote/BTC-USD"
+            },
+            {
+              "name": "BeInCrypto",
+              "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"
+            },
+            {
+              "name": "Coinbase",
+              "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
             }
           ],
           "image": null,
           "impact": [
             {
-              "on": "gold",
-              "level": "low",
-              "dir": "up",
-              "why": "Domestic gold rose about 0.5% on IBJA closing rates."
+              "on": "crypto",
+              "detail": "Bitcoin",
+              "level": "medium",
+              "dir": "down",
+              "why": "The new strikes on Iran pushed investors out of risky assets."
             }
           ],
           "tags": [
-            "Gold",
-            "Silver"
+            "Bitcoin",
+            "Crypto",
+            "Iran"
           ]
         }
       ]
@@ -552,48 +432,120 @@
       "title": "World",
       "stories": [
         {
-          "id": "world-iran-tankers-ablaze-hormuz-2026-12-30",
-          "headline": "Update: Iran says more tankers hit mines in Hormuz; blasts reported inside Iran",
-          "summary": "Iran's navy says more oil tankers hit mines and caught fire in and near the Strait of Hormuz on Friday; reports of its statements give counts from two to six, and it gives no ship names. Residents reported blasts in Bandar Abbas, Qeshm and near Isfahan overnight, but Iran denies any attack and US Central Command denies US involvement. New since midday: the fresh tanker claims and the overnight blasts.",
-          "why_it_matters": "Any threat to Hormuz shipping keeps oil high, which hurts India's import bill and the rupee.",
+          "id": "world-us-israel-strikes-iran-2027-01-02",
+          "headline": "US and Israel launch new strikes across Iran; Iran fires missiles at Israel",
+          "summary": "The US and Israel struck targets in Tehran, Mashhad, Isfahan, Karaj and other Iranian cities overnight in a joint operation Israel calls True Alliance, ending months of standoff over Hormuz and Iran's nuclear work. Trump confirmed missile, air and drone strikes and accused Iran of mining the Strait of Hormuz. Iranian state TV says Iran fired missiles at Israel, and Israel closed its airspace as interceptors fired.",
+          "why_it_matters": "A new round of war next to the Strait of Hormuz puts oil supplies at risk, which could push up crude, weaken the rupee and hit Indian stocks on Monday.",
           "importance": 5,
-          "verified": false,
-          "note": "Tanker claims are by Iran's navy and not independently confirmed; counts differ between Al Jazeera, Euronews and Tasnim. Blasts reported by residents; cause unconfirmed.",
-          "lead": false,
-          "published_at": "2027-01-01T13:12:00+01:00",
+          "verified": true,
+          "note": "Strikes confirmed by Trump and Israel's army and reported by Iranian state media. Casualty figures not yet confirmed; Iranian media report a child killed.",
+          "lead": true,
+          "published_at": "2027-01-02T07:16:00+05:30",
           "sources": [
             {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/us-israel-launch-renewed-strikes-at-multiple-cities-across-iran-including-tehran-today/"
+            },
+            {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
             },
             {
-              "name": "Euronews",
-              "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+              "name": "Al Jazeera live",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
             },
             {
-              "name": "Tasnim",
-              "url": "https://www.tasnimnews.ir/en/news/2027/01/01/3786099/six-tankers-catch-fire-in-strait-of-hormuz-iran-naval-forces-say"
+              "name": "ANI",
+              "url": "https://www.aninews.in/news/world/middle-east/military-assets-commanders-aerial-defence-systems-targetted-in-iran-israel-us-launches-operation-true-alliance16020270102052617/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
-            "credit": "EPA via Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-            "alt": "Cars pass a large billboard of Iran's leaders on a street in Tehran"
+            "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001467187565-1798842374.jpg?resize=1200%2C630&quality=80",
+            "credit": "AP Photo/Vahid Salemi",
+            "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+            "alt": "People cross a street in Tehran past a large banner of Iran's supreme leader"
           },
           "impact": [
             {
               "on": "oil",
               "detail": "Brent",
+              "level": "high",
+              "dir": "up",
+              "why": "War near the Strait of Hormuz threatens Gulf oil flows when trading reopens."
+            },
+            {
+              "on": "index",
+              "detail": "USD/INR",
               "level": "medium",
               "dir": "up",
-              "why": "New tanker attacks in Hormuz add supply risk when oil trading resumes."
+              "why": "Dearer oil raises India's import bill, which weighs on the rupee."
+            },
+            {
+              "on": "index",
+              "detail": "NIFTY 50",
+              "level": "medium",
+              "dir": "down",
+              "why": "A wider war and costlier oil usually hit Indian stocks."
+            },
+            {
+              "on": "gold",
+              "level": "medium",
+              "dir": "up",
+              "why": "Investors tend to buy gold as a safe haven during wars."
             }
           ],
           "tags": [
             "Iran",
-            "Hormuz",
-            "Oil"
+            "Israel",
+            "US",
+            "Hormuz"
+          ]
+        },
+        {
+          "id": "world-ukraine-russia-pow-swap-2026-12-30",
+          "headline": "Update: Ukraine's New Year truce ends; missile alerts sound within minutes",
+          "summary": "The US-brokered 48-hour truce ended at 11:01 pm Kyiv time on Friday, and missile alerts went off in Kyiv and central Ukraine minutes later. Ukraine says six civilians were killed and 15 hurt in Russian violations during the truce; Russia accuses Kyiv of thousands of violations. A third truce is planned for January 5 to 7.",
+          "why_it_matters": null,
+          "importance": 3,
+          "verified": false,
+          "note": "Casualty and violation counts are claims by each side; not independently confirmed. Single source: Al Jazeera.",
+          "lead": false,
+          "published_at": "2027-01-01T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Truce"
+          ]
+        },
+        {
+          "id": "world-venezuela-machado-protests-2027-01-01",
+          "headline": "Venezuela's Machado calls protests on January 23 to demand a 2027 election date",
+          "summary": "Opposition leader Maria Corina Machado, in a New Year video, asked supporters in Venezuela and abroad to rally on January 23 to press for a presidential election this year. Interim President Delcy Rodriguez has not set a timetable, almost a year after US forces seized Nicolas Maduro.",
+          "why_it_matters": null,
+          "importance": 2,
+          "verified": false,
+          "note": "Single source: Al Jazeera.",
+          "lead": false,
+          "published_at": "2027-01-01T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+            }
+          ],
+          "image": null,
+          "impact": [],
+          "tags": [
+            "Venezuela",
+            "Protests"
           ]
         }
       ]
