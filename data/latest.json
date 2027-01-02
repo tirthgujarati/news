@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition_id": "2027-01-02-morning",
+  "edition_id": "2027-01-02-midday",
   "date": "2027-01-02",
-  "slot": "morning",
-  "title": "Saturday Morning Edition",
-  "generated_at": "2027-01-02T07:50:00+05:30",
+  "slot": "midday",
+  "title": "Saturday Midday Edition",
+  "generated_at": "2027-01-02T13:40:26+05:30",
   "snapshot": [
     {
       "id": "nifty",
@@ -261,10 +261,10 @@
     {
       "id": "btc",
       "label": "Bitcoin",
-      "value": "47,222",
-      "change": "-3.94%",
+      "value": "46,919",
+      "change": "-4.91%",
       "dir": "down",
-      "as_of": "2027-01-02T07:38:43+05:30",
+      "as_of": "2027-01-02T13:38:01+05:30",
       "source": {
         "name": "Yahoo Finance",
         "url": "https://finance.yahoo.com/quote/BTC-USD"
@@ -277,97 +277,69 @@
       "title": "India & Markets",
       "stories": [
         {
-          "id": "indian-gurez-avalanche-2026-12-31",
-          "headline": "Update: Kashmir avalanche toll rises to 72 in Gurez valley; 10 still missing",
-          "summary": "Police say 72 people have died in avalanches in the Gurez and Tulail area of Bandipora district, most of them in Gund Gul Sheikh village, with 13 more in Abdulan village; 10 people are still missing. The Army, Air Force and NDRF are evacuating people, and phone links to Tulail came back after 71 hours. New since the last report: the toll has more than doubled from 31.",
-          "why_it_matters": "It is one of the deadliest avalanche disasters in Kashmir in decades, after the heaviest snowfall in the valley in years.",
+          "id": "indian-dubai-indian-killed-2027-01-02",
+          "headline": "Indian killed in Dubai by interception debris; India issues Iran, Israel advisories",
+          "summary": "The Dubai Media Office says debris from an air-defence interception fell on a building in Nad Al Sheba, killing an Indian national and injuring two others; India's consulate says it is in touch with local authorities. India's embassies told citizens in Israel to avoid non-essential travel and those in Iran to stay indoors where possible. Air India warned some West Asia flights may be delayed, rerouted or cancelled.",
+          "why_it_matters": "A wider war in the Gulf puts Indians living there at risk and disrupts flights to and from India.",
           "importance": 4,
-          "verified": true,
-          "note": "Police toll via Greater Kashmir and Al Jazeera; a minister earlier gave 65 feared dead. Figures have varied between sources.",
           "lead": false,
-          "published_at": "2027-01-01T21:04:00+05:30",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
-            },
-            {
-              "name": "Greater Kashmir",
-              "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-death-toll-reaches-72-10-still-missing-12976719"
-            },
-            {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/death-toll-rises-to-30-in-deadly-avalanche-incident-in-gurez-area-of-bandipora-district-in-j-26-still-missing-rescue-relief-operations-underway-on-war-footing/"
-            }
-          ],
-          "image": {
-            "url": "https://newsonair.gov.in/wp-content/uploads/2027/01/Avlanche-rescue-un-gurez-kashmir.jpg",
-            "credit": "All India Radio",
-            "source_url": "https://newsonair.gov.in/death-toll-rises-to-30-in-deadly-avalanche-incident-in-gurez-area-of-bandipora-district-in-j-26-still-missing-rescue-relief-operations-underway-on-war-footing/",
-            "alt": "Rescuers carry a child away from an Army helicopter in the snow-covered Gurez valley"
-          },
-          "impact": [],
-          "tags": [
-            "Kashmir",
-            "Avalanche",
-            "Disaster"
-          ]
-        },
-        {
-          "id": "indian-rbi-digital-initiatives-2027-01-01",
-          "headline": "RBI launches UDGAM 2.0 to search unclaimed deposits across 40 banks",
-          "summary": "The RBI launched four digital services: UDGAM 2.0, a single search for unclaimed deposits now covering 40 banks with more to join; a unified Lead Bank Scheme portal replacing 36 separate state portals; a PRAVAAH module for filing regulatory reports online; and a new RBI website.",
-          "why_it_matters": null,
-          "importance": 2,
           "verified": true,
           "note": null,
-          "lead": false,
-          "published_at": "2027-01-01T20:18:00+05:30",
+          "published_at": "2027-01-02T11:18:00+05:30",
+          "tags": [
+            "Dubai",
+            "Iran",
+            "Advisory",
+            "Air India"
+          ],
           "sources": [
             {
-              "name": "All India Radio",
-              "url": "https://newsonair.gov.in/rbi-unveils-four-digital-initiatives-to-streamline-banking-services/"
+              "name": "Deccan Chronicle (ANI)",
+              "url": "https://www.deccanchronicle.com/nation/current-affairs/irans-retaliatory-strikes-indian-killed-in-dubai-two-injured-near-nad-al-sheba-area-2019342"
             },
             {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/business/rbi-launches-four-digital-initiatives-introduces-centralised-portal-for-unclaimed-deposits-and-regulatory-reporting20270101185733/"
+              "name": "Stars and Stripes",
+              "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/india-advises-its-citizens-in-israel-to-avoid-non-essential-travel-exercise-caution-shares-helpline-numbers/"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions/"
             }
           ],
           "image": null,
-          "impact": [],
-          "tags": [
-            "RBI",
-            "Banking",
-            "Unclaimed deposits"
-          ]
+          "impact": []
         },
         {
           "id": "indian-rozgar-mela-21st-2027-01-02",
-          "headline": "PM Modi to hand out over 71,000 government job letters at 21st Rozgar Mela today",
-          "summary": "Prime Minister Modi will join the 21st Rozgar Mela by video link today to give appointment letters to more than 71,000 new recruits in departments such as Railways, Posts, Home Affairs and Defence. ANI reports he will also release about Rs 3,900 crore in hiring incentives under the PM-VBRY employment scheme.",
+          "headline": "Update: Modi hands out 71,000 job letters, releases Rs 3,900 crore hiring incentives",
+          "summary": "At the 21st Rozgar Mela, the Prime Minister gave appointment letters by video link to more than 71,000 recruits, about 30% of them women. About Rs 3,900 crore under the PM-VBRY scheme went to over 16 lakh first-time workers and more than 1 lakh employers. Modi said India grew nearly 8% in 2026. New since the morning: the event took place and the money was released.",
           "why_it_matters": null,
           "importance": 2,
-          "verified": true,
-          "note": "Announced event; the Rs 3,900 crore incentive figure is from the ANI report only.",
           "lead": false,
-          "published_at": "2027-01-02T07:09:00+05:30",
+          "verified": true,
+          "note": "Growth figure is the Prime Minister's own statement.",
+          "published_at": "2027-01-02T13:35:00+05:30",
+          "tags": [
+            "Jobs",
+            "Rozgar Mela",
+            "Government"
+          ],
           "sources": [
             {
               "name": "All India Radio",
               "url": "https://newsonair.gov.in/pm-modi-to-distribute-over-71000-appointment-letters-today-to-newly-appointed-youth-in-various-govt-depts-organisations/"
             },
             {
-              "name": "Free Press Journal (ANI)",
-              "url": "https://freepressjournal.in/india/pm-narendra-modi-to-disburse-3900-crore-employment-incentives-distribute-71000-appointment-letters-at-rozgar-mela-on-january-2"
+              "name": "PIB",
+              "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357775"
             }
           ],
           "image": null,
-          "impact": [],
-          "tags": [
-            "Jobs",
-            "Rozgar Mela",
-            "Government"
-          ]
+          "impact": []
         }
       ]
     },
@@ -384,48 +356,7 @@
     {
       "id": "commodities",
       "title": "Commodities & Crypto",
-      "stories": [
-        {
-          "id": "commodities-bitcoin-iran-strikes-2027-01-02",
-          "headline": "Bitcoin falls about 4% to near $47,200 as US-Israeli strikes hit Iran",
-          "summary": "Bitcoin dropped to about $46,400 early on Saturday as news of the strikes spread, its lowest in the past day, before steadying near $47,200, about 4% lower over 24 hours. Crypto sites reported a burst of forced selling of leveraged bets. Oil and gold markets are shut for the weekend, so crypto is the first market to react.",
-          "why_it_matters": "Bitcoin trades all weekend, so its fall is an early sign of how risky assets may open on Monday.",
-          "importance": 3,
-          "verified": true,
-          "note": "Price from Yahoo Finance data, confirmed by Coinbase's spot price; the liquidation detail is from crypto outlets.",
-          "lead": false,
-          "published_at": "2027-01-02T07:38:43+05:30",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/quote/BTC-USD"
-            },
-            {
-              "name": "BeInCrypto",
-              "url": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"
-            },
-            {
-              "name": "Coinbase",
-              "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
-            }
-          ],
-          "image": null,
-          "impact": [
-            {
-              "on": "crypto",
-              "detail": "Bitcoin",
-              "level": "medium",
-              "dir": "down",
-              "why": "The new strikes on Iran pushed investors out of risky assets."
-            }
-          ],
-          "tags": [
-            "Bitcoin",
-            "Crypto",
-            "Iran"
-          ]
-        }
-      ]
+      "stories": []
     },
     {
       "id": "world",
@@ -433,37 +364,44 @@
       "stories": [
         {
           "id": "world-us-israel-strikes-iran-2027-01-02",
-          "headline": "US and Israel launch new strikes across Iran; Iran fires missiles at Israel",
-          "summary": "The US and Israel struck targets in Tehran, Mashhad, Isfahan, Karaj and other Iranian cities overnight in a joint operation Israel calls True Alliance, ending months of standoff over Hormuz and Iran's nuclear work. Trump confirmed missile, air and drone strikes and accused Iran of mining the Strait of Hormuz. Iranian state TV says Iran fired missiles at Israel, and Israel closed its airspace as interceptors fired.",
-          "why_it_matters": "A new round of war next to the Strait of Hormuz puts oil supplies at risk, which could push up crude, weaken the rupee and hit Indian stocks on Monday.",
+          "headline": "Update: Iran fires missiles at US bases in four Gulf states; most shot down",
+          "summary": "New since the morning: Iran's Revolutionary Guards say they struck US bases in Saudi Arabia, Qatar, the UAE and Kuwait, and Israeli bases at Palmachim and Haifa. Saudi Arabia says it shot down five ballistic missiles aimed at Al-Kharj, Jordan says it destroyed seven, and Qatar reports no damage or casualties. Trump told the New York Times the odds Iran's supreme leader was killed were \"50-50, maybe 70-30\".",
+          "why_it_matters": "Attacks on Gulf oil producers raise the risk of a sharp oil jump when markets reopen on Monday, which would hurt the rupee and Indian stocks.",
           "importance": 5,
-          "verified": true,
-          "note": "Strikes confirmed by Trump and Israel's army and reported by Iranian state media. Casualty figures not yet confirmed; Iranian media report a child killed.",
           "lead": true,
-          "published_at": "2027-01-02T07:16:00+05:30",
+          "verified": true,
+          "note": "Interceptions confirmed by Saudi, Jordanian and Qatari officials; IRGC claims of destroyed bases not independently confirmed.",
+          "published_at": "2027-01-02T13:29:00+05:30",
+          "tags": [
+            "Iran",
+            "Gulf",
+            "US",
+            "Israel",
+            "Hormuz"
+          ],
           "sources": [
             {
               "name": "All India Radio",
-              "url": "https://newsonair.gov.in/us-israel-launch-renewed-strikes-at-multiple-cities-across-iran-including-tehran-today/"
+              "url": "https://newsonair.gov.in/iran-claims-it-destroyed-israels-defence-ministry/"
             },
             {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+              "name": "Stars and Stripes",
+              "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html"
+            },
+            {
+              "name": "Pajhwok (Saudi Press Agency, QNA)",
+              "url": "https://pajhwok.com/2027/01/02/irgc-targets-us-military-facilities-in-gulf-states-amid-iranian-retaliation/"
             },
             {
               "name": "Al Jazeera live",
               "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
-            },
-            {
-              "name": "ANI",
-              "url": "https://www.aninews.in/news/world/middle-east/military-assets-commanders-aerial-defence-systems-targetted-in-iran-israel-us-launches-operation-true-alliance16020270102052617/"
             }
           ],
           "image": {
-            "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001467187565-1798842374.jpg?resize=1200%2C630&quality=80",
-            "credit": "AP Photo/Vahid Salemi",
-            "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
-            "alt": "People cross a street in Tehran past a large banner of Iran's supreme leader"
+            "url": "https://www.stripes.com/incoming/ga214j-img_8971.jpg/alternates/LANDSCAPE_910/IMG_8971.jpg",
+            "credit": "Shannon Renfroe/Stars and Stripes",
+            "source_url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+            "alt": "Missile trails streak across the morning sky above city towers in the Gulf"
           },
           "impact": [
             {
@@ -471,7 +409,7 @@
               "detail": "Brent",
               "level": "high",
               "dir": "up",
-              "why": "War near the Strait of Hormuz threatens Gulf oil flows when trading reopens."
+              "why": "Iranian fire on Gulf states threatens oil supply when trading reopens."
             },
             {
               "on": "index",
@@ -485,7 +423,7 @@
               "detail": "NIFTY 50",
               "level": "medium",
               "dir": "down",
-              "why": "A wider war and costlier oil usually hit Indian stocks."
+              "why": "A wider Gulf war and costlier oil usually hit Indian stocks."
             },
             {
               "on": "gold",
@@ -493,60 +431,58 @@
               "dir": "up",
               "why": "Investors tend to buy gold as a safe haven during wars."
             }
-          ],
+          ]
+        },
+        {
+          "id": "world-jalili-killed-2027-01-02",
+          "headline": "Iranian media say top adviser Saeed Jalili killed in US-Israeli strikes",
+          "summary": "Iran's Tasnim news agency says Saeed Jalili, a senior adviser to the supreme leader and former chief nuclear negotiator, was killed with his wife and son. He is the first senior official reported dead in the new attacks. President Pezeshkian has called for a \"crushing response\".",
+          "why_it_matters": null,
+          "importance": 4,
+          "lead": false,
+          "verified": false,
+          "note": "Claim by Iranian media (Tasnim), reported by Al Jazeera and All India Radio; not independently confirmed.",
+          "published_at": "2027-01-02T00:00:00+00:00",
           "tags": [
             "Iran",
-            "Israel",
-            "US",
-            "Hormuz"
-          ]
+            "Jalili"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+            },
+            {
+              "name": "All India Radio",
+              "url": "https://newsonair.gov.in/iran-claims-it-destroyed-israels-defence-ministry/"
+            }
+          ],
+          "image": null,
+          "impact": []
         },
         {
-          "id": "world-ukraine-russia-pow-swap-2026-12-30",
-          "headline": "Update: Ukraine's New Year truce ends; missile alerts sound within minutes",
-          "summary": "The US-brokered 48-hour truce ended at 11:01 pm Kyiv time on Friday, and missile alerts went off in Kyiv and central Ukraine minutes later. Ukraine says six civilians were killed and 15 hurt in Russian violations during the truce; Russia accuses Kyiv of thousands of violations. A third truce is planned for January 5 to 7.",
+          "id": "world-democrats-iran-war-push-2027-01-02",
+          "headline": "US Democrats vow to use Congress to stop the renewed war on Iran",
+          "summary": "Senate Democratic leader Chuck Schumer and incoming House Speaker Hakeem Jeffries say Democrats will use their new majorities to try to end the war, with Jeffries promising a binding House bill early next week. Some lawmakers plan to file impeachment articles against Trump on Sunday, when the new Congress is sworn in.",
           "why_it_matters": null,
           "importance": 3,
-          "verified": false,
-          "note": "Casualty and violation counts are claims by each side; not independently confirmed. Single source: Al Jazeera.",
           "lead": false,
-          "published_at": "2027-01-01T00:00:00+00:00",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
-            }
-          ],
-          "image": null,
-          "impact": [],
-          "tags": [
-            "Ukraine",
-            "Russia",
-            "Truce"
-          ]
-        },
-        {
-          "id": "world-venezuela-machado-protests-2027-01-01",
-          "headline": "Venezuela's Machado calls protests on January 23 to demand a 2027 election date",
-          "summary": "Opposition leader Maria Corina Machado, in a New Year video, asked supporters in Venezuela and abroad to rally on January 23 to press for a presidential election this year. Interim President Delcy Rodriguez has not set a timetable, almost a year after US forces seized Nicolas Maduro.",
-          "why_it_matters": null,
-          "importance": 2,
           "verified": false,
           "note": "Single source: Al Jazeera.",
-          "lead": false,
-          "published_at": "2027-01-01T00:00:00+00:00",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "tags": [
+            "US Congress",
+            "Iran",
+            "Democrats"
+          ],
           "sources": [
             {
               "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections"
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
             }
           ],
           "image": null,
-          "impact": [],
-          "tags": [
-            "Venezuela",
-            "Protests"
-          ]
+          "impact": []
         }
       ]
     },
@@ -559,6 +495,15 @@
   "weekend_special": null,
   "forex_results": [],
   "week_ahead": [
+    {
+      "date": "2027-01-02",
+      "events": [
+        {
+          "text": "Trump speaks (9:00 AM ET, 7:30 PM IST)",
+          "section": "us"
+        }
+      ]
+    },
     {
       "date": "2027-01-03",
       "events": [
